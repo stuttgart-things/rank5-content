@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-lifespan-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 3
+  question: "Life expectancy"
+  goal: "Longest first"
+  unit: "years"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Tortoise", value: 100, emoji: "🐢" }
+    - { label: "Parrot", value: 50, emoji: "🦜" }
+    - { label: "Cat", value: 15, emoji: "🐈" }
+    - { label: "Dog", value: 12, emoji: "🐕" }
+    - { label: "Mouse", value: 2, emoji: "🐭" }
