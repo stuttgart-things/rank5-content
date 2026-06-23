@@ -52,7 +52,8 @@
             "required": ["label", "value"],
             "properties": {
               "label": { "type": "string", "minLength": 1 },
-              "value": { "type": "number" }
+              "value": { "type": "number" },
+              "emoji": { "type": "string" }
             }
           }
         }

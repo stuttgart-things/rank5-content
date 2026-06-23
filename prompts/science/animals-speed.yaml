@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Gepard", value: 110 }
-    - { label: "Löwe", value: 80 }
-    - { label: "Windhund", value: 70 }
-    - { label: "Hauskatze", value: 48 }
-    - { label: "Mensch", value: 37 }
+    - { label: "Gepard", value: 110, emoji: "🐆" }
+    - { label: "Löwe", value: 80, emoji: "🦁" }
+    - { label: "Windhund", value: 70, emoji: "🐕" }
+    - { label: "Hauskatze", value: 48, emoji: "🐈" }
+    - { label: "Mensch", value: 37, emoji: "🧍" }

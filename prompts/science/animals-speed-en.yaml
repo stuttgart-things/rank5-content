@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "approx. values, verify before use"
   items:
-    - { label: "Cheetah", value: 110 }
-    - { label: "Lion", value: 80 }
-    - { label: "Greyhound", value: 70 }
-    - { label: "House cat", value: 48 }
-    - { label: "Human", value: 37 }
+    - { label: "Cheetah", value: 110, emoji: "🐆" }
+    - { label: "Lion", value: 80, emoji: "🦁" }
+    - { label: "Greyhound", value: 70, emoji: "🐕" }
+    - { label: "House cat", value: 48, emoji: "🐈" }
+    - { label: "Human", value: 37, emoji: "🧍" }
