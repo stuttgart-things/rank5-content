@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "approx. values, verify before use"
   items:
-    - { label: "Grape", value: 16 }
-    - { label: "Banana", value: 12 }
-    - { label: "Apple", value: 10 }
-    - { label: "Watermelon", value: 6 }
-    - { label: "Strawberry", value: 5 }
+    - { label: "Grape", value: 16, emoji: "🍇" }
+    - { label: "Banana", value: 12, emoji: "🍌" }
+    - { label: "Apple", value: 10, emoji: "🍎" }
+    - { label: "Watermelon", value: 6, emoji: "🍉" }
+    - { label: "Strawberry", value: 5, emoji: "🍓" }
