@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Russland", value: 17.1 }
-    - { label: "Kanada", value: 9.98 }
-    - { label: "USA", value: 9.83 }
-    - { label: "Brasilien", value: 8.52 }
-    - { label: "Australien", value: 7.69 }
+    - { label: "Russland", value: 17.1, emoji: "🇷🇺" }
+    - { label: "Kanada", value: 9.98, emoji: "🇨🇦" }
+    - { label: "USA", value: 9.83, emoji: "🇺🇸" }
+    - { label: "Brasilien", value: 8.52, emoji: "🇧🇷" }
+    - { label: "Australien", value: 7.69, emoji: "🇦🇺" }

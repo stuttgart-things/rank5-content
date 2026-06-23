@@ -13,8 +13,8 @@ spec:
   order: asc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Buchdruck", value: 1450 }
-    - { label: "Dampfmaschine", value: 1712 }
-    - { label: "Telefon", value: 1876 }
-    - { label: "Fernsehen", value: 1927 }
-    - { label: "World Wide Web", value: 1991 }
+    - { label: "Buchdruck", value: 1450, emoji: "📖" }
+    - { label: "Dampfmaschine", value: 1712, emoji: "🚂" }
+    - { label: "Telefon", value: 1876, emoji: "📞" }
+    - { label: "Fernsehen", value: 1927, emoji: "📺" }
+    - { label: "World Wide Web", value: 1991, emoji: "🌐" }
