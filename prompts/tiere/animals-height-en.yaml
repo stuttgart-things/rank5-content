@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-height-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 2
+  question: "Shoulder height"
+  goal: "Tallest first"
+  unit: "cm"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Giraffe", value: 500, emoji: "🦒" }
+    - { label: "Human", value: 170, emoji: "🧍" }
+    - { label: "Dog", value: 60, emoji: "🐕" }
+    - { label: "Cat", value: 25, emoji: "🐈" }
+    - { label: "Mouse", value: 8, emoji: "🐭" }

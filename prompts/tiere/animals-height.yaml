@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-height
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 2
+  question: "Schulterhöhe"
+  goal: "Größte zuerst"
+  unit: "cm"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Giraffe", value: 500, emoji: "🦒" }
+    - { label: "Mensch", value: 170, emoji: "🧍" }
+    - { label: "Hund", value: 60, emoji: "🐕" }
+    - { label: "Katze", value: 25, emoji: "🐈" }
+    - { label: "Maus", value: 8, emoji: "🐭" }
