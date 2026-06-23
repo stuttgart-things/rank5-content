@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: elements-atomic-number
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 2
+  question: "Ordnungszahl"
+  goal: "Kleinste zuerst"
+  unit: ""
+  order: asc
+  source: "exakte Werte"
+  items:
+    - { label: "Wasserstoff", value: 1 }
+    - { label: "Kohlenstoff", value: 6 }
+    - { label: "Sauerstoff", value: 8 }
+    - { label: "Eisen", value: 26 }
+    - { label: "Gold", value: 79 }

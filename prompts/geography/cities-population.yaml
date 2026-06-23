@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: cities-population
+  labels:
+    category: geography
+    lang: de
+spec:
+  difficulty: 2
+  question: "Einwohner"
+  goal: "Meiste zuerst"
+  unit: "Mio"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Berlin", value: 3.8 }
+    - { label: "Hamburg", value: 1.9 }
+    - { label: "München", value: 1.5 }
+    - { label: "Köln", value: 1.1 }
+    - { label: "Stuttgart", value: 0.63 }

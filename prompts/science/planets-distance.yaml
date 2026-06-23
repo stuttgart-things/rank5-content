@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: planets-distance
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 2
+  question: "Abstand zur Sonne"
+  goal: "Nächste zuerst"
+  unit: "Mio km"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Merkur", value: 58 }
+    - { label: "Venus", value: 108 }
+    - { label: "Erde", value: 150 }
+    - { label: "Mars", value: 228 }
+    - { label: "Jupiter", value: 778 }

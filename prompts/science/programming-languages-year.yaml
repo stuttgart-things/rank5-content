@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: programming-languages-year
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 3
+  question: "Erscheinungsjahr"
+  goal: "Älteste zuerst"
+  unit: ""
+  order: asc
+  source: "exakte Werte"
+  items:
+    - { label: "C", value: 1972 }
+    - { label: "Python", value: 1991 }
+    - { label: "Java", value: 1995 }
+    - { label: "Go", value: 2009 }
+    - { label: "Rust", value: 2015 }
