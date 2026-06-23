@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Paprika", value: 140 }
-    - { label: "Brokkoli", value: 89 }
-    - { label: "Spinat", value: 28 }
-    - { label: "Tomate", value: 14 }
-    - { label: "Karotte", value: 5 }
+    - { label: "Paprika", value: 140, emoji: "🫑" }
+    - { label: "Brokkoli", value: 89, emoji: "🥦" }
+    - { label: "Spinat", value: 28, emoji: "🥬" }
+    - { label: "Tomate", value: 14, emoji: "🍅" }
+    - { label: "Karotte", value: 5, emoji: "🥕" }
