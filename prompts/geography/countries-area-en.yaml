@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "approx. values, verify before use"
   items:
-    - { label: "Russia", value: 17.1 }
-    - { label: "Canada", value: 9.98 }
-    - { label: "USA", value: 9.83 }
-    - { label: "Brazil", value: 8.52 }
-    - { label: "Australia", value: 7.69 }
+    - { label: "Russia", value: 17.1, emoji: "🇷🇺" }
+    - { label: "Canada", value: 9.98, emoji: "🇨🇦" }
+    - { label: "USA", value: 9.83, emoji: "🇺🇸" }
+    - { label: "Brazil", value: 8.52, emoji: "🇧🇷" }
+    - { label: "Australia", value: 7.69, emoji: "🇦🇺" }

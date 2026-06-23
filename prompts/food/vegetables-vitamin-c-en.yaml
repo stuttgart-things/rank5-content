@@ -13,8 +13,8 @@ spec:
   order: desc
   source: "approx. values, verify before use"
   items:
-    - { label: "Bell pepper", value: 140 }
-    - { label: "Broccoli", value: 89 }
-    - { label: "Spinach", value: 28 }
-    - { label: "Tomato", value: 14 }
-    - { label: "Carrot", value: 5 }
+    - { label: "Bell pepper", value: 140, emoji: "🫑" }
+    - { label: "Broccoli", value: 89, emoji: "🥦" }
+    - { label: "Spinach", value: 28, emoji: "🥬" }
+    - { label: "Tomato", value: 14, emoji: "🍅" }
+    - { label: "Carrot", value: 5, emoji: "🥕" }
