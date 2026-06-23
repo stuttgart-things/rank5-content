@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nuts-protein-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 3
+  question: "Protein per 100 g"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Cashew", value: 18 }
+    - { label: "Walnut", value: 15 }
+    - { label: "Hazelnut", value: 14 }
+    - { label: "Pecan", value: 9 }
+    - { label: "Macadamia", value: 8 }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: elements-atomic-number-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Atomic number"
+  goal: "Smallest first"
+  unit: ""
+  order: asc
+  source: "exact values"
+  items:
+    - { label: "Hydrogen", value: 1 }
+    - { label: "Carbon", value: 6 }
+    - { label: "Oxygen", value: 8 }
+    - { label: "Iron", value: 26 }
+    - { label: "Gold", value: 79 }

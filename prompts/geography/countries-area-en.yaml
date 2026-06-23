@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: countries-area-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 2
+  question: "Area"
+  goal: "Largest first"
+  unit: "M km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Russia", value: 17.1 }
+    - { label: "Canada", value: 9.98 }
+    - { label: "USA", value: 9.83 }
+    - { label: "Brazil", value: 8.52 }
+    - { label: "Australia", value: 7.69 }

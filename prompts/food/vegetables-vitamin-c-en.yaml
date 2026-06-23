@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vegetables-vitamin-c-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 3
+  question: "Vitamin C per 100 g"
+  goal: "Most first"
+  unit: "mg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Bell pepper", value: 140 }
+    - { label: "Broccoli", value: 89 }
+    - { label: "Spinach", value: 28 }
+    - { label: "Tomato", value: 14 }
+    - { label: "Carrot", value: 5 }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fruit-sugar-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 2
+  question: "Sugar per 100 g"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Grape", value: 16 }
+    - { label: "Banana", value: 12 }
+    - { label: "Apple", value: 10 }
+    - { label: "Watermelon", value: 6 }
+    - { label: "Strawberry", value: 5 }

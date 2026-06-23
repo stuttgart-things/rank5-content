@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: cities-population-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 2
+  question: "Population"
+  goal: "Most first"
+  unit: "M"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Berlin", value: 3.8 }
+    - { label: "Hamburg", value: 1.9 }
+    - { label: "Munich", value: 1.5 }
+    - { label: "Cologne", value: 1.1 }
+    - { label: "Stuttgart", value: 0.63 }
