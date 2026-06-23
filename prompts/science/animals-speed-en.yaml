@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-speed-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Top speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Cheetah", value: 110 }
+    - { label: "Lion", value: 80 }
+    - { label: "Greyhound", value: 70 }
+    - { label: "House cat", value: 48 }
+    - { label: "Human", value: 37 }
