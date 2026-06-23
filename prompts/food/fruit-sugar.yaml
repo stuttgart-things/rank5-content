@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fruit-sugar
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 2
+  question: "Zucker pro 100 g"
+  goal: "Meiste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Weintraube", value: 16 }
+    - { label: "Banane", value: 12 }
+    - { label: "Apfel", value: 10 }
+    - { label: "Wassermelone", value: 6 }
+    - { label: "Erdbeere", value: 5 }

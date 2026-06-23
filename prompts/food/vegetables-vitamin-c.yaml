@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vegetables-vitamin-c
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 3
+  question: "Vitamin C pro 100 g"
+  goal: "Meiste zuerst"
+  unit: "mg"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Paprika", value: 140 }
+    - { label: "Brokkoli", value: 89 }
+    - { label: "Spinat", value: 28 }
+    - { label: "Tomate", value: 14 }
+    - { label: "Karotte", value: 5 }
