@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fahrrad-typen-gewicht
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 2 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  question: "Typisches Gewicht nach Fahrradtyp"
+  goal: "Leichtestes zuerst"
+  unit: "kg"
+  order: asc # value -> rank wird serverseitig hieraus abgeleitet
+  source: "grobe Richtwerte, vor Einsatz verifizieren"
+  items:
+    - { label: "Rennrad", value: 8, emoji: "🚴" }
+    - { label: "Gravelbike", value: 9.5, emoji: "🚵" }
+    - { label: "Mountainbike", value: 12.5, emoji: "🚵" }
+    - { label: "Trekkingrad", value: 14, emoji: "🚲" }
+    - { label: "E-Citybike", value: 25, emoji: "🔋" }

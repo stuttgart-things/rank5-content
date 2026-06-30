@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fahrrad-reifendruck
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 3 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  question: "Typischer Reifendruck nach Fahrradtyp"
+  goal: "Höchster Druck zuerst"
+  unit: "bar"
+  order: desc # value -> rank wird serverseitig hieraus abgeleitet
+  source: "grobe Richtwerte (mittleres Fahrergewicht), vor Einsatz verifizieren"
+  items:
+    - { label: "Rennrad", value: 7.0, emoji: "🚴" }
+    - { label: "Trekkingrad", value: 4.5, emoji: "🚲" }
+    - { label: "Gravelbike", value: 3.0, emoji: "🚵" }
+    - { label: "Mountainbike", value: 2.0, emoji: "🚵" }
+    - { label: "Fatbike", value: 0.6, emoji: "🛞" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fahrrad-erfindung-jahr
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 3 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  question: "Erfindung / erstes Auftauchen"
+  goal: "Ältestes zuerst"
+  unit: ""
+  order: asc # value -> rank wird serverseitig hieraus abgeleitet
+  source: "historische ca.-Jahreszahlen, vor Einsatz verifizieren"
+  items:
+    - { label: "Draisine (Laufrad)", value: 1817, emoji: "🪵" }
+    - { label: "Hochrad", value: 1871, emoji: "🎩" }
+    - { label: "Niederrad (Safety)", value: 1885, emoji: "🚲" }
+    - { label: "Luftreifen (Dunlop)", value: 1888, emoji: "🛞" }
+    - { label: "Serien-Mountainbike", value: 1981, emoji: "🚵" }
