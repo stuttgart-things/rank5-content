@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fahrrad-reifendruck-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 3 # 1..5 (editorial; sanity-check against value spread)
+  question: "Typical tyre pressure by bike type"
+  goal: "Highest pressure first"
+  unit: "bar"
+  order: desc # value -> rank is derived server-side
+  source: "rough ballpark values (average rider weight), verify before use"
+  items:
+    - { label: "Road bike", value: 7.0, emoji: "🚴" }
+    - { label: "Trekking bike", value: 4.5, emoji: "🚲" }
+    - { label: "Gravel bike", value: 3.0, emoji: "🚵" }
+    - { label: "Mountain bike", value: 2.0, emoji: "🚵" }
+    - { label: "Fatbike", value: 0.6, emoji: "🛞" }
