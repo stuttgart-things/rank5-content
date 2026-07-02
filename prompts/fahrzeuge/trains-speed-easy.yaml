@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: trains-speed-easy
+  labels:
+    category: fahrzeuge
+    lang: de
+spec:
+  difficulty: 1
+  question: "Höchstgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Transrapid Shanghai", value: 431, emoji: "🚄" }
+    - { label: "TGV", value: 320, emoji: "🚄" }
+    - { label: "ICE 3", value: 300, emoji: "🚄" }
+    - { label: "InterCity", value: 200, emoji: "🚆" }
+    - { label: "Regionalbahn", value: 160, emoji: "🚆" }

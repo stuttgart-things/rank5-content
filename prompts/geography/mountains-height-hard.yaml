@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mountains-height-hard
+  labels:
+    category: geography
+    lang: de
+spec:
+  difficulty: 3
+  question: "Höhe über dem Meer (Achttausender)"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Everest", value: 8849, emoji: "🏔️" }
+    - { label: "K2", value: 8611, emoji: "🏔️" }
+    - { label: "Kangchendzönga", value: 8586, emoji: "🏔️" }
+    - { label: "Lhotse", value: 8516, emoji: "🏔️" }
+    - { label: "Makalu", value: 8485, emoji: "🏔️" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: aircraft-speed-hard
+  labels:
+    category: fahrzeuge
+    lang: de
+spec:
+  difficulty: 3
+  question: "Höchstgeschwindigkeit (Rekorde)"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "X-15", value: 7274, emoji: "🚀" }
+    - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }
+    - { label: "XB-70 Valkyrie", value: 3310, emoji: "✈️" }
+    - { label: "MiG-25 Foxbat", value: 3000, emoji: "✈️" }
+    - { label: "MiG-31 Foxhound", value: 2993, emoji: "✈️" }

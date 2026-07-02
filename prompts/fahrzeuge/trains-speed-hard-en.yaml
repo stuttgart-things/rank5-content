@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: trains-speed-hard-en
+  labels:
+    category: fahrzeuge
+    lang: en
+spec:
+  difficulty: 3
+  question: "Top speed (records)"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "L0 Series Maglev", value: 603, emoji: "🚄" }
+    - { label: "TGV (record)", value: 574, emoji: "🚄" }
+    - { label: "Transrapid TR-09", value: 501, emoji: "🚄" }
+    - { label: "CRH380BL", value: 487, emoji: "🚄" }
+    - { label: "Shanghai Maglev", value: 431, emoji: "🚄" }

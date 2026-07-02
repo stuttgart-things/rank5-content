@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: aircraft-speed-easy-en
+  labels:
+    category: fahrzeuge
+    lang: en
+spec:
+  difficulty: 1
+  question: "Top speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }
+    - { label: "Concorde", value: 2179, emoji: "✈️" }
+    - { label: "Boeing 747", value: 988, emoji: "✈️" }
+    - { label: "Airbus A320", value: 830, emoji: "✈️" }
+    - { label: "Cessna 172", value: 226, emoji: "🛩️" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tunnels-length-medium-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 2
+  question: "Tunnel length"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Gotthard Base Tunnel", value: 57, emoji: "🚇" }
+    - { label: "Seikan Tunnel", value: 54, emoji: "🚇" }
+    - { label: "Channel Tunnel", value: 50, emoji: "🚇" }
+    - { label: "Songshan Lake Tunnel", value: 39, emoji: "🚇" }
+    - { label: "Lötschberg Base Tunnel", value: 35, emoji: "🚇" }

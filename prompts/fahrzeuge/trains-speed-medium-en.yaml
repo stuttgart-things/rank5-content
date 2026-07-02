@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: trains-speed-medium-en
+  labels:
+    category: fahrzeuge
+    lang: en
+spec:
+  difficulty: 2
+  question: "Top speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Shanghai Maglev", value: 431, emoji: "🚄" }
+    - { label: "CR400 Fuxing", value: 350, emoji: "🚄" }
+    - { label: "TGV", value: 320, emoji: "🚄" }
+    - { label: "KTX", value: 305, emoji: "🚄" }
+    - { label: "ICE 3", value: 300, emoji: "🚄" }

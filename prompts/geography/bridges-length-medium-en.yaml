@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bridges-length-medium-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 2
+  question: "Bridge length"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Danyang–Kunshan Grand Bridge", value: 165, emoji: "🌉" }
+    - { label: "Changhua–Kaohsiung Viaduct", value: 158, emoji: "🌉" }
+    - { label: "Cangde Grand Bridge", value: 116, emoji: "🌉" }
+    - { label: "Weinan Weihe Grand Bridge", value: 79, emoji: "🌉" }
+    - { label: "Bang Na Expressway", value: 54, emoji: "🌉" }

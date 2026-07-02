@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bridges-length-easy-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 1
+  question: "Bridge length"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Danyang–Kunshan Grand Bridge", value: 165, emoji: "🌉" }
+    - { label: "Hangzhou Bay Bridge", value: 36, emoji: "🌉" }
+    - { label: "Öresund Bridge", value: 16, emoji: "🌉" }
+    - { label: "Golden Gate Bridge", value: 2.7, emoji: "🌉" }
+    - { label: "Tower Bridge", value: 0.24, emoji: "🌉" }
