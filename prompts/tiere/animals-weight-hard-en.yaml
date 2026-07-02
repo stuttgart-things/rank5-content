@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-weight-hard-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 5
+  question: "Weight (heavy herbivores)"
+  goal: "Heaviest first"
+  unit: "kg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "African elephant", value: 6000, emoji: "🐘" }
+    - { label: "Asian elephant", value: 4000, emoji: "🐘" }
+    - { label: "White rhino", value: 2300, emoji: "🦏" }
+    - { label: "Indian rhino", value: 2100, emoji: "🦏" }
+    - { label: "Hippopotamus", value: 1500, emoji: "🦛" }

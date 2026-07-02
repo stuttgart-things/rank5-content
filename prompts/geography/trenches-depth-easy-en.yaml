@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: trenches-depth-easy-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 1
+  question: "Greatest sea depth"
+  goal: "Deepest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Mariana Trench", value: 10935, emoji: "🌊" }
+    - { label: "Puerto Rico Trench", value: 8376, emoji: "🌊" }
+    - { label: "Mediterranean Sea", value: 5267, emoji: "🌊" }
+    - { label: "North Sea", value: 700, emoji: "🌊" }
+    - { label: "Baltic Sea", value: 459, emoji: "🌊" }

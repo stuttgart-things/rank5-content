@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-weight-medium-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 3
+  question: "Weight (land animals)"
+  goal: "Heaviest first"
+  unit: "kg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "African elephant", value: 6000, emoji: "🐘" }
+    - { label: "Rhinoceros", value: 2300, emoji: "🦏" }
+    - { label: "Hippopotamus", value: 1500, emoji: "🦛" }
+    - { label: "Giraffe", value: 1200, emoji: "🦒" }
+    - { label: "Water buffalo", value: 900, emoji: "🐃" }
