@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: lakes-depth-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 3
+  question: "Maximum lake depth"
+  goal: "Deepest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Lake Baikal", value: 1642, emoji: "🌊" }
+    - { label: "Lake Tanganyika", value: 1470, emoji: "🌊" }
+    - { label: "Caspian Sea", value: 1025, emoji: "🌊" }
+    - { label: "Lake Malawi", value: 706, emoji: "🌊" }
+    - { label: "Lake Constance", value: 251, emoji: "🌊" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: autos-speed-en
+  labels:
+    category: fahrzeuge
+    lang: en
+spec:
+  difficulty: 2
+  question: "Top speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Bugatti Chiron", value: 420, emoji: "🏎️" }
+    - { label: "Ferrari SF90", value: 340, emoji: "🏎️" }
+    - { label: "Porsche 911 Turbo S", value: 330, emoji: "🚗" }
+    - { label: "VW Golf GTI", value: 250, emoji: "🚗" }
+    - { label: "Fiat 500", value: 160, emoji: "🚗" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: buildings-height-hard-en
+  labels:
+    category: geography
+    lang: en
+spec:
+  difficulty: 4
+  question: "Skyscraper height"
+  goal: "Tallest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Merdeka 118", value: 679, emoji: "🏙️" }
+    - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }
+    - { label: "Makkah Clock Tower", value: 601, emoji: "🏙️" }
+    - { label: "Ping An Finance Center", value: 599, emoji: "🏙️" }
+    - { label: "Lotte World Tower", value: 555, emoji: "🏙️" }

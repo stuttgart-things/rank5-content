@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: traktoren-speed
+  labels:
+    category: fahrzeuge
+    lang: de
+spec:
+  difficulty: 3
+  question: "Höchstgeschwindigkeit (Serientraktoren)"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "JCB Fastrac 8000", value: 70, emoji: "🚜" }
+    - { label: "Fendt 1000 Vario", value: 60, emoji: "🚜" }
+    - { label: "John Deere 8R", value: 50, emoji: "🚜" }
+    - { label: "Massey Ferguson 8S", value: 40, emoji: "🚜" }
+    - { label: "Deutz-Fahr 5G", value: 38, emoji: "🚜" }

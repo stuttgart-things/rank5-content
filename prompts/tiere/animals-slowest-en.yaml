@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animals-slowest-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 2
+  question: "Movement speed"
+  goal: "Slowest first"
+  unit: "km/h"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Starfish", value: 0.02, emoji: "⭐" }
+    - { label: "Garden snail", value: 0.05, emoji: "🐌" }
+    - { label: "Sloth", value: 0.24, emoji: "🦥" }
+    - { label: "Giant tortoise", value: 0.4, emoji: "🐢" }
+    - { label: "Hedgehog", value: 3, emoji: "🦔" }

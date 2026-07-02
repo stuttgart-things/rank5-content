@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: motorraeder-speed
+  labels:
+    category: fahrzeuge
+    lang: de
+spec:
+  difficulty: 3
+  question: "Höchstgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Kawasaki Ninja H2R", value: 400, emoji: "🏍️" }
+    - { label: "Suzuki Hayabusa", value: 312, emoji: "🏍️" }
+    - { label: "BMW S1000RR", value: 305, emoji: "🏍️" }
+    - { label: "Honda CBR600RR", value: 260, emoji: "🏍️" }
+    - { label: "Vespa GTS 300", value: 130, emoji: "🛵" }

@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: buildings-height
+  labels:
+    category: geography
+    lang: de
+spec:
+  difficulty: 1
+  question: "Höhe des Bauwerks"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Burj Khalifa", value: 828, emoji: "🏙️" }
+    - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }
+    - { label: "One World Trade Center", value: 541, emoji: "🏙️" }
+    - { label: "Empire State Building", value: 381, emoji: "🏢" }
+    - { label: "Eiffelturm", value: 330, emoji: "🗼" }

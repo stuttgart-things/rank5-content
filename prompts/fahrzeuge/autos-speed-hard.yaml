@@ -1,0 +1,20 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: autos-speed-hard
+  labels:
+    category: fahrzeuge
+    lang: de
+spec:
+  difficulty: 4
+  question: "Höchstgeschwindigkeit (Hypercars)"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte/Herstellerangaben, vor Einsatz verifizieren"
+  items:
+    - { label: "Bugatti Chiron Super Sport", value: 490, emoji: "🏎️" }
+    - { label: "Koenigsegg Agera RS", value: 447, emoji: "🏎️" }
+    - { label: "Hennessey Venom GT", value: 435, emoji: "🏎️" }
+    - { label: "SSC Ultimate Aero", value: 412, emoji: "🏎️" }
+    - { label: "Bugatti Veyron", value: 407, emoji: "🏎️" }
