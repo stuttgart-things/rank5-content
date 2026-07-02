@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "River length"
   goal: "Longest first"
   unit: "km"

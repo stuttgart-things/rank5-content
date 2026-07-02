@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: de
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Tiefe des Tiefseegrabens"
   goal: "Tiefste zuerst"
   unit: "m"

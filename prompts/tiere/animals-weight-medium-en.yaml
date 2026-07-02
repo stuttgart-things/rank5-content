@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: en
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Weight (land animals)"
   goal: "Heaviest first"
   unit: "kg"

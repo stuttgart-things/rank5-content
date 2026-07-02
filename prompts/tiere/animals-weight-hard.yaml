@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: de
 spec:
-  difficulty: 5
+  difficulty: 3
   question: "Gewicht (schwere Pflanzenfresser)"
   goal: "Schwerste zuerst"
   unit: "kg"

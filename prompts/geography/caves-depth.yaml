@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: de
 spec:
-  difficulty: 4
+  difficulty: 3
   question: "Tiefe der Höhle"
   goal: "Tiefste zuerst"
   unit: "m"

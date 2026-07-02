@@ -6,7 +6,7 @@ metadata:
     category: science
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Top speed"
   goal: "Fastest first"
   unit: "km/h"

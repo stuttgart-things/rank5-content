@@ -6,7 +6,7 @@ metadata:
     category: fahrrad
     lang: en
 spec:
-  difficulty: 2 # 1..5 (editorial; sanity-check against value spread)
+  difficulty: 1
   question: "Typical weight by bike type"
   goal: "Lightest first"
   unit: "kg"

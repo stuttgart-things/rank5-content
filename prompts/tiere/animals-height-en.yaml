@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Shoulder height"
   goal: "Tallest first"
   unit: "cm"

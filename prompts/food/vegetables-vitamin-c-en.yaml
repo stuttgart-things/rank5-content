@@ -6,7 +6,7 @@ metadata:
     category: food
     lang: en
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Vitamin C per 100 g"
   goal: "Most first"
   unit: "mg"

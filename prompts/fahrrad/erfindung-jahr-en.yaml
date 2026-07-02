@@ -6,7 +6,7 @@ metadata:
     category: fahrrad
     lang: en
 spec:
-  difficulty: 3 # 1..5 (editorial; sanity-check against value spread)
+  difficulty: 2
   question: "Invention / first appearance"
   goal: "Oldest first"
   unit: ""

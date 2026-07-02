@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Height above sea level"
   goal: "Highest first"
   unit: "m"

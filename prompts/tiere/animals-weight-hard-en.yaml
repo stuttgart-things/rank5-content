@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: en
 spec:
-  difficulty: 5
+  difficulty: 3
   question: "Weight (heavy herbivores)"
   goal: "Heaviest first"
   unit: "kg"

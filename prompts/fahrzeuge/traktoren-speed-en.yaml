@@ -6,7 +6,7 @@ metadata:
     category: fahrzeuge
     lang: en
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Top speed (production tractors)"
   goal: "Fastest first"
   unit: "km/h"

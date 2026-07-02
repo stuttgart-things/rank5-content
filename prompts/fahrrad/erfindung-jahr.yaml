@@ -6,7 +6,7 @@ metadata:
     category: fahrrad
     lang: de
 spec:
-  difficulty: 3 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  difficulty: 2
   question: "Erfindung / erstes Auftauchen"
   goal: "Ältestes zuerst"
   unit: ""

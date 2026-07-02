@@ -6,7 +6,7 @@ metadata:
     category: fahrzeuge
     lang: en
 spec:
-  difficulty: 4
+  difficulty: 3
   question: "Top speed (hypercars)"
   goal: "Fastest first"
   unit: "km/h"

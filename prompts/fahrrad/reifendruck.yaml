@@ -6,7 +6,7 @@ metadata:
     category: fahrrad
     lang: de
 spec:
-  difficulty: 3 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  difficulty: 2
   question: "Typischer Reifendruck nach Fahrradtyp"
   goal: "Höchster Druck zuerst"
   unit: "bar"

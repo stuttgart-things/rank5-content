@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 4
+  difficulty: 3
   question: "Explored cave length"
   goal: "Longest first"
   unit: "km"

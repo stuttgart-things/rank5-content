@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: de
 spec:
-  difficulty: 5
+  difficulty: 3
   question: "Länge des Flusses"
   goal: "Längste zuerst"
   unit: "km"

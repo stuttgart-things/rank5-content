@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: de
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Fortbewegungs-Geschwindigkeit"
   goal: "Langsamste zuerst"
   unit: "km/h"

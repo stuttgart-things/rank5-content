@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: de
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Gewicht (Landtiere)"
   goal: "Schwerste zuerst"
   unit: "kg"

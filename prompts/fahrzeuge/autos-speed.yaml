@@ -6,7 +6,7 @@ metadata:
     category: fahrzeuge
     lang: de
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Höchstgeschwindigkeit"
   goal: "Schnellste zuerst"
   unit: "km/h"

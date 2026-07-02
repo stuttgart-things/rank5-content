@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Area"
   goal: "Largest first"
   unit: "M km²"

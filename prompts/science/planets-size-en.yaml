@@ -6,7 +6,7 @@ metadata:
     category: science
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Diameter"
   goal: "Largest first"
   unit: "km"

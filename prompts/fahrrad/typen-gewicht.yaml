@@ -6,7 +6,7 @@ metadata:
     category: fahrrad
     lang: de
 spec:
-  difficulty: 2 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  difficulty: 1
   question: "Typisches Gewicht nach Fahrradtyp"
   goal: "Leichtestes zuerst"
   unit: "kg"

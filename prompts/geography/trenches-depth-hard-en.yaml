@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 5
+  difficulty: 3
   question: "Ocean trench depth"
   goal: "Deepest first"
   unit: "m"

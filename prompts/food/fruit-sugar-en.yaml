@@ -6,7 +6,7 @@ metadata:
     category: food
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Sugar per 100 g"
   goal: "Most first"
   unit: "g"

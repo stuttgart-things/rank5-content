@@ -6,7 +6,7 @@ metadata:
     category: food
     lang: de
 spec:
-  difficulty: 3 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  difficulty: 2
   question: "Protein pro 100 g"
   goal: "Meiste zuerst"
   unit: "g"

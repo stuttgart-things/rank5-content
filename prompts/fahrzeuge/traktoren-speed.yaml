@@ -6,7 +6,7 @@ metadata:
     category: fahrzeuge
     lang: de
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Höchstgeschwindigkeit (Serientraktoren)"
   goal: "Schnellste zuerst"
   unit: "km/h"

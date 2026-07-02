@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: de
 spec:
-  difficulty: 4
+  difficulty: 3
   question: "Erforschte Länge der Höhle"
   goal: "Längste zuerst"
   unit: "km"

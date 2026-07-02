@@ -6,7 +6,7 @@ metadata:
     category: science
     lang: de
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Ordnungszahl"
   goal: "Kleinste zuerst"
   unit: ""

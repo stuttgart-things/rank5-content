@@ -6,7 +6,7 @@ metadata:
     category: geography
     lang: en
 spec:
-  difficulty: 3
+  difficulty: 2
   question: "Maximum lake depth"
   goal: "Deepest first"
   unit: "m"

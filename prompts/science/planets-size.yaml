@@ -6,7 +6,7 @@ metadata:
     category: science
     lang: de
 spec:
-  difficulty: 2 # 1..5 (editorial; gegen Wertespreizung gegenprüfen)
+  difficulty: 1
   question: "Durchmesser"
   goal: "Größte zuerst"
   unit: "km"

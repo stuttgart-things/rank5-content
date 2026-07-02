@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: de
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Schulterhöhe"
   goal: "Größte zuerst"
   unit: "cm"

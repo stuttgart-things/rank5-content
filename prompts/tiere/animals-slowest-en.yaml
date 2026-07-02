@@ -6,7 +6,7 @@ metadata:
     category: tiere
     lang: en
 spec:
-  difficulty: 2
+  difficulty: 1
   question: "Movement speed"
   goal: "Slowest first"
   unit: "km/h"
