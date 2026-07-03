@@ -25,7 +25,8 @@
           "required": ["category", "lang"],
           "properties": {
             "category": { "type": "string", "minLength": 1 },
-            "lang": { "type": "string", "minLength": 1 }
+            "lang": { "type": "string", "minLength": 1 },
+            "status": { "enum": ["draft", "testing", "stable"] }
           },
           "additionalProperties": { "type": "string" }
         }
