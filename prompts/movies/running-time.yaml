@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-easy
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Laufzeit"
+  goal: "Längste zuerst"
+  unit: "Min"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Der Herr der Ringe: Die Rückkehr des Königs", value: 201, emoji: "🎞️" }
+    - { label: "Titanic", value: 194, emoji: "🎞️" }
+    - { label: "The Dark Knight", value: 152, emoji: "🎞️" }
+    - { label: "Jurassic Park", value: 127, emoji: "🎞️" }
+    - { label: "Toy Story", value: 81, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-medium
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Laufzeit"
+  goal: "Längste zuerst"
+  unit: "Min"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "The Green Mile", value: 189, emoji: "🎞️" }
+    - { label: "Der Pate", value: 175, emoji: "🎞️" }
+    - { label: "Interstellar", value: 169, emoji: "🎞️" }
+    - { label: "Gladiator", value: 155, emoji: "🎞️" }
+    - { label: "Inception", value: 148, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-hard
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Laufzeit"
+  goal: "Längste zuerst"
+  unit: "Min"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Pulp Fiction", value: 154, emoji: "🎞️" }
+    - { label: "GoodFellas", value: 145, emoji: "🎞️" }
+    - { label: "Fight Club", value: 139, emoji: "🎞️" }
+    - { label: "The Matrix", value: 136, emoji: "🎞️" }
+    - { label: "Se7en", value: 127, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-easy-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Running time"
+  goal: "Longest first"
+  unit: "min"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Lord of the Rings: The Return of the King", value: 201, emoji: "🎞️" }
+    - { label: "Titanic", value: 194, emoji: "🎞️" }
+    - { label: "The Dark Knight", value: 152, emoji: "🎞️" }
+    - { label: "Jurassic Park", value: 127, emoji: "🎞️" }
+    - { label: "Toy Story", value: 81, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-medium-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Running time"
+  goal: "Longest first"
+  unit: "min"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Green Mile", value: 189, emoji: "🎞️" }
+    - { label: "The Godfather", value: 175, emoji: "🎞️" }
+    - { label: "Interstellar", value: 169, emoji: "🎞️" }
+    - { label: "Gladiator", value: 155, emoji: "🎞️" }
+    - { label: "Inception", value: 148, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: running-time-hard-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Running time"
+  goal: "Longest first"
+  unit: "min"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Pulp Fiction", value: 154, emoji: "🎞️" }
+    - { label: "Goodfellas", value: 145, emoji: "🎞️" }
+    - { label: "Fight Club", value: 139, emoji: "🎞️" }
+    - { label: "The Matrix", value: 136, emoji: "🎞️" }
+    - { label: "Se7en", value: 127, emoji: "🎞️" }

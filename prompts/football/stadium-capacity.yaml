@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-easy
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Stadionkapazität"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Camp Nou", value: 99354, emoji: "🏟️" }
+    - { label: "Wembley", value: 90000, emoji: "🏟️" }
+    - { label: "Santiago Bernabéu", value: 81044, emoji: "🏟️" }
+    - { label: "Allianz Arena", value: 75024, emoji: "🏟️" }
+    - { label: "Anfield", value: 61276, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-medium
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Stadionkapazität"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Signal Iduna Park", value: 81365, emoji: "🏟️" }
+    - { label: "San Siro", value: 75923, emoji: "🏟️" }
+    - { label: "Old Trafford", value: 74310, emoji: "🏟️" }
+    - { label: "Metropolitano", value: 70460, emoji: "🏟️" }
+    - { label: "Veltins-Arena", value: 62271, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-hard
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Stadionkapazität"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Mercedes-Benz Arena", value: 60449, emoji: "🏟️" }
+    - { label: "Volksparkstadion", value: 57000, emoji: "🏟️" }
+    - { label: "Borussia-Park", value: 54042, emoji: "🏟️" }
+    - { label: "RheinEnergieStadion", value: 50000, emoji: "🏟️" }
+    - { label: "Weserstadion", value: 42100, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-easy-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Stadium capacity"
+  goal: "Biggest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Camp Nou", value: 99354, emoji: "🏟️" }
+    - { label: "Wembley", value: 90000, emoji: "🏟️" }
+    - { label: "Santiago Bernabéu", value: 81044, emoji: "🏟️" }
+    - { label: "Allianz Arena", value: 75024, emoji: "🏟️" }
+    - { label: "Anfield", value: 61276, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-medium-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Stadium capacity"
+  goal: "Biggest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Signal Iduna Park", value: 81365, emoji: "🏟️" }
+    - { label: "San Siro", value: 75923, emoji: "🏟️" }
+    - { label: "Old Trafford", value: 74310, emoji: "🏟️" }
+    - { label: "Metropolitano", value: 70460, emoji: "🏟️" }
+    - { label: "Veltins-Arena", value: 62271, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: stadium-capacity-hard-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Stadium capacity"
+  goal: "Biggest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Mercedes-Benz Arena", value: 60449, emoji: "🏟️" }
+    - { label: "Volksparkstadion", value: 57000, emoji: "🏟️" }
+    - { label: "Borussia-Park", value: 54042, emoji: "🏟️" }
+    - { label: "RheinEnergieStadion", value: 50000, emoji: "🏟️" }
+    - { label: "Weserstadion", value: 42100, emoji: "🏟️" }

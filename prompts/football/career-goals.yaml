@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-easy
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Karrieretore (Verein & Nationalteam)"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Cristiano Ronaldo", value: 895, emoji: "⚽" }
+    - { label: "Lionel Messi", value: 838, emoji: "⚽" }
+    - { label: "Pelé", value: 765, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 634, emoji: "⚽" }
+    - { label: "Diego Maradona", value: 353, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-medium
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Karrieretore (Verein & Nationalteam)"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Romário", value: 772, emoji: "⚽" }
+    - { label: "Ferenc Puskás", value: 725, emoji: "⚽" }
+    - { label: "Eusébio", value: 622, emoji: "⚽" }
+    - { label: "Robert Lewandowski", value: 604, emoji: "⚽" }
+    - { label: "Zlatan Ibrahimović", value: 573, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-hard
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Karrieretore (Verein & Nationalteam)"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Luis Suárez", value: 566, emoji: "⚽" }
+    - { label: "Edinson Cavani", value: 512, emoji: "⚽" }
+    - { label: "Sergio Agüero", value: 505, emoji: "⚽" }
+    - { label: "Karim Benzema", value: 495, emoji: "⚽" }
+    - { label: "Harry Kane", value: 480, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-easy-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Career goals (club & country)"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Cristiano Ronaldo", value: 895, emoji: "⚽" }
+    - { label: "Lionel Messi", value: 838, emoji: "⚽" }
+    - { label: "Pelé", value: 765, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 634, emoji: "⚽" }
+    - { label: "Diego Maradona", value: 353, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-medium-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Career goals (club & country)"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Romário", value: 772, emoji: "⚽" }
+    - { label: "Ferenc Puskás", value: 725, emoji: "⚽" }
+    - { label: "Eusébio", value: 622, emoji: "⚽" }
+    - { label: "Robert Lewandowski", value: 604, emoji: "⚽" }
+    - { label: "Zlatan Ibrahimović", value: 573, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: career-goals-hard-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Career goals (club & country)"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Luis Suárez", value: 566, emoji: "⚽" }
+    - { label: "Edinson Cavani", value: 512, emoji: "⚽" }
+    - { label: "Sergio Agüero", value: 505, emoji: "⚽" }
+    - { label: "Karim Benzema", value: 495, emoji: "⚽" }
+    - { label: "Harry Kane", value: 480, emoji: "⚽" }
