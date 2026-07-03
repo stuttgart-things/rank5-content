@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-easy
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 1
+  question: "Tragezeit"
+  goal: "Längste zuerst"
+  unit: "Tage"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Elefant", value: 640, emoji: "🐘" }
+    - { label: "Pferd", value: 340, emoji: "🐴" }
+    - { label: "Mensch", value: 280, emoji: "🧑" }
+    - { label: "Hund", value: 63, emoji: "🐕" }
+    - { label: "Maus", value: 20, emoji: "🐁" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-medium
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 2
+  question: "Tragezeit"
+  goal: "Längste zuerst"
+  unit: "Tage"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Nashorn", value: 480, emoji: "🦏" }
+    - { label: "Giraffe", value: 450, emoji: "🦒" }
+    - { label: "Kuh", value: 280, emoji: "🐄" }
+    - { label: "Schwein", value: 115, emoji: "🐖" }
+    - { label: "Katze", value: 65, emoji: "🐈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-hard
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 3
+  question: "Tragezeit"
+  goal: "Längste zuerst"
+  unit: "Tage"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Kamel", value: 390, emoji: "🐫" }
+    - { label: "Esel", value: 365, emoji: "🫏" }
+    - { label: "Delfin", value: 360, emoji: "🐬" }
+    - { label: "Lama", value: 350, emoji: "🦙" }
+    - { label: "Wasserbüffel", value: 320, emoji: "🐃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-easy-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 1
+  question: "Gestation period"
+  goal: "Longest first"
+  unit: "days"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Elephant", value: 640, emoji: "🐘" }
+    - { label: "Horse", value: 340, emoji: "🐴" }
+    - { label: "Human", value: 280, emoji: "🧑" }
+    - { label: "Dog", value: 63, emoji: "🐕" }
+    - { label: "Mouse", value: 20, emoji: "🐁" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-medium-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 2
+  question: "Gestation period"
+  goal: "Longest first"
+  unit: "days"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Rhinoceros", value: 480, emoji: "🦏" }
+    - { label: "Giraffe", value: 450, emoji: "🦒" }
+    - { label: "Cow", value: 280, emoji: "🐄" }
+    - { label: "Pig", value: 115, emoji: "🐖" }
+    - { label: "Cat", value: 65, emoji: "🐈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: gestation-hard-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 3
+  question: "Gestation period"
+  goal: "Longest first"
+  unit: "days"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Camel", value: 390, emoji: "🐫" }
+    - { label: "Donkey", value: 365, emoji: "🫏" }
+    - { label: "Dolphin", value: 360, emoji: "🐬" }
+    - { label: "Llama", value: 350, emoji: "🦙" }
+    - { label: "Water buffalo", value: 320, emoji: "🐃" }

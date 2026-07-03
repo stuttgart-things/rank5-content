@@ -1,0 +1,205 @@
+# rank5 — Fragen-Autoren-Prompt
+
+Kopiere den Block unter **„Prompt"** in eine KI (oder halte dich als Mensch daran),
+um neue rank5-Fragen zu erzeugen. Das Ergebnis ist gültiges YAML, das der Importer
+und die CI-Schema-Validierung (`prompts/schema.json`) ohne Änderung akzeptieren.
+
+Kurz zum Spiel: Jede Frage listet **genau 5 Dinge**, die nach einem **numerischen
+Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `value`
++ `order` ab — der `value` wird nie angezeigt, nur zum Sortieren genutzt.
+
+---
+
+## Prompt
+
+> Du bist Autor:in für **rank5**, ein Ranking-Partyspiel. Erzeuge Fragen als
+> **k8s-Style-YAML** exakt im unten gezeigten Format. Gib **nur YAML** aus, keinen
+> Fließtext drumherum.
+>
+> **Aufgabe:** Für jedes vorgegebene Thema **drei** Fragen zum **gleichen Attribut
+> und gleicher Richtung** (`question`/`goal`/`unit`/`order` identisch) — je eine in
+> **leicht (1)**, **mittel (2)**, **schwer (3)**. Es unterscheiden sich nur die
+> **5 Items**. Und jede Frage **zweisprachig** (Deutsch + Englisch), identische
+> Werte. Ergebnis pro Thema: **6 Dokumente** in **einer** Datei, getrennt durch
+> eine Zeile mit genau `---` (am Zeilenanfang). Reihenfolge:
+> de-leicht, de-mittel, de-schwer, en-leicht, en-mittel, en-schwer.
+>
+> **Schwierigkeit gestalten** (gleiche Richtung, nur andere Items):
+> - **leicht:** bekannte Items mit **weiter** Wertespreizung — leicht zu ordnen.
+> - **mittel:** weniger ikonische Items, Werte **enger** beieinander.
+> - **schwer:** obskure Items und/oder **enge** Spreizung — schwer zu ordnen.
+>
+> **Harte Regeln (sonst Validierungsfehler):**
+> - Genau **5 Items** pro Dokument.
+> - Alle **5 `value` verschieden** (keine Gleichstände — Reihenfolge muss eindeutig sein).
+> - **Labels verschieden** innerhalb eines Dokuments.
+> - `order: desc` wenn das Ziel „Meiste/Größte/Höchste zuerst" ist, `asc` bei
+>   „Wenigste/Kleinste zuerst". Die `value` müssen die genannte Richtung wirklich ergeben.
+> - `difficulty` ist `1`, `2` oder `3`.
+> - `metadata.name` passt auf `^[a-z0-9]+(?:-[a-z0-9]+)*$` (klein, Bindestriche),
+>   ist **global eindeutig** — mit dem Thema präfixen; Englisch = gleicher Name + `-en`.
+> - Fakten: nur **allgemein bekannte, reale** Werte; plausibel und klar verschieden.
+>   Im Zweifel bekannte Items wählen (die `source` sagt „vor Einsatz verifizieren").
+>
+> **Status/Labels:** Neue, noch **ungeprüfte** Fragen mit `status: testing`
+> kennzeichnen (dann nur im Pool „Nur Test" spielbar). Ohne `status`-Label gilt
+> **`stable`** (kommt im normalen Spiel). `category` + `lang` sind Pflicht-Labels.
+>
+> **Zweisprachig:** `question`/`goal`/`unit`/`source` übersetzen; Labels lokalisieren,
+> wo es eine gängige Übersetzung gibt (z. B. „Wodka"→„Vodka", „Nil"→„Nile"),
+> Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).
+>
+> **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
+
+### Format (ein Dokument)
+
+```yaml
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: chili-heat-easy            # de; -medium/-hard; Englisch: …-easy-en
+  labels: { category: food, lang: de }   # optional zusätzlich: status: testing
+spec:
+  difficulty: 1                    # 1 leicht · 2 mittel · 3 schwer
+  question: "Schärfe"              # das Attribut, nach dem geordnet wird
+  goal: "Schärfste zuerst"         # Richtungshinweis
+  unit: "SHU"                      # optionale Anzeige-Einheit
+  order: desc                      # desc = größter Wert zuerst · asc = kleinster zuerst
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:                           # genau 5, alle Werte verschieden
+    - { label: "Habanero",  value: 200000, emoji: "🌶️" }
+    - { label: "Cayenne",   value: 40000,  emoji: "🌶️" }
+    - { label: "Jalapeño",  value: 5000,   emoji: "🌶️" }
+    - { label: "Peperoni",  value: 500,    emoji: "🌶️" }
+    - { label: "Paprika",   value: 10,     emoji: "🫑" }
+```
+
+### Vollständiges Thema (Trio × 2 Sprachen, eine Datei)
+
+```yaml
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-easy
+  labels: { category: food, lang: de }
+spec:
+  difficulty: 1
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wodka",  value: 40,  emoji: "🥃" }
+    - { label: "Wein",   value: 12,  emoji: "🍷" }
+    - { label: "Sekt",   value: 11,  emoji: "🥂" }
+    - { label: "Bier",   value: 5,   emoji: "🍺" }
+    - { label: "Radler", value: 2.5, emoji: "🧃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-medium
+  labels: { category: food, lang: de }
+spec:
+  difficulty: 2
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Portwein",   value: 20, emoji: "🍷" }
+    - { label: "Likör",      value: 18, emoji: "🍶" }
+    - { label: "Starkbier",  value: 8,  emoji: "🍺" }
+    - { label: "Cider",      value: 5,  emoji: "🍏" }
+    - { label: "Alkoholfrei",value: 0.4,emoji: "🚫" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-hard
+  labels: { category: food, lang: de }
+spec:
+  difficulty: 3
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Absinth",    value: 68, emoji: "🍾" }
+    - { label: "Rum",        value: 54, emoji: "🥃" }
+    - { label: "Grappa",     value: 42, emoji: "🍶" }
+    - { label: "Sherry",     value: 17, emoji: "🍷" }
+    - { label: "Wermut",     value: 15, emoji: "🍸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-easy-en
+  labels: { category: food, lang: en }
+spec:
+  difficulty: 1
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Vodka",  value: 40,  emoji: "🥃" }
+    - { label: "Wine",   value: 12,  emoji: "🍷" }
+    - { label: "Sparkling wine", value: 11, emoji: "🥂" }
+    - { label: "Beer",   value: 5,   emoji: "🍺" }
+    - { label: "Shandy", value: 2.5, emoji: "🧃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-medium-en
+  labels: { category: food, lang: en }
+spec:
+  difficulty: 2
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Port",         value: 20,  emoji: "🍷" }
+    - { label: "Liqueur",      value: 18,  emoji: "🍶" }
+    - { label: "Strong beer",  value: 8,   emoji: "🍺" }
+    - { label: "Cider",        value: 5,   emoji: "🍏" }
+    - { label: "Alcohol-free", value: 0.4, emoji: "🚫" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-hard-en
+  labels: { category: food, lang: en }
+spec:
+  difficulty: 3
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Absinthe", value: 68, emoji: "🍾" }
+    - { label: "Rum",      value: 54, emoji: "🥃" }
+    - { label: "Grappa",   value: 42, emoji: "🍶" }
+    - { label: "Sherry",   value: 17, emoji: "🍷" }
+    - { label: "Vermouth", value: 15, emoji: "🍸" }
+```
+
+---
+
+## Nach dem Erzeugen
+
+1. Datei unter `prompts/<kategorie>/<thema>.yaml` ablegen (englischer Name).
+2. Lokal prüfen: `go run ./cmd/rank5 validate ./prompts` (Schema) — muss ohne Fehler
+   durchlaufen; Fehler nennen Datei **und** Dokument-Index (`… [doc 3]`).
+3. Neu als `status: testing` → im Setup Pool **„Nur Test"** durchspielen; wenn gut,
+   `status`-Label entfernen (= `stable`) und neu importieren.
+
+Siehe auch `docs/dev/content-pflege.md` für den vollständigen Redaktions-Workflow.

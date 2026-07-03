@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-easy
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 1
+  question: "Koffein pro Portion"
+  goal: "Meiste zuerst"
+  unit: "mg"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Filterkaffee", value: 95, emoji: "☕" }
+    - { label: "Espresso", value: 63, emoji: "☕" }
+    - { label: "Cola", value: 34, emoji: "🥤" }
+    - { label: "Grüner Tee", value: 28, emoji: "🍵" }
+    - { label: "Entkoffeinierter Kaffee", value: 3, emoji: "☕" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-medium
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 2
+  question: "Koffein pro Portion"
+  goal: "Meiste zuerst"
+  unit: "mg"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Doppelter Espresso", value: 126, emoji: "☕" }
+    - { label: "Filterkaffee", value: 95, emoji: "☕" }
+    - { label: "Energydrink", value: 80, emoji: "⚡" }
+    - { label: "Schwarzer Tee", value: 47, emoji: "🍵" }
+    - { label: "Cola", value: 34, emoji: "🥤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-hard
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 3
+  question: "Koffein pro Portion"
+  goal: "Meiste zuerst"
+  unit: "mg"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Robusta-Kaffee", value: 140, emoji: "☕" }
+    - { label: "Arabica-Kaffee", value: 95, emoji: "☕" }
+    - { label: "Mate-Tee", value: 85, emoji: "🧉" }
+    - { label: "Matcha", value: 70, emoji: "🍵" }
+    - { label: "Instantkaffee", value: 62, emoji: "☕" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-easy-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 1
+  question: "Caffeine per serving"
+  goal: "Most first"
+  unit: "mg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Filter coffee", value: 95, emoji: "☕" }
+    - { label: "Espresso", value: 63, emoji: "☕" }
+    - { label: "Cola", value: 34, emoji: "🥤" }
+    - { label: "Green tea", value: 28, emoji: "🍵" }
+    - { label: "Decaf coffee", value: 3, emoji: "☕" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-medium-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 2
+  question: "Caffeine per serving"
+  goal: "Most first"
+  unit: "mg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Double espresso", value: 126, emoji: "☕" }
+    - { label: "Filter coffee", value: 95, emoji: "☕" }
+    - { label: "Energy drink", value: 80, emoji: "⚡" }
+    - { label: "Black tea", value: 47, emoji: "🍵" }
+    - { label: "Cola", value: 34, emoji: "🥤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: coffee-caffeine-hard-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 3
+  question: "Caffeine per serving"
+  goal: "Most first"
+  unit: "mg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Robusta coffee", value: 140, emoji: "☕" }
+    - { label: "Arabica coffee", value: 95, emoji: "☕" }
+    - { label: "Yerba mate", value: 85, emoji: "🧉" }
+    - { label: "Matcha", value: 70, emoji: "🍵" }
+    - { label: "Instant coffee", value: 62, emoji: "☕" }

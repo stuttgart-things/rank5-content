@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-easy
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 1
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  items:
+    - { label: "Saturn", value: 146, emoji: "🪐" }
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+    - { label: "Erde", value: 1, emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-medium
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 2
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  items:
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptun", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-hard
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 3
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  items:
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptun", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Haumea", value: 2, emoji: "🥚" }
+    - { label: "Eris", value: 1, emoji: "❄️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-easy-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 1
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  items:
+    - { label: "Saturn", value: 146, emoji: "🪐" }
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+    - { label: "Earth", value: 1, emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-medium-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  items:
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptune", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-hard-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 3
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  items:
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptune", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Haumea", value: 2, emoji: "🥚" }
+    - { label: "Eris", value: 1, emoji: "❄️" }

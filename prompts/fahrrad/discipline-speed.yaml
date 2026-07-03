@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-easy
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 1
+  question: "Durchschnittsgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Bahnradsprint", value: 65, emoji: "💨" }
+    - { label: "Straßen-Zeitfahren", value: 50, emoji: "🚴" }
+    - { label: "Straßenrennen", value: 40, emoji: "🚴" }
+    - { label: "Mountainbike (XC)", value: 22, emoji: "🚵" }
+    - { label: "Freizeit-Radtour", value: 16, emoji: "🚲" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-medium
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 2
+  question: "Durchschnittsgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Sprintfinale", value: 60, emoji: "💨" }
+    - { label: "Flache Etappe", value: 45, emoji: "🚴" }
+    - { label: "Hügeletappe", value: 38, emoji: "🚴" }
+    - { label: "Bergetappe", value: 32, emoji: "⛰️" }
+    - { label: "Steiler Schlussanstieg", value: 15, emoji: "🚵" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-hard
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 3
+  question: "Durchschnittsgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Stundenweltrekord", value: 55, emoji: "💨" }
+    - { label: "Mannschaftszeitfahren", value: 54, emoji: "🚴" }
+    - { label: "Einzelzeitfahren", value: 50, emoji: "🚴" }
+    - { label: "Prolog", value: 48, emoji: "🚴" }
+    - { label: "Flache Etappe", value: 45, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-easy-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 1
+  question: "Average speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Track sprint", value: 65, emoji: "💨" }
+    - { label: "Road time trial", value: 50, emoji: "🚴" }
+    - { label: "Road race", value: 40, emoji: "🚴" }
+    - { label: "Mountain bike (XC)", value: 22, emoji: "🚵" }
+    - { label: "Leisure ride", value: 16, emoji: "🚲" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-medium-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 2
+  question: "Average speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Sprint finish", value: 60, emoji: "💨" }
+    - { label: "Flat stage", value: 45, emoji: "🚴" }
+    - { label: "Hilly stage", value: 38, emoji: "🚴" }
+    - { label: "Mountain stage", value: 32, emoji: "⛰️" }
+    - { label: "Steep final climb", value: 15, emoji: "🚵" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: discipline-speed-hard-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 3
+  question: "Average speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Hour record", value: 55, emoji: "💨" }
+    - { label: "Team time trial", value: 54, emoji: "🚴" }
+    - { label: "Individual time trial", value: 50, emoji: "🚴" }
+    - { label: "Prologue", value: 48, emoji: "🚴" }
+    - { label: "Flat stage", value: 45, emoji: "🚴" }

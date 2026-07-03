@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-easy
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 1
+  question: "Schmelzpunkt"
+  goal: "Höchste zuerst"
+  unit: "°C"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wolfram", value: 3422, emoji: "🔩" }
+    - { label: "Eisen", value: 1538, emoji: "⚙️" }
+    - { label: "Gold", value: 1064, emoji: "🥇" }
+    - { label: "Aluminium", value: 660, emoji: "🥫" }
+    - { label: "Blei", value: 327, emoji: "🔋" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-medium
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 2
+  question: "Schmelzpunkt"
+  goal: "Höchste zuerst"
+  unit: "°C"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Titan", value: 1668, emoji: "🔩" }
+    - { label: "Eisen", value: 1538, emoji: "⚙️" }
+    - { label: "Nickel", value: 1455, emoji: "🪙" }
+    - { label: "Kupfer", value: 1085, emoji: "🟤" }
+    - { label: "Silber", value: 962, emoji: "🥈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-hard
+  labels:
+    category: science
+    lang: de
+spec:
+  difficulty: 3
+  question: "Schmelzpunkt"
+  goal: "Höchste zuerst"
+  unit: "°C"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Vanadium", value: 1910, emoji: "🔩" }
+    - { label: "Chrom", value: 1907, emoji: "⚙️" }
+    - { label: "Titan", value: 1668, emoji: "🪙" }
+    - { label: "Palladium", value: 1555, emoji: "🥈" }
+    - { label: "Eisen", value: 1538, emoji: "🟤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-easy-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 1
+  question: "Melting point"
+  goal: "Highest first"
+  unit: "°C"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Tungsten", value: 3422, emoji: "🔩" }
+    - { label: "Iron", value: 1538, emoji: "⚙️" }
+    - { label: "Gold", value: 1064, emoji: "🥇" }
+    - { label: "Aluminium", value: 660, emoji: "🥫" }
+    - { label: "Lead", value: 327, emoji: "🔋" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-medium-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Melting point"
+  goal: "Highest first"
+  unit: "°C"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Titanium", value: 1668, emoji: "🔩" }
+    - { label: "Iron", value: 1538, emoji: "⚙️" }
+    - { label: "Nickel", value: 1455, emoji: "🪙" }
+    - { label: "Copper", value: 1085, emoji: "🟤" }
+    - { label: "Silver", value: 962, emoji: "🥈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metals-melting-point-hard-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 3
+  question: "Melting point"
+  goal: "Highest first"
+  unit: "°C"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Vanadium", value: 1910, emoji: "🔩" }
+    - { label: "Chromium", value: 1907, emoji: "⚙️" }
+    - { label: "Titanium", value: 1668, emoji: "🪙" }
+    - { label: "Palladium", value: 1555, emoji: "🥈" }
+    - { label: "Iron", value: 1538, emoji: "🟤" }

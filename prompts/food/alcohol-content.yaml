@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-easy
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 1
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wodka", value: 40, emoji: "🥃" }
+    - { label: "Rotwein", value: 13, emoji: "🍷" }
+    - { label: "Sekt", value: 11, emoji: "🥂" }
+    - { label: "Bier", value: 5, emoji: "🍺" }
+    - { label: "Radler", value: 2.5, emoji: "🍺" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-medium
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 2
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Portwein", value: 20, emoji: "🍷" }
+    - { label: "Sherry", value: 17, emoji: "🍷" }
+    - { label: "Wermut", value: 15, emoji: "🍸" }
+    - { label: "Starkbier", value: 8, emoji: "🍺" }
+    - { label: "Weißbier", value: 5.5, emoji: "🍺" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-hard
+  labels:
+    category: food
+    lang: de
+spec:
+  difficulty: 3
+  question: "Alkoholgehalt"
+  goal: "Höchste zuerst"
+  unit: "% vol"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Sambuca", value: 38, emoji: "🥃" }
+    - { label: "Ouzo", value: 37, emoji: "🥃" }
+    - { label: "Jägermeister", value: 35, emoji: "🥃" }
+    - { label: "Amaretto", value: 28, emoji: "🍸" }
+    - { label: "Baileys", value: 17, emoji: "🥛" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-easy-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 1
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Vodka", value: 40, emoji: "🥃" }
+    - { label: "Red wine", value: 13, emoji: "🍷" }
+    - { label: "Sparkling wine", value: 11, emoji: "🥂" }
+    - { label: "Beer", value: 5, emoji: "🍺" }
+    - { label: "Shandy", value: 2.5, emoji: "🍺" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-medium-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 2
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Port wine", value: 20, emoji: "🍷" }
+    - { label: "Sherry", value: 17, emoji: "🍷" }
+    - { label: "Vermouth", value: 15, emoji: "🍸" }
+    - { label: "Strong beer", value: 8, emoji: "🍺" }
+    - { label: "Wheat beer", value: 5.5, emoji: "🍺" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alcohol-content-hard-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 3
+  question: "Alcohol content"
+  goal: "Highest first"
+  unit: "% vol"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Sambuca", value: 38, emoji: "🥃" }
+    - { label: "Ouzo", value: 37, emoji: "🥃" }
+    - { label: "Jägermeister", value: 35, emoji: "🥃" }
+    - { label: "Amaretto", value: 28, emoji: "🍸" }
+    - { label: "Baileys", value: 17, emoji: "🥛" }

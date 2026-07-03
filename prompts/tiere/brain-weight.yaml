@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-easy
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 1
+  question: "Hirngewicht"
+  goal: "Schwerste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Pottwal", value: 7800, emoji: "🐋" }
+    - { label: "Elefant", value: 5000, emoji: "🐘" }
+    - { label: "Mensch", value: 1350, emoji: "🧠" }
+    - { label: "Hund", value: 72, emoji: "🐕" }
+    - { label: "Maus", value: 0.4, emoji: "🐁" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-medium
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 2
+  question: "Hirngewicht"
+  goal: "Schwerste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Delfin", value: 1600, emoji: "🐬" }
+    - { label: "Mensch", value: 1350, emoji: "🧠" }
+    - { label: "Schimpanse", value: 400, emoji: "🐒" }
+    - { label: "Hund", value: 72, emoji: "🐕" }
+    - { label: "Katze", value: 30, emoji: "🐈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-hard
+  labels:
+    category: tiere
+    lang: de
+spec:
+  difficulty: 3
+  question: "Hirngewicht"
+  goal: "Schwerste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Pferd", value: 620, emoji: "🐴" }
+    - { label: "Gorilla", value: 500, emoji: "🦍" }
+    - { label: "Kuh", value: 440, emoji: "🐄" }
+    - { label: "Löwe", value: 240, emoji: "🦁" }
+    - { label: "Schaf", value: 140, emoji: "🐑" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-easy-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 1
+  question: "Brain weight"
+  goal: "Heaviest first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Sperm whale", value: 7800, emoji: "🐋" }
+    - { label: "Elephant", value: 5000, emoji: "🐘" }
+    - { label: "Human", value: 1350, emoji: "🧠" }
+    - { label: "Dog", value: 72, emoji: "🐕" }
+    - { label: "Mouse", value: 0.4, emoji: "🐁" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-medium-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 2
+  question: "Brain weight"
+  goal: "Heaviest first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Dolphin", value: 1600, emoji: "🐬" }
+    - { label: "Human", value: 1350, emoji: "🧠" }
+    - { label: "Chimpanzee", value: 400, emoji: "🐒" }
+    - { label: "Dog", value: 72, emoji: "🐕" }
+    - { label: "Cat", value: 30, emoji: "🐈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brain-weight-hard-en
+  labels:
+    category: tiere
+    lang: en
+spec:
+  difficulty: 3
+  question: "Brain weight"
+  goal: "Heaviest first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Horse", value: 620, emoji: "🐴" }
+    - { label: "Gorilla", value: 500, emoji: "🦍" }
+    - { label: "Cow", value: 440, emoji: "🐄" }
+    - { label: "Lion", value: 240, emoji: "🦁" }
+    - { label: "Sheep", value: 140, emoji: "🐑" }

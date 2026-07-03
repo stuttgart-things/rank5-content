@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-easy
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 1
+  question: "Passhöhe"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Stilfser Joch", value: 2758, emoji: "🏔️" }
+    - { label: "Col du Tourmalet", value: 2115, emoji: "⛰️" }
+    - { label: "Mont Ventoux", value: 1910, emoji: "🚵" }
+    - { label: "Alpe d'Huez", value: 1850, emoji: "🚴" }
+    - { label: "Cauberg", value: 76, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-medium
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 2
+  question: "Passhöhe"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Col d'Izoard", value: 2360, emoji: "🏔️" }
+    - { label: "Passo Pordoi", value: 2239, emoji: "⛰️" }
+    - { label: "Col de la Croix de Fer", value: 2067, emoji: "🚵" }
+    - { label: "Col de la Madeleine", value: 2000, emoji: "🚴" }
+    - { label: "Col d'Aubisque", value: 1709, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-hard
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 3
+  question: "Passhöhe"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Passo Sella", value: 2244, emoji: "🏔️" }
+    - { label: "Passo Giau", value: 2236, emoji: "⛰️" }
+    - { label: "Passo Valparola", value: 2192, emoji: "🚵" }
+    - { label: "Passo Gardena", value: 2121, emoji: "🚴" }
+    - { label: "Passo Fedaia", value: 2057, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-easy-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 1
+  question: "Pass elevation"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Stelvio Pass", value: 2758, emoji: "🏔️" }
+    - { label: "Col du Tourmalet", value: 2115, emoji: "⛰️" }
+    - { label: "Mont Ventoux", value: 1910, emoji: "🚵" }
+    - { label: "Alpe d'Huez", value: 1850, emoji: "🚴" }
+    - { label: "Cauberg", value: 76, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-medium-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 2
+  question: "Pass elevation"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Col d'Izoard", value: 2360, emoji: "🏔️" }
+    - { label: "Passo Pordoi", value: 2239, emoji: "⛰️" }
+    - { label: "Col de la Croix de Fer", value: 2067, emoji: "🚵" }
+    - { label: "Col de la Madeleine", value: 2000, emoji: "🚴" }
+    - { label: "Col d'Aubisque", value: 1709, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: alpine-passes-hard-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 3
+  question: "Pass elevation"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Passo Sella", value: 2244, emoji: "🏔️" }
+    - { label: "Passo Giau", value: 2236, emoji: "⛰️" }
+    - { label: "Passo Valparola", value: 2192, emoji: "🚵" }
+    - { label: "Passo Gardena", value: 2121, emoji: "🚴" }
+    - { label: "Passo Fedaia", value: 2057, emoji: "🚴" }

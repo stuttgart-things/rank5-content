@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-easy
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 1
+  question: "Renndistanz"
+  goal: "Längste zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Mailand–Sanremo", value: 294, emoji: "🚴" }
+    - { label: "Paris–Roubaix", value: 257, emoji: "🚵" }
+    - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
+    - { label: "Strade Bianche", value: 184, emoji: "🚵" }
+    - { label: "Cyclocross-Rennen", value: 40, emoji: "🚵" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-medium
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 2
+  question: "Renndistanz"
+  goal: "Längste zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Mailand–Sanremo", value: 294, emoji: "🚴" }
+    - { label: "Flandern-Rundfahrt", value: 270, emoji: "🚵" }
+    - { label: "Paris–Roubaix", value: 257, emoji: "🚴" }
+    - { label: "Lüttich–Bastogne–Lüttich", value: 255, emoji: "🚵" }
+    - { label: "Lombardei-Rundfahrt", value: 238, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-hard
+  labels:
+    category: fahrrad
+    lang: de
+spec:
+  difficulty: 3
+  question: "Renndistanz"
+  goal: "Längste zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
+    - { label: "Gent–Wevelgem", value: 253, emoji: "🚵" }
+    - { label: "Clásica San Sebastián", value: 220, emoji: "🚴" }
+    - { label: "E3 Saxo Classic", value: 205, emoji: "🚵" }
+    - { label: "Omloop Het Nieuwsblad", value: 200, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-easy-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 1
+  question: "Race distance"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Milan–San Remo", value: 294, emoji: "🚴" }
+    - { label: "Paris–Roubaix", value: 257, emoji: "🚵" }
+    - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
+    - { label: "Strade Bianche", value: 184, emoji: "🚵" }
+    - { label: "Cyclocross race", value: 40, emoji: "🚵" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-medium-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 2
+  question: "Race distance"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Milan–San Remo", value: 294, emoji: "🚴" }
+    - { label: "Tour of Flanders", value: 270, emoji: "🚵" }
+    - { label: "Paris–Roubaix", value: 257, emoji: "🚴" }
+    - { label: "Liège–Bastogne–Liège", value: 255, emoji: "🚵" }
+    - { label: "Il Lombardia", value: 238, emoji: "🚴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-distance-hard-en
+  labels:
+    category: fahrrad
+    lang: en
+spec:
+  difficulty: 3
+  question: "Race distance"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
+    - { label: "Gent–Wevelgem", value: 253, emoji: "🚵" }
+    - { label: "Clásica San Sebastián", value: 220, emoji: "🚴" }
+    - { label: "E3 Saxo Classic", value: 205, emoji: "🚵" }
+    - { label: "Omloop Het Nieuwsblad", value: 200, emoji: "🚴" }
