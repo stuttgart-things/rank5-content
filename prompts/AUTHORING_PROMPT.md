@@ -50,6 +50,20 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).
 >
 > **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
+>
+> **Ausgabeformat:** Gib **pro Datei einen eigenen Codeblock** aus. Direkt **vor**
+> jedem Codeblock eine Zeile mit dem Zielpfad als Kommentar: `# prompts/<kategorie>/<thema>.yaml`.
+> Bei mehreren Themen mehrere solche Blöcke nacheinander — sonst nichts (kein
+> Fließtext dazwischen). Beispiel:
+>
+> ````
+> # prompts/food/chili-heat.yaml
+> ```yaml
+> …(6 Dokumente, `---`-getrennt)…
+> ```
+> ````
+>
+> So lässt sich die Antwort direkt in Dateien speichern (auch automatisiert).
 
 ### Format (ein Dokument)
 
