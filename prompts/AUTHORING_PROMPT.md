@@ -24,10 +24,19 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > eine Zeile mit genau `---` (am Zeilenanfang). Reihenfolge:
 > de-leicht, de-mittel, de-schwer, en-leicht, en-mittel, en-schwer.
 >
-> **Schwierigkeit gestalten** (gleiche Richtung, nur andere Items):
-> - **leicht:** bekannte Items mit **weiter** Wertespreizung — leicht zu ordnen.
-> - **mittel:** weniger ikonische Items, Werte **enger** beieinander.
-> - **schwer:** obskure Items und/oder **enge** Spreizung — schwer zu ordnen.
+> **Schwierigkeit gestalten** (gleiche Richtung, nur andere Items) — die Wertabstände
+> werden von leicht → schwer **monoton enger**:
+> - **leicht:** bekannte Items, **weite** Spreizung (Größenordnungen auseinander) —
+>   quasi selbsterklärend zu ordnen.
+> - **mittel:** Items in einem **mittleren Band**, Werte spürbar **enger als bei
+>   leicht** — **KEINE Mischung aus Extremen** (nicht das Schärfste/Höchste zusammen
+>   mit dem Mildesten/Kleinsten). Weniger ikonisch. Muss klar **schwerer als leicht**,
+>   aber **leichter als schwer** sein.
+> - **schwer:** obskure Items, **enger Cluster** dicht beieinanderliegender Werte —
+>   kaum auseinanderzuhalten.
+> - **Gegencheck:** leicht klar leichter zu ordnen als mittel; mittel klar leichter
+>   als schwer. (Häufiger Fehler: „mittel" mischt Extreme und wird dadurch *leichter*
+>   als „leicht" — vermeiden.)
 >
 > **Harte Regeln (sonst Validierungsfehler):**
 > - Genau **5 Items** pro Dokument.
@@ -50,6 +59,8 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).
 >
 > **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
+> Wähle einen **noch nicht vergebenen** Themen-Namen (nicht ein bestehendes File
+> überschreiben) — im Zweifel spezifischer benennen (`food/chili-scoville.yaml`).
 >
 > **Ausgabeformat:** Gib **pro Datei einen eigenen Codeblock** aus. Direkt **vor**
 > jedem Codeblock eine Zeile mit dem Zielpfad als Kommentar: `# prompts/<kategorie>/<thema>.yaml`.
