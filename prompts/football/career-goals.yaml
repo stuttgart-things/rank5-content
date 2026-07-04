@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-easy
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: football, lang: de }
 spec:
   difficulty: 1
   question: "Karrieretore (Verein & Nationalteam)"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-medium
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: football, lang: de }
 spec:
   difficulty: 2
   question: "Karrieretore (Verein & Nationalteam)"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-hard
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: football, lang: de }
 spec:
   difficulty: 3
   question: "Karrieretore (Verein & Nationalteam)"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-easy-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: football, lang: en }
 spec:
   difficulty: 1
   question: "Career goals (club & country)"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-medium-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: football, lang: en }
 spec:
   difficulty: 2
   question: "Career goals (club & country)"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-hard-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: football, lang: en }
 spec:
   difficulty: 3
   question: "Career goals (club & country)"

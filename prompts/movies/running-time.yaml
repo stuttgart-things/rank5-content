@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-easy
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 1
   question: "Laufzeit"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-medium
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 2
   question: "Laufzeit"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-hard
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 3
   question: "Laufzeit"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-easy-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 1
   question: "Running time"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-medium-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 2
   question: "Running time"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: running-time-hard-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 3
   question: "Running time"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-easy
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 1
   question: "Einspielergebnis weltweit"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-medium
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 2
   question: "Einspielergebnis weltweit"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-hard
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de }
 spec:
   difficulty: 3
   question: "Einspielergebnis weltweit"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-easy-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 1
   question: "Worldwide box office"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-medium-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 2
   question: "Worldwide box office"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: box-office-hard-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en }
 spec:
   difficulty: 3
   question: "Worldwide box office"
