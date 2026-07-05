@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-easy
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Ablösesumme"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-medium
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Ablösesumme"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-hard
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Ablösesumme"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-easy-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Transfer fee"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-medium-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Transfer fee"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: transfer-fees-hard-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Transfer fee"

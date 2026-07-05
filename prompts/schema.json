@@ -26,7 +26,8 @@
           "properties": {
             "category": { "type": "string", "minLength": 1 },
             "lang": { "type": "string", "minLength": 1 },
-            "status": { "enum": ["draft", "testing", "stable"] }
+            "status": { "enum": ["draft", "testing", "stable"] },
+            "volatile": { "enum": ["true", "false"] }
           },
           "additionalProperties": { "type": "string" }
         }

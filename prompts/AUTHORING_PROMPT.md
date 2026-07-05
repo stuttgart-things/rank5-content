@@ -54,6 +54,14 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > kennzeichnen (dann nur im Pool „Nur Test" spielbar). Ohne `status`-Label gilt
 > **`stable`** (kommt im normalen Spiel). `category` + `lang` sind Pflicht-Labels.
 >
+> **Volatile (veränderliche Antworten):** Fragen, deren **richtige Reihenfolge
+> sich über die Zeit ändern kann** (laufende Rekorde, aktive Spieler-Statistiken,
+> aktuelle Tabellen/Kapazitäten — z. B. Ablösesummen, Karrieretore, WM-Torschützen),
+> mit `volatile: "true"` markieren (**in Anführungszeichen** — sonst als
+> YAML-Boolean gelesen). `rank5 validate` listet alle volatilen Themen als
+> „periodisch prüfen"-Erinnerung. Reine Festwerte (Geburtsjahr, Gründungsjahr,
+> Laufzeit) **nicht** markieren.
+>
 > **Zweisprachig:** `question`/`goal`/`unit`/`source` übersetzen; Labels lokalisieren,
 > wo es eine gängige Übersetzung gibt (z. B. „Wodka"→„Vodka", „Nil"→„Nile"),
 > Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).

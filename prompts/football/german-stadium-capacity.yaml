@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-easy
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Zuschauerkapazität (Bundesliga)"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-medium
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Zuschauerkapazität (Bundesliga)"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-hard
-  labels: { category: football, lang: de }
+  labels: { category: football, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Zuschauerkapazität (Bundesliga)"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-easy-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Spectator capacity (Bundesliga)"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-medium-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Spectator capacity (Bundesliga)"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-stadium-capacity-hard-en
-  labels: { category: football, lang: en }
+  labels: { category: football, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Spectator capacity (Bundesliga)"
