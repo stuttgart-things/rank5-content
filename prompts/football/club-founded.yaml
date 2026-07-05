@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-easy
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 1
+  question: "Gründungsjahr"
+  goal: "Ältester Verein zuerst"
+  order: asc
+  source: "Gründungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Notts County", value: 1862, emoji: "📅" }
+    - { label: "Manchester United", value: 1878, emoji: "📅" }
+    - { label: "FC Bayern München", value: 1900, emoji: "📅" }
+    - { label: "Real Madrid", value: 1902, emoji: "📅" }
+    - { label: "RB Leipzig", value: 2009, emoji: "📅" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-medium
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 2
+  question: "Gründungsjahr"
+  goal: "Ältester Verein zuerst"
+  order: asc
+  source: "Gründungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Juventus Turin", value: 1897, emoji: "📅" }
+    - { label: "AC Mailand", value: 1899, emoji: "📅" }
+    - { label: "FC Chelsea", value: 1905, emoji: "📅" }
+    - { label: "Inter Mailand", value: 1908, emoji: "📅" }
+    - { label: "Borussia Dortmund", value: 1909, emoji: "📅" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-hard
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 3
+  question: "Gründungsjahr"
+  goal: "Ältester Verein zuerst"
+  order: asc
+  source: "Gründungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Ajax Amsterdam", value: 1900, emoji: "📅" }
+    - { label: "Newell's Old Boys", value: 1903, emoji: "📅" }
+    - { label: "Benfica Lissabon", value: 1904, emoji: "📅" }
+    - { label: "Galatasaray Istanbul", value: 1905, emoji: "📅" }
+    - { label: "Feyenoord Rotterdam", value: 1908, emoji: "📅" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-easy-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 1
+  question: "Year founded"
+  goal: "Oldest club first"
+  order: asc
+  source: "year founded, verify before use"
+  items:
+    - { label: "Notts County", value: 1862, emoji: "📅" }
+    - { label: "Manchester United", value: 1878, emoji: "📅" }
+    - { label: "Bayern Munich", value: 1900, emoji: "📅" }
+    - { label: "Real Madrid", value: 1902, emoji: "📅" }
+    - { label: "RB Leipzig", value: 2009, emoji: "📅" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-medium-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 2
+  question: "Year founded"
+  goal: "Oldest club first"
+  order: asc
+  source: "year founded, verify before use"
+  items:
+    - { label: "Juventus", value: 1897, emoji: "📅" }
+    - { label: "AC Milan", value: 1899, emoji: "📅" }
+    - { label: "Chelsea", value: 1905, emoji: "📅" }
+    - { label: "Inter Milan", value: 1908, emoji: "📅" }
+    - { label: "Borussia Dortmund", value: 1909, emoji: "📅" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-founded-hard-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 3
+  question: "Year founded"
+  goal: "Oldest club first"
+  order: asc
+  source: "year founded, verify before use"
+  items:
+    - { label: "Ajax Amsterdam", value: 1900, emoji: "📅" }
+    - { label: "Newell's Old Boys", value: 1903, emoji: "📅" }
+    - { label: "Benfica", value: 1904, emoji: "📅" }
+    - { label: "Galatasaray", value: 1905, emoji: "📅" }
+    - { label: "Feyenoord Rotterdam", value: 1908, emoji: "📅" }

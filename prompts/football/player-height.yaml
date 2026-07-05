@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-easy
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 1
+  question: "Körpergröße"
+  goal: "Größte zuerst"
+  unit: "cm"
+  order: desc
+  source: "gelistete Größen, vor Einsatz verifizieren"
+  items:
+    - { label: "Peter Crouch", value: 201, emoji: "📏" }
+    - { label: "Zlatan Ibrahimović", value: 195, emoji: "📏" }
+    - { label: "Cristiano Ronaldo", value: 187, emoji: "📏" }
+    - { label: "Lionel Messi", value: 170, emoji: "📏" }
+    - { label: "Diego Maradona", value: 165, emoji: "📏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-medium
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 2
+  question: "Körpergröße"
+  goal: "Größte zuerst"
+  unit: "cm"
+  order: desc
+  source: "gelistete Größen, vor Einsatz verifizieren"
+  items:
+    - { label: "Erling Haaland", value: 194, emoji: "📏" }
+    - { label: "Virgil van Dijk", value: 193, emoji: "📏" }
+    - { label: "Harry Kane", value: 188, emoji: "📏" }
+    - { label: "Robert Lewandowski", value: 185, emoji: "📏" }
+    - { label: "Kevin De Bruyne", value: 181, emoji: "📏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-hard
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 3
+  question: "Körpergröße"
+  goal: "Größte zuerst"
+  unit: "cm"
+  order: desc
+  source: "gelistete Größen, vor Einsatz verifizieren"
+  items:
+    - { label: "David Silva", value: 173, emoji: "📏" }
+    - { label: "Sergio Agüero", value: 172, emoji: "📏" }
+    - { label: "Andrés Iniesta", value: 171, emoji: "📏" }
+    - { label: "Xavi", value: 170, emoji: "📏" }
+    - { label: "N'Golo Kanté", value: 168, emoji: "📏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-easy-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 1
+  question: "Height"
+  goal: "Tallest first"
+  unit: "cm"
+  order: desc
+  source: "listed heights, verify before use"
+  items:
+    - { label: "Peter Crouch", value: 201, emoji: "📏" }
+    - { label: "Zlatan Ibrahimović", value: 195, emoji: "📏" }
+    - { label: "Cristiano Ronaldo", value: 187, emoji: "📏" }
+    - { label: "Lionel Messi", value: 170, emoji: "📏" }
+    - { label: "Diego Maradona", value: 165, emoji: "📏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-medium-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 2
+  question: "Height"
+  goal: "Tallest first"
+  unit: "cm"
+  order: desc
+  source: "listed heights, verify before use"
+  items:
+    - { label: "Erling Haaland", value: 194, emoji: "📏" }
+    - { label: "Virgil van Dijk", value: 193, emoji: "📏" }
+    - { label: "Harry Kane", value: 188, emoji: "📏" }
+    - { label: "Robert Lewandowski", value: 185, emoji: "📏" }
+    - { label: "Kevin De Bruyne", value: 181, emoji: "📏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-height-hard-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 3
+  question: "Height"
+  goal: "Tallest first"
+  unit: "cm"
+  order: desc
+  source: "listed heights, verify before use"
+  items:
+    - { label: "David Silva", value: 173, emoji: "📏" }
+    - { label: "Sergio Agüero", value: 172, emoji: "📏" }
+    - { label: "Andrés Iniesta", value: 171, emoji: "📏" }
+    - { label: "Xavi", value: 170, emoji: "📏" }
+    - { label: "N'Golo Kanté", value: 168, emoji: "📏" }

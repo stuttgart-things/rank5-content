@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-easy
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 1
+  question: "Geburtsjahr"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Pelé", value: 1940, emoji: "🎂" }
+    - { label: "Diego Maradona", value: 1960, emoji: "🎂" }
+    - { label: "Zinédine Zidane", value: 1972, emoji: "🎂" }
+    - { label: "Lionel Messi", value: 1987, emoji: "🎂" }
+    - { label: "Kylian Mbappé", value: 1998, emoji: "🎂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-medium
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 2
+  question: "Geburtsjahr"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Ronaldinho", value: 1980, emoji: "🎂" }
+    - { label: "Kaká", value: 1982, emoji: "🎂" }
+    - { label: "Cristiano Ronaldo", value: 1985, emoji: "🎂" }
+    - { label: "Luis Suárez", value: 1987, emoji: "🎂" }
+    - { label: "Neymar", value: 1992, emoji: "🎂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-hard
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 3
+  question: "Geburtsjahr"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Kai Havertz", value: 1999, emoji: "🎂" }
+    - { label: "Phil Foden", value: 2000, emoji: "🎂" }
+    - { label: "Pedri", value: 2002, emoji: "🎂" }
+    - { label: "Jamal Musiala", value: 2003, emoji: "🎂" }
+    - { label: "Lamine Yamal", value: 2007, emoji: "🎂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-easy-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 1
+  question: "Year of birth"
+  goal: "Oldest first"
+  order: asc
+  source: "year of birth, verify before use"
+  items:
+    - { label: "Pelé", value: 1940, emoji: "🎂" }
+    - { label: "Diego Maradona", value: 1960, emoji: "🎂" }
+    - { label: "Zinédine Zidane", value: 1972, emoji: "🎂" }
+    - { label: "Lionel Messi", value: 1987, emoji: "🎂" }
+    - { label: "Kylian Mbappé", value: 1998, emoji: "🎂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-medium-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 2
+  question: "Year of birth"
+  goal: "Oldest first"
+  order: asc
+  source: "year of birth, verify before use"
+  items:
+    - { label: "Ronaldinho", value: 1980, emoji: "🎂" }
+    - { label: "Kaká", value: 1982, emoji: "🎂" }
+    - { label: "Cristiano Ronaldo", value: 1985, emoji: "🎂" }
+    - { label: "Luis Suárez", value: 1987, emoji: "🎂" }
+    - { label: "Neymar", value: 1992, emoji: "🎂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: player-birth-year-hard-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 3
+  question: "Year of birth"
+  goal: "Oldest first"
+  order: asc
+  source: "year of birth, verify before use"
+  items:
+    - { label: "Kai Havertz", value: 1999, emoji: "🎂" }
+    - { label: "Phil Foden", value: 2000, emoji: "🎂" }
+    - { label: "Pedri", value: 2002, emoji: "🎂" }
+    - { label: "Jamal Musiala", value: 2003, emoji: "🎂" }
+    - { label: "Lamine Yamal", value: 2007, emoji: "🎂" }
