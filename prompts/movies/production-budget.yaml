@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-easy
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 1
+  question: "Produktionsbudget"
+  goal: "Teuerste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  items:
+    - { label: "Avengers: Endgame", value: 356, emoji: "🎬" }
+    - { label: "Avatar", value: 237, emoji: "🎬" }
+    - { label: "Titanic", value: 200, emoji: "🎬" }
+    - { label: "Der Herr der Ringe: Die Gefährten", value: 93, emoji: "🎬" }
+    - { label: "Jurassic Park", value: 63, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-medium
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 2
+  question: "Produktionsbudget"
+  goal: "Teuerste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  items:
+    - { label: "Batman v Superman", value: 250, emoji: "🎬" }
+    - { label: "The Amazing Spider-Man", value: 230, emoji: "🎬" }
+    - { label: "Man of Steel", value: 225, emoji: "🎬" }
+    - { label: "Skyfall", value: 200, emoji: "🎬" }
+    - { label: "Thor: The Dark Kingdom", value: 170, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-hard
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 3
+  question: "Produktionsbudget"
+  goal: "Teuerste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  items:
+    - { label: "Tangled – Rapunzel", value: 260, emoji: "🎬" }
+    - { label: "Spider-Man 3", value: 258, emoji: "🎬" }
+    - { label: "John Carter", value: 250, emoji: "🎬" }
+    - { label: "Die Chroniken von Narnia: Prinz Kaspian", value: 225, emoji: "🎬" }
+    - { label: "X-Men: Der letzte Widerstand", value: 210, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-easy-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 1
+  question: "Production budget"
+  goal: "Most expensive first"
+  unit: "M$"
+  order: desc
+  source: "approx. values (nominal), verify before use"
+  items:
+    - { label: "Avengers: Endgame", value: 356, emoji: "🎬" }
+    - { label: "Avatar", value: 237, emoji: "🎬" }
+    - { label: "Titanic", value: 200, emoji: "🎬" }
+    - { label: "The Lord of the Rings: The Fellowship of the Ring", value: 93, emoji: "🎬" }
+    - { label: "Jurassic Park", value: 63, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-medium-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 2
+  question: "Production budget"
+  goal: "Most expensive first"
+  unit: "M$"
+  order: desc
+  source: "approx. values (nominal), verify before use"
+  items:
+    - { label: "Batman v Superman", value: 250, emoji: "🎬" }
+    - { label: "The Amazing Spider-Man", value: 230, emoji: "🎬" }
+    - { label: "Man of Steel", value: 225, emoji: "🎬" }
+    - { label: "Skyfall", value: 200, emoji: "🎬" }
+    - { label: "Thor: The Dark World", value: 170, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: production-budget-hard-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 3
+  question: "Production budget"
+  goal: "Most expensive first"
+  unit: "M$"
+  order: desc
+  source: "approx. values (nominal), verify before use"
+  items:
+    - { label: "Tangled", value: 260, emoji: "🎬" }
+    - { label: "Spider-Man 3", value: 258, emoji: "🎬" }
+    - { label: "John Carter", value: 250, emoji: "🎬" }
+    - { label: "The Chronicles of Narnia: Prince Caspian", value: 225, emoji: "🎬" }
+    - { label: "X-Men: The Last Stand", value: 210, emoji: "🎬" }

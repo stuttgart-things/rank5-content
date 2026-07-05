@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-easy
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 1
+  question: "Ablösesumme"
+  goal: "Teuerster zuerst"
+  unit: "Mio. €"
+  order: desc
+  source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  items:
+    - { label: "Neymar → PSG", value: 222, emoji: "⚽" }
+    - { label: "Kylian Mbappé → PSG", value: 180, emoji: "⚽" }
+    - { label: "Cristiano Ronaldo → Real Madrid", value: 94, emoji: "⚽" }
+    - { label: "Zinédine Zidane → Real Madrid", value: 77, emoji: "⚽" }
+    - { label: "Luís Figo → Real Madrid", value: 60, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-medium
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 2
+  question: "Ablösesumme"
+  goal: "Teuerster zuerst"
+  unit: "Mio. €"
+  order: desc
+  source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  items:
+    - { label: "Philippe Coutinho → Barcelona", value: 145, emoji: "⚽" }
+    - { label: "Ousmane Dembélé → Barcelona", value: 140, emoji: "⚽" }
+    - { label: "João Félix → Atlético Madrid", value: 126, emoji: "⚽" }
+    - { label: "Antoine Griezmann → Barcelona", value: 120, emoji: "⚽" }
+    - { label: "Jack Grealish → Manchester City", value: 117, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-hard
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 3
+  question: "Ablösesumme"
+  goal: "Teuerster zuerst"
+  unit: "Mio. €"
+  order: desc
+  source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  items:
+    - { label: "Harry Maguire → Manchester United", value: 87, emoji: "⚽" }
+    - { label: "Romelu Lukaku → Manchester United", value: 85, emoji: "⚽" }
+    - { label: "Virgil van Dijk → Liverpool", value: 84, emoji: "⚽" }
+    - { label: "Nicolas Pépé → Arsenal", value: 80, emoji: "⚽" }
+    - { label: "Aymeric Laporte → Manchester City", value: 65, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-easy-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 1
+  question: "Transfer fee"
+  goal: "Most expensive first"
+  unit: "M€"
+  order: desc
+  source: "approx. values (base fee), verify before use"
+  items:
+    - { label: "Neymar → PSG", value: 222, emoji: "⚽" }
+    - { label: "Kylian Mbappé → PSG", value: 180, emoji: "⚽" }
+    - { label: "Cristiano Ronaldo → Real Madrid", value: 94, emoji: "⚽" }
+    - { label: "Zinédine Zidane → Real Madrid", value: 77, emoji: "⚽" }
+    - { label: "Luís Figo → Real Madrid", value: 60, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-medium-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 2
+  question: "Transfer fee"
+  goal: "Most expensive first"
+  unit: "M€"
+  order: desc
+  source: "approx. values (base fee), verify before use"
+  items:
+    - { label: "Philippe Coutinho → Barcelona", value: 145, emoji: "⚽" }
+    - { label: "Ousmane Dembélé → Barcelona", value: 140, emoji: "⚽" }
+    - { label: "João Félix → Atlético Madrid", value: 126, emoji: "⚽" }
+    - { label: "Antoine Griezmann → Barcelona", value: 120, emoji: "⚽" }
+    - { label: "Jack Grealish → Manchester City", value: 117, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: transfer-fees-hard-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 3
+  question: "Transfer fee"
+  goal: "Most expensive first"
+  unit: "M€"
+  order: desc
+  source: "approx. values (base fee), verify before use"
+  items:
+    - { label: "Harry Maguire → Manchester United", value: 87, emoji: "⚽" }
+    - { label: "Romelu Lukaku → Manchester United", value: 85, emoji: "⚽" }
+    - { label: "Virgil van Dijk → Liverpool", value: 84, emoji: "⚽" }
+    - { label: "Nicolas Pépé → Arsenal", value: 80, emoji: "⚽" }
+    - { label: "Aymeric Laporte → Manchester City", value: 65, emoji: "⚽" }

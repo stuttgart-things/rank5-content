@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-easy
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 1
+  question: "Zuschauerkapazität (Bundesliga)"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  items:
+    - { label: "Signal Iduna Park (Dortmund)", value: 81365, emoji: "🏟️" }
+    - { label: "Allianz Arena (München)", value: 75000, emoji: "🏟️" }
+    - { label: "Mercedes-Benz Arena (Stuttgart)", value: 60449, emoji: "🏟️" }
+    - { label: "RheinEnergieStadion (Köln)", value: 50000, emoji: "🏟️" }
+    - { label: "Europa-Park Stadion (Freiburg)", value: 34700, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-medium
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 2
+  question: "Zuschauerkapazität (Bundesliga)"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  items:
+    - { label: "Veltins-Arena (Gelsenkirchen)", value: 62271, emoji: "🏟️" }
+    - { label: "Deutsche Bank Park (Frankfurt)", value: 58000, emoji: "🏟️" }
+    - { label: "Volksparkstadion (Hamburg)", value: 57000, emoji: "🏟️" }
+    - { label: "Borussia-Park (Mönchengladbach)", value: 54057, emoji: "🏟️" }
+    - { label: "Red Bull Arena (Leipzig)", value: 47069, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-hard
+  labels: { category: football, lang: de }
+spec:
+  difficulty: 3
+  question: "Zuschauerkapazität (Bundesliga)"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  items:
+    - { label: "WWK Arena (Augsburg)", value: 30660, emoji: "🏟️" }
+    - { label: "PreZero Arena (Hoffenheim)", value: 30150, emoji: "🏟️" }
+    - { label: "Millerntor-Stadion (St. Pauli)", value: 29546, emoji: "🏟️" }
+    - { label: "Vonovia Ruhrstadion (Bochum)", value: 26000, emoji: "🏟️" }
+    - { label: "An der Alten Försterei (Union Berlin)", value: 22012, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-easy-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 1
+  question: "Spectator capacity (Bundesliga)"
+  goal: "Largest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values (league matches), verify before use"
+  items:
+    - { label: "Signal Iduna Park (Dortmund)", value: 81365, emoji: "🏟️" }
+    - { label: "Allianz Arena (Munich)", value: 75000, emoji: "🏟️" }
+    - { label: "Mercedes-Benz Arena (Stuttgart)", value: 60449, emoji: "🏟️" }
+    - { label: "RheinEnergieStadion (Cologne)", value: 50000, emoji: "🏟️" }
+    - { label: "Europa-Park Stadion (Freiburg)", value: 34700, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-medium-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 2
+  question: "Spectator capacity (Bundesliga)"
+  goal: "Largest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values (league matches), verify before use"
+  items:
+    - { label: "Veltins-Arena (Gelsenkirchen)", value: 62271, emoji: "🏟️" }
+    - { label: "Deutsche Bank Park (Frankfurt)", value: 58000, emoji: "🏟️" }
+    - { label: "Volksparkstadion (Hamburg)", value: 57000, emoji: "🏟️" }
+    - { label: "Borussia-Park (Mönchengladbach)", value: 54057, emoji: "🏟️" }
+    - { label: "Red Bull Arena (Leipzig)", value: 47069, emoji: "🏟️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-stadium-capacity-hard-en
+  labels: { category: football, lang: en }
+spec:
+  difficulty: 3
+  question: "Spectator capacity (Bundesliga)"
+  goal: "Largest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values (league matches), verify before use"
+  items:
+    - { label: "WWK Arena (Augsburg)", value: 30660, emoji: "🏟️" }
+    - { label: "PreZero Arena (Hoffenheim)", value: 30150, emoji: "🏟️" }
+    - { label: "Millerntor-Stadion (St. Pauli)", value: 29546, emoji: "🏟️" }
+    - { label: "Vonovia Ruhrstadion (Bochum)", value: 26000, emoji: "🏟️" }
+    - { label: "An der Alten Försterei (Union Berlin)", value: 22012, emoji: "🏟️" }

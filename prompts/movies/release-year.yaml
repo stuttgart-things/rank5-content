@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-easy
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 1
+  question: "Kinostart"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Metropolis", value: 1927, emoji: "🎬" }
+    - { label: "Casablanca", value: 1942, emoji: "🎬" }
+    - { label: "Krieg der Sterne", value: 1977, emoji: "🎬" }
+    - { label: "Jurassic Park", value: 1993, emoji: "🎬" }
+    - { label: "Avatar", value: 2009, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-medium
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 2
+  question: "Kinostart"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Pulp Fiction", value: 1994, emoji: "🎬" }
+    - { label: "Titanic", value: 1997, emoji: "🎬" }
+    - { label: "Matrix", value: 1999, emoji: "🎬" }
+    - { label: "Gladiator", value: 2000, emoji: "🎬" }
+    - { label: "The Dark Knight", value: 2008, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-hard
+  labels: { category: movies, lang: de }
+spec:
+  difficulty: 3
+  question: "Kinostart"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  items:
+    - { label: "Der Herr der Ringe: Die Gefährten", value: 2001, emoji: "🎬" }
+    - { label: "Spider-Man", value: 2002, emoji: "🎬" }
+    - { label: "Findet Nemo", value: 2003, emoji: "🎬" }
+    - { label: "Shrek 2", value: 2004, emoji: "🎬" }
+    - { label: "Batman Begins", value: 2005, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-easy-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 1
+  question: "Release year"
+  goal: "Oldest first"
+  order: asc
+  source: "release year, verify before use"
+  items:
+    - { label: "Metropolis", value: 1927, emoji: "🎬" }
+    - { label: "Casablanca", value: 1942, emoji: "🎬" }
+    - { label: "Star Wars", value: 1977, emoji: "🎬" }
+    - { label: "Jurassic Park", value: 1993, emoji: "🎬" }
+    - { label: "Avatar", value: 2009, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-medium-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 2
+  question: "Release year"
+  goal: "Oldest first"
+  order: asc
+  source: "release year, verify before use"
+  items:
+    - { label: "Pulp Fiction", value: 1994, emoji: "🎬" }
+    - { label: "Titanic", value: 1997, emoji: "🎬" }
+    - { label: "The Matrix", value: 1999, emoji: "🎬" }
+    - { label: "Gladiator", value: 2000, emoji: "🎬" }
+    - { label: "The Dark Knight", value: 2008, emoji: "🎬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: release-year-hard-en
+  labels: { category: movies, lang: en }
+spec:
+  difficulty: 3
+  question: "Release year"
+  goal: "Oldest first"
+  order: asc
+  source: "release year, verify before use"
+  items:
+    - { label: "The Lord of the Rings: The Fellowship of the Ring", value: 2001, emoji: "🎬" }
+    - { label: "Spider-Man", value: 2002, emoji: "🎬" }
+    - { label: "Finding Nemo", value: 2003, emoji: "🎬" }
+    - { label: "Shrek 2", value: 2004, emoji: "🎬" }
+    - { label: "Batman Begins", value: 2005, emoji: "🎬" }
