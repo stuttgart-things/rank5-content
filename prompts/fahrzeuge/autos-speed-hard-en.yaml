@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx./manufacturer figures, verify before use"
+  hint: "The two Bugattis mark the ends: the Super Sport leads, the older Veyron trails."
   items:
     - { label: "Bugatti Chiron Super Sport", value: 490, emoji: "🏎️" }
     - { label: "Koenigsegg Agera RS", value: 447, emoji: "🏎️" }

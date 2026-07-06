@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Hypercars wie der Bugatti spielen in einer eigenen Liga — der Kleinwagen bildet klar das Schlusslicht."
   items:
     - { label: "Bugatti Chiron", value: 420, emoji: "🏎️" }
     - { label: "Ferrari SF90", value: 340, emoji: "🏎️" }

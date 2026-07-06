@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte/Herstellerangaben, vor Einsatz verifizieren"
+  hint: "Die beiden Bugatti markieren die Ränder: der Super Sport vorn, der ältere Veyron ganz hinten."
   items:
     - { label: "Bugatti Chiron Super Sport", value: 490, emoji: "🏎️" }
     - { label: "Koenigsegg Agera RS", value: 447, emoji: "🏎️" }
