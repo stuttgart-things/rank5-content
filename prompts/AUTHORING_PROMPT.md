@@ -56,9 +56,10 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 >
 > **Volatile (veränderliche Antworten):** Fragen, deren **richtige Reihenfolge
 > sich über die Zeit ändern kann** (laufende Rekorde, aktive Spieler-Statistiken,
-> aktuelle Tabellen/Kapazitäten — z. B. Ablösesummen, Karrieretore, WM-Torschützen),
-> mit `volatile: "true"` markieren (**in Anführungszeichen** — sonst als
-> YAML-Boolean gelesen). `rank5 validate` listet alle volatilen Themen als
+> aktuelle Tabellen/Kapazitäten, **wachsende Zahlen wie Mitglieder, Follower/Fans,
+> Umsatz/Marktwert** — z. B. Ablösesummen, Karrieretore, WM-Torschützen,
+> Vereinsmitglieder), mit `volatile: "true"` markieren (**in Anführungszeichen** —
+> sonst als YAML-Boolean gelesen). `rank5 validate` listet alle volatilen Themen als
 > „periodisch prüfen"-Erinnerung. Reine Festwerte (Geburtsjahr, Gründungsjahr,
 > Laufzeit) **nicht** markieren.
 >
@@ -70,9 +71,11 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
 > **Sachverhalt**, der beim Einordnen hilft. **Ein Satz**, themenspezifisch,
 > **zweisprachig** (de/en, wie `question`). Speist den **Tipp-Joker** und wird sonst
-> nie angezeigt — verrät also **nicht die volle Reihenfolge**, sondern gibt nur eine
-> Orientierung. Pro Schwierigkeitsstufe passend (bei schwer subtiler). Weglassen,
-> wenn kein sinnvoller Tipp existiert.
+> nie angezeigt — er gibt nur eine **Orientierung**: **verrät weder die volle
+> Reihenfolge noch direkt Platz 1** (nicht „X ist Spitzenreiter"), sondern nennt ein
+> Prinzip oder Muster („die großen Traditionsvereine liegen weit vorn"). Pro
+> Schwierigkeitsstufe passend (bei schwer subtiler). Weglassen, wenn kein
+> sinnvoller Tipp existiert.
 >
 > **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
 > Wähle einen **noch nicht vergebenen** Themen-Namen (nicht ein bestehendes File
