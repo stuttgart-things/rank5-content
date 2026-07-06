@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Hypercars like the Bugatti are in a league of their own — the small city car is clearly last."
   items:
     - { label: "Bugatti Chiron", value: 420, emoji: "🏎️" }
     - { label: "Ferrari SF90", value: 340, emoji: "🏎️" }
