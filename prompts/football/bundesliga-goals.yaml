@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-easy
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Bundesliga-Tore"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die absoluten Torjäger-Legenden liegen mit großem Abstand vor dem Rest."
+  items:
+    - { label: "Gerd Müller",         value: 365, emoji: "⚽" }
+    - { label: "Robert Lewandowski",  value: 312, emoji: "⚽" }
+    - { label: "Klaus Fischer",       value: 268, emoji: "⚽" }
+    - { label: "Jupp Heynckes",       value: 220, emoji: "⚽" }
+    - { label: "Manfred Burgsmüller", value: 213, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-medium
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Bundesliga-Tore"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die 170er- bis 190er-Marke trennt die ganz Großen von den Sehr Guten."
+  items:
+    - { label: "Claudio Pizarro", value: 197, emoji: "⚽" }
+    - { label: "Ulf Kirsten",     value: 182, emoji: "⚽" }
+    - { label: "Stefan Kuntz",    value: 179, emoji: "⚽" }
+    - { label: "Dieter Müller",   value: 177, emoji: "⚽" }
+    - { label: "Mario Gómez",     value: 170, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-hard
+  labels: { category: football, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Bundesliga-Tore"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Im engen Mittelfeld entscheiden oft nur wenige Tore über den Rang."
+  items:
+    - { label: "Jürgen Grabowski",     value: 109, emoji: "⚽" }
+    - { label: "Dieter Hoeneß",        value: 102, emoji: "⚽" }
+    - { label: "Ronald Worm",          value: 101, emoji: "⚽" }
+    - { label: "Norbert Meier",        value: 98,  emoji: "⚽" }
+    - { label: "Hansi Müller",         value: 97,  emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-easy-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Bundesliga goals"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The all-time goalscoring legends lead the rest by a wide margin."
+  items:
+    - { label: "Gerd Müller",         value: 365, emoji: "⚽" }
+    - { label: "Robert Lewandowski",  value: 312, emoji: "⚽" }
+    - { label: "Klaus Fischer",       value: 268, emoji: "⚽" }
+    - { label: "Jupp Heynckes",       value: 220, emoji: "⚽" }
+    - { label: "Manfred Burgsmüller", value: 213, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-medium-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Bundesliga goals"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The 170–190 range separates the all-time greats from the very good."
+  items:
+    - { label: "Claudio Pizarro", value: 197, emoji: "⚽" }
+    - { label: "Ulf Kirsten",     value: 182, emoji: "⚽" }
+    - { label: "Stefan Kuntz",    value: 179, emoji: "⚽" }
+    - { label: "Dieter Müller",   value: 177, emoji: "⚽" }
+    - { label: "Mario Gómez",     value: 170, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-goals-hard-en
+  labels: { category: football, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Bundesliga goals"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "In the tight midfield, just a few goals often decide the ranking."
+  items:
+    - { label: "Jürgen Grabowski",     value: 109, emoji: "⚽" }
+    - { label: "Dieter Hoeneß",        value: 102, emoji: "⚽" }
+    - { label: "Ronald Worm",          value: 101, emoji: "⚽" }
+    - { label: "Norbert Meier",        value: 98,  emoji: "⚽" }
+    - { label: "Hansi Müller",         value: 97,  emoji: "⚽" }
