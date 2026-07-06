@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Magnetic-levitation and dedicated high-speed lines outpace conventional intercity and regional services."
   items:
     - { label: "Shanghai Maglev", value: 431, emoji: "🚄" }
     - { label: "TGV", value: 320, emoji: "🚄" }

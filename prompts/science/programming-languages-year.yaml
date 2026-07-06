@@ -12,6 +12,7 @@ spec:
   unit: ""
   order: asc
   source: "exakte Werte"
+  hint: "Systemnahe Klassiker stammen aus früheren Jahrzehnten; moderne Sprachen erschienen erst im 21. Jahrhundert."
   items:
     - { label: "C", value: 1972 }
     - { label: "Python", value: 1991 }

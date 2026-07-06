@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Kompromisslose Hypersport-Maschinen hängen normale Sportler klar ab, während Roller weit zurückliegen."
   items:
     - { label: "Kawasaki Ninja H2R", value: 400, emoji: "🏍️" }
     - { label: "Suzuki Hayabusa", value: 312, emoji: "🏍️" }

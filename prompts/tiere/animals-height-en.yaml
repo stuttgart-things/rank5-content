@@ -12,6 +12,7 @@ spec:
   unit: "cm"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Body size tracks height closely: large animals stand tall, small pets and rodents stay low."
   items:
     - { label: "Giraffe", value: 500, emoji: "🦒" }
     - { label: "Human", value: 170, emoji: "🧍" }

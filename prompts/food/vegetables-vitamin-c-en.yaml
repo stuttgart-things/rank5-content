@@ -12,6 +12,7 @@ spec:
   unit: "mg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Fresh, brightly coloured and leafy vegetables hold more vitamin C; watery and root types have less."
   items:
     - { label: "Bell pepper", value: 140, emoji: "🫑" }
     - { label: "Broccoli", value: 89, emoji: "🥦" }

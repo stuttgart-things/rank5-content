@@ -9,6 +9,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Geburtsjahr, vor Einsatz verifizieren"
+  hint: "Legenden vergangener Epochen sind zuerst geboren, aktuelle Stars zuletzt."
   items:
     - { label: "Pelé", value: 1940, emoji: "🎂" }
     - { label: "Diego Maradona", value: 1960, emoji: "🎂" }
@@ -27,6 +28,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Geburtsjahr, vor Einsatz verifizieren"
+  hint: "Wer seine Blütezeit früher hatte, ist älter; jüngere Weltstars folgen."
   items:
     - { label: "Ronaldinho", value: 1980, emoji: "🎂" }
     - { label: "Kaká", value: 1982, emoji: "🎂" }
@@ -45,6 +47,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Geburtsjahr, vor Einsatz verifizieren"
+  hint: "Alle sind junge Talente; schon ein, zwei Jahre entscheiden die Reihenfolge."
   items:
     - { label: "Kai Havertz", value: 1999, emoji: "🎂" }
     - { label: "Phil Foden", value: 2000, emoji: "🎂" }
@@ -63,6 +66,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "year of birth, verify before use"
+  hint: "Legends of earlier eras were born first, today's stars last."
   items:
     - { label: "Pelé", value: 1940, emoji: "🎂" }
     - { label: "Diego Maradona", value: 1960, emoji: "🎂" }
@@ -81,6 +85,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "year of birth, verify before use"
+  hint: "Those whose prime came earlier are older; younger superstars follow."
   items:
     - { label: "Ronaldinho", value: 1980, emoji: "🎂" }
     - { label: "Kaká", value: 1982, emoji: "🎂" }
@@ -99,6 +104,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "year of birth, verify before use"
+  hint: "All are young talents; just a year or two decides the order."
   items:
     - { label: "Kai Havertz", value: 1999, emoji: "🎂" }
     - { label: "Phil Foden", value: 2000, emoji: "🎂" }

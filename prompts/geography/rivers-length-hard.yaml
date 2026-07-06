@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Flüsse, die ganze Kontinente durchqueren, sind am längsten; regional begrenzte fallen zurück."
   items:
     - { label: "Nil", value: 6650, emoji: "🏞️" }
     - { label: "Amazonas", value: 6400, emoji: "🏞️" }

@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Massige Dickhäuter wiegen mehr als hochgewachsene oder schlankere Huftiere."
   items:
     - { label: "Afrikanischer Elefant", value: 6000, emoji: "🐘" }
     - { label: "Nashorn", value: 2300, emoji: "🦏" }

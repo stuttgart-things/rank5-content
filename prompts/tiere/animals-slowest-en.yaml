@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: asc
   source: "approx. values, verify before use"
+  hint: "Legless crawlers and shelled creepers barely move; animals with proper legs cover ground far quicker."
   items:
     - { label: "Starfish", value: 0.02, emoji: "⭐" }
     - { label: "Garden snail", value: 0.05, emoji: "🐌" }

@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Rivers crossing entire continents run longest; those confined to a single region trail behind."
   items:
     - { label: "Nile", value: 6650, emoji: "🏞️" }
     - { label: "Amazon", value: 6400, emoji: "🏞️" }

@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Magnetschwebebahnen liegen vor den Rad-Schiene-Schnellzügen, die eng beieinander liegen."
   items:
     - { label: "Transrapid Shanghai", value: 431, emoji: "🚄" }
     - { label: "CR400 Fuxing", value: 350, emoji: "🚄" }

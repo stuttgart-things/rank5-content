@@ -12,6 +12,7 @@ spec:
   unit: "Jahre"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Reptilien und Vögel werden meist älter als Säugetiere; kleine Säuger leben am kürzesten."
   items:
     - { label: "Schildkröte", value: 100, emoji: "🐢" }
     - { label: "Papagei", value: 50, emoji: "🦜" }

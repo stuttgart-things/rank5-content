@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je größer der Körper, desto schwerer meist das Gehirn – Riesen vor Kleintieren."
   items:
     - { label: "Pottwal", value: 7800, emoji: "🐋" }
     - { label: "Elefant", value: 5000, emoji: "🐘" }
@@ -33,6 +34,7 @@ spec:
   unit: "g"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Größere Säuger und besonders kluge Arten tragen schwerere Gehirne als kleine Haustiere."
   items:
     - { label: "Delfin", value: 1600, emoji: "🐬" }
     - { label: "Mensch", value: 1350, emoji: "🧠" }
@@ -54,6 +56,7 @@ spec:
   unit: "g"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Grob folgt das Hirngewicht der Körpergröße; größere Nutz- und Wildtiere liegen vorn."
   items:
     - { label: "Pferd", value: 620, emoji: "🐴" }
     - { label: "Gorilla", value: 500, emoji: "🦍" }
@@ -75,6 +78,7 @@ spec:
   unit: "g"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Bigger bodies usually carry heavier brains – giants ahead of small mammals."
   items:
     - { label: "Sperm whale", value: 7800, emoji: "🐋" }
     - { label: "Elephant", value: 5000, emoji: "🐘" }
@@ -96,6 +100,7 @@ spec:
   unit: "g"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Larger and especially clever mammals carry heavier brains than small pets."
   items:
     - { label: "Dolphin", value: 1600, emoji: "🐬" }
     - { label: "Human", value: 1350, emoji: "🧠" }
@@ -117,6 +122,7 @@ spec:
   unit: "g"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Brain weight roughly tracks body size; larger livestock and wild animals rank higher."
   items:
     - { label: "Horse", value: 620, emoji: "🐴" }
     - { label: "Gorilla", value: 500, emoji: "🦍" }

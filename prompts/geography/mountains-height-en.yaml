@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The Himalayan and Karakoram giants tower above the Alps, which in turn dwarf the low German ranges."
   items:
     - { label: "Everest", value: 8849 }
     - { label: "K2", value: 8611 }

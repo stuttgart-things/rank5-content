@@ -10,6 +10,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Berühmte Nationalstadien und spanische Spitzenklubs fassen meist mehr Zuschauer als klassische Vereinsstadien."
   items:
     - { label: "Camp Nou", value: 99354, emoji: "🏟️" }
     - { label: "Wembley", value: 90000, emoji: "🏟️" }
@@ -29,6 +30,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Traditionsklubs mit großem Anhang und stark ausgebauten Rängen fassen meist mehr als kompaktere Arenen."
   items:
     - { label: "Signal Iduna Park", value: 81365, emoji: "🏟️" }
     - { label: "San Siro", value: 75923, emoji: "🏟️" }
@@ -48,6 +50,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "In größeren Städten mit langer Fußballtradition sind die Stadien tendenziell größer als anderswo."
   items:
     - { label: "Mercedes-Benz Arena", value: 60449, emoji: "🏟️" }
     - { label: "Volksparkstadion", value: 57000, emoji: "🏟️" }
@@ -67,6 +70,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Famous national stadiums and top Spanish clubs usually seat more than classic club grounds."
   items:
     - { label: "Camp Nou", value: 99354, emoji: "🏟️" }
     - { label: "Wembley", value: 90000, emoji: "🏟️" }
@@ -86,6 +90,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Big traditional clubs with large followings and expanded stands tend to seat more than compact arenas."
   items:
     - { label: "Signal Iduna Park", value: 81365, emoji: "🏟️" }
     - { label: "San Siro", value: 75923, emoji: "🏟️" }
@@ -105,6 +110,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Clubs in bigger cities with long footballing traditions tend to have larger grounds."
   items:
     - { label: "Mercedes-Benz Arena", value: 60449, emoji: "🏟️" }
     - { label: "Volksparkstadion", value: 57000, emoji: "🏟️" }

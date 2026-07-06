@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Magnetschwebe-Rekorde liegen über der Rad-Schiene-Technik; je experimenteller die Versuchsfahrt, desto höher der Wert."
   items:
     - { label: "L0 Maglev", value: 603, emoji: "🚄" }
     - { label: "TGV (Rekord)", value: 574, emoji: "🚄" }

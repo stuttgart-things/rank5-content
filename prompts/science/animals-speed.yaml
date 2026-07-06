@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Auf die Jagd spezialisierte Wildtiere sind schneller als Haustiere und Zweibeiner."
   items:
     - { label: "Gepard", value: 110, emoji: "🐆" }
     - { label: "Löwe", value: 80, emoji: "🦁" }

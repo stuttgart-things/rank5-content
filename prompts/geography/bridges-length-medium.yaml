@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Bahnviadukte durch weite Ebenen und Flussdeltas sind am längsten; Expressways über eine einzelne Bucht fallen kürzer aus."
   items:
     - { label: "Danyang–Kunshan-Viadukt", value: 165, emoji: "🌉" }
     - { label: "Changhua–Kaohsiung-Viadukt", value: 158, emoji: "🌉" }

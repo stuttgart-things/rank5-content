@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Rail viaducts crossing broad plains and river deltas run longest; expressways over a single bay stay shorter."
   items:
     - { label: "Danyang–Kunshan Grand Bridge", value: 165, emoji: "🌉" }
     - { label: "Changhua–Kaohsiung Viaduct", value: 158, emoji: "🌉" }

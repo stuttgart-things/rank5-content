@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Extreme Expeditionshöhlen reichen weit tiefer als die für Touristen zugänglichen Schauhöhlen."
   items:
     - { label: "Veryovkina (Georgien)", value: 2212, emoji: "🕳️" }
     - { label: "Lamprechtsofen (AT)", value: 1735, emoji: "🕳️" }

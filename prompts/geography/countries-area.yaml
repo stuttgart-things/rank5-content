@@ -12,6 +12,7 @@ spec:
   unit: "Mio km²"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Länder über ganze Kontinente oder mehrere Zeitzonen sind größer als auf eine Region beschränkte."
   items:
     - { label: "Russland", value: 17.1, emoji: "🇷🇺" }
     - { label: "Kanada", value: 9.98, emoji: "🇨🇦" }

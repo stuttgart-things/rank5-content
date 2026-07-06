@@ -9,6 +9,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  hint: "Ordne nach Filmepochen: Stummfilm und Klassiker vor New Hollywood vor modernen Blockbustern."
   items:
     - { label: "Metropolis", value: 1927, emoji: "🎬" }
     - { label: "Casablanca", value: 1942, emoji: "🎬" }
@@ -27,6 +28,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  hint: "Nutze technische und stilistische Merkmale, um die Neunziger von den Zweitausendern zu trennen."
   items:
     - { label: "Pulp Fiction", value: 1994, emoji: "🎬" }
     - { label: "Titanic", value: 1997, emoji: "🎬" }
@@ -45,6 +47,7 @@ spec:
   goal: "Ältester zuerst"
   order: asc
   source: "Erscheinungsjahr, vor Einsatz verifizieren"
+  hint: "Achte auf CGI-Reife und Franchise-Starts, um die eng beieinanderliegenden Jahre einzuordnen."
   items:
     - { label: "Der Herr der Ringe: Die Gefährten", value: 2001, emoji: "🎬" }
     - { label: "Spider-Man", value: 2002, emoji: "🎬" }
@@ -63,6 +66,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "release year, verify before use"
+  hint: "Sort by cinematic era: silent and classic films before New Hollywood before modern blockbusters."
   items:
     - { label: "Metropolis", value: 1927, emoji: "🎬" }
     - { label: "Casablanca", value: 1942, emoji: "🎬" }
@@ -81,6 +85,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "release year, verify before use"
+  hint: "Use technical and stylistic cues to separate the nineties from the two-thousands."
   items:
     - { label: "Pulp Fiction", value: 1994, emoji: "🎬" }
     - { label: "Titanic", value: 1997, emoji: "🎬" }
@@ -99,6 +104,7 @@ spec:
   goal: "Oldest first"
   order: asc
   source: "release year, verify before use"
+  hint: "Watch CGI maturity and franchise launches to place these closely spaced years."
   items:
     - { label: "The Lord of the Rings: The Fellowship of the Ring", value: 2001, emoji: "🎬" }
     - { label: "Spider-Man", value: 2002, emoji: "🎬" }

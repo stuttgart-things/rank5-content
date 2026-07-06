@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Bulky, thick-bodied pachyderms outweigh taller or more slender hoofed animals."
   items:
     - { label: "African elephant", value: 6000, emoji: "🐘" }
     - { label: "Rhinoceros", value: 2300, emoji: "🦏" }

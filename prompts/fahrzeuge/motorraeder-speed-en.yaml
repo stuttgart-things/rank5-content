@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Purpose-built hypersport machines outrun standard sportbikes by far, while step-through scooters lag well behind."
   items:
     - { label: "Kawasaki Ninja H2R", value: 400, emoji: "🏍️" }
     - { label: "Suzuki Hayabusa", value: 312, emoji: "🏍️" }

@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je größer das Tier, desto schwerer – große Wildtiere übertreffen typische Haustiere."
   items:
     - { label: "Elefant", value: 6000, emoji: "🐘" }
     - { label: "Bär", value: 300, emoji: "🐻" }

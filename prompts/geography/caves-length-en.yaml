@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Sprawling horizontal maze and river systems run longest; steeper alpine caves rank shorter."
   items:
     - { label: "Mammoth Cave (USA)", value: 686, emoji: "🕳️" }
     - { label: "Sac Actun (Mexico)", value: 372, emoji: "🕳️" }

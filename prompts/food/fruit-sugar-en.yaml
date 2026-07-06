@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Dense, sweet fruits contain more sugar than watery fruits and berries."
   items:
     - { label: "Grape", value: 16, emoji: "🍇" }
     - { label: "Banana", value: 12, emoji: "🍌" }

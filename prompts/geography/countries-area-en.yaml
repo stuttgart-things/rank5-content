@@ -12,6 +12,7 @@ spec:
   unit: "M km²"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Countries spanning whole continents or several time zones outrank those confined to one region."
   items:
     - { label: "Russia", value: 17.1, emoji: "🇷🇺" }
     - { label: "Canada", value: 9.98, emoji: "🇨🇦" }

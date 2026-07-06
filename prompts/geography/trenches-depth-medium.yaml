@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Steile pazifische Subduktionsgräben reichen am tiefsten; Gräben Richtung Atlantik und Indischer Ozean sind flacher."
   items:
     - { label: "Marianengraben", value: 10935, emoji: "🌊" }
     - { label: "Kermadecgraben", value: 10047, emoji: "🌊" }

@@ -12,6 +12,7 @@ spec:
   unit: "Mio"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Hauptstädte und alteingesessene Ballungszentren zählen meist mehr Einwohner als regionale Zentren."
   items:
     - { label: "Berlin", value: 3.8 }
     - { label: "Hamburg", value: 1.9 }

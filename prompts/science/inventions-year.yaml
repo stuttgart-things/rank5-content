@@ -12,6 +12,7 @@ spec:
   unit: ""
   order: asc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Mechanische und gedruckte Erfindungen kamen vor elektrischen und digitalen Technologien."
   items:
     - { label: "Buchdruck", value: 1450, emoji: "📖" }
     - { label: "Dampfmaschine", value: 1712, emoji: "🚂" }

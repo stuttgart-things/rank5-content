@@ -10,6 +10,7 @@ spec:
   unit: "Tore"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Vereins- und Länderspieltore zusammengezählt; wer lange als reiner Vollstrecker spielte, sammelt die höchsten Summen."
   items:
     - { label: "Cristiano Ronaldo", value: 895, emoji: "⚽" }
     - { label: "Lionel Messi", value: 838, emoji: "⚽" }
@@ -29,6 +30,7 @@ spec:
   unit: "Tore"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Vereins- und Länderspieltore zusammengezählt; wer lange als reiner Vollstrecker spielte, sammelt die höchsten Summen."
   items:
     - { label: "Romário", value: 772, emoji: "⚽" }
     - { label: "Ferenc Puskás", value: 725, emoji: "⚽" }
@@ -48,6 +50,7 @@ spec:
   unit: "Tore"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Vereins- und Länderspieltore zusammengezählt; wer lange als reiner Vollstrecker spielte, sammelt die höchsten Summen."
   items:
     - { label: "Luis Suárez", value: 566, emoji: "⚽" }
     - { label: "Edinson Cavani", value: 512, emoji: "⚽" }
@@ -67,6 +70,7 @@ spec:
   unit: "goals"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Club and country goals combined; the purest, longest-serving finishers rack up the biggest totals."
   items:
     - { label: "Cristiano Ronaldo", value: 895, emoji: "⚽" }
     - { label: "Lionel Messi", value: 838, emoji: "⚽" }
@@ -86,6 +90,7 @@ spec:
   unit: "goals"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Club and country goals combined; the purest, longest-serving finishers rack up the biggest totals."
   items:
     - { label: "Romário", value: 772, emoji: "⚽" }
     - { label: "Ferenc Puskás", value: 725, emoji: "⚽" }
@@ -105,6 +110,7 @@ spec:
   unit: "goals"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Club and country goals combined; the purest, longest-serving finishers rack up the biggest totals."
   items:
     - { label: "Luis Suárez", value: 566, emoji: "⚽" }
     - { label: "Edinson Cavani", value: 512, emoji: "⚽" }

@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Military and supersonic jets fly fastest; small propeller planes are slowest."
   items:
     - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }
     - { label: "Concorde", value: 2179, emoji: "✈️" }

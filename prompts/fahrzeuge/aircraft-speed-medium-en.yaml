@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Dedicated high-speed reconnaissance and interceptor designs lead; multirole fighters and the supersonic airliner sit closer together."
   items:
     - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }
     - { label: "MiG-25 Foxbat", value: 3000, emoji: "✈️" }

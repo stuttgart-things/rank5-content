@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: asc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Beinlose Kriecher und Panzertiere sind kaum in Bewegung; Tiere mit echten Beinen kommen deutlich schneller voran."
   items:
     - { label: "Seestern", value: 0.02, emoji: "⭐" }
     - { label: "Gartenschnecke", value: 0.05, emoji: "🐌" }

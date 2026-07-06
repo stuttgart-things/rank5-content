@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The Caucasus expedition systems reach deeper than the central-European caves; here only metres separate the leaders."
   items:
     - { label: "Veryovkina (Georgia)", value: 2212, emoji: "🕳️" }
     - { label: "Krubera (Georgia)", value: 2197, emoji: "🕳️" }

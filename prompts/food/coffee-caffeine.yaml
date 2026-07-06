@@ -12,6 +12,7 @@ spec:
   unit: "mg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je stärker ein Getränk auf Kaffeebohnen basiert, desto mehr Koffein; Tee und Softdrinks liegen darunter."
   items:
     - { label: "Filterkaffee", value: 95, emoji: "☕" }
     - { label: "Espresso", value: 63, emoji: "☕" }
@@ -33,6 +34,7 @@ spec:
   unit: "mg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je konzentrierter der Kaffee, desto mehr Koffein; Energydrinks, Tee und Cola liegen darunter."
   items:
     - { label: "Doppelter Espresso", value: 126, emoji: "☕" }
     - { label: "Filterkaffee", value: 95, emoji: "☕" }
@@ -54,6 +56,7 @@ spec:
   unit: "mg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Robusta-Bohnen sind koffeinreicher als Arabica; die Menge hängt stark von Sorte und Zubereitung ab."
   items:
     - { label: "Robusta-Kaffee", value: 140, emoji: "☕" }
     - { label: "Arabica-Kaffee", value: 95, emoji: "☕" }
@@ -75,6 +78,7 @@ spec:
   unit: "mg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The more a drink is brewed from coffee beans, the more caffeine; tea and soft drinks sit below."
   items:
     - { label: "Filter coffee", value: 95, emoji: "☕" }
     - { label: "Espresso", value: 63, emoji: "☕" }
@@ -96,6 +100,7 @@ spec:
   unit: "mg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The more concentrated the coffee, the more caffeine; energy drinks, tea and cola trail behind."
   items:
     - { label: "Double espresso", value: 126, emoji: "☕" }
     - { label: "Filter coffee", value: 95, emoji: "☕" }
@@ -117,6 +122,7 @@ spec:
   unit: "mg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Robusta beans hold more caffeine than Arabica; amounts depend heavily on variety and preparation."
   items:
     - { label: "Robusta coffee", value: 140, emoji: "☕" }
     - { label: "Arabica coffee", value: 95, emoji: "☕" }

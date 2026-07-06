@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Deep base tunnels through high mountain ranges and long sea crossings run longest; older single-mountain tunnels are shorter."
   items:
     - { label: "Gotthard Base Tunnel", value: 57, emoji: "🚇" }
     - { label: "Channel Tunnel", value: 50, emoji: "🚇" }

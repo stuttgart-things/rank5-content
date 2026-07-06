@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je weiter die durchquerte Ebene oder das Flussdelta reicht, desto länger der Bahnviadukt; kurze Talquerungen bleiben darunter."
   items:
     - { label: "Danyang–Kunshan-Viadukt", value: 165, emoji: "🌉" }
     - { label: "Changhua–Kaohsiung-Viadukt", value: 158, emoji: "🌉" }

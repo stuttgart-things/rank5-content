@@ -10,6 +10,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  hint: "VFX-lastige Großproduktionen kosten mehr; da nominal, sind neuere Blockbuster meist teurer als ältere."
   items:
     - { label: "Avengers: Endgame", value: 356, emoji: "🎬" }
     - { label: "Avatar", value: 237, emoji: "🎬" }
@@ -29,6 +30,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  hint: "Je aufwendiger Effekte und Ausstattung, desto höher fällt das Produktionsbudget aus."
   items:
     - { label: "Batman v Superman", value: 250, emoji: "🎬" }
     - { label: "The Amazing Spider-Man", value: 230, emoji: "🎬" }
@@ -48,6 +50,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte (nominal), vor Einsatz verifizieren"
+  hint: "Animations- und effektlastige Großproduktionen mit teurer Technik treiben das Budget nach oben."
   items:
     - { label: "Tangled – Rapunzel", value: 260, emoji: "🎬" }
     - { label: "Spider-Man 3", value: 258, emoji: "🎬" }
@@ -67,6 +70,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values (nominal), verify before use"
+  hint: "Effects-heavy blockbusters cost more; being nominal, newer tentpoles usually top older ones."
   items:
     - { label: "Avengers: Endgame", value: 356, emoji: "🎬" }
     - { label: "Avatar", value: 237, emoji: "🎬" }
@@ -86,6 +90,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values (nominal), verify before use"
+  hint: "The more elaborate the effects and staging, the higher the production budget."
   items:
     - { label: "Batman v Superman", value: 250, emoji: "🎬" }
     - { label: "The Amazing Spider-Man", value: 230, emoji: "🎬" }
@@ -105,6 +110,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values (nominal), verify before use"
+  hint: "Animation and effects-heavy productions with costly technology drive budgets up."
   items:
     - { label: "Tangled", value: 260, emoji: "🎬" }
     - { label: "Spider-Man 3", value: 258, emoji: "🎬" }

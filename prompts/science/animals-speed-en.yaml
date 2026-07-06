@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Wild predators built for the chase outrun domestic animals and two-legged runners."
   items:
     - { label: "Cheetah", value: 110, emoji: "🐆" }
     - { label: "Lion", value: 80, emoji: "🦁" }

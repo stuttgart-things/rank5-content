@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je weiter ein Fluss durch Afrika oder Asien reicht, desto länger; europäische Flüsse bleiben kürzer."
   items:
     - { label: "Nil", value: 6650, emoji: "🏞️" }
     - { label: "Jangtsekiang", value: 6300, emoji: "🏞️" }

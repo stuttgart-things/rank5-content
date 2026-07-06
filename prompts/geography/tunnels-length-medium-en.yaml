@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Deep base tunnels and long undersea crossings lead; lower alpine rail tunnels trail behind by a wide margin."
   items:
     - { label: "Gotthard Base Tunnel", value: 57, emoji: "🚇" }
     - { label: "Seikan Tunnel", value: 54, emoji: "🚇" }

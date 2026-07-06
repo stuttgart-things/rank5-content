@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Extreme expedition caves plunge far deeper than the accessible show caves visited by tourists."
   items:
     - { label: "Veryovkina (Georgia)", value: 2212, emoji: "🕳️" }
     - { label: "Lamprechtsofen (AT)", value: 1735, emoji: "🕳️" }

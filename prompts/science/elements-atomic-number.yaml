@@ -12,6 +12,7 @@ spec:
   unit: ""
   order: asc
   source: "exakte Werte"
+  hint: "Leichte, alltägliche Gase haben kleinere Zahlen; dichte Metalle liegen höher."
   items:
     - { label: "Wasserstoff", value: 1 }
     - { label: "Kohlenstoff", value: 6 }

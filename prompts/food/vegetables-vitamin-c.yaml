@@ -12,6 +12,7 @@ spec:
   unit: "mg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Frisches, kräftig gefärbtes und blättriges Gemüse enthält mehr Vitamin C; wasserreiche und Wurzelsorten weniger."
   items:
     - { label: "Paprika", value: 140, emoji: "🫑" }
     - { label: "Brokkoli", value: 89, emoji: "🥦" }

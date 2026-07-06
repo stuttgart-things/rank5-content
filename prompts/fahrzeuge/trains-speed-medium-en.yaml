@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Magnetic-levitation trains outpace conventional wheel-on-rail high-speed trains, which cluster closely together."
   items:
     - { label: "Shanghai Maglev", value: 431, emoji: "🚄" }
     - { label: "CR400 Fuxing", value: 350, emoji: "🚄" }

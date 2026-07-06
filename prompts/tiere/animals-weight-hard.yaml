@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Elefanten wiegen mehr als Nashörner, diese mehr als das Flusspferd; je Paar liegt die massigere Art vorn."
   items:
     - { label: "Afrikanischer Elefant", value: 6000, emoji: "🐘" }
     - { label: "Asiatischer Elefant", value: 4000, emoji: "🐘" }

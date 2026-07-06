@@ -12,6 +12,7 @@ spec:
   unit: ""
   order: asc
   source: "exact values"
+  hint: "Light, everyday gases carry lower numbers; dense metals rank higher up."
   items:
     - { label: "Hydrogen", value: 1 }
     - { label: "Carbon", value: 6 }
