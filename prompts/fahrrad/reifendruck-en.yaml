@@ -12,6 +12,7 @@ spec:
   unit: "bar"
   order: desc # value -> rank is derived server-side
   source: "rough ballpark values (average rider weight), verify before use"
+  hint: "Slim tyres built for smooth tarmac run high pressure; the wider the tyre for rough terrain, the lower."
   items:
     - { label: "Road bike", value: 7.0, emoji: "🚴" }
     - { label: "Trekking bike", value: 4.5, emoji: "🚲" }

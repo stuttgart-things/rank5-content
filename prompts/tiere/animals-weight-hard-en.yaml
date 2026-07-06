@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Elephants outweigh rhinos, which outweigh the hippo; within a pair the bulkier species leads."
   items:
     - { label: "African elephant", value: 6000, emoji: "🐘" }
     - { label: "Asian elephant", value: 4000, emoji: "🐘" }

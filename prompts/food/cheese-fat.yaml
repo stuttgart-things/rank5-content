@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Harte, lang gereifte Käsesorten enthalten mehr Fett als frische, weiche Sorten."
   items:
     - { label: "Cheddar", value: 34 }
     - { label: "Parmesan", value: 30 }

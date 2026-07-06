@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Raketengetriebene Maschinen übertreffen selbst die schnellsten Jets; zwischen den reinen Jets sind die Abstände sehr gering."
   items:
     - { label: "X-15", value: 7274, emoji: "🚀" }
     - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }

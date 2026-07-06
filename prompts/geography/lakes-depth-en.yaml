@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Lakes filling deep tectonic rift basins plunge far below shallow lowland or alpine ones."
   items:
     - { label: "Lake Baikal", value: 1642, emoji: "🌊" }
     - { label: "Lake Tanganyika", value: 1470, emoji: "🌊" }

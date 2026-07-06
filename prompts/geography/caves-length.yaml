@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Weit verzweigte horizontale Labyrinth- und Flusssysteme sind am längsten; steilere Alpenhöhlen kürzer."
   items:
     - { label: "Mammoth Cave (USA)", value: 686, emoji: "🕳️" }
     - { label: "Sac Actun (Mexiko)", value: 372, emoji: "🕳️" }

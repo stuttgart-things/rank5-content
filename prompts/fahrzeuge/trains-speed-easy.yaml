@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Magnetschwebe- und Hochgeschwindigkeitszüge hängen klassische Intercity- und Regionalverbindungen deutlich ab."
   items:
     - { label: "Transrapid Shanghai", value: 431, emoji: "🚄" }
     - { label: "TGV", value: 320, emoji: "🚄" }

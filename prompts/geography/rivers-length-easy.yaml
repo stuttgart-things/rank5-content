@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Kontinentweite Ströme sind weit länger als regionale europäische Flüsse mit kleinem Einzugsgebiet."
   items:
     - { label: "Nil", value: 6650, emoji: "🏞️" }
     - { label: "Donau", value: 2850, emoji: "🏞️" }

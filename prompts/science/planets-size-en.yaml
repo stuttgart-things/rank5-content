@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. equatorial diameter, verify before use"
+  hint: "Gas and ice giants dwarf the rocky planets; the more gaseous the world, the larger its diameter."
   items:
     - { label: "Jupiter", value: 139820 }
     - { label: "Saturn", value: 116460 }

@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Modern supertall skyscrapers tower far above early-twentieth-century landmarks and iron lattice towers."
   items:
     - { label: "Burj Khalifa", value: 828, emoji: "🏙️" }
     - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }

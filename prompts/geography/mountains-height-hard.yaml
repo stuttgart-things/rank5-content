@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alle sind Achttausender aus Himalaya und Karakorum; nur wenige Meter trennen sie, exakte Werte entscheiden."
   items:
     - { label: "Everest", value: 8849, emoji: "🏔️" }
     - { label: "K2", value: 8611, emoji: "🏔️" }

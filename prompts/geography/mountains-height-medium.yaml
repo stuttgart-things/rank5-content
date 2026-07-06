@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die Achttausender des Himalaya überragen die europäischen Alpengipfel um mehrere tausend Meter."
   items:
     - { label: "Everest", value: 8849, emoji: "🏔️" }
     - { label: "K2", value: 8611, emoji: "🏔️" }

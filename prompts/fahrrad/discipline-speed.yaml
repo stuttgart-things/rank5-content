@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Flache, aerodynamische Renndisziplinen sind am schnellsten; unebenes Gelände und gemütliche Touren am langsamsten."
   items:
     - { label: "Bahnradsprint", value: 65, emoji: "💨" }
     - { label: "Straßen-Zeitfahren", value: 50, emoji: "🚴" }
@@ -33,6 +34,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je flacher und windschnittiger, desto höher das Tempo; je steiler es bergauf geht, desto langsamer."
   items:
     - { label: "Sprintfinale", value: 60, emoji: "💨" }
     - { label: "Flache Etappe", value: 45, emoji: "🚴" }
@@ -54,6 +56,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alle diese Formate sind schnell und windschnittig; hier trennen nur wenige km/h die Disziplinen."
   items:
     - { label: "Stundenweltrekord", value: 55, emoji: "💨" }
     - { label: "Mannschaftszeitfahren", value: 54, emoji: "🚴" }
@@ -75,6 +78,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Flat, aerodynamic disciplines are fastest; rough terrain and relaxed rides are slowest."
   items:
     - { label: "Track sprint", value: 65, emoji: "💨" }
     - { label: "Road time trial", value: 50, emoji: "🚴" }
@@ -96,6 +100,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The flatter and more aerodynamic, the higher the speed; the steeper the climb, the slower."
   items:
     - { label: "Sprint finish", value: 60, emoji: "💨" }
     - { label: "Flat stage", value: 45, emoji: "🚴" }
@@ -117,6 +122,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "All these formats are fast and aerodynamic; only a few km/h separate them."
   items:
     - { label: "Hour record", value: 55, emoji: "💨" }
     - { label: "Team time trial", value: 54, emoji: "🚴" }

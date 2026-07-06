@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "These megatall towers cluster close together, so mixed-use giants edge out financial and hotel towers only narrowly."
   items:
     - { label: "Merdeka 118", value: 679, emoji: "🏙️" }
     - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }

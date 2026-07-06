@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: asc # value -> rank is derived server-side
   source: "rough ballpark values, verify before use"
+  hint: "Sporty, road-focused frames are lightest; the more rugged or battery-equipped the bike, the heavier."
   items:
     - { label: "Road bike", value: 8, emoji: "🚴" }
     - { label: "Gravel bike", value: 9.5, emoji: "🚵" }

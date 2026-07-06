@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "These are all mega-projects; the newest deep base tunnels edge out classic undersea rail crossings by only a few kilometres."
   items:
     - { label: "Gotthard Base Tunnel", value: 57.1, emoji: "🚇" }
     - { label: "Seikan Tunnel", value: 53.9, emoji: "🚇" }

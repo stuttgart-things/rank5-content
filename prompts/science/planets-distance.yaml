@@ -12,6 +12,7 @@ spec:
   unit: "Mio km"
   order: asc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die inneren Gesteinsplaneten kreisen dicht um die Sonne; nach außen wachsen die Abstände stark an."
   items:
     - { label: "Merkur", value: 58 }
     - { label: "Venus", value: 108 }

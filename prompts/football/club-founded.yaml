@@ -9,6 +9,7 @@ spec:
   goal: "Ältester Verein zuerst"
   order: asc
   source: "Gründungsjahr, vor Einsatz verifizieren"
+  hint: "Traditionsreiche Pionierklubs stehen vorn, modern gegründete Projektvereine hinten."
   items:
     - { label: "Notts County", value: 1862, emoji: "📅" }
     - { label: "Manchester United", value: 1878, emoji: "📅" }
@@ -27,6 +28,7 @@ spec:
   goal: "Ältester Verein zuerst"
   order: asc
   source: "Gründungsjahr, vor Einsatz verifizieren"
+  hint: "Ältere Traditionsklubs kommen zuerst; oft trennen die Vereine nur wenige Jahre."
   items:
     - { label: "Juventus Turin", value: 1897, emoji: "📅" }
     - { label: "AC Mailand", value: 1899, emoji: "📅" }
@@ -45,6 +47,7 @@ spec:
   goal: "Ältester Verein zuerst"
   order: asc
   source: "Gründungsjahr, vor Einsatz verifizieren"
+  hint: "Sehr enges Feld: frühere Jahrhundertwende-Gründungen liegen knapp vor denen wenige Jahre später."
   items:
     - { label: "Ajax Amsterdam", value: 1900, emoji: "📅" }
     - { label: "Newell's Old Boys", value: 1903, emoji: "📅" }
@@ -63,6 +66,7 @@ spec:
   goal: "Oldest club first"
   order: asc
   source: "year founded, verify before use"
+  hint: "Long-established pioneer clubs come first; modern project clubs land at the back."
   items:
     - { label: "Notts County", value: 1862, emoji: "📅" }
     - { label: "Manchester United", value: 1878, emoji: "📅" }
@@ -81,6 +85,7 @@ spec:
   goal: "Oldest club first"
   order: asc
   source: "year founded, verify before use"
+  hint: "Older traditional clubs rank first, though only a few years separate them."
   items:
     - { label: "Juventus", value: 1897, emoji: "📅" }
     - { label: "AC Milan", value: 1899, emoji: "📅" }
@@ -99,6 +104,7 @@ spec:
   goal: "Oldest club first"
   order: asc
   source: "year founded, verify before use"
+  hint: "Very tight field: earlier turn-of-the-century foundings edge out those a few years later."
   items:
     - { label: "Ajax Amsterdam", value: 1900, emoji: "📅" }
     - { label: "Newell's Old Boys", value: 1903, emoji: "📅" }

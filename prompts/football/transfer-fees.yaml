@@ -10,6 +10,7 @@ spec:
   unit: "Mio. €"
   order: desc
   source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  hint: "Je jünger und spektakulärer der Wechsel, desto höher liegt in der Regel die Ablöse."
   items:
     - { label: "Neymar → PSG", value: 222, emoji: "⚽" }
     - { label: "Kylian Mbappé → PSG", value: 180, emoji: "⚽" }
@@ -29,6 +30,7 @@ spec:
   unit: "Mio. €"
   order: desc
   source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  hint: "Die Summen liegen eng beisammen; oft entscheiden wenige Millionen über die Reihenfolge."
   items:
     - { label: "Philippe Coutinho → Barcelona", value: 145, emoji: "⚽" }
     - { label: "Ousmane Dembélé → Barcelona", value: 140, emoji: "⚽" }
@@ -48,6 +50,7 @@ spec:
   unit: "Mio. €"
   order: desc
   source: "ca.-Werte (Basisablöse), vor Einsatz verifizieren"
+  hint: "Die Ablösen liegen dicht beieinander; nur wenige Millionen trennen die meisten Plätze."
   items:
     - { label: "Harry Maguire → Manchester United", value: 87, emoji: "⚽" }
     - { label: "Romelu Lukaku → Manchester United", value: 85, emoji: "⚽" }
@@ -67,6 +70,7 @@ spec:
   unit: "M€"
   order: desc
   source: "approx. values (base fee), verify before use"
+  hint: "The more recent and spectacular the move, the higher the fee tends to be."
   items:
     - { label: "Neymar → PSG", value: 222, emoji: "⚽" }
     - { label: "Kylian Mbappé → PSG", value: 180, emoji: "⚽" }
@@ -86,6 +90,7 @@ spec:
   unit: "M€"
   order: desc
   source: "approx. values (base fee), verify before use"
+  hint: "The fees sit very close together; a few million often decide the order."
   items:
     - { label: "Philippe Coutinho → Barcelona", value: 145, emoji: "⚽" }
     - { label: "Ousmane Dembélé → Barcelona", value: 140, emoji: "⚽" }
@@ -105,6 +110,7 @@ spec:
   unit: "M€"
   order: desc
   source: "approx. values (base fee), verify before use"
+  hint: "The fees sit very close together; only a few million separate most places."
   items:
     - { label: "Harry Maguire → Manchester United", value: 87, emoji: "⚽" }
     - { label: "Romelu Lukaku → Manchester United", value: 85, emoji: "⚽" }

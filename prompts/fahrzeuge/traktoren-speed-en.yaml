@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "High-speed systems tractors built for road transport outrun conventional field tractors, which sit close together."
   items:
     - { label: "JCB Fastrac 8000", value: 70, emoji: "🚜" }
     - { label: "Fendt 1000 Vario", value: 60, emoji: "🚜" }

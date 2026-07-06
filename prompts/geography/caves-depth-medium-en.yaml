@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Caucasus vertical systems plunge deepest; Central-European alpine caves stay comparatively shallow."
   items:
     - { label: "Veryovkina (Georgia)", value: 2212, emoji: "🕳️" }
     - { label: "Sarma (Georgia)", value: 1830, emoji: "🕳️" }

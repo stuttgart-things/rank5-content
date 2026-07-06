@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Rocket-powered craft outrun even the fastest jets; among the pure jets the margins are very tight."
   items:
     - { label: "X-15", value: 7274, emoji: "🚀" }
     - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }

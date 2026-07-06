@@ -12,6 +12,7 @@ spec:
   unit: "years"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Reptiles and birds tend to outlive mammals, and the smallest mammals live shortest."
   items:
     - { label: "Tortoise", value: 100, emoji: "🐢" }
     - { label: "Parrot", value: 50, emoji: "🦜" }

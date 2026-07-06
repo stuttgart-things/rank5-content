@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die Frühjahrs-Monumente gehören zu den längsten Rennen; spezielle Kurzformate messen nur einen Bruchteil davon."
   items:
     - { label: "Mailand–Sanremo", value: 294, emoji: "🚴" }
     - { label: "Paris–Roubaix", value: 257, emoji: "🚵" }
@@ -33,6 +34,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Diese großen Monumente liegen dicht beieinander; nur wenige Kilometer trennen die längeren von den kürzeren Rennen."
   items:
     - { label: "Mailand–Sanremo", value: 294, emoji: "🚴" }
     - { label: "Flandern-Rundfahrt", value: 270, emoji: "🚵" }
@@ -54,6 +56,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Diese belgischen und spanischen Klassiker liegen eng beieinander; nur wenige Kilometer trennen die Distanzen."
   items:
     - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
     - { label: "Gent–Wevelgem", value: 253, emoji: "🚵" }
@@ -75,6 +78,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The great spring Monuments rank among the longest races, while special short formats cover only a fraction."
   items:
     - { label: "Milan–San Remo", value: 294, emoji: "🚴" }
     - { label: "Paris–Roubaix", value: 257, emoji: "🚵" }
@@ -96,6 +100,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "These major Monuments lie close together; only a few kilometres separate the longer races from the shorter ones."
   items:
     - { label: "Milan–San Remo", value: 294, emoji: "🚴" }
     - { label: "Tour of Flanders", value: 270, emoji: "🚵" }
@@ -117,6 +122,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "These Belgian and Spanish classics sit close together; just a few kilometres separate their distances."
   items:
     - { label: "Amstel Gold Race", value: 254, emoji: "🚴" }
     - { label: "Gent–Wevelgem", value: 253, emoji: "🚵" }

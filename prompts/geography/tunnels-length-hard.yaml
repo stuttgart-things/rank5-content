@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alles Mega-Projekte; die neuesten tiefen Basistunnel liegen nur wenige Kilometer vor den klassischen Unterwasser-Bahntunneln."
   items:
     - { label: "Gotthard-Basistunnel", value: 57.1, emoji: "🚇" }
     - { label: "Seikan-Tunnel", value: 53.9, emoji: "🚇" }

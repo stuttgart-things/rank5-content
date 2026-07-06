@@ -10,6 +10,7 @@ spec:
   unit: "cm"
   order: desc
   source: "gelistete Größen, vor Einsatz verifizieren"
+  hint: "Wuchtige Stürmertypen ragen heraus, wendige Spielmacher sind am kleinsten."
   items:
     - { label: "Peter Crouch", value: 201, emoji: "📏" }
     - { label: "Zlatan Ibrahimović", value: 195, emoji: "📏" }
@@ -29,6 +30,7 @@ spec:
   unit: "cm"
   order: desc
   source: "gelistete Größen, vor Einsatz verifizieren"
+  hint: "Physische Angreifer und Innenverteidiger stehen vorn, filigranere Spieler dahinter."
   items:
     - { label: "Erling Haaland", value: 194, emoji: "📏" }
     - { label: "Virgil van Dijk", value: 193, emoji: "📏" }
@@ -48,6 +50,7 @@ spec:
   unit: "cm"
   order: desc
   source: "gelistete Größen, vor Einsatz verifizieren"
+  hint: "Enges Feld kleiner Techniker; wenige Zentimeter entscheiden."
   items:
     - { label: "David Silva", value: 173, emoji: "📏" }
     - { label: "Sergio Agüero", value: 172, emoji: "📏" }
@@ -67,6 +70,7 @@ spec:
   unit: "cm"
   order: desc
   source: "listed heights, verify before use"
+  hint: "Towering target men stand out; nimble playmakers are the shortest."
   items:
     - { label: "Peter Crouch", value: 201, emoji: "📏" }
     - { label: "Zlatan Ibrahimović", value: 195, emoji: "📏" }
@@ -86,6 +90,7 @@ spec:
   unit: "cm"
   order: desc
   source: "listed heights, verify before use"
+  hint: "Physical forwards and centre-backs rank first, more slightly-built players behind."
   items:
     - { label: "Erling Haaland", value: 194, emoji: "📏" }
     - { label: "Virgil van Dijk", value: 193, emoji: "📏" }
@@ -105,6 +110,7 @@ spec:
   unit: "cm"
   order: desc
   source: "listed heights, verify before use"
+  hint: "A tight field of small technicians; a few centimetres decide it."
   items:
     - { label: "David Silva", value: 173, emoji: "📏" }
     - { label: "Sergio Agüero", value: 172, emoji: "📏" }

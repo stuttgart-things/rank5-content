@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Long viaducts crossing bays or open land run far longer than famous city river bridges."
   items:
     - { label: "Danyang–Kunshan Grand Bridge", value: 165, emoji: "🌉" }
     - { label: "Hangzhou Bay Bridge", value: 36, emoji: "🌉" }

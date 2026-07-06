@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Open-ocean trenches plunge kilometres deep; enclosed shelf seas stay comparatively shallow."
   items:
     - { label: "Mariana Trench", value: 10935, emoji: "🌊" }
     - { label: "Puerto Rico Trench", value: 8376, emoji: "🌊" }

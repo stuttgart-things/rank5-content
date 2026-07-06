@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Für Straßentransport gebaute Schnelllauf-Traktoren übertreffen klassische Feldtraktoren, die dicht beieinander liegen."
   items:
     - { label: "JCB Fastrac 8000", value: 70, emoji: "🚜" }
     - { label: "Fendt 1000 Vario", value: 60, emoji: "🚜" }

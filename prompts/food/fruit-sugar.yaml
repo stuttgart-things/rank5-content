@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Wasserreiche Früchte enthalten meist weniger Zucker; kompakte, süß schmeckende Sorten liegen höher."
   items:
     - { label: "Weintraube", value: 16, emoji: "🍇" }
     - { label: "Banane", value: 12, emoji: "🍌" }

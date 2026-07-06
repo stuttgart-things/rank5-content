@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc # value -> rank wird serverseitig hieraus abgeleitet
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Fettreiche, ölige Nüsse enthalten tendenziell weniger Protein; magerere, dichtere liegen höher."
   items:
     - { label: "Cashew", value: 18 }
     - { label: "Walnuss", value: 15 }

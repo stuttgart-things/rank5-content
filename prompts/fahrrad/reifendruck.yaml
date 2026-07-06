@@ -12,6 +12,7 @@ spec:
   unit: "bar"
   order: desc # value -> rank wird serverseitig hieraus abgeleitet
   source: "grobe Richtwerte (mittleres Fahrergewicht), vor Einsatz verifizieren"
+  hint: "Schmale Reifen für glatten Asphalt fahren hohen Druck; je breiter für grobes Gelände, desto niedriger."
   items:
     - { label: "Rennrad", value: 7.0, emoji: "🚴" }
     - { label: "Trekkingrad", value: 4.5, emoji: "🚲" }

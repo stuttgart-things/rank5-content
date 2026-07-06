@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc # value -> rank wird serverseitig hieraus abgeleitet
   source: "ca.-Werte (Äquatordurchmesser), vor Einsatz verifizieren"
+  hint: "Gas- und Eisriesen sind gewaltig größer als die Gesteinsplaneten; je gasförmiger die Welt, desto größer der Durchmesser."
   items:
     - { label: "Jupiter", value: 139820 }
     - { label: "Saturn", value: 116460 }

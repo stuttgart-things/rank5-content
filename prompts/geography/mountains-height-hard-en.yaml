@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "All are Himalayan and Karakoram eight-thousanders separated by only tens of metres, so exact figures decide."
   items:
     - { label: "Everest", value: 8849, emoji: "🏔️" }
     - { label: "K2", value: 8611, emoji: "🏔️" }

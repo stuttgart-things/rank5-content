@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je näher an Raketen- oder Militärtechnik, desto schneller; große Verkehrsjets und kleine Propellermaschinen fallen deutlich ab."
   items:
     - { label: "SR-71 Blackbird", value: 3530, emoji: "✈️" }
     - { label: "Concorde", value: 2179, emoji: "✈️" }

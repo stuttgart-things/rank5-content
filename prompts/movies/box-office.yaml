@@ -10,6 +10,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Weltweite Franchise-Phänomene mit starkem internationalem Publikum spielen mehr ein als einzelne Erfolgsfilme."
   items:
     - { label: "Avatar", value: 2923, emoji: "🎬" }
     - { label: "Avengers: Endgame", value: 2799, emoji: "🎬" }
@@ -29,6 +30,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Große Franchise-Fortsetzungen mit weltweitem Publikum liegen beim Einspielergebnis meist vor Einzelfilmen."
   items:
     - { label: "Jurassic World", value: 1671, emoji: "🎬" }
     - { label: "Marvel's The Avengers", value: 1519, emoji: "🎬" }
@@ -48,6 +50,7 @@ spec:
   unit: "Mio. $"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Filme mit starkem globalem und chinesischem Publikum sowie Franchise-Bindung spielen tendenziell mehr ein."
   items:
     - { label: "Minions", value: 1159, emoji: "🎬" }
     - { label: "Aquaman", value: 1148, emoji: "🎬" }
@@ -67,6 +70,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Global franchise phenomena with strong international audiences earn more than standalone hits."
   items:
     - { label: "Avatar", value: 2923, emoji: "🎬" }
     - { label: "Avengers: Endgame", value: 2799, emoji: "🎬" }
@@ -86,6 +90,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Big franchise sequels with worldwide reach usually out-earn standalone films."
   items:
     - { label: "Jurassic World", value: 1671, emoji: "🎬" }
     - { label: "The Avengers", value: 1519, emoji: "🎬" }
@@ -105,6 +110,7 @@ spec:
   unit: "M$"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Films with strong global and Chinese audiences plus franchise ties tend to earn more."
   items:
     - { label: "Minions", value: 1159, emoji: "🎬" }
     - { label: "Aquaman", value: 1148, emoji: "🎬" }

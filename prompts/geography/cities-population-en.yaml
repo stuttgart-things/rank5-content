@@ -12,6 +12,7 @@ spec:
   unit: "M"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Capitals and long-established metropolitan hubs tend to hold more residents than regional centres."
   items:
     - { label: "Berlin", value: 3.8 }
     - { label: "Hamburg", value: 1.9 }

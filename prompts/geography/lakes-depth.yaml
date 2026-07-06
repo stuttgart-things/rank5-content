@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Tektonische Grabenbruch-Seen erreichen enorme Tiefen; flache Rand- und Vorlandgewässer liegen deutlich darunter."
   items:
     - { label: "Baikalsee", value: 1642, emoji: "🌊" }
     - { label: "Tanganjikasee", value: 1470, emoji: "🌊" }

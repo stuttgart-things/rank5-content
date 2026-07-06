@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Body size scales with weight; big wild mammals dwarf household pets and even people."
   items:
     - { label: "Elephant", value: 6000, emoji: "🐘" }
     - { label: "Bear", value: 300, emoji: "🐻" }

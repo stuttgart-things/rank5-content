@@ -12,6 +12,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Gezielt auf Schärfe gezüchtete Sorten liegen weit über gängigen Küchenchilis und milden Gemüsepaprika."
   items:
     - { label: "Carolina Reaper", value: 1600000, emoji: "🌶️" }
     - { label: "Habanero", value: 200000, emoji: "🌶️" }
@@ -33,6 +34,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Tropische Habanero-Verwandte sind schärfer als schlanke oder großfruchtige, mildere Chilisorten."
   items:
     - { label: "Scotch Bonnet", value: 150000, emoji: "🌶️" }
     - { label: "Thai-Chili", value: 75000, emoji: "🌶️" }
@@ -54,6 +56,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alle sind Rekord-Superscharfe; die jüngeren Zuchtrekorde liegen über den älteren Klassikern."
   items:
     - { label: "Pepper X", value: 2690000, emoji: "🌶️" }
     - { label: "Dragon's Breath", value: 2480000, emoji: "🌶️" }
@@ -75,6 +78,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Peppers bred specifically for heat rank far above everyday kitchen chilies and mild sweet peppers."
   items:
     - { label: "Carolina Reaper", value: 1600000, emoji: "🌶️" }
     - { label: "Habanero", value: 200000, emoji: "🌶️" }
@@ -96,6 +100,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Tropical habanero relatives are hotter than the slimmer or milder culinary chilies."
   items:
     - { label: "Scotch Bonnet", value: 150000, emoji: "🌶️" }
     - { label: "Thai chili", value: 75000, emoji: "🌶️" }
@@ -117,6 +122,7 @@ spec:
   unit: "SHU"
   order: desc
   source: "approx. values, verify before use"
+  hint: "All are record-breaking super-hots; the newer cultivated records rank above the older classics."
   items:
     - { label: "Pepper X", value: 2690000, emoji: "🌶️" }
     - { label: "Dragon's Breath", value: 2480000, emoji: "🌶️" }

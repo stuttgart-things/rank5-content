@@ -12,6 +12,7 @@ spec:
   unit: "g"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The oilier, higher-fat nuts tend to carry less protein; leaner, denser ones rank higher."
   items:
     - { label: "Cashew", value: 18 }
     - { label: "Walnut", value: 15 }

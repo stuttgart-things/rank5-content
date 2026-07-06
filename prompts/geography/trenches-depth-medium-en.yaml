@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Steep Pacific subduction trenches run deepest; those toward the Atlantic and Indian Oceans are shallower."
   items:
     - { label: "Mariana Trench", value: 10935, emoji: "🌊" }
     - { label: "Kermadec Trench", value: 10047, emoji: "🌊" }

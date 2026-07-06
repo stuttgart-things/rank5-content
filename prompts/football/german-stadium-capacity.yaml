@@ -10,6 +10,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  hint: "Arenen der großen Traditionsvereine fassen am meisten, Stadien kleinerer Standorte weniger."
   items:
     - { label: "Signal Iduna Park (Dortmund)", value: 81365, emoji: "🏟️" }
     - { label: "Allianz Arena (München)", value: 75000, emoji: "🏟️" }
@@ -29,6 +30,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  hint: "Große Klubs mit Champions-League-Format liegen vorn, kompaktere Arenen dahinter."
   items:
     - { label: "Veltins-Arena (Gelsenkirchen)", value: 62271, emoji: "🏟️" }
     - { label: "Deutsche Bank Park (Frankfurt)", value: 58000, emoji: "🏟️" }
@@ -48,6 +50,7 @@ spec:
   unit: "Plätze"
   order: desc
   source: "ca.-Werte (Liga-Spiele), vor Einsatz verifizieren"
+  hint: "Enges Feld kleinerer Arenen; wenige tausend Plätze entscheiden die Reihenfolge."
   items:
     - { label: "WWK Arena (Augsburg)", value: 30660, emoji: "🏟️" }
     - { label: "PreZero Arena (Hoffenheim)", value: 30150, emoji: "🏟️" }
@@ -67,6 +70,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values (league matches), verify before use"
+  hint: "Arenas of the big traditional clubs hold the most; smaller-town grounds hold less."
   items:
     - { label: "Signal Iduna Park (Dortmund)", value: 81365, emoji: "🏟️" }
     - { label: "Allianz Arena (Munich)", value: 75000, emoji: "🏟️" }
@@ -86,6 +90,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values (league matches), verify before use"
+  hint: "Larger clubs with European-scale arenas rank ahead of the more compact grounds."
   items:
     - { label: "Veltins-Arena (Gelsenkirchen)", value: 62271, emoji: "🏟️" }
     - { label: "Deutsche Bank Park (Frankfurt)", value: 58000, emoji: "🏟️" }
@@ -105,6 +110,7 @@ spec:
   unit: "seats"
   order: desc
   source: "approx. values (league matches), verify before use"
+  hint: "A tight field of smaller arenas; a few thousand seats decide the order."
   items:
     - { label: "WWK Arena (Augsburg)", value: 30660, emoji: "🏟️" }
     - { label: "PreZero Arena (Hoffenheim)", value: 30150, emoji: "🏟️" }

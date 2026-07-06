@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "These are all Chinese high-speed rail viaducts; length depends on how much terrain each crosses."
   items:
     - { label: "Danyang–Kunshan Grand Bridge", value: 165, emoji: "🌉" }
     - { label: "Changhua–Kaohsiung Viaduct", value: 158, emoji: "🌉" }

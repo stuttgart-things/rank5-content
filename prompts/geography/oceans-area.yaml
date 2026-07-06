@@ -12,6 +12,7 @@ spec:
   unit: "Mio km²"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die großen Weltmeere übertreffen Rand- und Binnenmeere um ein Vielfaches an Fläche."
   items:
     - { label: "Pazifik", value: 165 }
     - { label: "Atlantik", value: 106 }

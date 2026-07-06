@@ -12,6 +12,7 @@ spec:
   unit: "km/h"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Magnetic-levitation record runs tend to edge out even the fastest conventional wheel-on-rail attempts."
   items:
     - { label: "L0 Series Maglev", value: 603, emoji: "🚄" }
     - { label: "TGV (record)", value: 574, emoji: "🚄" }

@@ -12,6 +12,7 @@ spec:
   unit: "kg"
   order: asc # value -> rank wird serverseitig hieraus abgeleitet
   source: "grobe Richtwerte, vor Einsatz verifizieren"
+  hint: "Sportliche, straßenorientierte Räder sind am leichtesten; je robuster oder mit Akku, desto schwerer."
   items:
     - { label: "Rennrad", value: 8, emoji: "🚴" }
     - { label: "Gravelbike", value: 9.5, emoji: "🚵" }

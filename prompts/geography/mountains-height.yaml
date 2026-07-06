@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Der Himalaya überragt die Alpen, und diese wiederum die deutschen Mittelgebirge deutlich."
   items:
     - { label: "Everest", value: 8849 }
     - { label: "K2", value: 8611 }

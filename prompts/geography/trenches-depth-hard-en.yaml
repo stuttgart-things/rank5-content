@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "All sit on Pacific subduction zones with very close values; western and southern trenches edge out the northern ones."
   items:
     - { label: "Mariana Trench", value: 10935, emoji: "🌊" }
     - { label: "Tonga Trench", value: 10882, emoji: "🌊" }

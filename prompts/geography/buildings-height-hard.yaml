@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die jüngsten asiatischen Megatürme ragen knapp über die etwas älteren Rekordhalter; hier trennen oft nur wenige Meter."
   items:
     - { label: "Merdeka 118", value: 679, emoji: "🏙️" }
     - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }

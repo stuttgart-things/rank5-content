@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "Continent-spanning rivers dwarf regional European ones; the smaller the catchment, the shorter."
   items:
     - { label: "Nile", value: 6650, emoji: "🏞️" }
     - { label: "Danube", value: 2850, emoji: "🏞️" }

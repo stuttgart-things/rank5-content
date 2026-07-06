@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The Himalayan and Karakoram peaks clearly outrank the Alpine summits grouped below them."
   items:
     - { label: "Everest", value: 8849, emoji: "🏔️" }
     - { label: "K2", value: 8611, emoji: "🏔️" }

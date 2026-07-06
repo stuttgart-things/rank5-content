@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Ozeanische Tiefseegräben reichen weit tiefer als flache, eingeschlossene europäische Randmeere."
   items:
     - { label: "Marianengraben", value: 10935, emoji: "🌊" }
     - { label: "Puerto-Rico-Graben", value: 8376, emoji: "🌊" }

@@ -12,6 +12,7 @@ spec:
   unit: "m"
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Moderne Wolkenkratzer aus Asien und der Golfregion überragen die klassischen westlichen Wahrzeichen deutlich."
   items:
     - { label: "Burj Khalifa", value: 828, emoji: "🏙️" }
     - { label: "Shanghai Tower", value: 632, emoji: "🏙️" }

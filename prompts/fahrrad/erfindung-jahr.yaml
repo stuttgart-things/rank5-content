@@ -12,6 +12,7 @@ spec:
   unit: ""
   order: asc # value -> rank wird serverseitig hieraus abgeleitet
   source: "historische ca.-Jahreszahlen, vor Einsatz verifizieren"
+  hint: "Die Fahrradtechnik entwickelte sich schrittweise, von den einfachsten frühen Maschinen hin zu späteren Komfort- und Gelände-Neuerungen."
   items:
     - { label: "Draisine (Laufrad)", value: 1817, emoji: "🪵" }
     - { label: "Hochrad", value: 1871, emoji: "🎩" }

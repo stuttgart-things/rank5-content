@@ -12,6 +12,7 @@ spec:
   unit: "km"
   order: desc
   source: "approx. values, verify before use"
+  hint: "The farther a river reaches across Africa or Asia, the longer; European rivers stay shorter."
   items:
     - { label: "Nile", value: 6650, emoji: "🏞️" }
     - { label: "Yangtze", value: 6300, emoji: "🏞️" }

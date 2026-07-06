@@ -12,6 +12,7 @@ spec:
   unit: "Monde"
   order: desc
   source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Große Gasriesen sammeln die meisten Monde ein; kleine Gesteinsplaneten haben nur wenige."
   items:
     - { label: "Saturn", value: 146, emoji: "🪐" }
     - { label: "Jupiter", value: 95, emoji: "🪐" }
@@ -33,6 +34,7 @@ spec:
   unit: "Monde"
   order: desc
   source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Je größer und weiter außen der Gasplanet, desto mehr Monde; kleine und Zwergplaneten haben kaum welche."
   items:
     - { label: "Jupiter", value: 95, emoji: "🪐" }
     - { label: "Uranus", value: 28, emoji: "🪐" }
@@ -54,6 +56,7 @@ spec:
   unit: "Monde"
   order: desc
   source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Größere äußere Planeten binden mehr Monde als die kleinen Zwergplaneten des äußeren Sonnensystems."
   items:
     - { label: "Uranus", value: 28, emoji: "🪐" }
     - { label: "Neptun", value: 16, emoji: "🔵" }
@@ -75,6 +78,7 @@ spec:
   unit: "moons"
   order: desc
   source: "approx. values (current), verify before use"
+  hint: "Large gas giants collect the most moons; small rocky planets have only a few."
   items:
     - { label: "Saturn", value: 146, emoji: "🪐" }
     - { label: "Jupiter", value: 95, emoji: "🪐" }
@@ -96,6 +100,7 @@ spec:
   unit: "moons"
   order: desc
   source: "approx. values (current), verify before use"
+  hint: "The bigger and more distant the gas planet, the more moons; small and dwarf planets have hardly any."
   items:
     - { label: "Jupiter", value: 95, emoji: "🪐" }
     - { label: "Uranus", value: 28, emoji: "🪐" }
@@ -117,6 +122,7 @@ spec:
   unit: "moons"
   order: desc
   source: "approx. values (current), verify before use"
+  hint: "Larger outer planets hold more moons than the small dwarf planets of the outer solar system."
   items:
     - { label: "Uranus", value: 28, emoji: "🪐" }
     - { label: "Neptune", value: 16, emoji: "🔵" }
