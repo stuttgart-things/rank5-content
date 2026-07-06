@@ -66,6 +66,14 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > wo es eine gängige Übersetzung gibt (z. B. „Wodka"→„Vodka", „Nil"→„Nile"),
 > Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).
 >
+> **Tipp (optional, empfohlen):** Ein kurzer spielerseitiger Hinweis im Feld
+> `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
+> **Sachverhalt**, der beim Einordnen hilft. **Ein Satz**, themenspezifisch,
+> **zweisprachig** (de/en, wie `question`). Speist den **Tipp-Joker** und wird sonst
+> nie angezeigt — verrät also **nicht die volle Reihenfolge**, sondern gibt nur eine
+> Orientierung. Pro Schwierigkeitsstufe passend (bei schwer subtiler). Weglassen,
+> wenn kein sinnvoller Tipp existiert.
+>
 > **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
 > Wähle einen **noch nicht vergebenen** Themen-Namen (nicht ein bestehendes File
 > überschreiben) — im Zweifel spezifischer benennen (`food/chili-scoville.yaml`).
@@ -99,6 +107,7 @@ spec:
   unit: "SHU"                      # optionale Anzeige-Einheit
   order: desc                      # desc = größter Wert zuerst · asc = kleinster zuerst
   source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Frische Chilis wie Habanero führen; Paprika ist praktisch mild."  # optional: Tipp-Joker
   items:                           # genau 5, alle Werte verschieden
     - { label: "Habanero",  value: 200000, emoji: "🌶️" }
     - { label: "Cayenne",   value: 40000,  emoji: "🌶️" }
