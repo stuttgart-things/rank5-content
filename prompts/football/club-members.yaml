@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-easy
+  labels: { category: football, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Mitgliederzahl"
+  goal: "Meiste Mitglieder zuerst"
+  unit: "Mitglieder"
+  order: desc
+  source: "ca.-Werte (Stand ca. 2024), vor Einsatz verifizieren"
+  hint: "Größe und Tradition des Vereins sind der beste Anhaltspunkt – die Zahlen liegen weit auseinander."
+  items:
+    - { label: "FC Bayern München",  value: 382000, emoji: "🔴" }
+    - { label: "Borussia Dortmund",  value: 218000, emoji: "🟡" }
+    - { label: "FC Schalke 04",      value: 180000, emoji: "🔵" }
+    - { label: "1. FC Köln",         value: 100000, emoji: "🐐" }
+    - { label: "FC St. Pauli",       value: 30000,  emoji: "🏴‍☠️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-medium
+  labels: { category: football, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Mitgliederzahl"
+  goal: "Meiste Mitglieder zuerst"
+  unit: "Mitglieder"
+  order: desc
+  source: "ca.-Werte (Stand ca. 2024), vor Einsatz verifizieren"
+  hint: "Alle im mittleren fünfstelligen Bereich – die Abstände sind deutlich enger als bei den ganz Großen."
+  items:
+    - { label: "Eintracht Frankfurt",         value: 130000, emoji: "🦅" }
+    - { label: "Borussia Mönchengladbach",    value: 110000, emoji: "🐎" }
+    - { label: "VfB Stuttgart",               value: 100000, emoji: "🐴" }
+    - { label: "1. FC Nürnberg",              value: 60000,  emoji: "🏰" }
+    - { label: "Hannover 96",                 value: 50000,  emoji: "🌊" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-hard
+  labels: { category: football, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Mitgliederzahl"
+  goal: "Meiste Mitglieder zuerst"
+  unit: "Mitglieder"
+  order: desc
+  source: "ca.-Werte (Stand ca. 2024), vor Einsatz verifizieren"
+  hint: "Enges Cluster im niedrigen fünfstelligen Bereich – nur wenige Tausend trennen die Vereine."
+  items:
+    - { label: "Holstein Kiel",      value: 16000, emoji: "🌲" }
+    - { label: "SV Darmstadt 98",    value: 15500, emoji: "💊" }
+    - { label: "1. FC Heidenheim",   value: 14000, emoji: "🏭" }
+    - { label: "VfL Bochum",         value: 13000, emoji: "⚒️" }
+    - { label: "FC Hansa Rostock",   value: 12000, emoji: "🏴‍☠️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-easy-en
+  labels: { category: football, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Club members"
+  goal: "Most members first"
+  unit: "members"
+  order: desc
+  source: "approx. values (as of ~2024), verify before use"
+  hint: "A club's size and tradition are the best guide here – the numbers are far apart."
+  items:
+    - { label: "FC Bayern Munich",   value: 382000, emoji: "🔴" }
+    - { label: "Borussia Dortmund",  value: 218000, emoji: "🟡" }
+    - { label: "FC Schalke 04",      value: 180000, emoji: "🔵" }
+    - { label: "1. FC Köln",         value: 100000, emoji: "🐐" }
+    - { label: "FC St. Pauli",       value: 30000,  emoji: "🏴‍☠️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-medium-en
+  labels: { category: football, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Club members"
+  goal: "Most members first"
+  unit: "members"
+  order: desc
+  source: "approx. values (as of ~2024), verify before use"
+  hint: "All in the mid five-figure range – gaps are noticeably tighter than with the giants."
+  items:
+    - { label: "Eintracht Frankfurt",         value: 130000, emoji: "🦅" }
+    - { label: "Borussia Mönchengladbach",    value: 110000, emoji: "🐎" }
+    - { label: "VfB Stuttgart",               value: 100000, emoji: "🐴" }
+    - { label: "1. FC Nürnberg",              value: 60000,  emoji: "🏰" }
+    - { label: "Hannover 96",                 value: 50000,  emoji: "🌊" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: club-members-hard-en
+  labels: { category: football, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Club members"
+  goal: "Most members first"
+  unit: "members"
+  order: desc
+  source: "approx. values (as of ~2024), verify before use"
+  hint: "Tight cluster in the low five-figure range – only a few thousand separate the clubs."
+  items:
+    - { label: "Holstein Kiel",      value: 16000, emoji: "🌲" }
+    - { label: "SV Darmstadt 98",    value: 15500, emoji: "💊" }
+    - { label: "1. FC Heidenheim",   value: 14000, emoji: "🏭" }
+    - { label: "VfL Bochum",         value: 13000, emoji: "⚒️" }
+    - { label: "FC Hansa Rostock",   value: 12000, emoji: "🏴‍☠️" }
