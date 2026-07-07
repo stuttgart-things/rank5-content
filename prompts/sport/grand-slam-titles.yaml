@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Grand-Slam-Titel (Herren-Einzel)"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Wer eine ganze Ära dominierte, sammelte zweistellig; eine kurze Spitzenzeit bleibt einstellig."
+  items:
+    - { label: "Novak Djokovic", value: 24, emoji: "🎾" }
+    - { label: "Roger Federer",  value: 20, emoji: "🎾" }
+    - { label: "Pete Sampras",   value: 14, emoji: "🎾" }
+    - { label: "Andre Agassi",   value: 8,  emoji: "🎾" }
+    - { label: "Andy Murray",    value: 3,  emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Grand-Slam-Titel (Herren-Einzel)"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Längere Spitzenkarrieren über viele Saisons bringen mehr Titel als eine kürzere Erfolgsphase."
+  items:
+    - { label: "Björn Borg",      value: 11, emoji: "🎾" }
+    - { label: "Jimmy Connors",   value: 8,  emoji: "🎾" }
+    - { label: "John McEnroe",    value: 7,  emoji: "🎾" }
+    - { label: "Boris Becker",    value: 6,  emoji: "🎾" }
+    - { label: "Guillermo Vilas", value: 4,  emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Grand-Slam-Titel (Herren-Einzel)"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Die Amateur- und frühen Open-Era-Champions liegen dicht beieinander — ein, zwei Titel entscheiden."
+  items:
+    - { label: "Roy Emerson",  value: 12, emoji: "🎾" }
+    - { label: "Rod Laver",    value: 11, emoji: "🎾" }
+    - { label: "Bill Tilden",  value: 10, emoji: "🎾" }
+    - { label: "Ken Rosewall", value: 8,  emoji: "🎾" }
+    - { label: "John Newcombe", value: 7, emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Grand Slam titles (men's singles)"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Players who dominated a whole era reach double digits; a brief peak stays in single figures."
+  items:
+    - { label: "Novak Djokovic", value: 24, emoji: "🎾" }
+    - { label: "Roger Federer",  value: 20, emoji: "🎾" }
+    - { label: "Pete Sampras",   value: 14, emoji: "🎾" }
+    - { label: "Andre Agassi",   value: 8,  emoji: "🎾" }
+    - { label: "Andy Murray",    value: 3,  emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Grand Slam titles (men's singles)"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Longer runs at the top across many seasons yield more titles than a shorter successful spell."
+  items:
+    - { label: "Björn Borg",      value: 11, emoji: "🎾" }
+    - { label: "Jimmy Connors",   value: 8,  emoji: "🎾" }
+    - { label: "John McEnroe",    value: 7,  emoji: "🎾" }
+    - { label: "Boris Becker",    value: 6,  emoji: "🎾" }
+    - { label: "Guillermo Vilas", value: 4,  emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: grand-slam-titles-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Grand Slam titles (men's singles)"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The amateur and early Open-era champions sit close together — one or two titles decide it."
+  items:
+    - { label: "Roy Emerson",   value: 12, emoji: "🎾" }
+    - { label: "Rod Laver",     value: 11, emoji: "🎾" }
+    - { label: "Bill Tilden",   value: 10, emoji: "🎾" }
+    - { label: "Ken Rosewall",  value: 8,  emoji: "🎾" }
+    - { label: "John Newcombe", value: 7,  emoji: "🎾" }

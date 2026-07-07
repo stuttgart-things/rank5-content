@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
+  goal: "Meiste zuerst"
+  unit: "Goldmedaillen"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Sportliche Großmächte mit langer Olympiahistorie und großer Bevölkerung sammeln über Jahrzehnte weit mehr Titel als kleinere Nationen."
+  items:
+    - { label: "USA",             value: 1100, emoji: "🇺🇸" }
+    - { label: "Sowjetunion",     value: 440,  emoji: "🇷🇺" }
+    - { label: "Großbritannien",  value: 285,  emoji: "🇬🇧" }
+    - { label: "Japan",           value: 170,  emoji: "🇯🇵" }
+    - { label: "Niederlande",     value: 95,   emoji: "🇳🇱" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
+  goal: "Meiste zuerst"
+  unit: "Goldmedaillen"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Traditionsreiche europäische Sportnationen liegen dicht beieinander; wer früher und öfter antrat, hat meist mehr Gold."
+  items:
+    - { label: "Frankreich",  value: 240, emoji: "🇫🇷" }
+    - { label: "Italien",     value: 220, emoji: "🇮🇹" }
+    - { label: "Ungarn",      value: 180, emoji: "🇭🇺" }
+    - { label: "Australien",  value: 165, emoji: "🇦🇺" }
+    - { label: "Schweden",    value: 148, emoji: "🇸🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
+  goal: "Meiste zuerst"
+  unit: "Goldmedaillen"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Mittelgroße Nationen mit Fokus auf wenige starke Disziplinen liegen eng beisammen — ein paar Titel entscheiden."
+  items:
+    - { label: "Rumänien",   value: 90, emoji: "🇷🇴" }
+    - { label: "Kuba",       value: 85, emoji: "🇨🇺" }
+    - { label: "Polen",      value: 72, emoji: "🇵🇱" }
+    - { label: "Norwegen",   value: 60, emoji: "🇳🇴" }
+    - { label: "Schweiz",    value: 55, emoji: "🇨🇭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Olympic gold medals (Summer Games, all-time)"
+  goal: "Most first"
+  unit: "gold medals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Sporting superpowers with long Olympic histories and big populations amass far more titles over decades than smaller nations."
+  items:
+    - { label: "USA",            value: 1100, emoji: "🇺🇸" }
+    - { label: "Soviet Union",   value: 440,  emoji: "🇷🇺" }
+    - { label: "Great Britain",  value: 285,  emoji: "🇬🇧" }
+    - { label: "Japan",          value: 170,  emoji: "🇯🇵" }
+    - { label: "Netherlands",    value: 95,   emoji: "🇳🇱" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Olympic gold medals (Summer Games, all-time)"
+  goal: "Most first"
+  unit: "gold medals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Long-established European sporting nations sit close together; those who competed earlier and more often usually hold more gold."
+  items:
+    - { label: "France",     value: 240, emoji: "🇫🇷" }
+    - { label: "Italy",      value: 220, emoji: "🇮🇹" }
+    - { label: "Hungary",    value: 180, emoji: "🇭🇺" }
+    - { label: "Australia",  value: 165, emoji: "🇦🇺" }
+    - { label: "Sweden",     value: 148, emoji: "🇸🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-golds-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Olympic gold medals (Summer Games, all-time)"
+  goal: "Most first"
+  unit: "gold medals"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Mid-sized nations focused on a few strong disciplines cluster tightly — a handful of titles decides the order."
+  items:
+    - { label: "Romania",      value: 90, emoji: "🇷🇴" }
+    - { label: "Cuba",         value: 85, emoji: "🇨🇺" }
+    - { label: "Poland",       value: 72, emoji: "🇵🇱" }
+    - { label: "Norway",       value: 60, emoji: "🇳🇴" }
+    - { label: "Switzerland",  value: 55, emoji: "🇨🇭" }

@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-easy
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Gewonnene Oscars (Schauspiel)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "kompetitive Schauspiel-Oscars, ca.-Stand, vor Einsatz verifizieren"
+  hint: "Legenden der alten Hollywood-Ära sammelten oft mehr als heutige Stars; manche gefeierte Namen gewannen nie."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Meryl Streep",      value: 3, emoji: "🎭" }
+    - { label: "Tom Hanks",         value: 2, emoji: "🎬" }
+    - { label: "Leonardo DiCaprio", value: 1, emoji: "🎥" }
+    - { label: "Glenn Close",       value: 0, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-medium
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Gewonnene Oscars (Schauspiel)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "kompetitive Schauspiel-Oscars, ca.-Stand, vor Einsatz verifizieren"
+  hint: "Mehrfachsiege sind selten; eine ganze Karriere bringt oft nur ein oder zwei, und mancher Vielnominierte ging leer aus."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Daniel Day-Lewis",  value: 3, emoji: "🎭" }
+    - { label: "Dustin Hoffman",    value: 2, emoji: "🎬" }
+    - { label: "Al Pacino",         value: 1, emoji: "🎥" }
+    - { label: "Peter O'Toole",     value: 0, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-hard
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Gewonnene Oscars (Schauspiel)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "kompetitive Schauspiel-Oscars, ca.-Stand, vor Einsatz verifizieren"
+  hint: "Bei den Pionieren der frühen Ära entscheiden ein oder zwei Statuetten Unterschiede, die heute kaum jemand parat hat."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Walter Brennan",    value: 3, emoji: "🎭" }
+    - { label: "Fredric March",     value: 2, emoji: "🎬" }
+    - { label: "Ronald Colman",     value: 1, emoji: "🎥" }
+    - { label: "Deborah Kerr",      value: 0, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-easy-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Competitive acting Oscar wins"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "competitive acting Oscars, approx. as of now, verify before use"
+  hint: "Golden-age Hollywood legends often piled up more statuettes than today's stars, and some acclaimed names never won."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Meryl Streep",      value: 3, emoji: "🎭" }
+    - { label: "Tom Hanks",         value: 2, emoji: "🎬" }
+    - { label: "Leonardo DiCaprio", value: 1, emoji: "🎥" }
+    - { label: "Glenn Close",       value: 0, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-medium-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Competitive acting Oscar wins"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "competitive acting Oscars, approx. as of now, verify before use"
+  hint: "Multiple wins are rare; a whole career often yields just one or two, and some much-nominated actors never won."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Daniel Day-Lewis",  value: 3, emoji: "🎭" }
+    - { label: "Dustin Hoffman",    value: 2, emoji: "🎬" }
+    - { label: "Al Pacino",         value: 1, emoji: "🎥" }
+    - { label: "Peter O'Toole",     value: 0, emoji: "🎞️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: acting-oscars-hard-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Competitive acting Oscar wins"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "competitive acting Oscars, approx. as of now, verify before use"
+  hint: "Among the early-era pioneers, a statuette or two separates names that hardly anyone can recall today."
+  items:
+    - { label: "Katharine Hepburn", value: 4, emoji: "🏆" }
+    - { label: "Walter Brennan",    value: 3, emoji: "🎭" }
+    - { label: "Fredric March",     value: 2, emoji: "🎬" }
+    - { label: "Ronald Colman",     value: 1, emoji: "🎥" }
+    - { label: "Deborah Kerr",      value: 0, emoji: "🎞️" }
