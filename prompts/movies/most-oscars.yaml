@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-easy
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Gewonnene Oscars (ein Film)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Ausladende Epen, die in Schauspiel-, Design- und Technik-Kategorien abräumen, sammeln Statuen; ein fokussierter Genre-Film gewinnt deutlich weniger."
+  items:
+    - { label: "Titanic",             value: 11, emoji: "🏆" }
+    - { label: "Slumdog Millionaire", value: 8,  emoji: "🏆" }
+    - { label: "Gladiator",           value: 5,  emoji: "🏆" }
+    - { label: "Parasite",            value: 4,  emoji: "🏆" }
+    - { label: "Der Pate",            value: 3,  emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-medium
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Gewonnene Oscars (ein Film)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Aufwändige Historienfilme mit reicher Kostüm- und Ausstattungsarbeit sammeln Handwerks-Trophäen; Filme, die von einer starken Leistung leben, gewinnen weniger."
+  items:
+    - { label: "Der englische Patient",       value: 9, emoji: "🏆" }
+    - { label: "Amadeus",                     value: 8, emoji: "🏆" }
+    - { label: "Der Pate II",                 value: 6, emoji: "🏆" }
+    - { label: "Einer flog über das Kuckucksnest", value: 5, emoji: "🏆" }
+    - { label: "Rocky",                       value: 3, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-hard
+  labels: { category: movies, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Gewonnene Oscars (ein Film)"
+  goal: "Meiste zuerst"
+  unit: "Oscars"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Ältere Ensemble-Kriegs- und Drama-Epen sammelten historisch mehr als die leichteren, figurenzentrierten Komödien-Sieger der Zeit."
+  items:
+    - { label: "Verdammt in alle Ewigkeit",   value: 8, emoji: "🏆" }
+    - { label: "Die Brücke am Kwai",          value: 7, emoji: "🏆" }
+    - { label: "Alles über Eva",              value: 6, emoji: "🏆" }
+    - { label: "Zeit der Zärtlichkeit",       value: 5, emoji: "🏆" }
+    - { label: "Tom Jones",                   value: 4, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-easy-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Academy Awards won (single film)"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Sweeping epics that win across acting, design and technical categories pile up statues; a focused single-genre film takes far fewer."
+  items:
+    - { label: "Titanic",             value: 11, emoji: "🏆" }
+    - { label: "Slumdog Millionaire", value: 8,  emoji: "🏆" }
+    - { label: "Gladiator",           value: 5,  emoji: "🏆" }
+    - { label: "Parasite",            value: 4,  emoji: "🏆" }
+    - { label: "The Godfather",       value: 3,  emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-medium-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Academy Awards won (single film)"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Lavish period productions with rich costume and set work accumulate craft trophies; films riding one strong performance collect fewer."
+  items:
+    - { label: "The English Patient",           value: 9, emoji: "🏆" }
+    - { label: "Amadeus",                        value: 8, emoji: "🏆" }
+    - { label: "The Godfather Part II",          value: 6, emoji: "🏆" }
+    - { label: "One Flew Over the Cuckoo's Nest", value: 5, emoji: "🏆" }
+    - { label: "Rocky",                          value: 3, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: most-oscars-hard-en
+  labels: { category: movies, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Academy Awards won (single film)"
+  goal: "Most first"
+  unit: "Oscars"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Older ensemble war and drama epics historically out-collected the era's lighter, character-driven comedy winners."
+  items:
+    - { label: "From Here to Eternity",        value: 8, emoji: "🏆" }
+    - { label: "The Bridge on the River Kwai", value: 7, emoji: "🏆" }
+    - { label: "All About Eve",                value: 6, emoji: "🏆" }
+    - { label: "Terms of Endearment",          value: 5, emoji: "🏆" }
+    - { label: "Tom Jones",                    value: 4, emoji: "🏆" }

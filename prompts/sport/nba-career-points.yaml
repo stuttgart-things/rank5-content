@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "NBA-Karrierepunkte (Hauptrunde)"
+  goal: "Meiste zuerst"
+  unit: "Punkte"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Lange Karrieren als Topscorer bringen die meisten Zähler; klassische Aufbauspieler bleiben meist deutlich zurück."
+  items:
+    - { label: "LeBron James",        value: 42000, emoji: "👑" }
+    - { label: "Michael Jordan",      value: 32292, emoji: "🐐" }
+    - { label: "Shaquille O'Neal",    value: 28596, emoji: "🦈" }
+    - { label: "Larry Bird",          value: 21791, emoji: "🐦" }
+    - { label: "Magic Johnson",       value: 17707, emoji: "✨" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "NBA-Karrierepunkte (Hauptrunde)"
+  goal: "Meiste zuerst"
+  unit: "Punkte"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Center und Power Forwards mit langer Karriere führen oft; reine Scorer der 2000er folgen dahinter."
+  items:
+    - { label: "Kareem Abdul-Jabbar", value: 38387, emoji: "🕶️" }
+    - { label: "Karl Malone",         value: 36928, emoji: "📮" }
+    - { label: "Kobe Bryant",         value: 33643, emoji: "🐍" }
+    - { label: "Dirk Nowitzki",       value: 31560, emoji: "🇩🇪" }
+    - { label: "Carmelo Anthony",     value: 28289, emoji: "🍈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "NBA-Karrierepunkte (Hauptrunde)"
+  goal: "Meiste zuerst"
+  unit: "Punkte"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Hier liegen alle eng beieinander; wer eine Saison mehr durchhielt, rückt knapp vor."
+  items:
+    - { label: "Elvin Hayes",         value: 27313, emoji: "🏀" }
+    - { label: "Paul Pierce",         value: 26397, emoji: "☘️" }
+    - { label: "Vince Carter",        value: 25728, emoji: "🪂" }
+    - { label: "Alex English",        value: 25613, emoji: "⛰️" }
+    - { label: "Reggie Miller",       value: 25279, emoji: "🎯" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "NBA career points (regular season)"
+  goal: "Most first"
+  unit: "points"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Long careers as a go-to scorer pile up the most; classic playmaking guards usually trail well behind."
+  items:
+    - { label: "LeBron James",        value: 42000, emoji: "👑" }
+    - { label: "Michael Jordan",      value: 32292, emoji: "🐐" }
+    - { label: "Shaquille O'Neal",    value: 28596, emoji: "🦈" }
+    - { label: "Larry Bird",          value: 21791, emoji: "🐦" }
+    - { label: "Magic Johnson",       value: 17707, emoji: "✨" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "NBA career points (regular season)"
+  goal: "Most first"
+  unit: "points"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Long-serving centers and power forwards often lead; pure 2000s scorers follow behind them."
+  items:
+    - { label: "Kareem Abdul-Jabbar", value: 38387, emoji: "🕶️" }
+    - { label: "Karl Malone",         value: 36928, emoji: "📮" }
+    - { label: "Kobe Bryant",         value: 33643, emoji: "🐍" }
+    - { label: "Dirk Nowitzki",       value: 31560, emoji: "🇩🇪" }
+    - { label: "Carmelo Anthony",     value: 28289, emoji: "🍈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nba-career-points-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "NBA career points (regular season)"
+  goal: "Most first"
+  unit: "points"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "They cluster tightly here; an extra healthy season is what nudges one just ahead."
+  items:
+    - { label: "Elvin Hayes",         value: 27313, emoji: "🏀" }
+    - { label: "Paul Pierce",         value: 26397, emoji: "☘️" }
+    - { label: "Vince Carter",        value: 25728, emoji: "🪂" }
+    - { label: "Alex English",        value: 25613, emoji: "⛰️" }
+    - { label: "Reggie Miller",       value: 25279, emoji: "🎯" }

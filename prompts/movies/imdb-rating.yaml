@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-easy
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "IMDb-Bewertung"
+  goal: "Höchste zuerst"
+  unit: "IMDb"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Zeitlose Dramen und Gefängnis-Klassiker stehen weit über Blockbustern und Animationsfilmen, deren Publikumswertung mit den Jahren nachlässt."
+  items:
+    - { label: "Die Verurteilten", value: 9.3, emoji: "🎬" }
+    - { label: "The Dark Knight",  value: 9.0, emoji: "🦇" }
+    - { label: "Forrest Gump",     value: 8.8, emoji: "🏃" }
+    - { label: "Titanic",          value: 7.9, emoji: "🚢" }
+    - { label: "Die Eiskönigin",   value: 7.4, emoji: "❄️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-medium
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "IMDb-Bewertung"
+  goal: "Höchste zuerst"
+  unit: "IMDb"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Kompromisslose Kult- und Gangsterfilme der 90er sammeln die höchsten Publikumswertungen; klassische Action rangiert etwas darunter."
+  items:
+    - { label: "Der Pate",     value: 9.2, emoji: "🎬" }
+    - { label: "Pulp Fiction", value: 8.9, emoji: "🍔" }
+    - { label: "Fight Club",   value: 8.8, emoji: "🥊" }
+    - { label: "Matrix",       value: 8.7, emoji: "🕶️" }
+    - { label: "Gladiator",    value: 8.5, emoji: "⚔️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-hard
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "IMDb-Bewertung"
+  goal: "Höchste zuerst"
+  unit: "IMDb"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Ältere Schwarz-Weiß-Klassiker und intensive Charakterstudien liegen hier meist knapp vor den übrigen Titeln."
+  items:
+    - { label: "Der Pianist",        value: 8.5, emoji: "🎹" }
+    - { label: "Der große Diktator", value: 8.4, emoji: "🎩" }
+    - { label: "Citizen Kane",       value: 8.3, emoji: "📰" }
+    - { label: "Der Elefantenmensch", value: 8.2, emoji: "🎭" }
+    - { label: "Der Unbeugsame",     value: 8.1, emoji: "🥚" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-easy-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "IMDb rating"
+  goal: "Highest first"
+  unit: "IMDb"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Timeless dramas and prison classics rank far above blockbusters and animated hits, whose audience scores tend to fade over the years."
+  items:
+    - { label: "The Shawshank Redemption", value: 9.3, emoji: "🎬" }
+    - { label: "The Dark Knight",          value: 9.0, emoji: "🦇" }
+    - { label: "Forrest Gump",             value: 8.8, emoji: "🏃" }
+    - { label: "Titanic",                  value: 7.9, emoji: "🚢" }
+    - { label: "Frozen",                   value: 7.4, emoji: "❄️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-medium-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "IMDb rating"
+  goal: "Highest first"
+  unit: "IMDb"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Uncompromising cult and gangster films of the '90s draw the highest audience scores; classic action ranks a touch below."
+  items:
+    - { label: "The Godfather", value: 9.2, emoji: "🎬" }
+    - { label: "Pulp Fiction",  value: 8.9, emoji: "🍔" }
+    - { label: "Fight Club",    value: 8.8, emoji: "🥊" }
+    - { label: "The Matrix",    value: 8.7, emoji: "🕶️" }
+    - { label: "Gladiator",     value: 8.5, emoji: "⚔️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: imdb-rating-hard-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "IMDb rating"
+  goal: "Highest first"
+  unit: "IMDb"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Older black-and-white classics and intense character studies usually edge just ahead of the remaining titles here."
+  items:
+    - { label: "The Pianist",        value: 8.5, emoji: "🎹" }
+    - { label: "The Great Dictator", value: 8.4, emoji: "🎩" }
+    - { label: "Citizen Kane",       value: 8.3, emoji: "📰" }
+    - { label: "The Elephant Man",   value: 8.2, emoji: "🎭" }
+    - { label: "Cool Hand Luke",     value: 8.1, emoji: "🥚" }

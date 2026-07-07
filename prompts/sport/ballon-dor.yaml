@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Ballon-d'Or-Siege"
+  goal: "Meiste zuerst"
+  unit: "Auszeichnungen"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Die beiden Dauerrivalen der 2010er sammelten weit mehr als die Legenden früherer Jahrzehnte."
+  items:
+    - { label: "Lionel Messi",       value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",  value: 5, emoji: "🏆" }
+    - { label: "Michel Platini",     value: 3, emoji: "🏆" }
+    - { label: "Franz Beckenbauer",  value: 2, emoji: "🏆" }
+    - { label: "Luka Modrić",        value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Ballon-d'Or-Siege"
+  goal: "Meiste zuerst"
+  unit: "Auszeichnungen"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Wer über ein Jahrzehnt Weltklasse blieb, gewann mehrfach; ein einzelner Triumph steht am Ende der Reihe."
+  items:
+    - { label: "Lionel Messi",           value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",      value: 5, emoji: "🏆" }
+    - { label: "Marco van Basten",       value: 3, emoji: "🏆" }
+    - { label: "Karl-Heinz Rummenigge",  value: 2, emoji: "🏆" }
+    - { label: "Pavel Nedvěd",           value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Ballon-d'Or-Siege"
+  goal: "Meiste zuerst"
+  unit: "Auszeichnungen"
+  order: desc
+  source: "ca. Werte, vor Einsatz verifizieren"
+  hint: "Moderne Rekordhalter führen; die Champions der 50er- bis 70er-Jahre liegen mit wenigen Titeln dahinter."
+  items:
+    - { label: "Lionel Messi",         value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",    value: 5, emoji: "🏆" }
+    - { label: "Johan Cruyff",         value: 3, emoji: "🏆" }
+    - { label: "Alfredo Di Stéfano",   value: 2, emoji: "🏆" }
+    - { label: "Raymond Kopa",         value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Ballon d'Or wins"
+  goal: "Most first"
+  unit: "awards"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The two great rivals of the 2010s collected far more than the legends of earlier decades."
+  items:
+    - { label: "Lionel Messi",       value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",  value: 5, emoji: "🏆" }
+    - { label: "Michel Platini",     value: 3, emoji: "🏆" }
+    - { label: "Franz Beckenbauer",  value: 2, emoji: "🏆" }
+    - { label: "Luka Modrić",        value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Ballon d'Or wins"
+  goal: "Most first"
+  unit: "awards"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Those who stayed world-class over a decade won several; a single triumph sits at the tail."
+  items:
+    - { label: "Lionel Messi",           value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",      value: 5, emoji: "🏆" }
+    - { label: "Marco van Basten",       value: 3, emoji: "🏆" }
+    - { label: "Karl-Heinz Rummenigge",  value: 2, emoji: "🏆" }
+    - { label: "Pavel Nedvěd",           value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ballon-dor-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Ballon d'Or wins"
+  goal: "Most first"
+  unit: "awards"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Modern record-holders lead; the champions of the 1950s–70s trail with only a few titles."
+  items:
+    - { label: "Lionel Messi",         value: 8, emoji: "🏆" }
+    - { label: "Cristiano Ronaldo",    value: 5, emoji: "🏆" }
+    - { label: "Johan Cruyff",         value: 3, emoji: "🏆" }
+    - { label: "Alfredo Di Stéfano",   value: 2, emoji: "🏆" }
+    - { label: "Raymond Kopa",         value: 1, emoji: "🏆" }

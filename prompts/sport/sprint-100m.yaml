@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "100-m-Bestzeit der Männer"
+  goal: "Schnellste zuerst"
+  unit: "s"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Wer die 100 m klar unter 10 Sekunden läuft, gehört zur modernen Weltspitze; Legenden der handgestoppten Ära waren spürbar langsamer."
+  items:
+    - { label: "Usain Bolt",  value: 9.58, emoji: "🇯🇲" }
+    - { label: "Tyson Gay",    value: 9.69, emoji: "🇺🇸" }
+    - { label: "Carl Lewis",   value: 9.86, emoji: "🇺🇸" }
+    - { label: "Jim Hines",    value: 9.95, emoji: "🏅" }
+    - { label: "Jesse Owens",  value: 10.2, emoji: "🕰️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "100-m-Bestzeit der Männer"
+  goal: "Schnellste zuerst"
+  unit: "s"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alle liegen dicht bei 9,7; wer eine echte Weltrekord- oder Titelvergangenheit hat, ist meist eine Winzigkeit schneller."
+  items:
+    - { label: "Yohan Blake",       value: 9.69, emoji: "🇯🇲" }
+    - { label: "Asafa Powell",      value: 9.72, emoji: "🇯🇲" }
+    - { label: "Justin Gatlin",     value: 9.74, emoji: "🇺🇸" }
+    - { label: "Christian Coleman", value: 9.76, emoji: "🇺🇸" }
+    - { label: "Maurice Greene",    value: 9.79, emoji: "🇺🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "100-m-Bestzeit der Männer"
+  goal: "Schnellste zuerst"
+  unit: "s"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Hundertstel entscheiden; kontinentale Rekordhalter liegen minimal vor reinen Finalteilnehmern – jedes Zucken am Start zählt."
+  items:
+    - { label: "Trayvon Bromell",     value: 9.76, emoji: "🇺🇸" }
+    - { label: "Ferdinand Omanyala",  value: 9.77, emoji: "🇰🇪" }
+    - { label: "Nesta Carter",        value: 9.78, emoji: "🇯🇲" }
+    - { label: "Akani Simbine",       value: 9.82, emoji: "🇿🇦" }
+    - { label: "Su Bingtian",         value: 9.83, emoji: "🇨🇳" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Men's 100 m personal best"
+  goal: "Fastest first"
+  unit: "s"
+  order: asc
+  source: "approx. values, verify before use"
+  hint: "Running well under 10 seconds marks the modern elite; legends from the hand-timed era were noticeably slower."
+  items:
+    - { label: "Usain Bolt",  value: 9.58, emoji: "🇯🇲" }
+    - { label: "Tyson Gay",    value: 9.69, emoji: "🇺🇸" }
+    - { label: "Carl Lewis",   value: 9.86, emoji: "🇺🇸" }
+    - { label: "Jim Hines",    value: 9.95, emoji: "🏅" }
+    - { label: "Jesse Owens",  value: 10.2, emoji: "🕰️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Men's 100 m personal best"
+  goal: "Fastest first"
+  unit: "s"
+  order: asc
+  source: "approx. values, verify before use"
+  hint: "All cluster around 9.7; those with genuine world-record or title pedigree tend to be a fraction quicker."
+  items:
+    - { label: "Yohan Blake",       value: 9.69, emoji: "🇯🇲" }
+    - { label: "Asafa Powell",      value: 9.72, emoji: "🇯🇲" }
+    - { label: "Justin Gatlin",     value: 9.74, emoji: "🇺🇸" }
+    - { label: "Christian Coleman", value: 9.76, emoji: "🇺🇸" }
+    - { label: "Maurice Greene",    value: 9.79, emoji: "🇺🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sprint-100m-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Men's 100 m personal best"
+  goal: "Fastest first"
+  unit: "s"
+  order: asc
+  source: "approx. values, verify before use"
+  hint: "Hundredths decide it; continental record holders edge slightly ahead of pure finalists – every start reaction counts."
+  items:
+    - { label: "Trayvon Bromell",     value: 9.76, emoji: "🇺🇸" }
+    - { label: "Ferdinand Omanyala",  value: 9.77, emoji: "🇰🇪" }
+    - { label: "Nesta Carter",        value: 9.78, emoji: "🇯🇲" }
+    - { label: "Akani Simbine",       value: 9.82, emoji: "🇿🇦" }
+    - { label: "Su Bingtian",         value: 9.83, emoji: "🇨🇳" }

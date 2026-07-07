@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-easy
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "WM-Titel in der Formel 1"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die großen Rekordchampions der Neuzeit sammelten die meisten Kronen; ein einzelner WM-Titel reicht nur fürs untere Ende."
+  items:
+    - { label: "Michael Schumacher", value: 7, emoji: "🏆" }
+    - { label: "Sebastian Vettel",   value: 4, emoji: "🏆" }
+    - { label: "Ayrton Senna",       value: 3, emoji: "🏆" }
+    - { label: "Fernando Alonso",     value: 2, emoji: "🏆" }
+    - { label: "Kimi Räikkönen",      value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-medium
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "WM-Titel in der Formel 1"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Mehrfache Weltmeister aus verschiedenen Jahrzehnten führen; wer nur einmal triumphierte, bildet das Schlusslicht."
+  items:
+    - { label: "Juan Manuel Fangio", value: 5, emoji: "🏆" }
+    - { label: "Alain Prost",        value: 4, emoji: "🏆" }
+    - { label: "Nelson Piquet",      value: 3, emoji: "🏆" }
+    - { label: "Mika Häkkinen",      value: 2, emoji: "🏆" }
+    - { label: "Nico Rosberg",       value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-hard
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "WM-Titel in der Formel 1"
+  goal: "Meiste zuerst"
+  unit: "Titel"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die Pioniere der frühen Rennjahre häuften teils erstaunlich viele Titel an, während mancher spätere Champion nur einmal gewann."
+  items:
+    - { label: "Juan Manuel Fangio", value: 5, emoji: "🏆" }
+    - { label: "Sebastian Vettel",   value: 4, emoji: "🏆" }
+    - { label: "Jack Brabham",       value: 3, emoji: "🏆" }
+    - { label: "Graham Hill",        value: 2, emoji: "🏆" }
+    - { label: "Mike Hawthorn",      value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-easy-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Formula 1 world titles"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The great modern record champions piled up the most crowns; a single world title only lands you near the bottom."
+  items:
+    - { label: "Michael Schumacher", value: 7, emoji: "🏆" }
+    - { label: "Sebastian Vettel",   value: 4, emoji: "🏆" }
+    - { label: "Ayrton Senna",       value: 3, emoji: "🏆" }
+    - { label: "Fernando Alonso",     value: 2, emoji: "🏆" }
+    - { label: "Kimi Räikkönen",      value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-medium-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Formula 1 world titles"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Multiple champions from different decades lead the field; whoever triumphed only once brings up the rear."
+  items:
+    - { label: "Juan Manuel Fangio", value: 5, emoji: "🏆" }
+    - { label: "Alain Prost",        value: 4, emoji: "🏆" }
+    - { label: "Nelson Piquet",      value: 3, emoji: "🏆" }
+    - { label: "Mika Häkkinen",      value: 2, emoji: "🏆" }
+    - { label: "Nico Rosberg",       value: 1, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: f1-world-titles-hard-en
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Formula 1 world titles"
+  goal: "Most first"
+  unit: "titles"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The pioneers of the early racing years sometimes amassed surprisingly many titles, while some later champions won just once."
+  items:
+    - { label: "Juan Manuel Fangio", value: 5, emoji: "🏆" }
+    - { label: "Sebastian Vettel",   value: 4, emoji: "🏆" }
+    - { label: "Jack Brabham",       value: 3, emoji: "🏆" }
+    - { label: "Graham Hill",        value: 2, emoji: "🏆" }
+    - { label: "Mike Hawthorn",      value: 1, emoji: "🏆" }

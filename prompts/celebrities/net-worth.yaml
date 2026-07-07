@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-easy
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Geschätztes Vermögen"
+  goal: "Höchste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Langjährige Medien- und Business-Imperien schlagen reine Musik- oder Show-Karrieren; frühe unternehmerische Investments ziehen einige weit nach vorn."
+  items:
+    - { label: "Oprah Winfrey",   value: 2800, emoji: "📺" }
+    - { label: "Kim Kardashian",  value: 1700, emoji: "💄" }
+    - { label: "Taylor Swift",    value: 1100, emoji: "🎤" }
+    - { label: "Dwayne Johnson",  value: 800,  emoji: "💪" }
+    - { label: "Snoop Dogg",      value: 160,  emoji: "🎧" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-medium
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Geschätztes Vermögen"
+  goal: "Höchste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Wer neben Musik ein starkes Marken- oder Beauty-Geschäft betreibt, zieht an reinen Chart-Stars vorbei."
+  items:
+    - { label: "Beyoncé",        value: 800, emoji: "🐝" }
+    - { label: "Dr. Dre",        value: 500, emoji: "🎛️" }
+    - { label: "Katy Perry",     value: 350, emoji: "🍬" }
+    - { label: "Justin Bieber",  value: 300, emoji: "🎶" }
+    - { label: "Ed Sheeran",     value: 200, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-hard
+  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Geschätztes Vermögen"
+  goal: "Höchste zuerst"
+  unit: "Mio. $"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Hollywood-Gagen plus kluge Backend-Beteiligungen an Blockbustern trennen die Spitze von soliden, aber schmaleren Karrieren."
+  items:
+    - { label: "Will Smith",         value: 350, emoji: "🎬" }
+    - { label: "Robert Downey Jr.",  value: 320, emoji: "🦾" }
+    - { label: "Leonardo DiCaprio",  value: 300, emoji: "🎥" }
+    - { label: "Brad Pitt",          value: 250, emoji: "⭐" }
+    - { label: "Johnny Depp",        value: 150, emoji: "🎩" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-easy-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Estimated net worth"
+  goal: "Highest first"
+  unit: "$m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Long-built media and business empires beat pure music or show careers; early entrepreneurial investing pushes some far ahead."
+  items:
+    - { label: "Oprah Winfrey",   value: 2800, emoji: "📺" }
+    - { label: "Kim Kardashian",  value: 1700, emoji: "💄" }
+    - { label: "Taylor Swift",    value: 1100, emoji: "🎤" }
+    - { label: "Dwayne Johnson",  value: 800,  emoji: "💪" }
+    - { label: "Snoop Dogg",      value: 160,  emoji: "🎧" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-medium-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Estimated net worth"
+  goal: "Highest first"
+  unit: "$m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Those pairing music with a strong brand or beauty business edge ahead of pure chart stars."
+  items:
+    - { label: "Beyoncé",        value: 800, emoji: "🐝" }
+    - { label: "Dr. Dre",        value: 500, emoji: "🎛️" }
+    - { label: "Katy Perry",     value: 350, emoji: "🍬" }
+    - { label: "Justin Bieber",  value: 300, emoji: "🎶" }
+    - { label: "Ed Sheeran",     value: 200, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: net-worth-hard-en
+  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Estimated net worth"
+  goal: "Highest first"
+  unit: "$m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Hollywood fees plus smart backend stakes in blockbusters separate the top from solid but slimmer careers."
+  items:
+    - { label: "Will Smith",         value: 350, emoji: "🎬" }
+    - { label: "Robert Downey Jr.",  value: 320, emoji: "🦾" }
+    - { label: "Leonardo DiCaprio",  value: 300, emoji: "🎥" }
+    - { label: "Brad Pitt",          value: 250, emoji: "⭐" }
+    - { label: "Johnny Depp",        value: 150, emoji: "🎩" }

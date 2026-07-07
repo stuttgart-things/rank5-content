@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-easy
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Weltweites Einspielergebnis (Franchise)"
+  goal: "Höchstes zuerst"
+  unit: "Mrd. $"
+  order: desc
+  source: "ca.-Werte (weltweites Gesamt-Einspiel), vor Einsatz verifizieren"
+  hint: "Je mehr Einzelfilme ein Franchise über die Jahre ansammelt, desto höher klettert meist sein weltweiter Gesamtumsatz."
+  items:
+    - { label: "Marvel Cinematic Universe", value: 30, emoji: "🦸" }
+    - { label: "Star Wars", value: 10, emoji: "🚀" }
+    - { label: "Jurassic Park", value: 6, emoji: "🦖" }
+    - { label: "Shrek", value: 4, emoji: "👹" }
+    - { label: "Toy Story", value: 3, emoji: "🤠" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-medium
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Weltweites Einspielergebnis (Franchise)"
+  goal: "Höchstes zuerst"
+  unit: "Mrd. $"
+  order: desc
+  source: "ca.-Werte (weltweites Gesamt-Einspiel), vor Einsatz verifizieren"
+  hint: "Langlebige Action-Reihen liegen hier eng beisammen; wenige Hundert Millionen pro Platz können die Reihenfolge kippen."
+  items:
+    - { label: "Fast & Furious", value: 7.3, emoji: "🏎️" }
+    - { label: "X-Men", value: 6, emoji: "🧬" }
+    - { label: "Transformers", value: 5.3, emoji: "🤖" }
+    - { label: "Fluch der Karibik", value: 4.5, emoji: "🏴‍☠️" }
+    - { label: "Mission: Impossible", value: 3.9, emoji: "🕶️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-hard
+  labels: { category: movies, lang: de, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Weltweites Einspielergebnis (Franchise)"
+  goal: "Höchstes zuerst"
+  unit: "Mrd. $"
+  order: desc
+  source: "ca.-Werte (weltweites Gesamt-Einspiel), vor Einsatz verifizieren"
+  hint: "Die Gesamtsummen liegen dicht beieinander; oft trennt nur ein einziger erfolgreicher Teil zwei benachbarte Plätze."
+  items:
+    - { label: "Twilight", value: 3.4, emoji: "🧛" }
+    - { label: "Die Tribute von Panem", value: 3.1, emoji: "🏹" }
+    - { label: "Ice Age", value: 2.9, emoji: "🦣" }
+    - { label: "Madagascar", value: 2.6, emoji: "🦁" }
+    - { label: "Kung Fu Panda", value: 2.4, emoji: "🐼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-easy-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 1
+  question: "Worldwide box office (franchise)"
+  goal: "Highest first"
+  unit: "$bn"
+  order: desc
+  source: "approx. values (worldwide total gross), verify before use"
+  hint: "The more individual films a franchise stacks up over the years, the higher its worldwide total usually climbs."
+  items:
+    - { label: "Marvel Cinematic Universe", value: 30, emoji: "🦸" }
+    - { label: "Star Wars", value: 10, emoji: "🚀" }
+    - { label: "Jurassic Park", value: 6, emoji: "🦖" }
+    - { label: "Shrek", value: 4, emoji: "👹" }
+    - { label: "Toy Story", value: 3, emoji: "🤠" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-medium-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 2
+  question: "Worldwide box office (franchise)"
+  goal: "Highest first"
+  unit: "$bn"
+  order: desc
+  source: "approx. values (worldwide total gross), verify before use"
+  hint: "Long-running action series sit close together here; a few hundred million per place can flip the order."
+  items:
+    - { label: "Fast & Furious", value: 7.3, emoji: "🏎️" }
+    - { label: "X-Men", value: 6, emoji: "🧬" }
+    - { label: "Transformers", value: 5.3, emoji: "🤖" }
+    - { label: "Pirates of the Caribbean", value: 4.5, emoji: "🏴‍☠️" }
+    - { label: "Mission: Impossible", value: 3.9, emoji: "🕶️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: franchise-gross-hard-en
+  labels: { category: movies, lang: en, status: testing, volatile: "true" }
+spec:
+  difficulty: 3
+  question: "Worldwide box office (franchise)"
+  goal: "Highest first"
+  unit: "$bn"
+  order: desc
+  source: "approx. values (worldwide total gross), verify before use"
+  hint: "The totals sit close together; often a single successful installment separates two neighbouring places."
+  items:
+    - { label: "Twilight", value: 3.4, emoji: "🧛" }
+    - { label: "The Hunger Games", value: 3.1, emoji: "🏹" }
+    - { label: "Ice Age", value: 2.9, emoji: "🦣" }
+    - { label: "Madagascar", value: 2.6, emoji: "🦁" }
+    - { label: "Kung Fu Panda", value: 2.4, emoji: "🐼" }
