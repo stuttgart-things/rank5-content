@@ -1,0 +1,229 @@
+# Onboarding-Set: 20 numerische, bilinguale Personal-Fact-Fragen (ADR 0004).
+# Bewusst NICHT unter prompts/ (dort läuft der RankPrompt-Schema-Validator).
+# order: desc = Meiste/Größte zuerst. sensitivity: 1 harmlos … 2 "spicy" (opt-in).
+facts:
+  # --- Alltag / Besitz ---
+  - slug: tshirts
+    kind: numeric
+    category: alltag
+    sensitivity: 1
+    order: desc
+    unit: { de: "Stück", en: "shirts" }
+    short: { de: "T-Shirts", en: "T-shirts" }
+    question:
+      de: "Wie viele T-Shirts besitzt du ungefähr?"
+      en: "Roughly how many T-shirts do you own?"
+
+  - slug: shoes-owned
+    kind: numeric
+    category: alltag
+    sensitivity: 1
+    order: desc
+    unit: { de: "Paar", en: "pairs" }
+    short: { de: "Paar Schuhe", en: "Pairs of shoes" }
+    question:
+      de: "Wie viele Paar Schuhe hast du im Schrank?"
+      en: "How many pairs of shoes are in your closet?"
+
+  - slug: keys-keyring
+    kind: numeric
+    category: alltag
+    sensitivity: 1
+    order: desc
+    unit: { de: "Schlüssel", en: "keys" }
+    short: { de: "Schlüssel am Bund", en: "Keys on your keyring" }
+    question:
+      de: "Wie viele Schlüssel hängen an deinem Schlüsselbund?"
+      en: "How many keys are on your keyring?"
+
+  - slug: books-year
+    kind: numeric
+    category: alltag
+    sensitivity: 1
+    order: desc
+    unit: { de: "Bücher", en: "books" }
+    short: { de: "Bücher pro Jahr", en: "Books per year" }
+    question:
+      de: "Wie viele Bücher liest du im Jahr?"
+      en: "How many books do you read a year?"
+
+  - slug: commute-min
+    kind: numeric
+    category: alltag
+    sensitivity: 1
+    order: desc
+    unit: { de: "Minuten", en: "minutes" }
+    short: { de: "Arbeitsweg", en: "Commute" }
+    question:
+      de: "Wie lange ist dein Arbeitsweg (eine Strecke, in Minuten)?"
+      en: "How long is your one-way commute, in minutes?"
+
+  # --- Wohnen ---
+  - slug: houseplants
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    unit: { de: "Pflanzen", en: "plants" }
+    short: { de: "Zimmerpflanzen", en: "Houseplants" }
+    question:
+      de: "Wie viele Zimmerpflanzen hast du zu Hause?"
+      en: "How many houseplants do you have at home?"
+
+  - slug: apartment-size
+    kind: numeric
+    category: wohnen
+    sensitivity: 2
+    order: desc
+    unit: { de: "m²", en: "m²" }
+    short: { de: "Wohnfläche", en: "Living space" }
+    question:
+      de: "Wie viele Quadratmeter hat deine Wohnung?"
+      en: "How many square metres is your home?"
+
+  # --- Gewohnheiten ---
+  - slug: sleep-hours
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    unit: { de: "Stunden", en: "hours" }
+    short: { de: "Schlaf pro Nacht", en: "Sleep per night" }
+    question:
+      de: "Wie viele Stunden schläfst du pro Nacht?"
+      en: "How many hours do you sleep per night?"
+
+  - slug: coffee-day
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    unit: { de: "Tassen", en: "cups" }
+    short: { de: "Kaffee pro Tag", en: "Coffee per day" }
+    question:
+      de: "Wie viele Tassen Kaffee trinkst du pro Tag?"
+      en: "How many cups of coffee do you drink a day?"
+
+  - slug: water-glasses
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    unit: { de: "Gläser", en: "glasses" }
+    short: { de: "Wasser pro Tag", en: "Water per day" }
+    question:
+      de: "Wie viele Gläser Wasser trinkst du am Tag?"
+      en: "How many glasses of water do you drink a day?"
+
+  - slug: alcohol-month
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 2
+    order: desc
+    unit: { de: "Getränke", en: "drinks" }
+    short: { de: "Alkohol pro Monat", en: "Alcohol per month" }
+    question:
+      de: "Wie viele alkoholische Getränke trinkst du im Monat?"
+      en: "How many alcoholic drinks do you have a month?"
+
+  # --- Körper ---
+  - slug: shoe-size
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    unit: { de: "EU", en: "EU" }
+    short: { de: "Schuhgröße", en: "Shoe size" }
+    question:
+      de: "Welche Schuhgröße hast du (EU)?"
+      en: "What's your shoe size (EU)?"
+
+  - slug: steps-day
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    unit: { de: "Tsd. Schritte", en: "k steps" }
+    short: { de: "Schritte pro Tag", en: "Steps per day" }
+    question:
+      de: "Wie viele Schritte gehst du pro Tag (in Tausend)?"
+      en: "How many steps do you walk a day (in thousands)?"
+
+  - slug: height-cm
+    kind: numeric
+    category: koerper
+    sensitivity: 2
+    order: desc
+    unit: { de: "cm", en: "cm" }
+    short: { de: "Körpergröße", en: "Height" }
+    question:
+      de: "Wie groß bist du (in cm)?"
+      en: "How tall are you (in cm)?"
+
+  # --- Reisen ---
+  - slug: countries-visited
+    kind: numeric
+    category: reisen
+    sensitivity: 1
+    order: desc
+    unit: { de: "Länder", en: "countries" }
+    short: { de: "Bereiste Länder", en: "Countries visited" }
+    question:
+      de: "In wie vielen Ländern warst du schon?"
+      en: "How many countries have you been to?"
+
+  - slug: flights-year
+    kind: numeric
+    category: reisen
+    sensitivity: 1
+    order: desc
+    unit: { de: "Flüge", en: "flights" }
+    short: { de: "Flüge pro Jahr", en: "Flights per year" }
+    question:
+      de: "Wie oft fliegst du pro Jahr?"
+      en: "How many times do you fly a year?"
+
+  # --- Digital ---
+  - slug: screen-time
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    unit: { de: "Stunden", en: "hours" }
+    short: { de: "Bildschirmzeit", en: "Screen time" }
+    question:
+      de: "Wie viel Bildschirmzeit hast du pro Tag (Stunden)?"
+      en: "What's your daily screen time (hours)?"
+
+  - slug: phone-apps
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    unit: { de: "Apps", en: "apps" }
+    short: { de: "Apps am Handy", en: "Apps on your phone" }
+    question:
+      de: "Wie viele Apps sind auf deinem Handy installiert?"
+      en: "How many apps are installed on your phone?"
+
+  - slug: open-tabs
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    unit: { de: "Tabs", en: "tabs" }
+    short: { de: "Offene Browser-Tabs", en: "Open browser tabs" }
+    question:
+      de: "Wie viele Browser-Tabs hast du gerade offen?"
+      en: "How many browser tabs do you have open right now?"
+
+  - slug: streaming-subs
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    unit: { de: "Abos", en: "subs" }
+    short: { de: "Streaming-Abos", en: "Streaming subscriptions" }
+    question:
+      de: "Wie viele Streaming-Abos zahlst du?"
+      en: "How many streaming subscriptions do you pay for?"
