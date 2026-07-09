@@ -8,6 +8,9 @@ facts:
     category: alltag
     sensitivity: 1
     order: desc
+    min: 0
+    max: 60
+    step: 1
     unit: { de: "Stück", en: "shirts" }
     short: { de: "T-Shirts", en: "T-shirts" }
     question:
@@ -19,6 +22,9 @@ facts:
     category: alltag
     sensitivity: 1
     order: desc
+    min: 0
+    max: 40
+    step: 1
     unit: { de: "Paar", en: "pairs" }
     short: { de: "Paar Schuhe", en: "Pairs of shoes" }
     question:
@@ -30,6 +36,9 @@ facts:
     category: alltag
     sensitivity: 1
     order: desc
+    min: 0
+    max: 20
+    step: 1
     unit: { de: "Schlüssel", en: "keys" }
     short: { de: "Schlüssel am Bund", en: "Keys on your keyring" }
     question:
@@ -41,6 +50,9 @@ facts:
     category: alltag
     sensitivity: 1
     order: desc
+    min: 0
+    max: 100
+    step: 1
     unit: { de: "Bücher", en: "books" }
     short: { de: "Bücher pro Jahr", en: "Books per year" }
     question:
@@ -52,6 +64,9 @@ facts:
     category: alltag
     sensitivity: 1
     order: desc
+    min: 0
+    max: 120
+    step: 5
     unit: { de: "Minuten", en: "minutes" }
     short: { de: "Arbeitsweg", en: "Commute" }
     question:
@@ -64,6 +79,9 @@ facts:
     category: wohnen
     sensitivity: 1
     order: desc
+    min: 0
+    max: 50
+    step: 1
     unit: { de: "Pflanzen", en: "plants" }
     short: { de: "Zimmerpflanzen", en: "Houseplants" }
     question:
@@ -75,6 +93,9 @@ facts:
     category: wohnen
     sensitivity: 2
     order: desc
+    min: 15
+    max: 200
+    step: 5
     unit: { de: "m²", en: "m²" }
     short: { de: "Wohnfläche", en: "Living space" }
     question:
@@ -87,6 +108,9 @@ facts:
     category: gewohnheiten
     sensitivity: 1
     order: desc
+    min: 3
+    max: 12
+    step: 0.5
     unit: { de: "Stunden", en: "hours" }
     short: { de: "Schlaf pro Nacht", en: "Sleep per night" }
     question:
@@ -98,6 +122,9 @@ facts:
     category: gewohnheiten
     sensitivity: 1
     order: desc
+    min: 0
+    max: 10
+    step: 1
     unit: { de: "Tassen", en: "cups" }
     short: { de: "Kaffee pro Tag", en: "Coffee per day" }
     question:
@@ -109,6 +136,9 @@ facts:
     category: gewohnheiten
     sensitivity: 1
     order: desc
+    min: 0
+    max: 15
+    step: 1
     unit: { de: "Gläser", en: "glasses" }
     short: { de: "Wasser pro Tag", en: "Water per day" }
     question:
@@ -120,6 +150,9 @@ facts:
     category: gewohnheiten
     sensitivity: 2
     order: desc
+    min: 0
+    max: 50
+    step: 1
     unit: { de: "Getränke", en: "drinks" }
     short: { de: "Alkohol pro Monat", en: "Alcohol per month" }
     question:
@@ -132,6 +165,9 @@ facts:
     category: koerper
     sensitivity: 1
     order: desc
+    min: 34
+    max: 50
+    step: 1
     unit: { de: "EU", en: "EU" }
     short: { de: "Schuhgröße", en: "Shoe size" }
     question:
@@ -143,6 +179,9 @@ facts:
     category: koerper
     sensitivity: 1
     order: desc
+    min: 0
+    max: 25
+    step: 1
     unit: { de: "Tsd. Schritte", en: "k steps" }
     short: { de: "Schritte pro Tag", en: "Steps per day" }
     question:
@@ -154,6 +193,9 @@ facts:
     category: koerper
     sensitivity: 2
     order: desc
+    min: 140
+    max: 210
+    step: 1
     unit: { de: "cm", en: "cm" }
     short: { de: "Körpergröße", en: "Height" }
     question:
@@ -166,6 +208,9 @@ facts:
     category: reisen
     sensitivity: 1
     order: desc
+    min: 0
+    max: 100
+    step: 1
     unit: { de: "Länder", en: "countries" }
     short: { de: "Bereiste Länder", en: "Countries visited" }
     question:
@@ -177,6 +222,9 @@ facts:
     category: reisen
     sensitivity: 1
     order: desc
+    min: 0
+    max: 50
+    step: 1
     unit: { de: "Flüge", en: "flights" }
     short: { de: "Flüge pro Jahr", en: "Flights per year" }
     question:
@@ -189,6 +237,9 @@ facts:
     category: digital
     sensitivity: 1
     order: desc
+    min: 0
+    max: 16
+    step: 0.5
     unit: { de: "Stunden", en: "hours" }
     short: { de: "Bildschirmzeit", en: "Screen time" }
     question:
@@ -200,6 +251,9 @@ facts:
     category: digital
     sensitivity: 1
     order: desc
+    min: 0
+    max: 200
+    step: 5
     unit: { de: "Apps", en: "apps" }
     short: { de: "Apps am Handy", en: "Apps on your phone" }
     question:
@@ -211,6 +265,9 @@ facts:
     category: digital
     sensitivity: 1
     order: desc
+    min: 0
+    max: 100
+    step: 1
     unit: { de: "Tabs", en: "tabs" }
     short: { de: "Offene Browser-Tabs", en: "Open browser tabs" }
     question:
@@ -222,6 +279,9 @@ facts:
     category: digital
     sensitivity: 1
     order: desc
+    min: 0
+    max: 12
+    step: 1
     unit: { de: "Abos", en: "subs" }
     short: { de: "Streaming-Abos", en: "Streaming subscriptions" }
     question:
