@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: body-height-easy
+spec:
+  difficulty: 1
+  goal: Größte zuerst
+  hint: Action-Stars wie The Rock ragen über Komiker wie DeVito hinaus.
+  items:
+  - emoji: "🪨"
+    label: Dwayne Johnson
+    value: 196
+  - emoji: "🎬"
+    label: Brad Pitt
+    value: 180
+  - emoji: "🕶️"
+    label: Tom Cruise
+    value: 170
+  - emoji: "🎭"
+    label: Danny DeVito
+    value: 147
+  - emoji: "👑"
+    label: Peter Dinklage
+    value: 135
+  order: desc
+  question: Körpergröße
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: cm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: body-height-easy-en
+spec:
+  difficulty: 1
+  goal: Tallest first
+  hint: Action stars like The Rock tower over comedians like DeVito.
+  items:
+  - emoji: "🪨"
+    label: Dwayne Johnson
+    value: 196
+  - emoji: "🎬"
+    label: Brad Pitt
+    value: 180
+  - emoji: "🕶️"
+    label: Tom Cruise
+    value: 170
+  - emoji: "🎭"
+    label: Danny DeVito
+    value: 147
+  - emoji: "👑"
+    label: Peter Dinklage
+    value: 135
+  order: desc
+  question: Body height
+  source: approx. values, verify before use
+  unit: cm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: body-height-hard
+spec:
+  difficulty: 3
+  goal: Größte zuerst
+  hint: Unter den großen Hollywood-Schauspielerinnen entscheiden nur Zentimeter.
+  items:
+  - emoji: "🗡️"
+    label: Uma Thurman
+    value: 181
+  - emoji: "💎"
+    label: Nicole Kidman
+    value: 180
+  - emoji: "🏎️"
+    label: Charlize Theron
+    value: 177
+  - emoji: "🕯️"
+    label: Gwyneth Paltrow
+    value: 175
+  - emoji: "😄"
+    label: Cameron Diaz
+    value: 174
+  order: desc
+  question: Körpergröße
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: cm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: body-height-hard-en
+spec:
+  difficulty: 3
+  goal: Tallest first
+  hint: Among tall Hollywood actresses, only centimeters decide.
+  items:
+  - emoji: "🗡️"
+    label: Uma Thurman
+    value: 181
+  - emoji: "💎"
+    label: Nicole Kidman
+    value: 180
+  - emoji: "🏎️"
+    label: Charlize Theron
+    value: 177
+  - emoji: "🕯️"
+    label: Gwyneth Paltrow
+    value: 175
+  - emoji: "😄"
+    label: Cameron Diaz
+    value: 174
+  order: desc
+  question: Body height
+  source: approx. values, verify before use
+  unit: cm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: body-height-medium
+spec:
+  difficulty: 2
+  goal: Größte zuerst
+  hint: Späte-Nachts-Hosts und Charakterdarsteller sind oft überraschend groß.
+  items:
+  - emoji: "🎤"
+    label: Stephen Merchant
+    value: 201
+  - emoji: "🎬"
+    label: Tim Robbins
+    value: 196
+  - emoji: "🦎"
+    label: Jeff Goldblum
+    value: 194
+  - emoji: "🎭"
+    label: Liam Neeson
+    value: 193
+  - emoji: "😂"
+    label: Will Ferrell
+    value: 191
+  order: desc
+  question: Körpergröße
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: cm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: body-height-medium-en
+spec:
+  difficulty: 2
+  goal: Tallest first
+  hint: Late-night hosts and character actors are often surprisingly tall.
+  items:
+  - emoji: "🎤"
+    label: Stephen Merchant
+    value: 201
+  - emoji: "🎬"
+    label: Tim Robbins
+    value: 196
+  - emoji: "🦎"
+    label: Jeff Goldblum
+    value: 194
+  - emoji: "🎭"
+    label: Liam Neeson
+    value: 193
+  - emoji: "😂"
+    label: Will Ferrell
+    value: 191
+  order: desc
+  question: Body height
+  source: approx. values, verify before use
+  unit: cm
