@@ -1,0 +1,203 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: twitter-followers-easy
+spec:
+  difficulty: 1
+  goal: Meiste zuerst
+  hint: Ehemalige Staatschefs und globale Popstars führen das Feld an.
+  items:
+  - emoji: "🇺🇸"
+    label: Barack Obama
+    value: 130000000
+  - emoji: "🎤"
+    label: Justin Bieber
+    value: 110000000
+  - emoji: "🎶"
+    label: Katy Perry
+    value: 108000000
+  - emoji: "🎵"
+    label: Taylor Swift
+    value: 95000000
+  - emoji: "🎤"
+    label: Lady Gaga
+    value: 85000000
+  order: desc
+  question: Twitter-Follower
+  source: ca.-Werte (Stand 2024), vor Einsatz verifizieren
+  unit: Follower
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: twitter-followers-easy-en
+spec:
+  difficulty: 1
+  goal: Most first
+  hint: Former heads of state and global pop stars lead the pack.
+  items:
+  - emoji: "🇺🇸"
+    label: Barack Obama
+    value: 130000000
+  - emoji: "🎤"
+    label: Justin Bieber
+    value: 110000000
+  - emoji: "🎶"
+    label: Katy Perry
+    value: 108000000
+  - emoji: "🎵"
+    label: Taylor Swift
+    value: 95000000
+  - emoji: "🎤"
+    label: Lady Gaga
+    value: 85000000
+  order: desc
+  question: Twitter followers
+  source: approx. values (2024), verify before use
+  unit: followers
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: twitter-followers-hard
+spec:
+  difficulty: 3
+  goal: Meiste zuerst
+  hint: Die Unterschiede liegen nur bei wenigen Hunderttausend Followern.
+  items:
+  - emoji: "🎹"
+    label: John Legend
+    value: 12400000
+  - emoji: "🍳"
+    label: Chrissy Teigen
+    value: 12250000
+  - emoji: "🔭"
+    label: Neil deGrasse Tyson
+    value: 12100000
+  - emoji: "📝"
+    label: Mindy Kaling
+    value: 11950000
+  - emoji: "📎"
+    label: Jenna Fischer
+    value: 11800000
+  order: desc
+  question: Twitter-Follower
+  source: ca.-Werte (Stand 2024), vor Einsatz verifizieren
+  unit: Follower
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: twitter-followers-hard-en
+spec:
+  difficulty: 3
+  goal: Most first
+  hint: Differences are only a few hundred thousand followers.
+  items:
+  - emoji: "🎹"
+    label: John Legend
+    value: 12400000
+  - emoji: "🍳"
+    label: Chrissy Teigen
+    value: 12250000
+  - emoji: "🔭"
+    label: Neil deGrasse Tyson
+    value: 12100000
+  - emoji: "📝"
+    label: Mindy Kaling
+    value: 11950000
+  - emoji: "📎"
+    label: Jenna Fischer
+    value: 11800000
+  order: desc
+  question: Twitter followers
+  source: approx. values (2024), verify before use
+  unit: followers
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: twitter-followers-medium
+spec:
+  difficulty: 2
+  goal: Meiste zuerst
+  hint: Hier bewegen sich alle Accounts im Bereich 45–55 Mio. Follower.
+  items:
+  - emoji: "🪨"
+    label: Dwayne Johnson
+    value: 55000000
+  - emoji: "😂"
+    label: Ellen DeGeneres
+    value: 53000000
+  - emoji: "💻"
+    label: Bill Gates
+    value: 51000000
+  - emoji: "📺"
+    label: Oprah Winfrey
+    value: 49000000
+  - emoji: "🎭"
+    label: Kevin Hart
+    value: 47000000
+  order: desc
+  question: Twitter-Follower
+  source: ca.-Werte (Stand 2024), vor Einsatz verifizieren
+  unit: Follower
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: twitter-followers-medium-en
+spec:
+  difficulty: 2
+  goal: Most first
+  hint: All accounts sit in the 45–55 million follower range.
+  items:
+  - emoji: "🪨"
+    label: Dwayne Johnson
+    value: 55000000
+  - emoji: "😂"
+    label: Ellen DeGeneres
+    value: 53000000
+  - emoji: "💻"
+    label: Bill Gates
+    value: 51000000
+  - emoji: "📺"
+    label: Oprah Winfrey
+    value: 49000000
+  - emoji: "🎭"
+    label: Kevin Hart
+    value: 47000000
+  order: desc
+  question: Twitter followers
+  source: approx. values (2024), verify before use
+  unit: followers
