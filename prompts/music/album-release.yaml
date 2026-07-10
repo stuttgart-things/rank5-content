@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-easy
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 1
+  question: "Erscheinungsjahr des Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — vom Klassiker bis zum jüngeren Werk."
+  items:
+    - { label: "Sgt. Pepper's Lonely Hearts Club Band", value: 1967, emoji: "💿" }
+    - { label: "Thriller", value: 1982, emoji: "💿" }
+    - { label: "Nevermind", value: 1991, emoji: "💿" }
+    - { label: "Back to Black", value: 2006, emoji: "💿" }
+    - { label: "25", value: 2015, emoji: "💿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-medium
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 2
+  question: "Erscheinungsjahr des Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — vom Klassiker bis zum jüngeren Werk."
+  items:
+    - { label: "The Dark Side of the Moon", value: 1973, emoji: "💿" }
+    - { label: "Rumours", value: 1977, emoji: "💿" }
+    - { label: "The Joshua Tree", value: 1987, emoji: "💿" }
+    - { label: "OK Computer", value: 1997, emoji: "💿" }
+    - { label: "Is This It", value: 2001, emoji: "💿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-hard
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 3
+  question: "Erscheinungsjahr des Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — vom Klassiker bis zum jüngeren Werk."
+  items:
+    - { label: "Pet Sounds", value: 1966, emoji: "💿" }
+    - { label: "The Rise and Fall of Ziggy Stardust", value: 1972, emoji: "💿" }
+    - { label: "London Calling", value: 1979, emoji: "💿" }
+    - { label: "The Queen Is Dead", value: 1986, emoji: "💿" }
+    - { label: "Loveless", value: 1991, emoji: "💿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-easy-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 1
+  question: "Album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the classic to the more recent record."
+  items:
+    - { label: "Sgt. Pepper's Lonely Hearts Club Band", value: 1967, emoji: "💿" }
+    - { label: "Thriller", value: 1982, emoji: "💿" }
+    - { label: "Nevermind", value: 1991, emoji: "💿" }
+    - { label: "Back to Black", value: 2006, emoji: "💿" }
+    - { label: "25", value: 2015, emoji: "💿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-medium-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 2
+  question: "Album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the classic to the more recent record."
+  items:
+    - { label: "The Dark Side of the Moon", value: 1973, emoji: "💿" }
+    - { label: "Rumours", value: 1977, emoji: "💿" }
+    - { label: "The Joshua Tree", value: 1987, emoji: "💿" }
+    - { label: "OK Computer", value: 1997, emoji: "💿" }
+    - { label: "Is This It", value: 2001, emoji: "💿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: album-release-hard-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 3
+  question: "Album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the classic to the more recent record."
+  items:
+    - { label: "Pet Sounds", value: 1966, emoji: "💿" }
+    - { label: "The Rise and Fall of Ziggy Stardust", value: 1972, emoji: "💿" }
+    - { label: "London Calling", value: 1979, emoji: "💿" }
+    - { label: "The Queen Is Dead", value: 1986, emoji: "💿" }
+    - { label: "Loveless", value: 1991, emoji: "💿" }

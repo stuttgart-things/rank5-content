@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-easy
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 1
+  question: "Geburtsjahr des Komponisten"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Geburtsjahr — Barock vor Klassik vor Romantik vor Moderne."
+  items:
+    - { label: "Bach", value: 1685, emoji: "🎼" }
+    - { label: "Mozart", value: 1756, emoji: "🎼" }
+    - { label: "Beethoven", value: 1770, emoji: "🎼" }
+    - { label: "Chopin", value: 1810, emoji: "🎼" }
+    - { label: "Tschaikowski", value: 1840, emoji: "🎼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-medium
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 2
+  question: "Geburtsjahr des Komponisten"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Geburtsjahr — Barock vor Klassik vor Romantik vor Moderne."
+  items:
+    - { label: "Vivaldi", value: 1678, emoji: "🎼" }
+    - { label: "Haydn", value: 1732, emoji: "🎼" }
+    - { label: "Schubert", value: 1797, emoji: "🎼" }
+    - { label: "Brahms", value: 1833, emoji: "🎼" }
+    - { label: "Debussy", value: 1862, emoji: "🎼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-hard
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 3
+  question: "Geburtsjahr des Komponisten"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "Geburtsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Geburtsjahr — Barock vor Klassik vor Romantik vor Moderne."
+  items:
+    - { label: "Monteverdi", value: 1567, emoji: "🎼" }
+    - { label: "Telemann", value: 1681, emoji: "🎼" }
+    - { label: "Mendelssohn", value: 1809, emoji: "🎼" }
+    - { label: "Grieg", value: 1843, emoji: "🎼" }
+    - { label: "Ravel", value: 1875, emoji: "🎼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-easy-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 1
+  question: "Composer's birth year"
+  goal: "Oldest first"
+  order: asc
+  source: "Birth years; spot-check before use"
+  hint: "Order by birth year — Baroque before Classical before Romantic before Modern."
+  items:
+    - { label: "Bach", value: 1685, emoji: "🎼" }
+    - { label: "Mozart", value: 1756, emoji: "🎼" }
+    - { label: "Beethoven", value: 1770, emoji: "🎼" }
+    - { label: "Chopin", value: 1810, emoji: "🎼" }
+    - { label: "Tschaikowski", value: 1840, emoji: "🎼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-medium-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 2
+  question: "Composer's birth year"
+  goal: "Oldest first"
+  order: asc
+  source: "Birth years; spot-check before use"
+  hint: "Order by birth year — Baroque before Classical before Romantic before Modern."
+  items:
+    - { label: "Vivaldi", value: 1678, emoji: "🎼" }
+    - { label: "Haydn", value: 1732, emoji: "🎼" }
+    - { label: "Schubert", value: 1797, emoji: "🎼" }
+    - { label: "Brahms", value: 1833, emoji: "🎼" }
+    - { label: "Debussy", value: 1862, emoji: "🎼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: composer-birth-hard-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 3
+  question: "Composer's birth year"
+  goal: "Oldest first"
+  order: asc
+  source: "Birth years; spot-check before use"
+  hint: "Order by birth year — Baroque before Classical before Romantic before Modern."
+  items:
+    - { label: "Monteverdi", value: 1567, emoji: "🎼" }
+    - { label: "Telemann", value: 1681, emoji: "🎼" }
+    - { label: "Mendelssohn", value: 1809, emoji: "🎼" }
+    - { label: "Grieg", value: 1843, emoji: "🎼" }
+    - { label: "Ravel", value: 1875, emoji: "🎼" }

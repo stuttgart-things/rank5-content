@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-easy
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 1
+  question: "Gründungsjahr der Band"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "Gründungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach dem Gründungsjahr — von den 60er-Pionieren bis zu jüngeren Bands."
+  items:
+    - { label: "The Beatles", value: 1960, emoji: "🎸" }
+    - { label: "Queen", value: 1970, emoji: "🎸" }
+    - { label: "U2", value: 1976, emoji: "🎸" }
+    - { label: "Nirvana", value: 1987, emoji: "🎸" }
+    - { label: "The Killers", value: 2001, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-medium
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 2
+  question: "Gründungsjahr der Band"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "Gründungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach dem Gründungsjahr — von den 60er-Pionieren bis zu jüngeren Bands."
+  items:
+    - { label: "The Rolling Stones", value: 1962, emoji: "🎸" }
+    - { label: "Pink Floyd", value: 1965, emoji: "🎸" }
+    - { label: "Metallica", value: 1981, emoji: "🎸" }
+    - { label: "Red Hot Chili Peppers", value: 1983, emoji: "🎸" }
+    - { label: "Guns N' Roses", value: 1985, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-hard
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 3
+  question: "Gründungsjahr der Band"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "Gründungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach dem Gründungsjahr — von den 60er-Pionieren bis zu jüngeren Bands."
+  items:
+    - { label: "The Doors", value: 1965, emoji: "🎸" }
+    - { label: "Genesis", value: 1967, emoji: "🎸" }
+    - { label: "Ramones", value: 1974, emoji: "🎸" }
+    - { label: "Talking Heads", value: 1975, emoji: "🎸" }
+    - { label: "Depeche Mode", value: 1980, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-easy-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 1
+  question: "Band's founding year"
+  goal: "Oldest first"
+  order: asc
+  source: "Founding years; spot-check before use"
+  hint: "Order by founding year — from the 60s pioneers to newer bands."
+  items:
+    - { label: "The Beatles", value: 1960, emoji: "🎸" }
+    - { label: "Queen", value: 1970, emoji: "🎸" }
+    - { label: "U2", value: 1976, emoji: "🎸" }
+    - { label: "Nirvana", value: 1987, emoji: "🎸" }
+    - { label: "The Killers", value: 2001, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-medium-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 2
+  question: "Band's founding year"
+  goal: "Oldest first"
+  order: asc
+  source: "Founding years; spot-check before use"
+  hint: "Order by founding year — from the 60s pioneers to newer bands."
+  items:
+    - { label: "The Rolling Stones", value: 1962, emoji: "🎸" }
+    - { label: "Pink Floyd", value: 1965, emoji: "🎸" }
+    - { label: "Metallica", value: 1981, emoji: "🎸" }
+    - { label: "Red Hot Chili Peppers", value: 1983, emoji: "🎸" }
+    - { label: "Guns N' Roses", value: 1985, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: band-founding-hard-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 3
+  question: "Band's founding year"
+  goal: "Oldest first"
+  order: asc
+  source: "Founding years; spot-check before use"
+  hint: "Order by founding year — from the 60s pioneers to newer bands."
+  items:
+    - { label: "The Doors", value: 1965, emoji: "🎸" }
+    - { label: "Genesis", value: 1967, emoji: "🎸" }
+    - { label: "Ramones", value: 1974, emoji: "🎸" }
+    - { label: "Talking Heads", value: 1975, emoji: "🎸" }
+    - { label: "Depeche Mode", value: 1980, emoji: "🎸" }

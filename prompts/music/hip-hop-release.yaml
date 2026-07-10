@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-easy
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 1
+  question: "Erscheinungsjahr des Hip-Hop-Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — von den 90er-Klassikern bis heute."
+  items:
+    - { label: "The Chronic", value: 1992, emoji: "🎤" }
+    - { label: "The Marshall Mathers LP", value: 2000, emoji: "🎤" }
+    - { label: "The College Dropout", value: 2004, emoji: "🎤" }
+    - { label: "good kid, m.A.A.d city", value: 2012, emoji: "🎤" }
+    - { label: "Astroworld", value: 2018, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-medium
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 2
+  question: "Erscheinungsjahr des Hip-Hop-Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — von den 90er-Klassikern bis heute."
+  items:
+    - { label: "Straight Outta Compton", value: 1988, emoji: "🎤" }
+    - { label: "Ready to Die", value: 1994, emoji: "🎤" }
+    - { label: "The Blueprint", value: 2001, emoji: "🎤" }
+    - { label: "To Pimp a Butterfly", value: 2015, emoji: "🎤" }
+    - { label: "Igor", value: 2019, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-hard
+  labels: { category: music, lang: de }
+spec:
+  difficulty: 3
+  question: "Erscheinungsjahr des Hip-Hop-Albums"
+  goal: "Ältestes zuerst"
+  order: asc
+  source: "Erscheinungsjahre; vor Einsatz kurz gegenprüfen"
+  hint: "Ordne nach Erscheinungsjahr — von den 90er-Klassikern bis heute."
+  items:
+    - { label: "Paid in Full", value: 1987, emoji: "🎤" }
+    - { label: "Enter the Wu-Tang (36 Chambers)", value: 1993, emoji: "🎤" }
+    - { label: "Aquemini", value: 1998, emoji: "🎤" }
+    - { label: "Madvillainy", value: 2004, emoji: "🎤" }
+    - { label: "Because the Internet", value: 2013, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-easy-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 1
+  question: "Hip-hop album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the 90s classics to today."
+  items:
+    - { label: "The Chronic", value: 1992, emoji: "🎤" }
+    - { label: "The Marshall Mathers LP", value: 2000, emoji: "🎤" }
+    - { label: "The College Dropout", value: 2004, emoji: "🎤" }
+    - { label: "good kid, m.A.A.d city", value: 2012, emoji: "🎤" }
+    - { label: "Astroworld", value: 2018, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-medium-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 2
+  question: "Hip-hop album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the 90s classics to today."
+  items:
+    - { label: "Straight Outta Compton", value: 1988, emoji: "🎤" }
+    - { label: "Ready to Die", value: 1994, emoji: "🎤" }
+    - { label: "The Blueprint", value: 2001, emoji: "🎤" }
+    - { label: "To Pimp a Butterfly", value: 2015, emoji: "🎤" }
+    - { label: "Igor", value: 2019, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hip-hop-release-hard-en
+  labels: { category: music, lang: en }
+spec:
+  difficulty: 3
+  question: "Hip-hop album's release year"
+  goal: "Oldest first"
+  order: asc
+  source: "Release years; spot-check before use"
+  hint: "Order by release year — from the 90s classics to today."
+  items:
+    - { label: "Paid in Full", value: 1987, emoji: "🎤" }
+    - { label: "Enter the Wu-Tang (36 Chambers)", value: 1993, emoji: "🎤" }
+    - { label: "Aquemini", value: 1998, emoji: "🎤" }
+    - { label: "Madvillainy", value: 2004, emoji: "🎤" }
+    - { label: "Because the Internet", value: 2013, emoji: "🎤" }

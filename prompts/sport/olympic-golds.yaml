@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-easy
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-medium
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-hard
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-easy-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Olympic gold medals (Summer Games, all-time)"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-medium-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Olympic gold medals (Summer Games, all-time)"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-hard-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Olympic gold medals (Summer Games, all-time)"
