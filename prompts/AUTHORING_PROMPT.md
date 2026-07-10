@@ -59,7 +59,10 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > aktuelle Tabellen/Kapazitäten, **wachsende Zahlen wie Mitglieder, Follower/Fans,
 > Umsatz/Marktwert** — z. B. Ablösesummen, Karrieretore, WM-Torschützen,
 > Vereinsmitglieder), mit `volatile: "true"` markieren (**in Anführungszeichen** —
-> sonst als YAML-Boolean gelesen). `rank5 validate` listet alle volatilen Themen als
+> sonst als YAML-Boolean gelesen). **`volatile` gehört in `metadata.labels`**, neben
+> `category`/`lang`/`status` — NIEMALS unter `spec` (dort ist es ein unbekanntes Feld
+> und wird abgelehnt). Beispiel: `labels: { category: sport, lang: de, volatile: "true" }`.
+> `rank5 validate` listet alle volatilen Themen als
 > „periodisch prüfen"-Erinnerung. Reine Festwerte (Geburtsjahr, Gründungsjahr,
 > Laufzeit) **nicht** markieren.
 >
