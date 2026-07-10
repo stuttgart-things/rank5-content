@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-easy
-  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Gewonnene Oscars (Schauspiel)"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-medium
-  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Gewonnene Oscars (Schauspiel)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-hard
-  labels: { category: celebrities, lang: de, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Gewonnene Oscars (Schauspiel)"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-easy-en
-  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Competitive acting Oscar wins"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-medium-en
-  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Competitive acting Oscar wins"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: acting-oscars-hard-en
-  labels: { category: celebrities, lang: en, status: testing, volatile: "true" }
+  labels: { category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Competitive acting Oscar wins"

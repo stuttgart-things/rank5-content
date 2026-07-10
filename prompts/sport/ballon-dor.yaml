@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-easy
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Ballon-d'Or-Siege"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-medium
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Ballon-d'Or-Siege"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-hard
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Ballon-d'Or-Siege"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-easy-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Ballon d'Or wins"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-medium-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Ballon d'Or wins"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ballon-dor-hard-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Ballon d'Or wins"

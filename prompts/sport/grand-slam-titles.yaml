@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-easy
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Grand-Slam-Titel (Herren-Einzel)"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-medium
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Grand-Slam-Titel (Herren-Einzel)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-hard
-  labels: { category: sport, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Grand-Slam-Titel (Herren-Einzel)"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-easy-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Grand Slam titles (men's singles)"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-medium-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Grand Slam titles (men's singles)"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-hard-en
-  labels: { category: sport, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Grand Slam titles (men's singles)"
