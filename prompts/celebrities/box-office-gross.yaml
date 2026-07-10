@@ -1,0 +1,203 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: box-office-gross-easy
+spec:
+  difficulty: 1
+  goal: Höchste zuerst
+  hint: Marvel- und große Franchise-Stars dominieren die Spitze.
+  items:
+  - emoji: "🎬"
+    label: Samuel L. Jackson
+    value: 27000
+  - emoji: "🎬"
+    label: Robert Downey Jr.
+    value: 15000
+  - emoji: "🎬"
+    label: Tom Cruise
+    value: 12000
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 7000
+  - emoji: "🎬"
+    label: Daniel Radcliffe
+    value: 5000
+  order: desc
+  question: Einspielergebnis
+  source: ca.-Werte (weltweit, nicht inflationsbereinigt), vor Einsatz verifizieren
+  unit: Mio. $
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: box-office-gross-easy-en
+spec:
+  difficulty: 1
+  goal: Highest first
+  hint: Marvel and major franchise stars dominate the top.
+  items:
+  - emoji: "🎬"
+    label: Samuel L. Jackson
+    value: 27000
+  - emoji: "🎬"
+    label: Robert Downey Jr.
+    value: 15000
+  - emoji: "🎬"
+    label: Tom Cruise
+    value: 12000
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 7000
+  - emoji: "🎬"
+    label: Daniel Radcliffe
+    value: 5000
+  order: desc
+  question: Box office gross
+  source: approx. values (worldwide, not inflation-adjusted), verify before use
+  unit: M $
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: box-office-gross-hard
+spec:
+  difficulty: 3
+  goal: Höchste zuerst
+  hint: Sehr enger Cluster – selbst Filmfans kennen die genaue Reihenfolge selten.
+  items:
+  - emoji: "🎬"
+    label: Johnny Depp
+    value: 6800
+  - emoji: "🎬"
+    label: Will Smith
+    value: 6500
+  - emoji: "🎬"
+    label: Eddie Murphy
+    value: 6200
+  - emoji: "🎬"
+    label: Brad Pitt
+    value: 6000
+  - emoji: "🎬"
+    label: Keanu Reeves
+    value: 5500
+  order: desc
+  question: Einspielergebnis
+  source: ca.-Werte (weltweit, nicht inflationsbereinigt), vor Einsatz verifizieren
+  unit: Mio. $
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: box-office-gross-hard-en
+spec:
+  difficulty: 3
+  goal: Highest first
+  hint: Very tight cluster – even film buffs rarely know the exact order.
+  items:
+  - emoji: "🎬"
+    label: Johnny Depp
+    value: 6800
+  - emoji: "🎬"
+    label: Will Smith
+    value: 6500
+  - emoji: "🎬"
+    label: Eddie Murphy
+    value: 6200
+  - emoji: "🎬"
+    label: Brad Pitt
+    value: 6000
+  - emoji: "🎬"
+    label: Keanu Reeves
+    value: 5500
+  order: desc
+  question: Box office gross
+  source: approx. values (worldwide, not inflation-adjusted), verify before use
+  unit: M $
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: box-office-gross-medium
+spec:
+  difficulty: 2
+  goal: Höchste zuerst
+  hint: Alle sind Blockbuster-Stars, aber die Abstände sind enger.
+  items:
+  - emoji: "🎬"
+    label: Chris Hemsworth
+    value: 11800
+  - emoji: "🎬"
+    label: Vin Diesel
+    value: 11200
+  - emoji: "🎬"
+    label: Chris Evans
+    value: 10800
+  - emoji: "🎬"
+    label: Dwayne Johnson
+    value: 10200
+  - emoji: "🎬"
+    label: Chadwick Boseman
+    value: 9500
+  order: desc
+  question: Einspielergebnis
+  source: ca.-Werte (weltweit, nicht inflationsbereinigt), vor Einsatz verifizieren
+  unit: Mio. $
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: box-office-gross-medium-en
+spec:
+  difficulty: 2
+  goal: Highest first
+  hint: All are blockbuster stars, but the gaps are tighter.
+  items:
+  - emoji: "🎬"
+    label: Chris Hemsworth
+    value: 11800
+  - emoji: "🎬"
+    label: Vin Diesel
+    value: 11200
+  - emoji: "🎬"
+    label: Chris Evans
+    value: 10800
+  - emoji: "🎬"
+    label: Dwayne Johnson
+    value: 10200
+  - emoji: "🎬"
+    label: Chadwick Boseman
+    value: 9500
+  order: desc
+  question: Box office gross
+  source: approx. values (worldwide, not inflation-adjusted), verify before use
+  unit: M $

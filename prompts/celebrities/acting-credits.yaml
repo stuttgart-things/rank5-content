@@ -1,0 +1,203 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: acting-credits-easy
+spec:
+  difficulty: 1
+  goal: Meiste zuerst
+  hint: Charakterdarsteller und Serienveteranen haben oft die meisten Credits.
+  items:
+  - emoji: "🎭"
+    label: Eric Roberts
+    value: 600
+  - emoji: "🎭"
+    label: Christopher Lee
+    value: 280
+  - emoji: "🎭"
+    label: Samuel L. Jackson
+    value: 150
+  - emoji: "🎭"
+    label: Tom Hanks
+    value: 50
+  - emoji: "🎭"
+    label: Timothée Chalamet
+    value: 20
+  order: desc
+  question: Anzahl Rollen
+  source: ca.-Werte (Film + TV, IMDb-Basis), vor Einsatz verifizieren
+  unit: Credits
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: acting-credits-easy-en
+spec:
+  difficulty: 1
+  goal: Most first
+  hint: Character actors and series veterans often have the most credits.
+  items:
+  - emoji: "🎭"
+    label: Eric Roberts
+    value: 600
+  - emoji: "🎭"
+    label: Christopher Lee
+    value: 280
+  - emoji: "🎭"
+    label: Samuel L. Jackson
+    value: 150
+  - emoji: "🎭"
+    label: Tom Hanks
+    value: 50
+  - emoji: "🎭"
+    label: Timothée Chalamet
+    value: 20
+  order: desc
+  question: Acting credits
+  source: approx. values (film + TV, IMDb-based), verify before use
+  unit: Credits
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: acting-credits-hard
+spec:
+  difficulty: 3
+  goal: Meiste zuerst
+  hint: Extrem enger Cluster unter A-Listern – kaum auseinanderzuhalten.
+  items:
+  - emoji: "🎭"
+    label: Johnny Depp
+    value: 58
+  - emoji: "🎭"
+    label: Brad Pitt
+    value: 57
+  - emoji: "🎭"
+    label: Mark Wahlberg
+    value: 56
+  - emoji: "🎭"
+    label: Will Smith
+    value: 55
+  - emoji: "🎭"
+    label: Tom Cruise
+    value: 54
+  order: desc
+  question: Anzahl Rollen
+  source: ca.-Werte (Film + TV, IMDb-Basis), vor Einsatz verifizieren
+  unit: Credits
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: acting-credits-hard-en
+spec:
+  difficulty: 3
+  goal: Most first
+  hint: Extremely tight cluster among A-listers – barely distinguishable.
+  items:
+  - emoji: "🎭"
+    label: Johnny Depp
+    value: 58
+  - emoji: "🎭"
+    label: Brad Pitt
+    value: 57
+  - emoji: "🎭"
+    label: Mark Wahlberg
+    value: 56
+  - emoji: "🎭"
+    label: Will Smith
+    value: 55
+  - emoji: "🎭"
+    label: Tom Cruise
+    value: 54
+  order: desc
+  question: Acting credits
+  source: approx. values (film + TV, IMDb-based), verify before use
+  unit: Credits
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+    volatile: "true"
+  name: acting-credits-medium
+spec:
+  difficulty: 2
+  goal: Meiste zuerst
+  hint: Alle sind langjährig aktiv, die Bandbreite ist deutlich enger.
+  items:
+  - emoji: "🎭"
+    label: Morgan Freeman
+    value: 140
+  - emoji: "🎭"
+    label: Nicolas Cage
+    value: 115
+  - emoji: "🎭"
+    label: Robert De Niro
+    value: 105
+  - emoji: "🎭"
+    label: Bruce Willis
+    value: 100
+  - emoji: "🎭"
+    label: Liam Neeson
+    value: 90
+  order: desc
+  question: Anzahl Rollen
+  source: ca.-Werte (Film + TV, IMDb-Basis), vor Einsatz verifizieren
+  unit: Credits
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+    volatile: "true"
+  name: acting-credits-medium-en
+spec:
+  difficulty: 2
+  goal: Most first
+  hint: All are long-time active, but the range is noticeably tighter.
+  items:
+  - emoji: "🎭"
+    label: Morgan Freeman
+    value: 140
+  - emoji: "🎭"
+    label: Nicolas Cage
+    value: 115
+  - emoji: "🎭"
+    label: Robert De Niro
+    value: 105
+  - emoji: "🎭"
+    label: Bruce Willis
+    value: 100
+  - emoji: "🎭"
+    label: Liam Neeson
+    value: 90
+  order: desc
+  question: Acting credits
+  source: approx. values (film + TV, IMDb-based), verify before use
+  unit: Credits
