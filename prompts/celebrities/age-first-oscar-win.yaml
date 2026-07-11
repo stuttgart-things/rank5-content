@@ -1,0 +1,203 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-win-easy
+spec:
+  difficulty: 1
+  goal: Älteste zuerst
+  hint: Späte Ehrungen wie bei Anthony Hopkins (83) oder Jessica Tandy (80) stehen
+    ganz oben; Kinderstars wie Tatum O'Neal (10) ganz unten.
+  items:
+  - emoji: "🏆"
+    label: Anthony Hopkins
+    value: 83
+  - emoji: "🏆"
+    label: Christopher Plummer
+    value: 82
+  - emoji: "🏆"
+    label: Jessica Tandy
+    value: 80
+  - emoji: "🏆"
+    label: Michelle Yeoh
+    value: 60
+  - emoji: "🏆"
+    label: Tatum O'Neal
+    value: 10
+  order: desc
+  question: Alter beim ersten Oscar-Gewinn (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-win-easy-en
+spec:
+  difficulty: 1
+  goal: Oldest first
+  hint: Late honors like Anthony Hopkins (83) or Jessica Tandy (80) top the list;
+    child stars like Tatum O'Neal (10) sit at the bottom.
+  items:
+  - emoji: "🏆"
+    label: Anthony Hopkins
+    value: 83
+  - emoji: "🏆"
+    label: Christopher Plummer
+    value: 82
+  - emoji: "🏆"
+    label: Jessica Tandy
+    value: 80
+  - emoji: "🏆"
+    label: Michelle Yeoh
+    value: 60
+  - emoji: "🏆"
+    label: Tatum O'Neal
+    value: 10
+  order: desc
+  question: Age at first Oscar win (acting)
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-win-hard
+spec:
+  difficulty: 3
+  goal: Älteste zuerst
+  hint: Fünf Gewinner, deren erstes Oscar-Alter nur 44 bis 48 beträgt – die feinen
+    Unterschiede entscheiden.
+  items:
+  - emoji: "🏆"
+    label: Sean Penn
+    value: 48
+  - emoji: "🏆"
+    label: Cillian Murphy
+    value: 47
+  - emoji: "🏆"
+    label: Patricia Arquette
+    value: 46
+  - emoji: "🏆"
+    label: Sandra Bullock
+    value: 45
+  - emoji: "🏆"
+    label: Olivia Colman
+    value: 44
+  order: desc
+  question: Alter beim ersten Oscar-Gewinn (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-win-hard-en
+spec:
+  difficulty: 3
+  goal: Oldest first
+  hint: Five winners whose first Oscar age falls between 44 and 48 – the fine gaps
+    make the difference.
+  items:
+  - emoji: "🏆"
+    label: Sean Penn
+    value: 48
+  - emoji: "🏆"
+    label: Cillian Murphy
+    value: 47
+  - emoji: "🏆"
+    label: Patricia Arquette
+    value: 46
+  - emoji: "🏆"
+    label: Sandra Bullock
+    value: 45
+  - emoji: "🏆"
+    label: Olivia Colman
+    value: 44
+  order: desc
+  question: Age at first Oscar win (acting)
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-win-medium
+spec:
+  difficulty: 2
+  goal: Älteste zuerst
+  hint: Alle Gewinner hier waren bei ihrem ersten Oscar zwischen 41 und 54 – keine
+    Kinderstars, keine 80-Jährigen.
+  items:
+  - emoji: "🏆"
+    label: Julianne Moore
+    value: 54
+  - emoji: "🏆"
+    label: Viola Davis
+    value: 51
+  - emoji: "🏆"
+    label: Regina King
+    value: 47
+  - emoji: "🏆"
+    label: Olivia Colman
+    value: 44
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 41
+  order: desc
+  question: Alter beim ersten Oscar-Gewinn (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-win-medium-en
+spec:
+  difficulty: 2
+  goal: Oldest first
+  hint: All winners here were between 41 and 54 at their first Oscar – no child stars,
+    no octogenarians.
+  items:
+  - emoji: "🏆"
+    label: Julianne Moore
+    value: 54
+  - emoji: "🏆"
+    label: Viola Davis
+    value: 51
+  - emoji: "🏆"
+    label: Regina King
+    value: 47
+  - emoji: "🏆"
+    label: Olivia Colman
+    value: 44
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 41
+  order: desc
+  question: Age at first Oscar win (acting)
+  source: approx. values, verify before use
+  unit: years

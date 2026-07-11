@@ -1,0 +1,199 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: screen-debut-year-easy
+spec:
+  difficulty: 1
+  goal: Früheste zuerst
+  hint: Stummfilm-Ikonen wie Chaplin (1914) stehen ganz vorn; moderne Stars wie Jennifer
+    Lawrence (2008) ganz hinten.
+  items:
+  - emoji: "🎬"
+    label: Charlie Chaplin
+    value: 1914
+  - emoji: "🎬"
+    label: Marlon Brando
+    value: 1950
+  - emoji: "🎬"
+    label: Meryl Streep
+    value: 1977
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 1991
+  - emoji: "🎬"
+    label: Jennifer Lawrence
+    value: 2008
+  order: asc
+  question: Jahr des Filmdebüts (erste Kinorolle)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahr
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: screen-debut-year-easy-en
+spec:
+  difficulty: 1
+  goal: Earliest first
+  hint: Silent-era icons like Chaplin (1914) lead; modern stars like Jennifer Lawrence
+    (2008) trail.
+  items:
+  - emoji: "🎬"
+    label: Charlie Chaplin
+    value: 1914
+  - emoji: "🎬"
+    label: Marlon Brando
+    value: 1950
+  - emoji: "🎬"
+    label: Meryl Streep
+    value: 1977
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 1991
+  - emoji: "🎬"
+    label: Jennifer Lawrence
+    value: 2008
+  order: asc
+  question: Screen debut year (first film role)
+  source: approx. values, verify before use
+  unit: year
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: screen-debut-year-hard
+spec:
+  difficulty: 3
+  goal: Früheste zuerst
+  hint: Fünf Debüts in nur fünf Jahren (2010–2014) – das genaue Jahr entscheidet.
+  items:
+  - emoji: "🎬"
+    label: Hailee Steinfeld
+    value: 2010
+  - emoji: "🎬"
+    label: Shailene Woodley
+    value: 2011
+  - emoji: "🎬"
+    label: Quvenzhané Wallis
+    value: 2012
+  - emoji: "🎬"
+    label: Adèle Exarchopoulos
+    value: 2013
+  - emoji: "🎬"
+    label: Timothée Chalamet
+    value: 2014
+  order: asc
+  question: Jahr des Filmdebüts (erste Kinorolle)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahr
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: screen-debut-year-hard-en
+spec:
+  difficulty: 3
+  goal: Earliest first
+  hint: Five debuts in just five years (2010–2014) – the exact year makes the difference.
+  items:
+  - emoji: "🎬"
+    label: Hailee Steinfeld
+    value: 2010
+  - emoji: "🎬"
+    label: Shailene Woodley
+    value: 2011
+  - emoji: "🎬"
+    label: Quvenzhané Wallis
+    value: 2012
+  - emoji: "🎬"
+    label: Adèle Exarchopoulos
+    value: 2013
+  - emoji: "🎬"
+    label: Timothée Chalamet
+    value: 2014
+  order: asc
+  question: Screen debut year (first film role)
+  source: approx. values, verify before use
+  unit: year
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: screen-debut-year-medium
+spec:
+  difficulty: 2
+  goal: Früheste zuerst
+  hint: Alle Debüts liegen zwischen 1981 und 2001 – keine Stummfilm-Ära, keine 2010er.
+  items:
+  - emoji: "🎬"
+    label: Tom Cruise
+    value: 1981
+  - emoji: "🎬"
+    label: Johnny Depp
+    value: 1984
+  - emoji: "🎬"
+    label: Edward Norton
+    value: 1996
+  - emoji: "🎬"
+    label: Michael Cera
+    value: 2000
+  - emoji: "🎬"
+    label: Ryan Gosling
+    value: 2001
+  order: asc
+  question: Jahr des Filmdebüts (erste Kinorolle)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahr
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: screen-debut-year-medium-en
+spec:
+  difficulty: 2
+  goal: Earliest first
+  hint: All debuts fall between 1981 and 2001 – no silent era, no 2010s.
+  items:
+  - emoji: "🎬"
+    label: Tom Cruise
+    value: 1981
+  - emoji: "🎬"
+    label: Johnny Depp
+    value: 1984
+  - emoji: "🎬"
+    label: Edward Norton
+    value: 1996
+  - emoji: "🎬"
+    label: Michael Cera
+    value: 2000
+  - emoji: "🎬"
+    label: Ryan Gosling
+    value: 2001
+  order: asc
+  question: Screen debut year (first film role)
+  source: approx. values, verify before use
+  unit: year
