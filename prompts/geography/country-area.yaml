@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-easy
+  labels: { category: geography, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Fläche"
+  goal: "Größte zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Flächenriesen wie Russland stehen weit vorn; kleine Länder bilden das Ende."
+  items:
+    - { label: "Russland",    value: 17098000, emoji: "🇷🇺" }
+    - { label: "Brasilien",   value: 8516000,  emoji: "🇧🇷" }
+    - { label: "Argentinien", value: 2780000,  emoji: "🇦🇷" }
+    - { label: "Frankreich",  value: 552000,   emoji: "🇫🇷" }
+    - { label: "Island",      value: 103000,   emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-medium
+  labels: { category: geography, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Fläche"
+  goal: "Größte zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Alles Flächen-Schwergewichte im Mittelfeld — keine Extreme wie Russland oder Zwergstaaten."
+  items:
+    - { label: "Indien",     value: 3287000, emoji: "🇮🇳" }
+    - { label: "Kasachstan", value: 2725000, emoji: "🇰🇿" }
+    - { label: "Algerien",   value: 2382000, emoji: "🇩🇿" }
+    - { label: "Mexiko",     value: 1964000, emoji: "🇲🇽" }
+    - { label: "Peru",       value: 1285000, emoji: "🇵🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-hard
+  labels: { category: geography, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Fläche"
+  goal: "Größte zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Europäische Länder dicht beieinander — die Reihenfolge entscheiden wenige Zehntausend km²."
+  items:
+    - { label: "Norwegen",    value: 385000, emoji: "🇳🇴" }
+    - { label: "Deutschland", value: 358000, emoji: "🇩🇪" }
+    - { label: "Finnland",    value: 338000, emoji: "🇫🇮" }
+    - { label: "Polen",       value: 313000, emoji: "🇵🇱" }
+    - { label: "Italien",     value: 301000, emoji: "🇮🇹" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-easy-en
+  labels: { category: geography, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Area"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Giants like Russia lead by far; small countries trail at the end."
+  items:
+    - { label: "Russia",    value: 17098000, emoji: "🇷🇺" }
+    - { label: "Brazil",    value: 8516000,  emoji: "🇧🇷" }
+    - { label: "Argentina", value: 2780000,  emoji: "🇦🇷" }
+    - { label: "France",    value: 552000,   emoji: "🇫🇷" }
+    - { label: "Iceland",   value: 103000,   emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-medium-en
+  labels: { category: geography, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Area"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "All mid-band heavyweights — no extremes like Russia or tiny states."
+  items:
+    - { label: "India",      value: 3287000, emoji: "🇮🇳" }
+    - { label: "Kazakhstan", value: 2725000, emoji: "🇰🇿" }
+    - { label: "Algeria",    value: 2382000, emoji: "🇩🇿" }
+    - { label: "Mexico",     value: 1964000, emoji: "🇲🇽" }
+    - { label: "Peru",       value: 1285000, emoji: "🇵🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-hard-en
+  labels: { category: geography, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Area"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "European countries packed together — a few tens of thousands of km² decide the order."
+  items:
+    - { label: "Norway",  value: 385000, emoji: "🇳🇴" }
+    - { label: "Germany", value: 358000, emoji: "🇩🇪" }
+    - { label: "Finland", value: 338000, emoji: "🇫🇮" }
+    - { label: "Poland",  value: 313000, emoji: "🇵🇱" }
+    - { label: "Italy",   value: 301000, emoji: "🇮🇹" }
