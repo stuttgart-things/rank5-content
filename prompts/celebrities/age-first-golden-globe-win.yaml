@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-golden-globe-win-easy
+spec:
+  difficulty: 1
+  goal: Jüngste zuerst
+  hint: Kinderstars gewinnen sehr früh; Charakterdarsteller oft erst spät.
+  items:
+  - emoji: "🏆"
+    label: Ricky Schroder
+    value: 9
+  - emoji: "🏆"
+    label: Jodie Foster
+    value: 14
+  - emoji: "🏆"
+    label: Drew Barrymore
+    value: 17
+  - emoji: "🏆"
+    label: Jennifer Lawrence
+    value: 22
+  - emoji: "🏆"
+    label: Morgan Freeman
+    value: 52
+  order: asc
+  question: Alter beim ersten Golden-Globe-Gewinn
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-golden-globe-win-easy-en
+spec:
+  difficulty: 1
+  goal: Youngest first
+  hint: Child stars win very early; character actors often much later.
+  items:
+  - emoji: "🏆"
+    label: Ricky Schroder
+    value: 9
+  - emoji: "🏆"
+    label: Jodie Foster
+    value: 14
+  - emoji: "🏆"
+    label: Drew Barrymore
+    value: 17
+  - emoji: "🏆"
+    label: Jennifer Lawrence
+    value: 22
+  - emoji: "🏆"
+    label: Morgan Freeman
+    value: 52
+  order: asc
+  question: Age at first Golden Globe win
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-golden-globe-win-hard
+spec:
+  difficulty: 3
+  goal: Jüngste zuerst
+  hint: Enges Cluster 28–33 Jahre – oft nur ein Filmjahr entscheidet.
+  items:
+  - emoji: "🏆"
+    label: Ryan Gosling
+    value: 36
+  - emoji: "🏆"
+    label: Joaquin Phoenix
+    value: 34
+  - emoji: "🏆"
+    label: Eddie Redmayne
+    value: 33
+  - emoji: "🏆"
+    label: Rami Malek
+    value: 37
+  - emoji: "🏆"
+    label: Timothée Chalamet
+    value: 28
+  order: asc
+  question: Alter beim ersten Golden-Globe-Gewinn
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-golden-globe-win-hard-en
+spec:
+  difficulty: 3
+  goal: Youngest first
+  hint: Tight cluster 28–37 years – often just one film year decides.
+  items:
+  - emoji: "🏆"
+    label: Ryan Gosling
+    value: 36
+  - emoji: "🏆"
+    label: Joaquin Phoenix
+    value: 34
+  - emoji: "🏆"
+    label: Eddie Redmayne
+    value: 33
+  - emoji: "🏆"
+    label: Rami Malek
+    value: 37
+  - emoji: "🏆"
+    label: Timothée Chalamet
+    value: 28
+  order: asc
+  question: Age at first Golden Globe win
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-golden-globe-win-medium
+spec:
+  difficulty: 2
+  goal: Jüngste zuerst
+  hint: Alle in den 20ern bis frühen 30ern – der Durchbruch kam im jungen Erwachsenenalter.
+  items:
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 29
+  - emoji: "🏆"
+    label: Brad Pitt
+    value: 31
+  - emoji: "🏆"
+    label: Christian Bale
+    value: 36
+  - emoji: "🏆"
+    label: Matt Damon
+    value: 27
+  - emoji: "🏆"
+    label: Ben Affleck
+    value: 25
+  order: asc
+  question: Alter beim ersten Golden-Globe-Gewinn
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-golden-globe-win-medium-en
+spec:
+  difficulty: 2
+  goal: Youngest first
+  hint: All in their 20s to early 30s – breakthrough came in young adulthood.
+  items:
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 29
+  - emoji: "🏆"
+    label: Brad Pitt
+    value: 31
+  - emoji: "🏆"
+    label: Christian Bale
+    value: 36
+  - emoji: "🏆"
+    label: Matt Damon
+    value: 27
+  - emoji: "🏆"
+    label: Ben Affleck
+    value: 25
+  order: asc
+  question: Age at first Golden Globe win
+  source: approx. values, verify before use
+  unit: years

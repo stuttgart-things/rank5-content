@@ -1,0 +1,198 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: golden-globe-nomination-span-easy
+spec:
+  difficulty: 1
+  goal: Längste Spanne zuerst
+  hint: Mehr Kategorien (Drama/Komödie) strecken die Spannen – Streep führt mit Abstand.
+  items:
+  - emoji: "🏆"
+    label: Meryl Streep
+    value: 43
+  - emoji: "🏆"
+    label: Jack Nicholson
+    value: 35
+  - emoji: "🏆"
+    label: Al Pacino
+    value: 47
+  - emoji: "🏆"
+    label: Tom Hanks
+    value: 31
+  - emoji: "🏆"
+    label: Timothée Chalamet
+    value: 0
+  order: desc
+  question: Golden-Globe-Nominierungs-Spanne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: golden-globe-nomination-span-easy-en
+spec:
+  difficulty: 1
+  goal: Longest span first
+  hint: More categories (Drama/Comedy) stretch spans – Streep leads by a mile.
+  items:
+  - emoji: "🏆"
+    label: Meryl Streep
+    value: 43
+  - emoji: "🏆"
+    label: Jack Nicholson
+    value: 35
+  - emoji: "🏆"
+    label: Al Pacino
+    value: 47
+  - emoji: "🏆"
+    label: Tom Hanks
+    value: 31
+  - emoji: "🏆"
+    label: Timothée Chalamet
+    value: 0
+  order: desc
+  question: Golden Globe nomination span
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: golden-globe-nomination-span-hard
+spec:
+  difficulty: 3
+  goal: Längste Spanne zuerst
+  hint: Enge Gruppe um 12–16 Jahre – oft nur eine Nominierung mehr oder weniger.
+  items:
+  - emoji: "🏆"
+    label: Christian Bale
+    value: 14
+  - emoji: "🏆"
+    label: Joaquin Phoenix
+    value: 19
+  - emoji: "🏆"
+    label: Ryan Gosling
+    value: 16
+  - emoji: "🏆"
+    label: Michael Fassbender
+    value: 12
+  - emoji: "🏆"
+    label: Eddie Redmayne
+    value: 11
+  order: desc
+  question: Golden-Globe-Nominierungs-Spanne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: golden-globe-nomination-span-hard-en
+spec:
+  difficulty: 3
+  goal: Longest span first
+  hint: Tight cluster around 11–19 years – often just one nomination more or less.
+  items:
+  - emoji: "🏆"
+    label: Christian Bale
+    value: 14
+  - emoji: "🏆"
+    label: Joaquin Phoenix
+    value: 19
+  - emoji: "🏆"
+    label: Ryan Gosling
+    value: 16
+  - emoji: "🏆"
+    label: Michael Fassbender
+    value: 12
+  - emoji: "🏆"
+    label: Eddie Redmayne
+    value: 11
+  order: desc
+  question: Golden Globe nomination span
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: golden-globe-nomination-span-medium
+spec:
+  difficulty: 2
+  goal: Längste Spanne zuerst
+  hint: Alle decken 20–30 Jahre ab – die Reihenfolge entscheidet sich an einzelnen
+    Filmen.
+  items:
+  - emoji: "🏆"
+    label: Denzel Washington
+    value: 34
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 30
+  - emoji: "🏆"
+    label: Brad Pitt
+    value: 24
+  - emoji: "🏆"
+    label: George Clooney
+    value: 17
+  - emoji: "🏆"
+    label: Matt Damon
+    value: 18
+  order: desc
+  question: Golden-Globe-Nominierungs-Spanne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: golden-globe-nomination-span-medium-en
+spec:
+  difficulty: 2
+  goal: Longest span first
+  hint: All cover 20–30 years – the order hinges on single films.
+  items:
+  - emoji: "🏆"
+    label: Denzel Washington
+    value: 34
+  - emoji: "🏆"
+    label: Leonardo DiCaprio
+    value: 30
+  - emoji: "🏆"
+    label: Brad Pitt
+    value: 24
+  - emoji: "🏆"
+    label: George Clooney
+    value: 17
+  - emoji: "🏆"
+    label: Matt Damon
+    value: 18
+  order: desc
+  question: Golden Globe nomination span
+  source: approx. values, verify before use
+  unit: years
