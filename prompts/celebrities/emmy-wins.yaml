@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: emmy-wins-easy
+spec:
+  difficulty: 1
+  goal: Meiste Gewinne zuerst
+  hint: Julia Louis-Dreyfus führt mit Abstand; Null-Gewinner bilden das Ende.
+  items:
+  - emoji: "🏆"
+    label: Julia Louis-Dreyfus
+    value: 11
+  - emoji: "🏆"
+    label: Edward Asner
+    value: 7
+  - emoji: "🏆"
+    label: Bryan Cranston
+    value: 4
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  - emoji: "🚫"
+    label: Emilia Clarke
+    value: 0
+  order: desc
+  question: Primetime-Emmy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Emmys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: emmy-wins-easy-en
+spec:
+  difficulty: 1
+  goal: Most wins first
+  hint: Julia Louis-Dreyfus leads by a wide margin; zero-winners trail at the end.
+  items:
+  - emoji: "🏆"
+    label: Julia Louis-Dreyfus
+    value: 11
+  - emoji: "🏆"
+    label: Edward Asner
+    value: 7
+  - emoji: "🏆"
+    label: Bryan Cranston
+    value: 4
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  - emoji: "🚫"
+    label: Emilia Clarke
+    value: 0
+  order: desc
+  question: Primetime Emmy wins
+  source: approx. values, verify before use
+  unit: Emmys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: emmy-wins-hard
+spec:
+  difficulty: 3
+  goal: Meiste Gewinne zuerst
+  hint: Enge Gruppe um 1–4 Emmys; der Unterschied ist oft nur ein einziger Gewinn.
+  items:
+  - emoji: "🏆"
+    label: Peter Dinklage
+    value: 4
+  - emoji: "🏆"
+    label: Aaron Paul
+    value: 3
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  - emoji: "🏆"
+    label: Rami Malek
+    value: 1
+  - emoji: "🚫"
+    label: Kit Harington
+    value: 0
+  order: desc
+  question: Primetime-Emmy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Emmys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: emmy-wins-hard-en
+spec:
+  difficulty: 3
+  goal: Most wins first
+  hint: Tight cluster around 1–4 Emmys; the difference is often just a single win.
+  items:
+  - emoji: "🏆"
+    label: Peter Dinklage
+    value: 4
+  - emoji: "🏆"
+    label: Aaron Paul
+    value: 3
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  - emoji: "🏆"
+    label: Rami Malek
+    value: 1
+  - emoji: "🚫"
+    label: Kit Harington
+    value: 0
+  order: desc
+  question: Primetime Emmy wins
+  source: approx. values, verify before use
+  unit: Emmys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: emmy-wins-medium
+spec:
+  difficulty: 2
+  goal: Meiste Gewinne zuerst
+  hint: Alle haben gewonnen, aber keiner erreicht die absoluten Spitzenwerte.
+  items:
+  - emoji: "🏆"
+    label: Mary Tyler Moore
+    value: 6
+  - emoji: "🏆"
+    label: Candice Bergen
+    value: 5
+  - emoji: "🏆"
+    label: Bryan Cranston
+    value: 4
+  - emoji: "🏆"
+    label: Aaron Paul
+    value: 3
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  order: desc
+  question: Primetime-Emmy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Emmys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: emmy-wins-medium-en
+spec:
+  difficulty: 2
+  goal: Most wins first
+  hint: All have won, but none reach the all-time record highs.
+  items:
+  - emoji: "🏆"
+    label: Mary Tyler Moore
+    value: 6
+  - emoji: "🏆"
+    label: Candice Bergen
+    value: 5
+  - emoji: "🏆"
+    label: Bryan Cranston
+    value: 4
+  - emoji: "🏆"
+    label: Aaron Paul
+    value: 3
+  - emoji: "🏆"
+    label: Anna Gunn
+    value: 2
+  order: desc
+  question: Primetime Emmy wins
+  source: approx. values, verify before use
+  unit: Emmys

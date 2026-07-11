@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: marriage-count-easy
+spec:
+  difficulty: 1
+  goal: Meiste Ehen zuerst
+  hint: Prominente mit vielen Ehen (z. B. Gabor, Pryor) liegen weit vorn.
+  items:
+  - emoji: "💍"
+    label: Zsa Zsa Gabor
+    value: 9
+  - emoji: "💍"
+    label: Richard Pryor
+    value: 7
+  - emoji: "💍"
+    label: Joan Collins
+    value: 5
+  - emoji: "💍"
+    label: Halle Berry
+    value: 3
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Anzahl Ehen
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Ehen
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: marriage-count-easy-en
+spec:
+  difficulty: 1
+  goal: Most marriages first
+  hint: Celebrities with many marriages (e.g. Gabor, Pryor) lead by a wide margin.
+  items:
+  - emoji: "💍"
+    label: Zsa Zsa Gabor
+    value: 9
+  - emoji: "💍"
+    label: Richard Pryor
+    value: 7
+  - emoji: "💍"
+    label: Joan Collins
+    value: 5
+  - emoji: "💍"
+    label: Halle Berry
+    value: 3
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Number of marriages
+  source: approx. values, verify before use
+  unit: marriages
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: marriage-count-hard
+spec:
+  difficulty: 3
+  goal: Meiste Ehen zuerst
+  hint: 'Enge Gruppe: alle zwischen 0 und 4 Ehen, Unterschiede sind klein.'
+  items:
+  - emoji: "💍"
+    label: Liza Minnelli
+    value: 4
+  - emoji: "💍"
+    label: Halle Berry
+    value: 3
+  - emoji: "💍"
+    label: Jennifer Aniston
+    value: 2
+  - emoji: "💍"
+    label: Matt Damon
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Anzahl Ehen
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Ehen
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: marriage-count-hard-en
+spec:
+  difficulty: 3
+  goal: Most marriages first
+  hint: 'Tight cluster: everyone between 0 and 4 marriages, gaps are small.'
+  items:
+  - emoji: "💍"
+    label: Liza Minnelli
+    value: 4
+  - emoji: "💍"
+    label: Halle Berry
+    value: 3
+  - emoji: "💍"
+    label: Jennifer Aniston
+    value: 2
+  - emoji: "💍"
+    label: Matt Damon
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Number of marriages
+  source: approx. values, verify before use
+  unit: marriages
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: marriage-count-medium
+spec:
+  difficulty: 2
+  goal: Meiste Ehen zuerst
+  hint: Bekannte mit 1–5 Ehen; keine Extremwerte wie 9 oder 0.
+  items:
+  - emoji: "💍"
+    label: Joan Collins
+    value: 5
+  - emoji: "💍"
+    label: Liza Minnelli
+    value: 4
+  - emoji: "💍"
+    label: Tom Cruise
+    value: 3
+  - emoji: "💍"
+    label: Brad Pitt
+    value: 2
+  - emoji: "💍"
+    label: Denzel Washington
+    value: 1
+  order: desc
+  question: Anzahl Ehen
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Ehen
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: marriage-count-medium-en
+spec:
+  difficulty: 2
+  goal: Most marriages first
+  hint: Well-known people with 1–5 marriages; no extremes like 9 or 0.
+  items:
+  - emoji: "💍"
+    label: Joan Collins
+    value: 5
+  - emoji: "💍"
+    label: Liza Minnelli
+    value: 4
+  - emoji: "💍"
+    label: Tom Cruise
+    value: 3
+  - emoji: "💍"
+    label: Brad Pitt
+    value: 2
+  - emoji: "💍"
+    label: Denzel Washington
+    value: 1
+  order: desc
+  question: Number of marriages
+  source: approx. values, verify before use
+  unit: marriages

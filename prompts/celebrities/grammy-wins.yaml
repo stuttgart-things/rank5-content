@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: grammy-wins-easy
+spec:
+  difficulty: 1
+  goal: Meiste Gewinne zuerst
+  hint: Beyoncé führt mit riesigem Vorsprung; Künstler ohne Grammy bilden das Ende.
+  items:
+  - emoji: "🎵"
+    label: Beyoncé
+    value: 32
+  - emoji: "🎵"
+    label: Adele
+    value: 16
+  - emoji: "🎵"
+    label: Usher
+    value: 8
+  - emoji: "🎵"
+    label: Ed Sheeran
+    value: 4
+  - emoji: "🚫"
+    label: Katy Perry
+    value: 0
+  order: desc
+  question: Grammy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Grammys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: grammy-wins-easy-en
+spec:
+  difficulty: 1
+  goal: Most wins first
+  hint: Beyoncé leads by a huge margin; artists without a Grammy trail at the end.
+  items:
+  - emoji: "🎵"
+    label: Beyoncé
+    value: 32
+  - emoji: "🎵"
+    label: Adele
+    value: 16
+  - emoji: "🎵"
+    label: Usher
+    value: 8
+  - emoji: "🎵"
+    label: Ed Sheeran
+    value: 4
+  - emoji: "🚫"
+    label: Katy Perry
+    value: 0
+  order: desc
+  question: Grammy wins
+  source: approx. values, verify before use
+  unit: Grammys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: grammy-wins-hard
+spec:
+  difficulty: 3
+  goal: Meiste Gewinne zuerst
+  hint: 'Sehr enger Bereich: 0 bis 4 Grammys; oft entscheidet nur ein einziger Gewinn.'
+  items:
+  - emoji: "🎵"
+    label: Lizzo
+    value: 4
+  - emoji: "🎵"
+    label: Olivia Rodrigo
+    value: 3
+  - emoji: "🎵"
+    label: Justin Bieber
+    value: 2
+  - emoji: "🎵"
+    label: Doja Cat
+    value: 1
+  - emoji: "🚫"
+    label: Katy Perry
+    value: 0
+  order: desc
+  question: Grammy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Grammys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: grammy-wins-hard-en
+spec:
+  difficulty: 3
+  goal: Most wins first
+  hint: 'Very tight range: 0 to 4 Grammys; often a single win decides the order.'
+  items:
+  - emoji: "🎵"
+    label: Lizzo
+    value: 4
+  - emoji: "🎵"
+    label: Olivia Rodrigo
+    value: 3
+  - emoji: "🎵"
+    label: Justin Bieber
+    value: 2
+  - emoji: "🎵"
+    label: Doja Cat
+    value: 1
+  - emoji: "🚫"
+    label: Katy Perry
+    value: 0
+  order: desc
+  question: Grammy wins
+  source: approx. values, verify before use
+  unit: Grammys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: grammy-wins-medium
+spec:
+  difficulty: 2
+  goal: Meiste Gewinne zuerst
+  hint: Alle haben Grammys gewonnen, aber keiner nähert sich den Rekordwerten.
+  items:
+  - emoji: "🎵"
+    label: Justin Timberlake
+    value: 10
+  - emoji: "🎵"
+    label: Usher
+    value: 8
+  - emoji: "🎵"
+    label: Whitney Houston
+    value: 6
+  - emoji: "🎵"
+    label: Ed Sheeran
+    value: 4
+  - emoji: "🎵"
+    label: Jazmine Sullivan
+    value: 2
+  order: desc
+  question: Grammy-Gewinne
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Grammys
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: grammy-wins-medium-en
+spec:
+  difficulty: 2
+  goal: Most wins first
+  hint: All have won Grammys, but none approach the all-time record highs.
+  items:
+  - emoji: "🎵"
+    label: Justin Timberlake
+    value: 10
+  - emoji: "🎵"
+    label: Usher
+    value: 8
+  - emoji: "🎵"
+    label: Whitney Houston
+    value: 6
+  - emoji: "🎵"
+    label: Ed Sheeran
+    value: 4
+  - emoji: "🎵"
+    label: Jazmine Sullivan
+    value: 2
+  order: desc
+  question: Grammy wins
+  source: approx. values, verify before use
+  unit: Grammys

@@ -1,0 +1,199 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: directing-credits-easy
+spec:
+  difficulty: 1
+  goal: Meiste Regiearbeiten zuerst
+  hint: Legenden wie Allen und Eastwood führen; reine Schauspieler schließen mit 0
+    ab.
+  items:
+  - emoji: "🎬"
+    label: Woody Allen
+    value: 50
+  - emoji: "🎬"
+    label: Clint Eastwood
+    value: 40
+  - emoji: "🎬"
+    label: Ron Howard
+    value: 25
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  order: desc
+  question: Regiearbeiten (Kinofilme)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: directing-credits-easy-en
+spec:
+  difficulty: 1
+  goal: Most directing credits first
+  hint: Legends like Allen and Eastwood lead; pure actors trail with zero.
+  items:
+  - emoji: "🎬"
+    label: Woody Allen
+    value: 50
+  - emoji: "🎬"
+    label: Clint Eastwood
+    value: 40
+  - emoji: "🎬"
+    label: Ron Howard
+    value: 25
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  order: desc
+  question: Directing credits (feature films)
+  source: approx. values, verify before use
+  unit: films
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: directing-credits-hard
+spec:
+  difficulty: 3
+  goal: Meiste Regiearbeiten zuerst
+  hint: 'Sehr enger Bereich: 0 bis 4 Filme; Unterschiede oft nur ein einziger Film.'
+  items:
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Jordan Peele
+    value: 3
+  - emoji: "🎬"
+    label: Bradley Cooper
+    value: 2
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Regiearbeiten (Kinofilme)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: directing-credits-hard-en
+spec:
+  difficulty: 3
+  goal: Most directing credits first
+  hint: 'Very tight range: 0 to 4 films; differences often just a single film.'
+  items:
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Jordan Peele
+    value: 3
+  - emoji: "🎬"
+    label: Bradley Cooper
+    value: 2
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: Directing credits (feature films)
+  source: approx. values, verify before use
+  unit: films
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: directing-credits-medium
+spec:
+  difficulty: 2
+  goal: Meiste Regiearbeiten zuerst
+  hint: Alle sind Schauspieler-Regisseure mit 1–10 Filmen; keine Extremen wie 50 oder
+    0.
+  items:
+  - emoji: "🎬"
+    label: Ben Stiller
+    value: 10
+  - emoji: "🎬"
+    label: Taika Waititi
+    value: 7
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Bradley Cooper
+    value: 2
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  order: desc
+  question: Regiearbeiten (Kinofilme)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: directing-credits-medium-en
+spec:
+  difficulty: 2
+  goal: Most directing credits first
+  hint: All are actor-directors with 1–10 films; no extremes like 50 or 0.
+  items:
+  - emoji: "🎬"
+    label: Ben Stiller
+    value: 10
+  - emoji: "🎬"
+    label: Taika Waititi
+    value: 7
+  - emoji: "🎬"
+    label: Ryan Coogler
+    value: 4
+  - emoji: "🎬"
+    label: Bradley Cooper
+    value: 2
+  - emoji: "🎬"
+    label: Drew Barrymore
+    value: 1
+  order: desc
+  question: Directing credits (feature films)
+  source: approx. values, verify before use
+  unit: films

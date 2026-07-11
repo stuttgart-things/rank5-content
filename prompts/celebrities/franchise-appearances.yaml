@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: franchise-appearances-easy
+spec:
+  difficulty: 1
+  goal: Meiste Auftritte zuerst
+  hint: Samuel L. Jackson führt das MCU-Ranking an; Nicht-MCU-Stars stehen bei 0.
+  items:
+  - emoji: "🦸"
+    label: Samuel L. Jackson
+    value: 11
+  - emoji: "🦸"
+    label: Mark Ruffalo
+    value: 7
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 4
+  - emoji: "🦸"
+    label: T.I.
+    value: 2
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: MCU-Filmauftritte
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: franchise-appearances-easy-en
+spec:
+  difficulty: 1
+  goal: Most appearances first
+  hint: Samuel L. Jackson tops the MCU list; non-MCU stars sit at zero.
+  items:
+  - emoji: "🦸"
+    label: Samuel L. Jackson
+    value: 11
+  - emoji: "🦸"
+    label: Mark Ruffalo
+    value: 7
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 4
+  - emoji: "🦸"
+    label: T.I.
+    value: 2
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: MCU film appearances
+  source: approx. values, verify before use
+  unit: films
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: franchise-appearances-hard
+spec:
+  difficulty: 3
+  goal: Meiste Auftritte zuerst
+  hint: 'Enge Gruppe: 0 bis 4 Auftritte; feine Unterschiede entscheiden.'
+  items:
+  - emoji: "🦸"
+    label: Evangeline Lilly
+    value: 4
+  - emoji: "🦸"
+    label: Michelle Pfeiffer
+    value: 3
+  - emoji: "🦸"
+    label: T.I.
+    value: 2
+  - emoji: "🦸"
+    label: Liv Tyler
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: MCU-Filmauftritte
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: franchise-appearances-hard-en
+spec:
+  difficulty: 3
+  goal: Most appearances first
+  hint: 'Tight cluster: 0 to 4 appearances; fine differences decide the order.'
+  items:
+  - emoji: "🦸"
+    label: Evangeline Lilly
+    value: 4
+  - emoji: "🦸"
+    label: Michelle Pfeiffer
+    value: 3
+  - emoji: "🦸"
+    label: T.I.
+    value: 2
+  - emoji: "🦸"
+    label: Liv Tyler
+    value: 1
+  - emoji: "🚫"
+    label: Leonardo DiCaprio
+    value: 0
+  order: desc
+  question: MCU film appearances
+  source: approx. values, verify before use
+  unit: films
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: franchise-appearances-medium
+spec:
+  difficulty: 2
+  goal: Meiste Auftritte zuerst
+  hint: Alle sind MCU-Stars mit 2–6 Auftritten; keine 11 oder 0.
+  items:
+  - emoji: "🦸"
+    label: Tom Holland
+    value: 6
+  - emoji: "🦸"
+    label: Paul Rudd
+    value: 5
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 4
+  - emoji: "🦸"
+    label: Michael Peña
+    value: 3
+  - emoji: "🦸"
+    label: David Dastmalchian
+    value: 2
+  order: desc
+  question: MCU-Filmauftritte
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: franchise-appearances-medium-en
+spec:
+  difficulty: 2
+  goal: Most appearances first
+  hint: All are MCU stars with 2–6 appearances; no 11 or 0.
+  items:
+  - emoji: "🦸"
+    label: Tom Holland
+    value: 6
+  - emoji: "🦸"
+    label: Paul Rudd
+    value: 5
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 4
+  - emoji: "🦸"
+    label: Michael Peña
+    value: 3
+  - emoji: "🦸"
+    label: David Dastmalchian
+    value: 2
+  order: desc
+  question: MCU film appearances
+  source: approx. values, verify before use
+  unit: films
