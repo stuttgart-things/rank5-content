@@ -25,18 +25,37 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > de-leicht, de-mittel, de-schwer, en-leicht, en-mittel, en-schwer.
 >
 > **Schwierigkeit gestalten** (gleiche Richtung, nur andere Items) — die Wertabstände
-> werden von leicht → schwer **monoton enger**:
-> - **leicht:** bekannte Items, **weite** Spreizung (Größenordnungen auseinander) —
->   quasi selbsterklärend zu ordnen.
-> - **mittel:** Items in einem **mittleren Band**, Werte spürbar **enger als bei
->   leicht** — **KEINE Mischung aus Extremen** (nicht das Schärfste/Höchste zusammen
->   mit dem Mildesten/Kleinsten). Weniger ikonisch. Muss klar **schwerer als leicht**,
->   aber **leichter als schwer** sein.
-> - **schwer:** obskure Items, **enger Cluster** dicht beieinanderliegender Werte —
->   kaum auseinanderzuhalten.
-> - **Gegencheck:** leicht klar leichter zu ordnen als mittel; mittel klar leichter
->   als schwer. (Häufiger Fehler: „mittel" mischt Extreme und wird dadurch *leichter*
->   als „leicht" — vermeiden.)
+> werden von leicht → schwer **monoton enger**. Nutze **messbare Spreizungs-Ziele**
+> (Spanne = größter − kleinster Wert; „Abstand" = Differenz zweier im Wert benachbarter
+> Items):
+> - **leicht:** bekannte Items, **weite** Spreizung — **kleinster Abstand ≥ 20 % der
+>   Spanne** (Faustregel: jeder Wert grob **2× oder mehr** vom nächsten). Quasi
+>   selbsterklärend zu ordnen.
+> - **mittel:** mittleres Band, spürbar enger als leicht — **kleinster Abstand ~8–15 %
+>   der Spanne**. **KEINE Mischung aus Extremen** (nicht das Höchste zusammen mit dem
+>   Kleinsten). Weniger ikonisch. Klar schwerer als leicht, klar leichter als schwer.
+> - **schwer:** obskure Items, **enger Cluster** — darf dicht sein, aber **nie zwei
+>   Werte praktisch gleichauf** (kleinster Abstand **≥ 2 % der Spanne**), sonst ist die
+>   Reihenfolge Glückssache statt Wissen.
+> - **Gegencheck:** leicht klar leichter zu ordnen als mittel; mittel klar leichter als
+>   schwer. (Häufiger Fehler: „mittel" mischt Extreme und wird dadurch *leichter* als
+>   „leicht" — vermeiden.)
+>
+> **Themen-/Attributwahl (entscheidend!):** Wähle für **leicht/mittel** Attribute,
+> deren reale Top-5 **von Natur aus weit auseinanderliegen** — am besten über
+> **Größenordnungen** (Flusslängen, Tiergewichte, Einwohnerzahlen, Baujahre weit
+> gestreut, Preise von Cent bis Tausende). **MEIDE Attribute, deren Kandidaten real
+> dicht clustern** und deshalb kaum trennbar sind — z. B. **Oscar-Nominierungen**
+> (meist 1–6), **Vermögen ähnlich prominenter Stars**, **Instagram-Follower von
+> Top-Promis**, knappe Sport-Statistiken. Solche eng-clusternden Attribute taugen
+> **höchstens für schwer**, oft gar nicht. Lässt sich ein Attribut für leicht/mittel
+> **nicht klar spreizen, wähle ein anderes Attribut** (nicht nur andere Items).
+>
+> **Wichtig:** Der Generator **verwirft Themen automatisch**, sobald ein Dokument
+> **zwei praktisch gleiche Werte** enthält (kleinster Abstand < 2 % der Spanne) — die
+> sind reine Glückssache und gehören in keine Stufe. Die messbaren Stufen-Ziele oben
+> sind zusätzlich verbindlich (nur nicht hart erzwungen); eng liegende leicht/mittel-
+> Fragen werden in der Redaktion (`/fragen`) mit „eng" markiert.
 >
 > **Harte Regeln (sonst Validierungsfehler):**
 > - Genau **5 Items** pro Dokument.
@@ -138,11 +157,11 @@ spec:
   order: desc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Wodka",  value: 40,  emoji: "🥃" }
-    - { label: "Wein",   value: 12,  emoji: "🍷" }
-    - { label: "Sekt",   value: 11,  emoji: "🥂" }
-    - { label: "Bier",   value: 5,   emoji: "🍺" }
-    - { label: "Radler", value: 2.5, emoji: "🧃" }
+    - { label: "Wodka",       value: 40,  emoji: "🥃" }
+    - { label: "Wein",        value: 12,  emoji: "🍷" }
+    - { label: "Bier",        value: 5,   emoji: "🍺" }
+    - { label: "Radler",      value: 2.5, emoji: "🧃" }
+    - { label: "Alkoholfrei", value: 0.5, emoji: "🚫" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -195,11 +214,11 @@ spec:
   order: desc
   source: "approx. values, verify before use"
   items:
-    - { label: "Vodka",  value: 40,  emoji: "🥃" }
-    - { label: "Wine",   value: 12,  emoji: "🍷" }
-    - { label: "Sparkling wine", value: 11, emoji: "🥂" }
-    - { label: "Beer",   value: 5,   emoji: "🍺" }
-    - { label: "Shandy", value: 2.5, emoji: "🧃" }
+    - { label: "Vodka",        value: 40,  emoji: "🥃" }
+    - { label: "Wine",         value: 12,  emoji: "🍷" }
+    - { label: "Beer",         value: 5,   emoji: "🍺" }
+    - { label: "Shandy",       value: 2.5, emoji: "🧃" }
+    - { label: "Alcohol-free", value: 0.5, emoji: "🚫" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
