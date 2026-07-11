@@ -1,0 +1,199 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: number-of-children-easy
+spec:
+  difficulty: 1
+  goal: Meiste Kinder zuerst
+  hint: Große Patchwork-Familien (Cannon, DMX) vs. kinderlose Stars – die Spreizung
+    ist riesig.
+  items:
+  - emoji: "👶"
+    label: DMX
+    value: 15
+  - emoji: "👶"
+    label: Mia Farrow
+    value: 14
+  - emoji: "👶"
+    label: Nick Cannon
+    value: 12
+  - emoji: "👶"
+    label: Eddie Murphy
+    value: 10
+  - emoji: "🚫"
+    label: Oprah Winfrey
+    value: 0
+  order: desc
+  question: Anzahl Kinder
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Kinder
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: number-of-children-easy-en
+spec:
+  difficulty: 1
+  goal: Most children first
+  hint: Huge blended families (Cannon, DMX) vs. child-free stars – massive spread.
+  items:
+  - emoji: "👶"
+    label: DMX
+    value: 15
+  - emoji: "👶"
+    label: Mia Farrow
+    value: 14
+  - emoji: "👶"
+    label: Nick Cannon
+    value: 12
+  - emoji: "👶"
+    label: Eddie Murphy
+    value: 10
+  - emoji: "🚫"
+    label: Oprah Winfrey
+    value: 0
+  order: desc
+  question: Number of children
+  source: approx. values, verify before use
+  unit: children
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: number-of-children-hard
+spec:
+  difficulty: 3
+  goal: Meiste Kinder zuerst
+  hint: Ikonen der Filmgeschichte mit 3–7 Kindern – die genauen Zahlen kennen nur
+    Fans.
+  items:
+  - emoji: "👶"
+    label: Kevin Costner
+    value: 7
+  - emoji: "👶"
+    label: Robert De Niro
+    value: 6
+  - emoji: "👶"
+    label: Jack Nicholson
+    value: 5
+  - emoji: "👶"
+    label: Al Pacino
+    value: 4
+  - emoji: "👶"
+    label: Michael Douglas
+    value: 3
+  order: desc
+  question: Anzahl Kinder
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Kinder
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: number-of-children-hard-en
+spec:
+  difficulty: 3
+  goal: Most children first
+  hint: Screen legends with 3–7 kids – exact counts are trivia even for fans.
+  items:
+  - emoji: "👶"
+    label: Kevin Costner
+    value: 7
+  - emoji: "👶"
+    label: Robert De Niro
+    value: 6
+  - emoji: "👶"
+    label: Jack Nicholson
+    value: 5
+  - emoji: "👶"
+    label: Al Pacino
+    value: 4
+  - emoji: "👶"
+    label: Michael Douglas
+    value: 3
+  order: desc
+  question: Number of children
+  source: approx. values, verify before use
+  unit: children
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: number-of-children-medium
+spec:
+  difficulty: 2
+  goal: Meiste Kinder zuerst
+  hint: Alle liegen zwischen 3 und 7 – keine Extremen, die das Sortieren trivial machen.
+  items:
+  - emoji: "👶"
+    label: Kelsey Grammer
+    value: 7
+  - emoji: "👶"
+    label: Angelina Jolie
+    value: 6
+  - emoji: "👶"
+    label: Larry King
+    value: 5
+  - emoji: "👶"
+    label: David Beckham
+    value: 4
+  - emoji: "👶"
+    label: Will Smith
+    value: 3
+  order: desc
+  question: Anzahl Kinder
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Kinder
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: number-of-children-medium-en
+spec:
+  difficulty: 2
+  goal: Most children first
+  hint: All between 3 and 7 – no extremes to make ordering trivial.
+  items:
+  - emoji: "👶"
+    label: Kelsey Grammer
+    value: 7
+  - emoji: "👶"
+    label: Angelina Jolie
+    value: 6
+  - emoji: "👶"
+    label: Larry King
+    value: 5
+  - emoji: "👶"
+    label: David Beckham
+    value: 4
+  - emoji: "👶"
+    label: Will Smith
+    value: 3
+  order: desc
+  question: Number of children
+  source: approx. values, verify before use
+  unit: children
