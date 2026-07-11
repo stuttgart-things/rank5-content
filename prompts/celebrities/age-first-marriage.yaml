@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-marriage-easy
+spec:
+  difficulty: 1
+  goal: Jüngste zuerst
+  hint: In alten Hollywood-Zeiten heirateten Stars oft noch als Teenager.
+  items:
+  - emoji: "💍"
+    label: Elizabeth Taylor
+    value: 18
+  - emoji: "💍"
+    label: Tatum O'Neal
+    value: 20
+  - emoji: "💍"
+    label: Kevin Costner
+    value: 23
+  - emoji: "💍"
+    label: Christian Bale
+    value: 29
+  - emoji: "💍"
+    label: George Clooney
+    value: 53
+  order: asc
+  question: Alter bei erster Heirat
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-marriage-easy-en
+spec:
+  difficulty: 1
+  goal: Youngest first
+  hint: In old Hollywood, stars often married as teenagers.
+  items:
+  - emoji: "💍"
+    label: Elizabeth Taylor
+    value: 18
+  - emoji: "💍"
+    label: Tatum O'Neal
+    value: 20
+  - emoji: "💍"
+    label: Kevin Costner
+    value: 23
+  - emoji: "💍"
+    label: Christian Bale
+    value: 29
+  - emoji: "💍"
+    label: George Clooney
+    value: 53
+  order: asc
+  question: Age at first marriage
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-marriage-hard
+spec:
+  difficulty: 3
+  goal: Jüngste zuerst
+  hint: Manche Charakterköpfe lassen sich lange Zeit bis zum Jawort.
+  items:
+  - emoji: "💍"
+    label: Clint Eastwood
+    value: 30
+  - emoji: "💍"
+    label: Sean Connery
+    value: 31
+  - emoji: "💍"
+    label: Brian Cox
+    value: 32
+  - emoji: "💍"
+    label: Robert De Niro
+    value: 33
+  - emoji: "💍"
+    label: Christopher Walken
+    value: 34
+  order: asc
+  question: Alter bei erster Heirat
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-marriage-hard-en
+spec:
+  difficulty: 3
+  goal: Youngest first
+  hint: Some characters take a long time before saying 'I do'.
+  items:
+  - emoji: "💍"
+    label: Clint Eastwood
+    value: 30
+  - emoji: "💍"
+    label: Sean Connery
+    value: 31
+  - emoji: "💍"
+    label: Brian Cox
+    value: 32
+  - emoji: "💍"
+    label: Robert De Niro
+    value: 33
+  - emoji: "💍"
+    label: Christopher Walken
+    value: 34
+  order: asc
+  question: Age at first marriage
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-marriage-medium
+spec:
+  difficulty: 2
+  goal: Jüngste zuerst
+  hint: Die meisten Prominenten heiraten heute Ende 20, Anfang 30.
+  items:
+  - emoji: "💍"
+    label: Will Smith
+    value: 25
+  - emoji: "💍"
+    label: Kirk Douglas
+    value: 26
+  - emoji: "💍"
+    label: Eddie Murphy
+    value: 27
+  - emoji: "💍"
+    label: Denzel Washington
+    value: 28
+  - emoji: "💍"
+    label: Ben Affleck
+    value: 32
+  order: asc
+  question: Alter bei erster Heirat
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-marriage-medium-en
+spec:
+  difficulty: 2
+  goal: Youngest first
+  hint: Most celebrities marry in their late 20s, early 30s today.
+  items:
+  - emoji: "💍"
+    label: Will Smith
+    value: 25
+  - emoji: "💍"
+    label: Kirk Douglas
+    value: 26
+  - emoji: "💍"
+    label: Eddie Murphy
+    value: 27
+  - emoji: "💍"
+    label: Denzel Washington
+    value: 28
+  - emoji: "💍"
+    label: Ben Affleck
+    value: 32
+  order: asc
+  question: Age at first marriage
+  source: approx. values, verify before use
+  unit: years

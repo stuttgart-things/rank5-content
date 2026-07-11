@@ -1,0 +1,197 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-nomination-easy
+spec:
+  difficulty: 1
+  goal: Jüngste zuerst
+  hint: Kinderstars wie Justin Henry oder Tatum O'Neal wurden sehr jung nominiert.
+  items:
+  - emoji: "👦"
+    label: Justin Henry
+    value: 8
+  - emoji: "👧"
+    label: Quvenzhané Wallis
+    value: 9
+  - emoji: "👧"
+    label: Tatum O'Neal
+    value: 10
+  - emoji: "👧"
+    label: Anna Paquin
+    value: 11
+  - emoji: "👧"
+    label: Saoirse Ronan
+    value: 13
+  order: asc
+  question: Alter bei erster Oscar-Nominierung (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-nomination-easy-en
+spec:
+  difficulty: 1
+  goal: Youngest first
+  hint: Child stars like Justin Henry or Tatum O'Neal were nominated very young.
+  items:
+  - emoji: "👦"
+    label: Justin Henry
+    value: 8
+  - emoji: "👧"
+    label: Quvenzhané Wallis
+    value: 9
+  - emoji: "👧"
+    label: Tatum O'Neal
+    value: 10
+  - emoji: "👧"
+    label: Anna Paquin
+    value: 11
+  - emoji: "👧"
+    label: Saoirse Ronan
+    value: 13
+  order: asc
+  question: Age at first Oscar nomination (acting)
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-nomination-hard
+spec:
+  difficulty: 3
+  goal: Jüngste zuerst
+  hint: Charakterdarsteller durchbrechen oft erst spät die Nominierungsbarriere.
+  items:
+  - emoji: "🎭"
+    label: Robert Duvall
+    value: 35
+  - emoji: "🎭"
+    label: Ernest Borgnine
+    value: 36
+  - emoji: "🎭"
+    label: Alan Arkin
+    value: 37
+  - emoji: "🎭"
+    label: Jeremy Renner
+    value: 38
+  - emoji: "🎭"
+    label: Bruce Dern
+    value: 42
+  order: asc
+  question: Alter bei erster Oscar-Nominierung (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-nomination-hard-en
+spec:
+  difficulty: 3
+  goal: Youngest first
+  hint: Character actors often break through the nomination barrier late.
+  items:
+  - emoji: "🎭"
+    label: Robert Duvall
+    value: 35
+  - emoji: "🎭"
+    label: Ernest Borgnine
+    value: 36
+  - emoji: "🎭"
+    label: Alan Arkin
+    value: 37
+  - emoji: "🎭"
+    label: Jeremy Renner
+    value: 38
+  - emoji: "🎭"
+    label: Bruce Dern
+    value: 42
+  order: asc
+  question: Age at first Oscar nomination (acting)
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-first-oscar-nomination-medium
+spec:
+  difficulty: 2
+  goal: Jüngste zuerst
+  hint: Viele heutige Stars erhielten ihre erste Nominierung in den frühen Zwanzigern.
+  items:
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 19
+  - emoji: "🎬"
+    label: Lucas Hedges
+    value: 20
+  - emoji: "🎬"
+    label: Timothée Chalamet
+    value: 22
+  - emoji: "🎬"
+    label: Jake Gyllenhaal
+    value: 25
+  - emoji: "🎬"
+    label: Daniel Kaluuya
+    value: 28
+  order: asc
+  question: Alter bei erster Oscar-Nominierung (Schauspiel)
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-first-oscar-nomination-medium-en
+spec:
+  difficulty: 2
+  goal: Youngest first
+  hint: Many of today's stars received their first nomination in their early twenties.
+  items:
+  - emoji: "🎬"
+    label: Leonardo DiCaprio
+    value: 19
+  - emoji: "🎬"
+    label: Lucas Hedges
+    value: 20
+  - emoji: "🎬"
+    label: Timothée Chalamet
+    value: 22
+  - emoji: "🎬"
+    label: Jake Gyllenhaal
+    value: 25
+  - emoji: "🎬"
+    label: Daniel Kaluuya
+    value: 28
+  order: asc
+  question: Age at first Oscar nomination (acting)
+  source: approx. values, verify before use
+  unit: years
