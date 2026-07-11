@@ -1,0 +1,201 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-at-death-easy
+spec:
+  difficulty: 1
+  goal: Höchstes Alter zuerst
+  hint: Legenden wie Kirk Douglas oder Betty White wurden sehr alt; frühe Tode wie
+    Heath Ledger sind die Ausnahme.
+  items:
+  - emoji: "👵"
+    label: Jeanne Calment
+    value: 122
+  - emoji: "🎬"
+    label: Kirk Douglas
+    value: 103
+  - emoji: "📺"
+    label: Betty White
+    value: 99
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 43
+  - emoji: "🃏"
+    label: Heath Ledger
+    value: 28
+  order: desc
+  question: Alter bei Tod
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-at-death-easy-en
+spec:
+  difficulty: 1
+  goal: Oldest first
+  hint: Legends like Kirk Douglas or Betty White lived very long; early deaths like
+    Heath Ledger are the exception.
+  items:
+  - emoji: "👵"
+    label: Jeanne Calment
+    value: 122
+  - emoji: "🎬"
+    label: Kirk Douglas
+    value: 103
+  - emoji: "📺"
+    label: Betty White
+    value: 99
+  - emoji: "🦸"
+    label: Chadwick Boseman
+    value: 43
+  - emoji: "🃏"
+    label: Heath Ledger
+    value: 28
+  order: desc
+  question: Age at death
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-at-death-hard
+spec:
+  difficulty: 3
+  goal: Höchstes Alter zuerst
+  hint: Charakterdarsteller der 70er–90er, alle zwischen 76 und 83 gestorben – kaum
+    auseinanderzuhalten.
+  items:
+  - emoji: "🎥"
+    label: Darren McGavin
+    value: 83
+  - emoji: "🎭"
+    label: Brian Dennehy
+    value: 81
+  - emoji: "🏆"
+    label: Jason Robards
+    value: 78
+  - emoji: "🎬"
+    label: Rod Steiger
+    value: 77
+  - emoji: "🕵️"
+    label: Martin Balsam
+    value: 76
+  order: desc
+  question: Alter bei Tod
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-at-death-hard-en
+spec:
+  difficulty: 3
+  goal: Oldest first
+  hint: Character actors of the 70s–90s, all died between 76 and 83 – barely distinguishable.
+  items:
+  - emoji: "🎥"
+    label: Darren McGavin
+    value: 83
+  - emoji: "🎭"
+    label: Brian Dennehy
+    value: 81
+  - emoji: "🏆"
+    label: Jason Robards
+    value: 78
+  - emoji: "🎬"
+    label: Rod Steiger
+    value: 77
+  - emoji: "🕵️"
+    label: Martin Balsam
+    value: 76
+  order: desc
+  question: Age at death
+  source: approx. values, verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: age-at-death-medium
+spec:
+  difficulty: 2
+  goal: Höchstes Alter zuerst
+  hint: Alle starben zwischen 79 und 94 – die großen Hollywood-Stars der Goldenen
+    Ära.
+  items:
+  - emoji: "🏆"
+    label: Sidney Poitier
+    value: 94
+  - emoji: "🕵️"
+    label: Angela Lansbury
+    value: 96
+  - emoji: "🎭"
+    label: Lauren Bacall
+    value: 89
+  - emoji: "🏎️"
+    label: Paul Newman
+    value: 83
+  - emoji: "💎"
+    label: Elizabeth Taylor
+    value: 79
+  order: desc
+  question: Alter bei Tod
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: age-at-death-medium-en
+spec:
+  difficulty: 2
+  goal: Oldest first
+  hint: All died between 79 and 96 – the great Hollywood stars of the Golden Age.
+  items:
+  - emoji: "🕵️"
+    label: Angela Lansbury
+    value: 96
+  - emoji: "🏆"
+    label: Sidney Poitier
+    value: 94
+  - emoji: "🎭"
+    label: Lauren Bacall
+    value: 89
+  - emoji: "🏎️"
+    label: Paul Newman
+    value: 83
+  - emoji: "💎"
+    label: Elizabeth Taylor
+    value: 79
+  order: desc
+  question: Age at death
+  source: approx. values, verify before use
+  unit: years

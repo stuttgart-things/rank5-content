@@ -1,0 +1,201 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: career-span-years-easy
+spec:
+  difficulty: 1
+  goal: Längste Karriere zuerst
+  hint: Ikonen wie Betty White oder Kirk Douglas arbeiteten über 80 Jahre; Newcomer
+    haben nur wenige Jahre.
+  items:
+  - emoji: "📺"
+    label: Betty White
+    value: 82
+  - emoji: "🎬"
+    label: Kirk Douglas
+    value: 80
+  - emoji: "🤠"
+    label: Clint Eastwood
+    value: 68
+  - emoji: "🏆"
+    label: Meryl Streep
+    value: 47
+  - emoji: "🏹"
+    label: Jennifer Lawrence
+    value: 18
+  order: desc
+  question: Karriere-Dauer
+  source: ca.-Werte (erstes bis letztes Film/TV-Credit), vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: career-span-years-easy-en
+spec:
+  difficulty: 1
+  goal: Longest career first
+  hint: Icons like Betty White or Kirk Douglas worked over 80 years; newcomers have
+    only a few years.
+  items:
+  - emoji: "📺"
+    label: Betty White
+    value: 82
+  - emoji: "🎬"
+    label: Kirk Douglas
+    value: 80
+  - emoji: "🤠"
+    label: Clint Eastwood
+    value: 68
+  - emoji: "🏆"
+    label: Meryl Streep
+    value: 47
+  - emoji: "🏹"
+    label: Jennifer Lawrence
+    value: 18
+  order: desc
+  question: Career span
+  source: approx. values (first to last film/TV credit), verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: career-span-years-hard
+spec:
+  difficulty: 3
+  goal: Längste Karriere zuerst
+  hint: Charakterdarsteller mit 38–44 Jahren Karriere – sehr enger Cluster, kaum auseinanderzuhalten.
+  items:
+  - emoji: "🎭"
+    label: John C. Reilly
+    value: 44
+  - emoji: "🏠"
+    label: William H. Macy
+    value: 43
+  - emoji: "🎬"
+    label: Steve Buscemi
+    value: 40
+  - emoji: "🏆"
+    label: Philip Seymour Hoffman
+    value: 39
+  - emoji: "🍷"
+    label: Paul Giamatti
+    value: 38
+  order: desc
+  question: Karriere-Dauer
+  source: ca.-Werte (erstes bis letztes Film/TV-Credit), vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: career-span-years-hard-en
+spec:
+  difficulty: 3
+  goal: Longest career first
+  hint: Character actors with 38–44 year careers – very tight cluster, barely distinguishable.
+  items:
+  - emoji: "🎭"
+    label: John C. Reilly
+    value: 44
+  - emoji: "🏠"
+    label: William H. Macy
+    value: 43
+  - emoji: "🎬"
+    label: Steve Buscemi
+    value: 40
+  - emoji: "🏆"
+    label: Philip Seymour Hoffman
+    value: 39
+  - emoji: "🍷"
+    label: Paul Giamatti
+    value: 38
+  order: desc
+  question: Career span
+  source: approx. values (first to last film/TV credit), verify before use
+  unit: years
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: de
+    status: testing
+  name: career-span-years-medium
+spec:
+  difficulty: 2
+  goal: Längste Karriere zuerst
+  hint: Etablierte Stars mit 40–55 Jahren Karriere – alle bekannt, aber die Unterschiede
+    sind enger.
+  items:
+  - emoji: "🎭"
+    label: Samuel L. Jackson
+    value: 52
+  - emoji: "🏆"
+    label: Tom Hanks
+    value: 44
+  - emoji: "🎬"
+    label: Denzel Washington
+    value: 43
+  - emoji: "🚢"
+    label: Leonardo DiCaprio
+    value: 33
+  - emoji: "👊"
+    label: Brad Pitt
+    value: 36
+  order: desc
+  question: Karriere-Dauer
+  source: ca.-Werte (erstes bis letztes Film/TV-Credit), vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: celebrities
+    lang: en
+    status: testing
+  name: career-span-years-medium-en
+spec:
+  difficulty: 2
+  goal: Longest career first
+  hint: Established stars with 40–55 year careers – all famous, but differences are
+    tighter.
+  items:
+  - emoji: "🎭"
+    label: Samuel L. Jackson
+    value: 52
+  - emoji: "🏆"
+    label: Tom Hanks
+    value: 44
+  - emoji: "🎬"
+    label: Denzel Washington
+    value: 43
+  - emoji: "👊"
+    label: Brad Pitt
+    value: 36
+  - emoji: "🚢"
+    label: Leonardo DiCaprio
+    value: 33
+  order: desc
+  question: Career span
+  source: approx. values (first to last film/TV credit), verify before use
+  unit: years
