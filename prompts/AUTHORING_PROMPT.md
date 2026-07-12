@@ -122,6 +122,18 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > „Ereignisse nach Jahr"), dann **lieber ganz weglassen** als wiederholen oder
 > willkürlich vergeben. Die Redaktion (`/fragen`) markiert wiederholte Emojis mit „Emojis".
 >
+> **Item-Pool-Modus (nur wenn ausdrücklich verlangt):** Statt der leicht/mittel/
+> schwer-Trios erzeugst du **einen Pool** je Thema: **ein Dokument je Sprache**
+> (de + en, identische Werte) mit **`labels.pool: "true"`**, **OHNE `difficulty`**,
+> und **12–15 Items** (nicht 5). Der Server leitet leicht/mittel/schwer beim Spielen
+> selbst ab (er wählt fünf Items passender Spreizung) — **du musst KEINE Stufen
+> ausbalancieren**. Nur eine einzige, saubere Liste realer Werte über eine **breite
+> Spanne** (viele Größenordnungen, damit sich sowohl weite als auch enge Fünfergruppen
+> bilden lassen). Alle Werte verschieden, alle Labels verschieden. `question`/`goal`/
+> `unit`/`order`/`source` wie sonst; `hint` optional. Beispiel-Kopf:
+> `metadata.labels: { category: geography, lang: de, status: testing, pool: "true" }`
+> und `spec:` **ohne** `difficulty`, mit 12–15 `items`.
+>
 > **Tipp (optional, empfohlen):** Ein kurzer spielerseitiger Hinweis im Feld
 > `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
 > **Sachverhalt**, der beim Einordnen hilft. **Ein Satz**, themenspezifisch,
