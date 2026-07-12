@@ -57,6 +57,20 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > sind zusätzlich verbindlich (nur nicht hart erzwungen); eng liegende leicht/mittel-
 > Fragen werden in der Redaktion (`/fragen`) mit „eng" markiert.
 >
+> **Jedes Dokument ist eigenständig — KEIN Copy-paste:** Jedes der 6 Dokumente
+> braucht **eigene Items mit unabhängig recherchierten Werten**. Verwende **nicht
+> dieselben Personen/Dinge mit denselben Werten über Schwierigkeitsstufen oder über
+> verschiedene Themen** hinweg. Beispiel für einen groben Fehler: „Alter beim ersten
+> BAFTA" und „Alter beim ersten SAG" mit **identischen** Rostern/Werten — das ist
+> faktisch unmöglich (anderer Preis, anderes Jahr, anderes Alter). Die Werte müssen
+> pro Frage wirklich zutreffen.
+>
+> **Rechenwerte vermeiden oder prüfen:** Attribute, die **Kopfrechnen** erfordern
+> (z. B. Alter = Gewinnjahr − Geburtsjahr), gehen oft schief. **Bevorzuge Attribute
+> mit direkt bekannter Zahl** (Fläche, Höhe, Einwohner, Verkäufe, Baujahr). Wenn doch
+> ein Rechenwert: nenne die beiden Quellzahlen (im Kopf) und **prüfe die Subtraktion**
+> je Item — und dass die reale Reihenfolge stimmt.
+>
 > **Harte Regeln (sonst Validierungsfehler):**
 > - Genau **5 Items** pro Dokument.
 > - Alle **5 `value` verschieden** (keine Gleichstände — Reihenfolge muss eindeutig sein).
@@ -90,11 +104,13 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Eigennamen sonst gleich lassen.
 >
 > **Emojis (optional):** `emoji` je Item ist optional. Wenn gesetzt, dann **je Item
-> ein eigenes, unterscheidbares** Emoji — es soll die 5 Kacheln auseinanderhalten
-> helfen. **Nicht dasselbe Emoji auf mehreren Items** (5× 🏔️ oder 4× 🌶️ bringt
-> nichts). Lässt sich für ein Thema kein sinnvolles, distinktes Emoji je Item finden
-> (z. B. „Berge nach Höhe", „Ereignisse nach Jahr"), dann **lieber ganz weglassen**
-> als wiederholen. Die Redaktion (`/fragen`) markiert wiederholte Emojis mit „Emojis".
+> ein eigenes, unterscheidbares** Emoji, das **zum konkreten Item passt** — es soll
+> die 5 Kacheln auseinanderhalten helfen. **Nicht dasselbe Emoji auf mehreren Items**
+> (5× 🏔️ oder 4× 🌶️ bringt nichts) und **kein rotierendes Deko-Set**, das auf jede
+> Frage dieselben 5 Emojis klebt (z. B. 🇬🇧 auf eine US-Person). Lässt sich für ein
+> Thema kein sinnvolles, distinktes Emoji je Item finden (z. B. „Berge nach Höhe",
+> „Ereignisse nach Jahr"), dann **lieber ganz weglassen** als wiederholen oder
+> willkürlich vergeben. Die Redaktion (`/fragen`) markiert wiederholte Emojis mit „Emojis".
 >
 > **Tipp (optional, empfohlen):** Ein kurzer spielerseitiger Hinweis im Feld
 > `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
