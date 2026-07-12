@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-europe
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Fläche"
+  goal: "Größte zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Frankreich",     value: 551695, emoji: "🇫🇷" }
+    - { label: "Spanien",        value: 505990, emoji: "🇪🇸" }
+    - { label: "Schweden",       value: 450295, emoji: "🇸🇪" }
+    - { label: "Norwegen",       value: 385207, emoji: "🇳🇴" }
+    - { label: "Deutschland",    value: 357600, emoji: "🇩🇪" }
+    - { label: "Finnland",       value: 338455, emoji: "🇫🇮" }
+    - { label: "Polen",          value: 312696, emoji: "🇵🇱" }
+    - { label: "Italien",        value: 301340, emoji: "🇮🇹" }
+    - { label: "Großbritannien", value: 243610, emoji: "🇬🇧" }
+    - { label: "Griechenland",   value: 131957, emoji: "🇬🇷" }
+    - { label: "Portugal",       value: 92212,  emoji: "🇵🇹" }
+    - { label: "Belgien",        value: 30528,  emoji: "🇧🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: country-area-europe-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Area"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "France",         value: 551695, emoji: "🇫🇷" }
+    - { label: "Spain",          value: 505990, emoji: "🇪🇸" }
+    - { label: "Sweden",         value: 450295, emoji: "🇸🇪" }
+    - { label: "Norway",         value: 385207, emoji: "🇳🇴" }
+    - { label: "Germany",        value: 357600, emoji: "🇩🇪" }
+    - { label: "Finland",        value: 338455, emoji: "🇫🇮" }
+    - { label: "Poland",         value: 312696, emoji: "🇵🇱" }
+    - { label: "Italy",          value: 301340, emoji: "🇮🇹" }
+    - { label: "United Kingdom", value: 243610, emoji: "🇬🇧" }
+    - { label: "Greece",         value: 131957, emoji: "🇬🇷" }
+    - { label: "Portugal",       value: 92212,  emoji: "🇵🇹" }
+    - { label: "Belgium",        value: 30528,  emoji: "🇧🇪" }
