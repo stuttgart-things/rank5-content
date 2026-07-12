@@ -51,6 +51,16 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > **höchstens für schwer**, oft gar nicht. Lässt sich ein Attribut für leicht/mittel
 > **nicht klar spreizen, wähle ein anderes Attribut** (nicht nur andere Items).
 >
+> **Markt/Bekanntheit (wichtig für den deutschen Markt):** Die Items müssen dem
+> **Zielpublikum der Sprache** bekannt sein. Für **deutsche** Fragen: **im
+> deutschsprachigen Raum bekannte** oder **international berühmte** Items wählen —
+> **KEINE US-Detail-Prominenz**, die hier niemand kennt (z. B. obskure SAG-Gewinner,
+> US-Reality-Stars). AAA-Weltstars gehen, aber sobald es zu speziell wird, lieber ein
+> Item wählen, das hier wirklich geläufig ist (deutsche/europäische Sportler:innen,
+> Musik, Politik, Geografie, Marken). Für **englische** Fragen international bekannte
+> Items. Eine Frage muss nicht in beiden Sprachen dieselben Items haben, wenn ein
+> Thema in einem Markt bekannter ist — Bekanntheit vor 1:1-Übersetzung.
+>
 > **Wichtig:** Der Generator **verwirft Themen automatisch**, sobald ein Dokument
 > **zwei praktisch gleiche Werte** enthält (kleinster Abstand < 2 % der Spanne) — die
 > sind reine Glückssache und gehören in keine Stufe. Die messbaren Stufen-Ziele oben
