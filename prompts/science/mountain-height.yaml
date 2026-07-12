@@ -12,11 +12,11 @@ spec:
   source: "ca.-Werte, vor Einsatz verifizieren"
   hint: "Der Everest überragt alles; deutsche Berge wie der Brocken sind vergleichsweise niedrig."
   items:
-    - { label: "Mount Everest",   value: 8849, emoji: "🏔️" }
-    - { label: "Kilimandscharo",  value: 5895, emoji: "🌋" }
-    - { label: "Mont Blanc",      value: 4806, emoji: "🏔️" }
-    - { label: "Zugspitze",       value: 2962, emoji: "⛰️" }
-    - { label: "Brocken",         value: 1141, emoji: "⛰️" }
+    - { label: "Mount Everest",  value: 8849 }
+    - { label: "Kilimandscharo", value: 5895 }
+    - { label: "Mont Blanc",     value: 4806 }
+    - { label: "Zugspitze",      value: 2962 }
+    - { label: "Brocken",        value: 1141 }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -32,11 +32,11 @@ spec:
   source: "ca.-Werte, vor Einsatz verifizieren"
   hint: "Bekannte Alpengipfel dicht gestaffelt — alle in den Viertausendern, außer dem Nachzügler."
   items:
-    - { label: "Matterhorn",    value: 4478, emoji: "🏔️" }
-    - { label: "Jungfrau",      value: 4158, emoji: "🏔️" }
-    - { label: "Eiger",         value: 3967, emoji: "🏔️" }
-    - { label: "Großglockner",  value: 3798, emoji: "🏔️" }
-    - { label: "Watzmann",      value: 2713, emoji: "⛰️" }
+    - { label: "Matterhorn",   value: 4478 }
+    - { label: "Jungfrau",     value: 4158 }
+    - { label: "Eiger",        value: 3967 }
+    - { label: "Großglockner", value: 3798 }
+    - { label: "Watzmann",     value: 2713 }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -52,11 +52,11 @@ spec:
   source: "ca.-Werte, vor Einsatz verifizieren"
   hint: "Die höchsten Achttausender liegen nur wenige Meter auseinander."
   items:
-    - { label: "K2",            value: 8611, emoji: "🏔️" }
-    - { label: "Kangchendzönga", value: 8586, emoji: "🏔️" }
-    - { label: "Lhotse",        value: 8516, emoji: "🏔️" }
-    - { label: "Makalu",        value: 8485, emoji: "🏔️" }
-    - { label: "Cho Oyu",       value: 8188, emoji: "🏔️" }
+    - { label: "K2",             value: 8611 }
+    - { label: "Kangchendzönga", value: 8586 }
+    - { label: "Lhotse",         value: 8516 }
+    - { label: "Makalu",         value: 8485 }
+    - { label: "Cho Oyu",        value: 8188 }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -72,11 +72,11 @@ spec:
   source: "approx. values, verify before use"
   hint: "Everest towers over everything; peaks like the Brocken are comparatively low."
   items:
-    - { label: "Mount Everest", value: 8849, emoji: "🏔️" }
-    - { label: "Kilimanjaro",   value: 5895, emoji: "🌋" }
-    - { label: "Mont Blanc",    value: 4806, emoji: "🏔️" }
-    - { label: "Zugspitze",     value: 2962, emoji: "⛰️" }
-    - { label: "Brocken",       value: 1141, emoji: "⛰️" }
+    - { label: "Mount Everest", value: 8849 }
+    - { label: "Kilimanjaro",   value: 5895 }
+    - { label: "Mont Blanc",    value: 4806 }
+    - { label: "Zugspitze",     value: 2962 }
+    - { label: "Brocken",       value: 1141 }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -92,11 +92,11 @@ spec:
   source: "approx. values, verify before use"
   hint: "Famous Alpine summits packed close — all four-thousanders except the straggler."
   items:
-    - { label: "Matterhorn",   value: 4478, emoji: "🏔️" }
-    - { label: "Jungfrau",     value: 4158, emoji: "🏔️" }
-    - { label: "Eiger",        value: 3967, emoji: "🏔️" }
-    - { label: "Grossglockner", value: 3798, emoji: "🏔️" }
-    - { label: "Watzmann",     value: 2713, emoji: "⛰️" }
+    - { label: "Matterhorn",    value: 4478 }
+    - { label: "Jungfrau",      value: 4158 }
+    - { label: "Eiger",         value: 3967 }
+    - { label: "Grossglockner", value: 3798 }
+    - { label: "Watzmann",      value: 2713 }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -112,8 +112,8 @@ spec:
   source: "approx. values, verify before use"
   hint: "The highest eight-thousanders sit only a few metres apart."
   items:
-    - { label: "K2",           value: 8611, emoji: "🏔️" }
-    - { label: "Kangchenjunga", value: 8586, emoji: "🏔️" }
-    - { label: "Lhotse",       value: 8516, emoji: "🏔️" }
-    - { label: "Makalu",       value: 8485, emoji: "🏔️" }
-    - { label: "Cho Oyu",      value: 8188, emoji: "🏔️" }
+    - { label: "K2",            value: 8611 }
+    - { label: "Kangchenjunga", value: 8586 }
+    - { label: "Lhotse",        value: 8516 }
+    - { label: "Makalu",        value: 8485 }
+    - { label: "Cho Oyu",       value: 8188 }

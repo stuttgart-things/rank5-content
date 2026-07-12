@@ -11,11 +11,11 @@ spec:
   source: "Jahreszahlen, vor Einsatz verifizieren"
   hint: "Große Umbrüche über Jahrhunderte — von der frühen Neuzeit bis ins Smartphone-Zeitalter."
   items:
-    - { label: "Entdeckung Amerikas", value: 1492, emoji: "📅" }
-    - { label: "Französische Revolution", value: 1789, emoji: "📅" }
-    - { label: "Untergang der Titanic", value: 1912, emoji: "📅" }
-    - { label: "Erste Mondlandung", value: 1969, emoji: "📅" }
-    - { label: "Einführung des iPhones", value: 2007, emoji: "📅" }
+    - { label: "Entdeckung Amerikas", value: 1492, emoji: "🧭" }
+    - { label: "Französische Revolution", value: 1789, emoji: "⚔️" }
+    - { label: "Untergang der Titanic", value: 1912, emoji: "🚢" }
+    - { label: "Erste Mondlandung", value: 1969, emoji: "🌕" }
+    - { label: "Einführung des iPhones", value: 2007, emoji: "📱" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -30,11 +30,11 @@ spec:
   source: "Jahreszahlen, vor Einsatz verifizieren"
   hint: "Meilensteine des 20. Jahrhunderts — Jahrzehnte statt Jahrhunderte auseinander."
   items:
-    - { label: "Ende des 1. Weltkriegs", value: 1918, emoji: "📅" }
-    - { label: "Ende des 2. Weltkriegs", value: 1945, emoji: "📅" }
-    - { label: "Bau der Berliner Mauer", value: 1961, emoji: "📅" }
-    - { label: "Fall der Berliner Mauer", value: 1989, emoji: "📅" }
-    - { label: "Euro-Bargeld eingeführt", value: 2002, emoji: "📅" }
+    - { label: "Ende des 1. Weltkriegs", value: 1918, emoji: "🕊️" }
+    - { label: "Ende des 2. Weltkriegs", value: 1945, emoji: "🎖️" }
+    - { label: "Bau der Berliner Mauer", value: 1961, emoji: "🧱" }
+    - { label: "Fall der Berliner Mauer", value: 1989, emoji: "🔨" }
+    - { label: "Euro-Bargeld eingeführt", value: 2002, emoji: "💶" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -49,11 +49,11 @@ spec:
   source: "Jahreszahlen, vor Einsatz verifizieren"
   hint: "Internet-Gründungen dicht beieinander — oft nur ein Jahr Unterschied."
   items:
-    - { label: "Gründung von Google", value: 1998, emoji: "📅" }
-    - { label: "Start von Wikipedia", value: 2001, emoji: "📅" }
-    - { label: "Start von Facebook", value: 2004, emoji: "📅" }
-    - { label: "Start von YouTube", value: 2005, emoji: "📅" }
-    - { label: "Start von Twitter", value: 2006, emoji: "📅" }
+    - { label: "Gründung von Google", value: 1998, emoji: "🔍" }
+    - { label: "Start von Wikipedia", value: 2001, emoji: "📖" }
+    - { label: "Start von Facebook", value: 2004, emoji: "👍" }
+    - { label: "Start von YouTube", value: 2005, emoji: "▶️" }
+    - { label: "Start von Twitter", value: 2006, emoji: "🐦" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -68,11 +68,11 @@ spec:
   source: "years, verify before use"
   hint: "Great turning points across centuries — from the early modern era to the smartphone age."
   items:
-    - { label: "Discovery of America", value: 1492, emoji: "📅" }
-    - { label: "French Revolution", value: 1789, emoji: "📅" }
-    - { label: "Sinking of the Titanic", value: 1912, emoji: "📅" }
-    - { label: "First Moon landing", value: 1969, emoji: "📅" }
-    - { label: "iPhone launch", value: 2007, emoji: "📅" }
+    - { label: "Discovery of America", value: 1492, emoji: "🧭" }
+    - { label: "French Revolution", value: 1789, emoji: "⚔️" }
+    - { label: "Sinking of the Titanic", value: 1912, emoji: "🚢" }
+    - { label: "First Moon landing", value: 1969, emoji: "🌕" }
+    - { label: "iPhone launch", value: 2007, emoji: "📱" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -87,11 +87,11 @@ spec:
   source: "years, verify before use"
   hint: "Milestones of the 20th century — decades rather than centuries apart."
   items:
-    - { label: "End of World War I", value: 1918, emoji: "📅" }
-    - { label: "End of World War II", value: 1945, emoji: "📅" }
-    - { label: "Berlin Wall built", value: 1961, emoji: "📅" }
-    - { label: "Berlin Wall falls", value: 1989, emoji: "📅" }
-    - { label: "Euro cash introduced", value: 2002, emoji: "📅" }
+    - { label: "End of World War I", value: 1918, emoji: "🕊️" }
+    - { label: "End of World War II", value: 1945, emoji: "🎖️" }
+    - { label: "Berlin Wall built", value: 1961, emoji: "🧱" }
+    - { label: "Berlin Wall falls", value: 1989, emoji: "🔨" }
+    - { label: "Euro cash introduced", value: 2002, emoji: "💶" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -106,8 +106,8 @@ spec:
   source: "years, verify before use"
   hint: "Internet launches bunched together — often just one year apart."
   items:
-    - { label: "Google founded", value: 1998, emoji: "📅" }
-    - { label: "Wikipedia launches", value: 2001, emoji: "📅" }
-    - { label: "Facebook launches", value: 2004, emoji: "📅" }
-    - { label: "YouTube launches", value: 2005, emoji: "📅" }
-    - { label: "Twitter launches", value: 2006, emoji: "📅" }
+    - { label: "Google founded", value: 1998, emoji: "🔍" }
+    - { label: "Wikipedia launches", value: 2001, emoji: "📖" }
+    - { label: "Facebook launches", value: 2004, emoji: "👍" }
+    - { label: "YouTube launches", value: 2005, emoji: "▶️" }
+    - { label: "Twitter launches", value: 2006, emoji: "🐦" }

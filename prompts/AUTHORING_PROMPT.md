@@ -87,7 +87,14 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 >
 > **Zweisprachig:** `question`/`goal`/`unit`/`source` übersetzen; Labels lokalisieren,
 > wo es eine gängige Übersetzung gibt (z. B. „Wodka"→„Vodka", „Nil"→„Nile"),
-> Eigennamen sonst gleich lassen. `emoji` je Item ist optional (themenpassend).
+> Eigennamen sonst gleich lassen.
+>
+> **Emojis (optional):** `emoji` je Item ist optional. Wenn gesetzt, dann **je Item
+> ein eigenes, unterscheidbares** Emoji — es soll die 5 Kacheln auseinanderhalten
+> helfen. **Nicht dasselbe Emoji auf mehreren Items** (5× 🏔️ oder 4× 🌶️ bringt
+> nichts). Lässt sich für ein Thema kein sinnvolles, distinktes Emoji je Item finden
+> (z. B. „Berge nach Höhe", „Ereignisse nach Jahr"), dann **lieber ganz weglassen**
+> als wiederholen. Die Redaktion (`/fragen`) markiert wiederholte Emojis mit „Emojis".
 >
 > **Tipp (optional, empfohlen):** Ein kurzer spielerseitiger Hinweis im Feld
 > `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
@@ -133,12 +140,12 @@ spec:
   order: desc                      # desc = größter Wert zuerst · asc = kleinster zuerst
   source: "ca.-Werte, vor Einsatz verifizieren"
   hint: "Frische Chilis wie Habanero führen; Paprika ist praktisch mild."  # optional: Tipp-Joker
-  items:                           # genau 5, alle Werte verschieden
+  items:                           # genau 5, alle Werte verschieden; Emojis je Item distinkt (oder weglassen)
     - { label: "Habanero",  value: 200000, emoji: "🌶️" }
-    - { label: "Cayenne",   value: 40000,  emoji: "🌶️" }
-    - { label: "Jalapeño",  value: 5000,   emoji: "🌶️" }
-    - { label: "Peperoni",  value: 500,    emoji: "🌶️" }
-    - { label: "Paprika",   value: 10,     emoji: "🫑" }
+    - { label: "Cayenne",   value: 40000,  emoji: "🔥" }
+    - { label: "Jalapeño",  value: 5000,   emoji: "🥵" }
+    - { label: "Peperoni",  value: 500,    emoji: "🫑" }
+    - { label: "Paprika",   value: 10,     emoji: "🧂" }
 ```
 
 ### Vollständiges Thema (Trio × 2 Sprachen, eine Datei)
