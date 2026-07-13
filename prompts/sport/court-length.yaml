@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sport-court-length
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Länge des Spielfelds"
+  goal: "Längste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Fußball",     value: 105,   emoji: "⚽" }
+    - { label: "Eishockey",   value: 60,    emoji: "🏒" }
+    - { label: "Curling",     value: 45.7,  emoji: "🥌" }
+    - { label: "Handball",    value: 40,    emoji: "🤾" }
+    - { label: "Basketball",  value: 28,    emoji: "🏀" }
+    - { label: "Tennis",      value: 24,    emoji: "🎾" }
+    - { label: "Bowling",     value: 18.3,  emoji: "🎳" }
+    - { label: "Volleyball",  value: 18,    emoji: "🏐" }
+    - { label: "Badminton",   value: 13.4,  emoji: "🏸" }
+    - { label: "Squash",      value: 9.75,  emoji: "🎾" }
+    - { label: "Boxring",     value: 6.1,   emoji: "🥊" }
+    - { label: "Tischtennis", value: 2.74,  emoji: "🏓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sport-court-length-en
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Length of the playing area"
+  goal: "Longest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Football",     value: 105,   emoji: "⚽" }
+    - { label: "Ice hockey",   value: 60,    emoji: "🏒" }
+    - { label: "Curling",      value: 45.7,  emoji: "🥌" }
+    - { label: "Handball",     value: 40,    emoji: "🤾" }
+    - { label: "Basketball",   value: 28,    emoji: "🏀" }
+    - { label: "Tennis",       value: 24,    emoji: "🎾" }
+    - { label: "Bowling",      value: 18.3,  emoji: "🎳" }
+    - { label: "Volleyball",   value: 18,    emoji: "🏐" }
+    - { label: "Badminton",    value: 13.4,  emoji: "🏸" }
+    - { label: "Squash",       value: 9.75,  emoji: "🎾" }
+    - { label: "Boxing ring",  value: 6.1,   emoji: "🥊" }
+    - { label: "Table tennis", value: 2.74,  emoji: "🏓" }

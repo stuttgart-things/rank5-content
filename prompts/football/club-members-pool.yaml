@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-club-members
+  labels: { category: football, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Vereinsmitglieder"
+  goal: "Meiste zuerst"
+  unit: "Mitglieder"
+  order: desc
+  source: "ca.-Werte, schwanken jährlich — vor Einsatz verifizieren"
+  items:
+    - { label: "Bayern München",       value: 316000 }
+    - { label: "Borussia Dortmund",    value: 218000 }
+    - { label: "Schalke 04",           value: 155000 }
+    - { label: "Eintracht Frankfurt",  value: 130000 }
+    - { label: "1. FC Köln",           value: 118000 }
+    - { label: "VfB Stuttgart",        value: 100000 }
+    - { label: "Bor. Mönchengladbach", value: 95000 }
+    - { label: "Hamburger SV",         value: 88000 }
+    - { label: "1. FC Union Berlin",   value: 60000 }
+    - { label: "SC Freiburg",          value: 55000 }
+    - { label: "Werder Bremen",        value: 42000 }
+    - { label: "Hertha BSC",           value: 40000 }
+    - { label: "Bayer Leverkusen",     value: 28000 }
+    - { label: "VfL Wolfsburg",        value: 22000 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bundesliga-club-members-en
+  labels: { category: football, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Club members"
+  goal: "Most first"
+  unit: "members"
+  order: desc
+  source: "approx. values, fluctuate yearly — verify before use"
+  items:
+    - { label: "Bayern Munich",        value: 316000 }
+    - { label: "Borussia Dortmund",    value: 218000 }
+    - { label: "Schalke 04",           value: 155000 }
+    - { label: "Eintracht Frankfurt",  value: 130000 }
+    - { label: "1. FC Köln",           value: 118000 }
+    - { label: "VfB Stuttgart",        value: 100000 }
+    - { label: "Bor. Mönchengladbach", value: 95000 }
+    - { label: "Hamburger SV",         value: 88000 }
+    - { label: "1. FC Union Berlin",   value: 60000 }
+    - { label: "SC Freiburg",          value: 55000 }
+    - { label: "Werder Bremen",        value: 42000 }
+    - { label: "Hertha BSC",           value: 40000 }
+    - { label: "Bayer Leverkusen",     value: 28000 }
+    - { label: "VfL Wolfsburg",        value: 22000 }

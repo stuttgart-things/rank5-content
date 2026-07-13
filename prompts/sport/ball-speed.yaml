@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sport-ball-speed
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Höchste Ballgeschwindigkeit"
+  goal: "Schnellste zuerst"
+  unit: "km/h"
+  order: desc
+  source: "ca. Rekordwerte, vor Einsatz verifizieren"
+  items:
+    - { label: "Badminton",   value: 493, emoji: "🏸" }
+    - { label: "Golf",        value: 340, emoji: "⛳" }
+    - { label: "Pelota",      value: 302 }
+    - { label: "Squash",      value: 281, emoji: "🎾" }
+    - { label: "Tennis",      value: 263, emoji: "🎾" }
+    - { label: "Fußball",     value: 200, emoji: "⚽" }
+    - { label: "Eishockey",   value: 183, emoji: "🏒" }
+    - { label: "Baseball",    value: 170, emoji: "⚾" }
+    - { label: "Feldhockey",  value: 160, emoji: "🏑" }
+    - { label: "Handball",    value: 140, emoji: "🤾" }
+    - { label: "Volleyball",  value: 130, emoji: "🏐" }
+    - { label: "Tischtennis", value: 112, emoji: "🏓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sport-ball-speed-en
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Top ball speed"
+  goal: "Fastest first"
+  unit: "km/h"
+  order: desc
+  source: "approx. record values, verify before use"
+  items:
+    - { label: "Badminton",    value: 493, emoji: "🏸" }
+    - { label: "Golf",         value: 340, emoji: "⛳" }
+    - { label: "Jai alai",     value: 302 }
+    - { label: "Squash",       value: 281, emoji: "🎾" }
+    - { label: "Tennis",       value: 263, emoji: "🎾" }
+    - { label: "Football",     value: 200, emoji: "⚽" }
+    - { label: "Ice hockey",   value: 183, emoji: "🏒" }
+    - { label: "Baseball",     value: 170, emoji: "⚾" }
+    - { label: "Field hockey", value: 160, emoji: "🏑" }
+    - { label: "Handball",     value: 140, emoji: "🤾" }
+    - { label: "Volleyball",   value: 130, emoji: "🏐" }
+    - { label: "Table tennis", value: 112, emoji: "🏓" }

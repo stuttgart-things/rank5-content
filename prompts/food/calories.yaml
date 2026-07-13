@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: food-calories
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Kalorien pro 100 g"
+  goal: "Meiste zuerst"
+  unit: "kcal"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Olivenöl",       value: 884, emoji: "🫒" }
+    - { label: "Butter",         value: 717, emoji: "🧈" }
+    - { label: "Mandeln",        value: 579, emoji: "🌰" }
+    - { label: "Schokolade",     value: 546, emoji: "🍫" }
+    - { label: "Gouda",          value: 356, emoji: "🧀" }
+    - { label: "Weißbrot",       value: 265, emoji: "🍞" }
+    - { label: "Ei",             value: 155, emoji: "🥚" }
+    - { label: "Reis (gekocht)", value: 130, emoji: "🍚" }
+    - { label: "Banane",         value: 89,  emoji: "🍌" }
+    - { label: "Apfel",          value: 52,  emoji: "🍎" }
+    - { label: "Karotte",        value: 41,  emoji: "🥕" }
+    - { label: "Tomate",         value: 18,  emoji: "🍅" }
+    - { label: "Gurke",          value: 15,  emoji: "🥒" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: food-calories-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Calories per 100 g"
+  goal: "Most first"
+  unit: "kcal"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Olive oil",      value: 884, emoji: "🫒" }
+    - { label: "Butter",         value: 717, emoji: "🧈" }
+    - { label: "Almonds",        value: 579, emoji: "🌰" }
+    - { label: "Chocolate",      value: 546, emoji: "🍫" }
+    - { label: "Gouda",          value: 356, emoji: "🧀" }
+    - { label: "White bread",    value: 265, emoji: "🍞" }
+    - { label: "Egg",            value: 155, emoji: "🥚" }
+    - { label: "Rice (cooked)",  value: 130, emoji: "🍚" }
+    - { label: "Banana",         value: 89,  emoji: "🍌" }
+    - { label: "Apple",          value: 52,  emoji: "🍎" }
+    - { label: "Carrot",         value: 41,  emoji: "🥕" }
+    - { label: "Tomato",         value: 18,  emoji: "🍅" }
+    - { label: "Cucumber",       value: 15,  emoji: "🥒" }

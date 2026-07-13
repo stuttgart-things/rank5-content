@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: food-protein
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Eiweiß pro 100 g"
+  goal: "Meiste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Parmesan",         value: 36,  emoji: "🧀" }
+    - { label: "Rindfleisch",      value: 26,  emoji: "🥩" }
+    - { label: "Hähnchenbrust",    value: 23,  emoji: "🍗" }
+    - { label: "Lachs",            value: 20,  emoji: "🐟" }
+    - { label: "Ei",               value: 13,  emoji: "🥚" }
+    - { label: "Tofu",             value: 12,  emoji: "🧊" }
+    - { label: "Linsen (gekocht)", value: 9,   emoji: "🫘" }
+    - { label: "Vollkornbrot",     value: 8,   emoji: "🍞" }
+    - { label: "Naturjoghurt",     value: 4,   emoji: "🥛" }
+    - { label: "Vollmilch",        value: 3.4, emoji: "🥛" }
+    - { label: "Reis (gekocht)",   value: 2.7, emoji: "🍚" }
+    - { label: "Apfel",            value: 0.3, emoji: "🍎" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: food-protein-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Protein per 100 g"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Parmesan",         value: 36,  emoji: "🧀" }
+    - { label: "Beef",             value: 26,  emoji: "🥩" }
+    - { label: "Chicken breast",   value: 23,  emoji: "🍗" }
+    - { label: "Salmon",           value: 20,  emoji: "🐟" }
+    - { label: "Egg",              value: 13,  emoji: "🥚" }
+    - { label: "Tofu",             value: 12,  emoji: "🧊" }
+    - { label: "Lentils (cooked)", value: 9,   emoji: "🫘" }
+    - { label: "Wholegrain bread", value: 8,   emoji: "🍞" }
+    - { label: "Plain yogurt",     value: 4,   emoji: "🥛" }
+    - { label: "Whole milk",       value: 3.4, emoji: "🥛" }
+    - { label: "Rice (cooked)",    value: 2.7, emoji: "🍚" }
+    - { label: "Apple",            value: 0.3, emoji: "🍎" }

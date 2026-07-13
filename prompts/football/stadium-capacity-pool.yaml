@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-football-stadium-capacity
+  labels: { category: football, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Stadion-Kapazität"
+  goal: "Größte zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Borussia Dortmund",      value: 81365 }
+    - { label: "Bayern München",         value: 75000 }
+    - { label: "Schalke 04",             value: 62271 }
+    - { label: "VfB Stuttgart",          value: 60449 }
+    - { label: "Eintracht Frankfurt",    value: 58000 }
+    - { label: "Hamburger SV",           value: 57000 }
+    - { label: "Bor. Mönchengladbach",   value: 54042 }
+    - { label: "1. FC Köln",             value: 50000 }
+    - { label: "RB Leipzig",             value: 47069 }
+    - { label: "SC Freiburg",            value: 34700 }
+    - { label: "FC Augsburg",            value: 30660 }
+    - { label: "Bayer Leverkusen",       value: 30210 }
+    - { label: "VfL Wolfsburg",          value: 28917 }
+    - { label: "VfL Bochum",             value: 26000 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-football-stadium-capacity-en
+  labels: { category: football, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Stadium capacity"
+  goal: "Largest first"
+  unit: "seats"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Borussia Dortmund",      value: 81365 }
+    - { label: "Bayern Munich",          value: 75000 }
+    - { label: "Schalke 04",             value: 62271 }
+    - { label: "VfB Stuttgart",          value: 60449 }
+    - { label: "Eintracht Frankfurt",    value: 58000 }
+    - { label: "Hamburger SV",           value: 57000 }
+    - { label: "Bor. Mönchengladbach",   value: 54042 }
+    - { label: "1. FC Köln",             value: 50000 }
+    - { label: "RB Leipzig",             value: 47069 }
+    - { label: "SC Freiburg",            value: 34700 }
+    - { label: "FC Augsburg",            value: 30660 }
+    - { label: "Bayer Leverkusen",       value: 30210 }
+    - { label: "VfL Wolfsburg",          value: 28917 }
+    - { label: "VfL Bochum",             value: 26000 }

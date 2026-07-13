@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: europe-population
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Einwohnerzahl"
+  goal: "Meiste zuerst"
+  unit: "Mio."
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Deutschland",   value: 83.2, emoji: "🇩🇪" }
+    - { label: "Frankreich",    value: 68.0, emoji: "🇫🇷" }
+    - { label: "Großbritannien", value: 67.0, emoji: "🇬🇧" }
+    - { label: "Italien",       value: 58.9, emoji: "🇮🇹" }
+    - { label: "Spanien",       value: 48.0, emoji: "🇪🇸" }
+    - { label: "Polen",         value: 37.7, emoji: "🇵🇱" }
+    - { label: "Niederlande",   value: 17.8, emoji: "🇳🇱" }
+    - { label: "Belgien",       value: 11.7, emoji: "🇧🇪" }
+    - { label: "Schweden",      value: 10.5, emoji: "🇸🇪" }
+    - { label: "Österreich",    value: 9.1,  emoji: "🇦🇹" }
+    - { label: "Schweiz",       value: 8.8,  emoji: "🇨🇭" }
+    - { label: "Dänemark",      value: 5.9,  emoji: "🇩🇰" }
+    - { label: "Norwegen",      value: 5.5,  emoji: "🇳🇴" }
+    - { label: "Irland",        value: 5.1,  emoji: "🇮🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: europe-population-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Population"
+  goal: "Most first"
+  unit: "million"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Germany",        value: 83.2, emoji: "🇩🇪" }
+    - { label: "France",         value: 68.0, emoji: "🇫🇷" }
+    - { label: "United Kingdom", value: 67.0, emoji: "🇬🇧" }
+    - { label: "Italy",          value: 58.9, emoji: "🇮🇹" }
+    - { label: "Spain",          value: 48.0, emoji: "🇪🇸" }
+    - { label: "Poland",         value: 37.7, emoji: "🇵🇱" }
+    - { label: "Netherlands",    value: 17.8, emoji: "🇳🇱" }
+    - { label: "Belgium",        value: 11.7, emoji: "🇧🇪" }
+    - { label: "Sweden",         value: 10.5, emoji: "🇸🇪" }
+    - { label: "Austria",        value: 9.1,  emoji: "🇦🇹" }
+    - { label: "Switzerland",    value: 8.8,  emoji: "🇨🇭" }
+    - { label: "Denmark",        value: 5.9,  emoji: "🇩🇰" }
+    - { label: "Norway",         value: 5.5,  emoji: "🇳🇴" }
+    - { label: "Ireland",        value: 5.1,  emoji: "🇮🇪" }

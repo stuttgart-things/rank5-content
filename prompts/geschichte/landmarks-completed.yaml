@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: landmarks-completed
+  labels: { category: geschichte, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Fertigstellungsjahr"
+  goal: "Ältestes zuerst"
+  unit: ""
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Schiefer Turm von Pisa", value: 1372 }
+    - { label: "Petersdom",              value: 1626 }
+    - { label: "Brandenburger Tor",      value: 1791 }
+    - { label: "Big Ben",                value: 1859 }
+    - { label: "Kölner Dom",             value: 1880 }
+    - { label: "Schloss Neuschwanstein", value: 1884 }
+    - { label: "Freiheitsstatue",        value: 1886 }
+    - { label: "Eiffelturm",             value: 1889 }
+    - { label: "Empire State Building",  value: 1931 }
+    - { label: "Golden Gate Bridge",     value: 1937 }
+    - { label: "Opernhaus Sydney",       value: 1973 }
+    - { label: "Burj Khalifa",           value: 2010 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: landmarks-completed-en
+  labels: { category: geschichte, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Year completed"
+  goal: "Oldest first"
+  unit: ""
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Leaning Tower of Pisa",  value: 1372 }
+    - { label: "St. Peter's Basilica",   value: 1626 }
+    - { label: "Brandenburg Gate",       value: 1791 }
+    - { label: "Big Ben",                value: 1859 }
+    - { label: "Cologne Cathedral",      value: 1880 }
+    - { label: "Neuschwanstein Castle",  value: 1884 }
+    - { label: "Statue of Liberty",      value: 1886 }
+    - { label: "Eiffel Tower",           value: 1889 }
+    - { label: "Empire State Building",  value: 1931 }
+    - { label: "Golden Gate Bridge",     value: 1937 }
+    - { label: "Sydney Opera House",     value: 1973 }
+    - { label: "Burj Khalifa",           value: 2010 }

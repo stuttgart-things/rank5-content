@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-cities-population
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Einwohnerzahl"
+  goal: "Meiste zuerst"
+  unit: "Tsd."
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Berlin",     value: 3677 }
+    - { label: "Hamburg",    value: 1892 }
+    - { label: "München",    value: 1512 }
+    - { label: "Köln",       value: 1073 }
+    - { label: "Frankfurt",  value: 773 }
+    - { label: "Stuttgart",  value: 634 }
+    - { label: "Düsseldorf", value: 619 }
+    - { label: "Leipzig",    value: 617 }
+    - { label: "Dortmund",   value: 593 }
+    - { label: "Essen",      value: 579 }
+    - { label: "Bremen",     value: 563 }
+    - { label: "Dresden",    value: 556 }
+    - { label: "Hannover",   value: 535 }
+    - { label: "Nürnberg",   value: 523 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-cities-population-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Population"
+  goal: "Most first"
+  unit: "thousand"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Berlin",     value: 3677 }
+    - { label: "Hamburg",    value: 1892 }
+    - { label: "Munich",     value: 1512 }
+    - { label: "Cologne",    value: 1073 }
+    - { label: "Frankfurt",  value: 773 }
+    - { label: "Stuttgart",  value: 634 }
+    - { label: "Düsseldorf", value: 619 }
+    - { label: "Leipzig",    value: 617 }
+    - { label: "Dortmund",   value: 593 }
+    - { label: "Essen",      value: 579 }
+    - { label: "Bremen",     value: 563 }
+    - { label: "Dresden",    value: 556 }
+    - { label: "Hanover",    value: 535 }
+    - { label: "Nuremberg",  value: 523 }
