@@ -1,0 +1,121 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: motorcycle-displacement
+spec:
+  goal: Größter zuerst
+  hint: Vom 50-cm³-Roller bis zum 2,5-Liter-Dreizylinder – die Spanne reicht über
+    zwei Größenordnungen.
+  items:
+  - emoji: "🛵"
+    label: Honda Super Cub 50
+    value: 49
+  - emoji: "🏍️"
+    label: Honda Grom / MSX125
+    value: 125
+  - emoji: "🟠"
+    label: KTM 390 Duke
+    value: 373
+  - emoji: "🟢"
+    label: Kawasaki Ninja 400
+    value: 399
+  - emoji: "🔴"
+    label: Honda CB500F
+    value: 471
+  - emoji: "🔵"
+    label: Yamaha MT-07
+    value: 689
+  - emoji: "🇬🇧"
+    label: Triumph Street Triple 765
+    value: 765
+  - emoji: "🇩🇪"
+    label: BMW F 900 R
+    value: 895
+  - emoji: "🇯🇵"
+    label: Suzuki V-Strom 1050
+    value: 1037
+  - emoji: "🏔️"
+    label: BMW R 1250 GS
+    value: 1254
+  - emoji: "🇮🇹"
+    label: Ducati Diavel 1260
+    value: 1262
+  - emoji: "🇺🇸"
+    label: Harley-Davidson Fat Boy 114
+    value: 1868
+  - emoji: "🪶"
+    label: Indian Chief Dark Horse
+    value: 1890
+  - emoji: "🚀"
+    label: Triumph Rocket 3
+    value: 2458
+  order: desc
+  question: Hubraum
+  source: Herstellerangaben, ca.-Werte
+  unit: cm³
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: motorcycle-displacement-en
+spec:
+  goal: Largest first
+  hint: From 50 cc scooters to 2.5 L triple-cylinder – the range spans two orders
+    of magnitude.
+  items:
+  - emoji: "🛵"
+    label: Honda Super Cub 50
+    value: 49
+  - emoji: "🏍️"
+    label: Honda Grom / MSX125
+    value: 125
+  - emoji: "🟠"
+    label: KTM 390 Duke
+    value: 373
+  - emoji: "🟢"
+    label: Kawasaki Ninja 400
+    value: 399
+  - emoji: "🔴"
+    label: Honda CB500F
+    value: 471
+  - emoji: "🔵"
+    label: Yamaha MT-07
+    value: 689
+  - emoji: "🇬🇧"
+    label: Triumph Street Triple 765
+    value: 765
+  - emoji: "🇩🇪"
+    label: BMW F 900 R
+    value: 895
+  - emoji: "🇯🇵"
+    label: Suzuki V-Strom 1050
+    value: 1037
+  - emoji: "🏔️"
+    label: BMW R 1250 GS
+    value: 1254
+  - emoji: "🇮🇹"
+    label: Ducati Diavel 1260
+    value: 1262
+  - emoji: "🇺🇸"
+    label: Harley-Davidson Fat Boy 114
+    value: 1868
+  - emoji: "🪶"
+    label: Indian Chief Dark Horse
+    value: 1890
+  - emoji: "🚀"
+    label: Triumph Rocket 3
+    value: 2458
+  order: desc
+  question: Engine displacement
+  source: Manufacturer specs, approx. values
+  unit: cc

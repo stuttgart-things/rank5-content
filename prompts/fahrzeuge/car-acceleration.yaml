@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-acceleration
+  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+spec:
+  question: "0–100 km/h"
+  goal: "Schnellste zuerst"
+  unit: "s"
+  order: asc
+  source: "Herstellerangaben, ca.-Werte"
+  hint: "Von Elektro-Hypercars unter 2 s bis zum Kleinwagen jenseits von 14 s."
+  items:
+    - { label: "Rimac Nevera",          value: 1.9,  emoji: "⚡" }
+    - { label: "Bugatti Chiron",        value: 2.4,  emoji: "🏎️" }
+    - { label: "Porsche 911 Turbo S",   value: 2.7,  emoji: "🏁" }
+    - { label: "Lamborghini Huracán",   value: 3.2,  emoji: "🐂" }
+    - { label: "BMW M3 Competition",    value: 3.8,  emoji: "🔵" }
+    - { label: "VW Golf R",             value: 4.7,  emoji: "🔷" }
+    - { label: "VW Golf GTI",           value: 6.3,  emoji: "🔴" }
+    - { label: "Mazda MX-5",            value: 6.5,  emoji: "🛣️" }
+    - { label: "VW Golf 1.5 TSI",       value: 8.4,  emoji: "🚗" }
+    - { label: "Toyota Corolla Hybrid", value: 10.9, emoji: "🍃" }
+    - { label: "Dacia Sandero TCe 90",  value: 11.8, emoji: "💶" }
+    - { label: "Fiat Panda 1.0",        value: 14.7, emoji: "🐼" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-acceleration-en
+  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+spec:
+  question: "0–100 km/h"
+  goal: "Fastest first"
+  unit: "s"
+  order: asc
+  source: "Manufacturer specs, approx. values"
+  hint: "From electric hypercars under 2 s to a city car beyond 14 s."
+  items:
+    - { label: "Rimac Nevera",          value: 1.9,  emoji: "⚡" }
+    - { label: "Bugatti Chiron",        value: 2.4,  emoji: "🏎️" }
+    - { label: "Porsche 911 Turbo S",   value: 2.7,  emoji: "🏁" }
+    - { label: "Lamborghini Huracán",   value: 3.2,  emoji: "🐂" }
+    - { label: "BMW M3 Competition",    value: 3.8,  emoji: "🔵" }
+    - { label: "VW Golf R",             value: 4.7,  emoji: "🔷" }
+    - { label: "VW Golf GTI",           value: 6.3,  emoji: "🔴" }
+    - { label: "Mazda MX-5",            value: 6.5,  emoji: "🛣️" }
+    - { label: "VW Golf 1.5 TSI",       value: 8.4,  emoji: "🚗" }
+    - { label: "Toyota Corolla Hybrid", value: 10.9, emoji: "🍃" }
+    - { label: "Dacia Sandero TCe 90",  value: 11.8, emoji: "💶" }
+    - { label: "Fiat Panda 1.0",        value: 14.7, emoji: "🐼" }
