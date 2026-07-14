@@ -127,10 +127,18 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > (de + en, identische Werte) mit **`labels.pool: "true"`**, **OHNE `difficulty`**,
 > und **12–15 Items** (nicht 5). Der Server leitet leicht/mittel/schwer beim Spielen
 > selbst ab (er wählt fünf Items passender Spreizung) — **du musst KEINE Stufen
-> ausbalancieren**. Nur eine einzige, saubere Liste realer Werte über eine **breite
-> Spanne** (viele Größenordnungen, damit sich sowohl weite als auch enge Fünfergruppen
-> bilden lassen). Alle Werte verschieden, alle Labels verschieden. `question`/`goal`/
-> `unit`/`order`/`source` wie sonst; `hint` optional. Beispiel-Kopf:
+> ausbalancieren**. Nur eine einzige, saubere Liste realer Werte mit **gleichmäßiger
+> Streuung**: die Werte sollen **einigermaßen gleichmäßig über die Spanne verteilt**
+> sein — **keine Klumpen, keine Sprünge über mehrere Größenordnungen**. **Faustregel:**
+> kein Wert mehr als etwa **3× so groß wie der nächstkleinere**, Gesamtspanne höchstens
+> rund **eine bis zwei Größenordnungen** (Faktor ~10–50 vom kleinsten zum größten),
+> **NICHT** „1 neben 50 Millionen". Nur bei gleichmäßiger Verteilung kann der Server
+> sowohl **enge** (schwer) als auch **weite** (leicht) Fünfergruppen ziehen; extreme
+> Spannen liefern nur leicht/mittel. **Mindestens 5 klar verschiedene Werte** (kleine
+> Gleichstände sind ok — der Server lässt Münzwurf-Paare beim Ziehen aus), **alle Labels
+> verschieden**. `question`/`goal`/`unit`/`order`/`source` wie sonst; `hint` optional.
+> Die **Reihenfolge der Items in der Datei ist egal** (der Server mischt und sortiert
+> nach `value`). Beispiel-Kopf:
 > `metadata.labels: { category: geography, lang: de, status: testing, pool: "true" }`
 > und `spec:` **ohne** `difficulty`, mit 12–15 `items`.
 >
