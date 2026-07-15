@@ -1,0 +1,132 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: ev-range
+spec:
+  goal: Längste Reichweite zuerst
+  hint: Kleine Stadt-E-Autos starten ~130 km, Oberklasse-Limousinen erreichen 700+
+    km.
+  items:
+  - emoji: "🚗"
+    label: Smart EQ fortwo
+    value: 135
+  - emoji: "🔋"
+    label: Fiat 500e (23,8 kWh)
+    value: 190
+  - emoji: ⚡
+    label: Honda e
+    value: 220
+  - emoji: "🔌"
+    label: Mazda MX-30
+    value: 200
+  - emoji: ⚡
+    label: Mini Cooper SE
+    value: 235
+  - emoji: "🔋"
+    label: Peugeot e-208
+    value: 340
+  - emoji: "🔌"
+    label: Renault Zoe R135
+    value: 395
+  - emoji: ⚡
+    label: VW ID.3 Pro (58 kWh)
+    value: 420
+  - emoji: "🔋"
+    label: Tesla Model 3 RWD
+    value: 510
+  - emoji: ⚡
+    label: Polestar 3 Long Range
+    value: 560
+  - emoji: "🔌"
+    label: BMW i4 eDrive40
+    value: 590
+  - emoji: "🔋"
+    label: Hyundai Ioniq 6 RWD
+    value: 610
+  - emoji: ⚡
+    label: BMW i7 xDrive60
+    value: 620
+  - emoji: "🔌"
+    label: Tesla Model S Long Range
+    value: 650
+  - emoji: "🔋"
+    label: Mercedes EQS 450+
+    value: 720
+  - emoji: ⚡
+    label: Lucid Air Grand Touring
+    value: 830
+  order: desc
+  question: Reichweite (WLTP)
+  source: WLTP-Kombiwerte ca., vor Einsatz verifizieren
+  unit: km
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: ev-range-en
+spec:
+  goal: Longest range first
+  hint: Small city EVs start ~130 km, flagship sedans reach 700+ km.
+  items:
+  - emoji: "🚗"
+    label: Smart EQ fortwo
+    value: 135
+  - emoji: "🔋"
+    label: Fiat 500e (23.8 kWh)
+    value: 190
+  - emoji: ⚡
+    label: Honda e
+    value: 220
+  - emoji: "🔌"
+    label: Mazda MX-30
+    value: 200
+  - emoji: ⚡
+    label: Mini Cooper SE
+    value: 235
+  - emoji: "🔋"
+    label: Peugeot e-208
+    value: 340
+  - emoji: "🔌"
+    label: Renault Zoe R135
+    value: 395
+  - emoji: ⚡
+    label: VW ID.3 Pro (58 kWh)
+    value: 420
+  - emoji: "🔋"
+    label: Tesla Model 3 RWD
+    value: 510
+  - emoji: ⚡
+    label: Polestar 3 Long Range
+    value: 560
+  - emoji: "🔌"
+    label: BMW i4 eDrive40
+    value: 590
+  - emoji: "🔋"
+    label: Hyundai Ioniq 6 RWD
+    value: 610
+  - emoji: ⚡
+    label: BMW i7 xDrive60
+    value: 620
+  - emoji: "🔌"
+    label: Tesla Model S Long Range
+    value: 650
+  - emoji: "🔋"
+    label: Mercedes EQS 450+
+    value: 720
+  - emoji: ⚡
+    label: Lucid Air Grand Touring
+    value: 830
+  order: desc
+  question: Range (WLTP)
+  source: WLTP combined approx., verify before use
+  unit: km
