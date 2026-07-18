@@ -1,0 +1,127 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: wheelbase
+spec:
+  goal: Längste zuerst
+  hint: Vom Motorrad bis zum Gelenkbus wächst der Radstand stetig – keine extremen
+    Sprünge.
+  items:
+  - emoji: "🏍️"
+    label: BMW R 1250 GS
+    value: 1500
+  - emoji: "🚗"
+    label: Smart Fortwo
+    value: 1873
+  - emoji: "🚗"
+    label: VW Up
+    value: 2420
+  - emoji: "🚗"
+    label: Mini Cooper
+    value: 2495
+  - emoji: "🚗"
+    label: VW Golf
+    value: 2636
+  - emoji: "🚗"
+    label: Mercedes C-Klasse
+    value: 2840
+  - emoji: "🚗"
+    label: BMW 3er
+    value: 2851
+  - emoji: "🔋"
+    label: Tesla Model 3
+    value: 2875
+  - emoji: "🚗"
+    label: Mercedes E-Klasse
+    value: 2939
+  - emoji: "🚗"
+    label: BMW 5er
+    value: 2975
+  - emoji: "🚗"
+    label: Mercedes S-Klasse
+    value: 3106
+  - emoji: "🚐"
+    label: VW Transporter
+    value: 3400
+  - emoji: "🛻"
+    label: Ford F-150
+    value: 3695
+  - emoji: "🚚"
+    label: Mercedes Sprinter
+    value: 4325
+  - emoji: "🚌"
+    label: Mercedes Citaro (Gelenkbus)
+    value: 5900
+  order: desc
+  question: Radstand
+  source: Herstellerangaben, ca.-Werte, vor Einsatz verifizieren
+  unit: mm
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: wheelbase-en
+spec:
+  goal: Longest first
+  hint: From motorcycle to articulated bus the wheelbase grows steadily – no extreme
+    jumps.
+  items:
+  - emoji: "🏍️"
+    label: BMW R 1250 GS
+    value: 1500
+  - emoji: "🚗"
+    label: Smart Fortwo
+    value: 1873
+  - emoji: "🚗"
+    label: VW Up
+    value: 2420
+  - emoji: "🚗"
+    label: Mini Cooper
+    value: 2495
+  - emoji: "🚗"
+    label: VW Golf
+    value: 2636
+  - emoji: "🚗"
+    label: Mercedes C-Class
+    value: 2840
+  - emoji: "🚗"
+    label: BMW 3 Series
+    value: 2851
+  - emoji: "🔋"
+    label: Tesla Model 3
+    value: 2875
+  - emoji: "🚗"
+    label: Mercedes E-Class
+    value: 2939
+  - emoji: "🚗"
+    label: BMW 5 Series
+    value: 2975
+  - emoji: "🚗"
+    label: Mercedes S-Class
+    value: 3106
+  - emoji: "🚐"
+    label: VW Transporter
+    value: 3400
+  - emoji: "🛻"
+    label: Ford F-150
+    value: 3695
+  - emoji: "🚚"
+    label: Mercedes Sprinter
+    value: 4325
+  - emoji: "🚌"
+    label: Mercedes Citaro (articulated bus)
+    value: 5900
+  order: desc
+  question: Wheelbase
+  source: Manufacturer specs, approx. values, verify before use
+  unit: mm
