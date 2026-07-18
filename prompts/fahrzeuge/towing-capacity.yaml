@@ -1,0 +1,129 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: towing-capacity
+spec:
+  goal: Höchste zuerst
+  hint: Kleinwagen und viele Sportwagen dürfen wenig oder gar nicht ziehen; Geländewagen
+    und Pick-ups erreichen oft die zulässige Höchstgrenze (in DE 3,5 t) oder liegen
+    darüber.
+  items:
+  - emoji: "🌱"
+    label: Toyota Prius
+    value: 725
+  - emoji: ⚡
+    label: Tesla Model 3
+    value: 1000
+  - emoji: "🇩🇪"
+    label: VW Golf Variant
+    value: 1500
+  - emoji: "🇩🇪"
+    label: BMW 3er Touring
+    value: 1800
+  - emoji: "🏔️"
+    label: Subaru Outback
+    value: 1870
+  - emoji: "🚙"
+    label: VW Tiguan
+    value: 2200
+  - emoji: "🇸🇪"
+    label: Volvo XC60
+    value: 2400
+  - emoji: "🚙"
+    label: BMW X5
+    value: 2700
+  - emoji: "🚙"
+    label: Mercedes GLE
+    value: 2800
+  - emoji: "🏜️"
+    label: Land Rover Defender 110
+    value: 3000
+  - emoji: "🏜️"
+    label: Mercedes G-Klasse
+    value: 3500
+  - emoji: "🛻"
+    label: Ford Ranger
+    value: 3500
+  - emoji: "🇺🇸"
+    label: Chevrolet Silverado 1500
+    value: 4500
+  - emoji: "🇺🇸"
+    label: RAM 1500
+    value: 5000
+  - emoji: "🇺🇸"
+    label: Ford F-150
+    value: 6000
+  order: desc
+  question: Anhängelast (gebremst)
+  source: Herstellerangaben (max. gebremste Anhängelast), ca.-Werte, vor Einsatz verifizieren
+  unit: kg
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: towing-capacity-en
+spec:
+  goal: Highest first
+  hint: Small cars and many sports cars tow little or nothing; off-roaders and pickups
+    often reach the legal limit (3.5 t in DE) or exceed it in other markets.
+  items:
+  - emoji: "🌱"
+    label: Toyota Prius
+    value: 725
+  - emoji: ⚡
+    label: Tesla Model 3
+    value: 1000
+  - emoji: "🇩🇪"
+    label: VW Golf Variant
+    value: 1500
+  - emoji: "🇩🇪"
+    label: BMW 3 Series Touring
+    value: 1800
+  - emoji: "🏔️"
+    label: Subaru Outback
+    value: 1870
+  - emoji: "🚙"
+    label: VW Tiguan
+    value: 2200
+  - emoji: "🇸🇪"
+    label: Volvo XC60
+    value: 2400
+  - emoji: "🚙"
+    label: BMW X5
+    value: 2700
+  - emoji: "🚙"
+    label: Mercedes GLE
+    value: 2800
+  - emoji: "🏜️"
+    label: Land Rover Defender 110
+    value: 3000
+  - emoji: "🏜️"
+    label: Mercedes G-Class
+    value: 3500
+  - emoji: "🛻"
+    label: Ford Ranger
+    value: 3500
+  - emoji: "🇺🇸"
+    label: Chevrolet Silverado 1500
+    value: 4500
+  - emoji: "🇺🇸"
+    label: RAM 1500
+    value: 5000
+  - emoji: "🇺🇸"
+    label: Ford F-150
+    value: 6000
+  order: desc
+  question: Towing capacity (braked)
+  source: Manufacturer specs (max. braked towing capacity), approx. values, verify
+    before use
+  unit: kg

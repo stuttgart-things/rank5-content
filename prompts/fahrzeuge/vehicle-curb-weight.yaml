@@ -1,0 +1,127 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: vehicle-curb-weight
+spec:
+  goal: Schwerste zuerst
+  hint: Kleinwagen wie Smart/Fiat 500 sind leicht; schwere SUVs und Elektro-Pickups
+    wie der Hummer EV wiegen ein Vielfaches.
+  items:
+  - emoji: "🚗"
+    label: Smart Fortwo (451)
+    value: 750
+  - emoji: "🇮🇹"
+    label: Fiat 500 (312)
+    value: 950
+  - emoji: "🏎️"
+    label: Mazda MX-5 (ND)
+    value: 1000
+  - emoji: "🇬🇧"
+    label: Mini Cooper (F56)
+    value: 1150
+  - emoji: "🇩🇪"
+    label: VW Golf VIII
+    value: 1300
+  - emoji: "🌱"
+    label: Toyota Prius (XW50)
+    value: 1400
+  - emoji: "🇩🇪"
+    label: BMW 3er (G20)
+    value: 1500
+  - emoji: "🏁"
+    label: Porsche 911 (992)
+    value: 1550
+  - emoji: "🏎️"
+    label: Chevrolet Corvette C8
+    value: 1600
+  - emoji: "🇺🇸"
+    label: Ford Mustang GT
+    value: 1750
+  - emoji: ⚡
+    label: Tesla Model 3
+    value: 1800
+  - emoji: "🚙"
+    label: BMW X5 (G05)
+    value: 2100
+  - emoji: "🏜️"
+    label: Mercedes G-Klasse (W463)
+    value: 2400
+  - emoji: "👑"
+    label: Rolls-Royce Phantom VIII
+    value: 2550
+  - emoji: "⚡🚙"
+    label: GMC Hummer EV
+    value: 4100
+  order: desc
+  question: Leergewicht
+  source: Herstellerangaben (Leergewicht nach DIN/EU), ca.-Werte, vor Einsatz verifizieren
+  unit: kg
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: vehicle-curb-weight-en
+spec:
+  goal: Heaviest first
+  hint: City cars like the Smart or Fiat 500 are light; large SUVs and electric pickups
+    like the Hummer EV weigh several times as much.
+  items:
+  - emoji: "🚗"
+    label: Smart Fortwo (451)
+    value: 750
+  - emoji: "🇮🇹"
+    label: Fiat 500 (312)
+    value: 950
+  - emoji: "🏎️"
+    label: Mazda MX-5 (ND)
+    value: 1000
+  - emoji: "🇬🇧"
+    label: Mini Cooper (F56)
+    value: 1150
+  - emoji: "🇩🇪"
+    label: VW Golf VIII
+    value: 1300
+  - emoji: "🌱"
+    label: Toyota Prius (XW50)
+    value: 1400
+  - emoji: "🇩🇪"
+    label: BMW 3 Series (G20)
+    value: 1500
+  - emoji: "🏁"
+    label: Porsche 911 (992)
+    value: 1550
+  - emoji: "🏎️"
+    label: Chevrolet Corvette C8
+    value: 1600
+  - emoji: "🇺🇸"
+    label: Ford Mustang GT
+    value: 1750
+  - emoji: ⚡
+    label: Tesla Model 3
+    value: 1800
+  - emoji: "🚙"
+    label: BMW X5 (G05)
+    value: 2100
+  - emoji: "🏜️"
+    label: Mercedes G-Class (W463)
+    value: 2400
+  - emoji: "👑"
+    label: Rolls-Royce Phantom VIII
+    value: 2550
+  - emoji: "⚡🚙"
+    label: GMC Hummer EV
+    value: 4100
+  order: desc
+  question: Curb weight
+  source: Manufacturer specs (DIN/EU curb weight), approx. values, verify before use
+  unit: kg
