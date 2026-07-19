@@ -1,0 +1,85 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: tankvolumen
+spec:
+  goal: Größtes Volumen zuerst
+  hint: Motorräder haben kleine Tanks, LKW riesige – der Sprung vom Pkw zum Nutzfahrzeug
+    ist groß.
+  items:
+  - label: Leichtkraftrad (Honda CB125R)
+    value: 10
+  - label: Mittelklasse-Motorrad (Yamaha MT-07)
+    value: 14
+  - label: Reiseenduro (BMW R 1250 GS)
+    value: 20
+  - label: Kleinstwagen (Smart Fortwo)
+    value: 28
+  - label: Kleinwagen (VW Polo)
+    value: 40
+  - label: Kompaktwagen (VW Golf)
+    value: 50
+  - label: Kompakt-SUV (VW Tiguan)
+    value: 58
+  - label: Oberklasse-Limousine (Mercedes S-Klasse)
+    value: 80
+  - label: Transporter (VW Crafter)
+    value: 100
+  - label: LKW 7,5 t (MAN TGL)
+    value: 200
+  - label: LKW 12 t (MAN TGM)
+    value: 400
+  - label: Sattelzugmaschine (Mercedes Actros)
+    value: 600
+  order: desc
+  question: Tankvolumen
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: Liter
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: tankvolumen-en
+spec:
+  goal: Largest capacity first
+  hint: Motorcycles have tiny tanks, trucks huge ones – the jump from car to commercial
+    vehicle is large.
+  items:
+  - label: Light motorcycle (Honda CB125R)
+    value: 10
+  - label: Mid-size motorcycle (Yamaha MT-07)
+    value: 14
+  - label: Adventure tourer (BMW R 1250 GS)
+    value: 20
+  - label: Microcar (Smart Fortwo)
+    value: 28
+  - label: Subcompact (VW Polo)
+    value: 40
+  - label: Compact car (VW Golf)
+    value: 50
+  - label: Compact SUV (VW Tiguan)
+    value: 58
+  - label: Full-size luxury sedan (Mercedes S-Class)
+    value: 80
+  - label: Large van (VW Crafter)
+    value: 100
+  - label: 7.5 t truck (MAN TGL)
+    value: 200
+  - label: 12 t truck (MAN TGM)
+    value: 400
+  - label: Semi tractor (Mercedes Actros)
+    value: 600
+  order: desc
+  question: Fuel tank capacity
+  source: approx. values, verify before use
+  unit: L

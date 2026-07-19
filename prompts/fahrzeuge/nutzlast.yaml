@@ -1,0 +1,85 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: de
+    pool: "true"
+    status: testing
+  name: nutzlast
+spec:
+  goal: Höchste Nutzlast zuerst
+  hint: Zweiräder tragen wenig, Sattelzugmaschinen sehr viel – die Sprünge bei Nutzfahrzeugen
+    sind groß.
+  items:
+  - label: Motorrad (Mittelklasse)
+    value: 180
+  - label: Kleinstwagen (Smart Fortwo)
+    value: 250
+  - label: Kleinwagen (VW Polo)
+    value: 450
+  - label: Kompaktwagen (VW Golf)
+    value: 550
+  - label: Mittelklasse-Kombi (VW Passat Variant)
+    value: 650
+  - label: Großer SUV (BMW X7)
+    value: 600
+  - label: Pickup (Ford Ranger)
+    value: 1100
+  - label: Transporter 3,5 t (VW Crafter)
+    value: 1500
+  - label: LKW 5 t (MAN TGL)
+    value: 2500
+  - label: LKW 7,5 t (MAN TGL)
+    value: 4000
+  - label: LKW 12 t (MAN TGM)
+    value: 6500
+  - label: Sattelzugmaschine (Mercedes Actros)
+    value: 10000
+  order: desc
+  question: Nutzlast
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: kg
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: fahrzeuge
+    lang: en
+    pool: "true"
+    status: testing
+  name: nutzlast-en
+spec:
+  goal: Highest payload first
+  hint: Motorcycles carry little, semi tractors carry a lot – the jumps among commercial
+    vehicles are large.
+  items:
+  - label: Motorcycle (mid-size)
+    value: 180
+  - label: Microcar (Smart Fortwo)
+    value: 250
+  - label: Subcompact (VW Polo)
+    value: 450
+  - label: Compact car (VW Golf)
+    value: 550
+  - label: Mid-size wagon (VW Passat Variant)
+    value: 650
+  - label: Full-size SUV (BMW X7)
+    value: 600
+  - label: Pickup (Ford Ranger)
+    value: 1100
+  - label: 3.5 t van (VW Crafter)
+    value: 1500
+  - label: 5 t truck (MAN TGL)
+    value: 2500
+  - label: 7.5 t truck (MAN TGL)
+    value: 4000
+  - label: 12 t truck (MAN TGM)
+    value: 6500
+  - label: Semi tractor (Mercedes Actros)
+    value: 10000
+  order: desc
+  question: Payload capacity
+  source: approx. values, verify before use
+  unit: kg
