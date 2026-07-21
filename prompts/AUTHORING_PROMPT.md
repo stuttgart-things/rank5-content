@@ -24,6 +24,18 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > eine Zeile mit genau `---` (am Zeilenanfang). Reihenfolge:
 > de-leicht, de-mittel, de-schwer, en-leicht, en-mittel, en-schwer.
 >
+> **Verbotene Themen (Blacklist) — harte Regel:** Erzeuge **niemals** eine Frage zu
+> einem dieser Themen, egal welche Kategorie angefragt wurde. Wähle stattdessen ein
+> anderes, unverfängliches Attribut:
+> - **Schärfegrad / Chili-Schärfe** (Scoville/SHU, „Schärfe", Chilisorten nach Schärfe)
+> - **Sexuelle / explizite Inhalte**
+> - **Illegale Drogen / Rauschmittel-Potenz**
+> - **Opferzahlen / Tödlichkeit / Gore** (Todesopfer, „death toll", letale Dosen)
+> - **Selbstverletzung / Suizid**
+>
+> (Die maßgebliche, im Code erzwungene Liste steht in `internal/content/blacklist.go`
+> — `content.Blacklist`; generierte Treffer werden zusätzlich automatisch verworfen.)
+>
 > **Schwierigkeit gestalten** (gleiche Richtung, nur andere Items) — die Wertabstände
 > werden von leicht → schwer **monoton enger**. Nutze **messbare Spreizungs-Ziele**
 > (Spanne = größter − kleinster Wert; „Abstand" = Differenz zweier im Wert benachbarter
@@ -152,9 +164,9 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Schwierigkeitsstufe passend (bei schwer subtiler). Weglassen, wenn kein
 > sinnvoller Tipp existiert.
 >
-> **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/chili-heat.yaml`).
+> **Dateiname/Ordner:** Englisch, ein File pro Thema (z. B. `food/sugar-content.yaml`).
 > Wähle einen **noch nicht vergebenen** Themen-Namen (nicht ein bestehendes File
-> überschreiben) — im Zweifel spezifischer benennen (`food/chili-scoville.yaml`).
+> überschreiben) — im Zweifel spezifischer benennen (`food/sugar-per-100g.yaml`).
 >
 > **Ausgabeformat:** Gib **pro Datei einen eigenen Codeblock** aus. Direkt **vor**
 > jedem Codeblock eine Zeile mit dem Zielpfad als Kommentar: `# prompts/<kategorie>/<thema>.yaml`.
@@ -162,7 +174,7 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Fließtext dazwischen). Beispiel:
 >
 > ````
-> # prompts/food/chili-heat.yaml
+> # prompts/food/sugar-content.yaml
 > ```yaml
 > …(6 Dokumente, `---`-getrennt)…
 > ```
@@ -176,22 +188,22 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
-  name: chili-heat-easy            # de; -medium/-hard; Englisch: …-easy-en
+  name: sugar-content-easy         # de; -medium/-hard; Englisch: …-easy-en
   labels: { category: food, lang: de }   # optional zusätzlich: status: testing
 spec:
   difficulty: 1                    # 1 leicht · 2 mittel · 3 schwer
-  question: "Schärfe"              # das Attribut, nach dem geordnet wird
-  goal: "Schärfste zuerst"         # Richtungshinweis
-  unit: "SHU"                      # optionale Anzeige-Einheit
+  question: "Zuckergehalt pro 100 g"  # das Attribut, nach dem geordnet wird
+  goal: "Meiste zuerst"            # Richtungshinweis
+  unit: "g"                        # optionale Anzeige-Einheit
   order: desc                      # desc = größter Wert zuerst · asc = kleinster zuerst
   source: "ca.-Werte, vor Einsatz verifizieren"
-  hint: "Frische Chilis wie Habanero führen; Paprika ist praktisch mild."  # optional: Tipp-Joker
+  hint: "Süßigkeiten und Honig liegen weit über frischem Obst und Gemüse."  # optional: Tipp-Joker
   items:                           # genau 5, alle Werte verschieden; Emojis je Item distinkt (oder weglassen)
-    - { label: "Habanero",  value: 200000, emoji: "🌶️" }
-    - { label: "Cayenne",   value: 40000,  emoji: "🔥" }
-    - { label: "Jalapeño",  value: 5000,   emoji: "🥵" }
-    - { label: "Peperoni",  value: 500,    emoji: "🫑" }
-    - { label: "Paprika",   value: 10,     emoji: "🧂" }
+    - { label: "Würfelzucker",   value: 100, emoji: "🧊" }
+    - { label: "Honig",          value: 82,  emoji: "🍯" }
+    - { label: "Gummibärchen",   value: 46,  emoji: "🐻" }
+    - { label: "Banane",         value: 12,  emoji: "🍌" }
+    - { label: "Karotte",        value: 5,   emoji: "🥕" }
 ```
 
 ### Vollständiges Thema (Trio × 2 Sprachen, eine Datei)
