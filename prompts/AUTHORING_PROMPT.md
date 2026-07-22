@@ -150,7 +150,12 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > Gleichstände sind ok — der Server lässt Münzwurf-Paare beim Ziehen aus), **alle Labels
 > verschieden**. `question`/`goal`/`unit`/`order`/`source` wie sonst; `hint` optional.
 > Die **Reihenfolge der Items in der Datei ist egal** (der Server mischt und sortiert
-> nach `value`). Beispiel-Kopf:
+> nach `value`). **Emojis gelten auch im Pool** (gleiche Regel wie oben): **je Item ein
+> distinktes, passendes Emoji** — der Server zeigt pro Runde fünf Pool-Items als Kacheln
+> und bevorzugt beim Ziehen sogar die icon-reichste Fünf, also hilft ein eigenes Emoji je
+> Item spürbar. Nur **ganz weglassen**, wenn sich für die Domäne kein sinnvolles Emoji je
+> Item finden lässt (z. B. Städte, Stadien, Vereine) — dann label-only statt Wiederholung.
+> Beispiel-Kopf:
 > `metadata.labels: { category: geography, lang: de, status: testing, pool: "true" }`
 > und `spec:` **ohne** `difficulty`, mit 12–15 `items`.
 >
