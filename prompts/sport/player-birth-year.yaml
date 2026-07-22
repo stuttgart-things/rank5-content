@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-easy
-  labels: { category: football, lang: de }
+  labels: { category: sport, lang: de }
 spec:
   difficulty: 1
   question: "Geburtsjahr"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-medium
-  labels: { category: football, lang: de }
+  labels: { category: sport, lang: de }
 spec:
   difficulty: 2
   question: "Geburtsjahr"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-hard
-  labels: { category: football, lang: de }
+  labels: { category: sport, lang: de }
 spec:
   difficulty: 3
   question: "Geburtsjahr"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-easy-en
-  labels: { category: football, lang: en }
+  labels: { category: sport, lang: en }
 spec:
   difficulty: 1
   question: "Year of birth"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-medium-en
-  labels: { category: football, lang: en }
+  labels: { category: sport, lang: en }
 spec:
   difficulty: 2
   question: "Year of birth"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-hard-en
-  labels: { category: football, lang: en }
+  labels: { category: sport, lang: en }
 spec:
   difficulty: 3
   question: "Year of birth"

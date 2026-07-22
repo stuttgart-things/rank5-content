@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-football-stadium-capacity
-  labels: { category: football, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
 spec:
   question: "Stadion-Kapazität"
   goal: "Größte zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-football-stadium-capacity-en
-  labels: { category: football, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
 spec:
   question: "Stadium capacity"
   goal: "Largest first"

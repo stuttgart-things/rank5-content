@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-club-members
-  labels: { category: football, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
 spec:
   question: "Vereinsmitglieder"
   goal: "Meiste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-club-members-en
-  labels: { category: football, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
 spec:
   question: "Club members"
   goal: "Most first"

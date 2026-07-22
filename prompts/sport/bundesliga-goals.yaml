@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-easy
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: sport, lang: de, status: testing }
 spec:
   difficulty: 1
   question: "Bundesliga-Tore"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-medium
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: sport, lang: de, status: testing }
 spec:
   difficulty: 2
   question: "Bundesliga-Tore"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-hard
-  labels: { category: football, lang: de, status: testing }
+  labels: { category: sport, lang: de, status: testing }
 spec:
   difficulty: 3
   question: "Bundesliga-Tore"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-easy-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: sport, lang: en, status: testing }
 spec:
   difficulty: 1
   question: "Bundesliga goals"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-medium-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: sport, lang: en, status: testing }
 spec:
   difficulty: 2
   question: "Bundesliga goals"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: bundesliga-goals-hard-en
-  labels: { category: football, lang: en, status: testing }
+  labels: { category: sport, lang: en, status: testing }
 spec:
   difficulty: 3
   question: "Bundesliga goals"

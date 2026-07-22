@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-easy
-  labels: { category: football, lang: de, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Stadionkapazität"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-medium
-  labels: { category: football, lang: de, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Stadionkapazität"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-hard
-  labels: { category: football, lang: de, volatile: "true" }
+  labels: { category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Stadionkapazität"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-easy-en
-  labels: { category: football, lang: en, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Stadium capacity"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-medium-en
-  labels: { category: football, lang: en, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Stadium capacity"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: stadium-capacity-hard-en
-  labels: { category: football, lang: en, volatile: "true" }
+  labels: { category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Stadium capacity"

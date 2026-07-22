@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-easy
-  labels: { category: football, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
 spec:
   difficulty: 1
   question: "Mitgliederzahl"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-medium
-  labels: { category: football, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
 spec:
   difficulty: 2
   question: "Mitgliederzahl"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-hard
-  labels: { category: football, lang: de, status: testing, volatile: "true" }
+  labels: { category: sport, lang: de, status: testing, volatile: "true" }
 spec:
   difficulty: 3
   question: "Mitgliederzahl"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-easy-en
-  labels: { category: football, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
 spec:
   difficulty: 1
   question: "Club members"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-medium-en
-  labels: { category: football, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
 spec:
   difficulty: 2
   question: "Club members"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-members-hard-en
-  labels: { category: football, lang: en, status: testing, volatile: "true" }
+  labels: { category: sport, lang: en, status: testing, volatile: "true" }
 spec:
   difficulty: 3
   question: "Club members"

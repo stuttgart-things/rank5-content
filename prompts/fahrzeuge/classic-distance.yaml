@@ -3,7 +3,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-easy
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: de
 spec:
   difficulty: 1
@@ -25,7 +25,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-medium
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: de
 spec:
   difficulty: 2
@@ -47,7 +47,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-hard
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: de
 spec:
   difficulty: 3
@@ -69,7 +69,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-easy-en
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: en
 spec:
   difficulty: 1
@@ -91,7 +91,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-medium-en
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: en
 spec:
   difficulty: 2
@@ -113,7 +113,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-hard-en
   labels:
-    category: fahrrad
+    category: fahrzeuge
     lang: en
 spec:
   difficulty: 3
