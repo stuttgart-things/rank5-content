@@ -14,28 +14,40 @@ spec:
   items:
   - label: Leichtkraftrad (Honda CB125R)
     value: 10
+    emoji: "🏍️"
   - label: Mittelklasse-Motorrad (Yamaha MT-07)
     value: 14
+    emoji: "🏍️"
   - label: Reiseenduro (BMW R 1250 GS)
     value: 20
+    emoji: "🏍️"
   - label: Kleinstwagen (Smart Fortwo)
     value: 28
+    emoji: "🚗"
   - label: Kleinwagen (VW Polo)
     value: 40
+    emoji: "🚗"
   - label: Kompaktwagen (VW Golf)
     value: 50
+    emoji: "🚗"
   - label: Kompakt-SUV (VW Tiguan)
     value: 58
+    emoji: "🚙"
   - label: Oberklasse-Limousine (Mercedes S-Klasse)
     value: 80
+    emoji: "🚗"
   - label: Transporter (VW Crafter)
     value: 100
+    emoji: "🚐"
   - label: LKW 7,5 t (MAN TGL)
     value: 200
+    emoji: "🚚"
   - label: LKW 12 t (MAN TGM)
     value: 400
+    emoji: "🚚"
   - label: Sattelzugmaschine (Mercedes Actros)
     value: 600
+    emoji: "🚛"
   order: desc
   question: Tankvolumen
   source: ca.-Werte, vor Einsatz verifizieren
@@ -57,28 +69,40 @@ spec:
   items:
   - label: Light motorcycle (Honda CB125R)
     value: 10
+    emoji: "🏍️"
   - label: Mid-size motorcycle (Yamaha MT-07)
     value: 14
+    emoji: "🏍️"
   - label: Adventure tourer (BMW R 1250 GS)
     value: 20
+    emoji: "🏍️"
   - label: Microcar (Smart Fortwo)
     value: 28
+    emoji: "🚗"
   - label: Subcompact (VW Polo)
     value: 40
+    emoji: "🚗"
   - label: Compact car (VW Golf)
     value: 50
+    emoji: "🚗"
   - label: Compact SUV (VW Tiguan)
     value: 58
+    emoji: "🚙"
   - label: Full-size luxury sedan (Mercedes S-Class)
     value: 80
+    emoji: "🚗"
   - label: Large van (VW Crafter)
     value: 100
+    emoji: "🚐"
   - label: 7.5 t truck (MAN TGL)
     value: 200
+    emoji: "🚚"
   - label: 12 t truck (MAN TGM)
     value: 400
+    emoji: "🚚"
   - label: Semi tractor (Mercedes Actros)
     value: 600
+    emoji: "🚛"
   order: desc
   question: Fuel tank capacity
   source: approx. values, verify before use

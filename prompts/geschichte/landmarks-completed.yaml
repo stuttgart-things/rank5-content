@@ -10,18 +10,18 @@ spec:
   order: asc
   source: "ca.-Werte, vor Einsatz verifizieren"
   items:
-    - { label: "Schiefer Turm von Pisa", value: 1372 }
-    - { label: "Petersdom",              value: 1626 }
-    - { label: "Brandenburger Tor",      value: 1791 }
-    - { label: "Big Ben",                value: 1859 }
-    - { label: "Kölner Dom",             value: 1880 }
-    - { label: "Schloss Neuschwanstein", value: 1884 }
-    - { label: "Freiheitsstatue",        value: 1886 }
-    - { label: "Eiffelturm",             value: 1889 }
-    - { label: "Empire State Building",  value: 1931 }
-    - { label: "Golden Gate Bridge",     value: 1937 }
-    - { label: "Opernhaus Sydney",       value: 1973 }
-    - { label: "Burj Khalifa",           value: 2010 }
+    - { label: "Schiefer Turm von Pisa", value: 1372, emoji: "🗼" }
+    - { label: "Petersdom",              value: 1626, emoji: "🕌" }
+    - { label: "Brandenburger Tor",      value: 1791, emoji: "🏛️" }
+    - { label: "Big Ben",                value: 1859, emoji: "🕰️" }
+    - { label: "Kölner Dom",             value: 1880, emoji: "⛪" }
+    - { label: "Schloss Neuschwanstein", value: 1884, emoji: "🏰" }
+    - { label: "Freiheitsstatue",        value: 1886, emoji: "🗽" }
+    - { label: "Eiffelturm",             value: 1889, emoji: "🗼" }
+    - { label: "Empire State Building",  value: 1931, emoji: "🏙️" }
+    - { label: "Golden Gate Bridge",     value: 1937, emoji: "🌉" }
+    - { label: "Opernhaus Sydney",       value: 1973, emoji: "🎭" }
+    - { label: "Burj Khalifa",           value: 2010, emoji: "🏢" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -35,15 +35,15 @@ spec:
   order: asc
   source: "approx. values, verify before use"
   items:
-    - { label: "Leaning Tower of Pisa",  value: 1372 }
-    - { label: "St. Peter's Basilica",   value: 1626 }
-    - { label: "Brandenburg Gate",       value: 1791 }
-    - { label: "Big Ben",                value: 1859 }
-    - { label: "Cologne Cathedral",      value: 1880 }
-    - { label: "Neuschwanstein Castle",  value: 1884 }
-    - { label: "Statue of Liberty",      value: 1886 }
-    - { label: "Eiffel Tower",           value: 1889 }
-    - { label: "Empire State Building",  value: 1931 }
-    - { label: "Golden Gate Bridge",     value: 1937 }
-    - { label: "Sydney Opera House",     value: 1973 }
-    - { label: "Burj Khalifa",           value: 2010 }
+    - { label: "Leaning Tower of Pisa",  value: 1372, emoji: "🗼" }
+    - { label: "St. Peter's Basilica",   value: 1626, emoji: "🕌" }
+    - { label: "Brandenburg Gate",       value: 1791, emoji: "🏛️" }
+    - { label: "Big Ben",                value: 1859, emoji: "🕰️" }
+    - { label: "Cologne Cathedral",      value: 1880, emoji: "⛪" }
+    - { label: "Neuschwanstein Castle",  value: 1884, emoji: "🏰" }
+    - { label: "Statue of Liberty",      value: 1886, emoji: "🗽" }
+    - { label: "Eiffel Tower",           value: 1889, emoji: "🗼" }
+    - { label: "Empire State Building",  value: 1931, emoji: "🏙️" }
+    - { label: "Golden Gate Bridge",     value: 1937, emoji: "🌉" }
+    - { label: "Sydney Opera House",     value: 1973, emoji: "🎭" }
+    - { label: "Burj Khalifa",           value: 2010, emoji: "🏢" }

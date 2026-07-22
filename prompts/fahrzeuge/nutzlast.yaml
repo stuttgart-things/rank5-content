@@ -14,28 +14,40 @@ spec:
   items:
   - label: Motorrad (Mittelklasse)
     value: 180
+    emoji: "🏍️"
   - label: Kleinstwagen (Smart Fortwo)
     value: 250
+    emoji: "🚗"
   - label: Kleinwagen (VW Polo)
     value: 450
+    emoji: "🚗"
   - label: Kompaktwagen (VW Golf)
     value: 550
+    emoji: "🚗"
   - label: Mittelklasse-Kombi (VW Passat Variant)
     value: 650
+    emoji: "🚗"
   - label: Großer SUV (BMW X7)
     value: 600
+    emoji: "🚙"
   - label: Pickup (Ford Ranger)
     value: 1100
+    emoji: "🛻"
   - label: Transporter 3,5 t (VW Crafter)
     value: 1500
+    emoji: "🚐"
   - label: LKW 5 t (MAN TGL)
     value: 2500
+    emoji: "🚚"
   - label: LKW 7,5 t (MAN TGL)
     value: 4000
+    emoji: "🚚"
   - label: LKW 12 t (MAN TGM)
     value: 6500
+    emoji: "🚚"
   - label: Sattelzugmaschine (Mercedes Actros)
     value: 10000
+    emoji: "🚛"
   order: desc
   question: Nutzlast
   source: ca.-Werte, vor Einsatz verifizieren
@@ -57,28 +69,40 @@ spec:
   items:
   - label: Motorcycle (mid-size)
     value: 180
+    emoji: "🏍️"
   - label: Microcar (Smart Fortwo)
     value: 250
+    emoji: "🚗"
   - label: Subcompact (VW Polo)
     value: 450
+    emoji: "🚗"
   - label: Compact car (VW Golf)
     value: 550
+    emoji: "🚗"
   - label: Mid-size wagon (VW Passat Variant)
     value: 650
+    emoji: "🚗"
   - label: Full-size SUV (BMW X7)
     value: 600
+    emoji: "🚙"
   - label: Pickup (Ford Ranger)
     value: 1100
+    emoji: "🛻"
   - label: 3.5 t van (VW Crafter)
     value: 1500
+    emoji: "🚐"
   - label: 5 t truck (MAN TGL)
     value: 2500
+    emoji: "🚚"
   - label: 7.5 t truck (MAN TGL)
     value: 4000
+    emoji: "🚚"
   - label: 12 t truck (MAN TGM)
     value: 6500
+    emoji: "🚚"
   - label: Semi tractor (Mercedes Actros)
     value: 10000
+    emoji: "🚛"
   order: desc
   question: Payload capacity
   source: approx. values, verify before use
