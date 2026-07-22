@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mountains-height-en
+  labels:
+    category: natur
+    lang: en
+spec:
+  difficulty: 1
+  question: "Height above sea level"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The Himalayan and Karakoram giants tower above the Alps, which in turn dwarf the low German ranges."
+  items:
+    - { label: "Everest", value: 8849 }
+    - { label: "K2", value: 8611 }
+    - { label: "Mont Blanc", value: 4809 }
+    - { label: "Zugspitze", value: 2962 }
+    - { label: "Brocken", value: 1141 }

@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: caves-depth-medium
+  labels:
+    category: natur
+    lang: de
+spec:
+  difficulty: 2
+  question: "Tiefe der Höhle"
+  goal: "Tiefste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Kaukasus-Systeme reichen am tiefsten; mitteleuropäische Alpenhöhlen bleiben vergleichsweise flach."
+  items:
+    - { label: "Veryovkina (Georgien)", value: 2212, emoji: "🕳️" }
+    - { label: "Sarma (Georgien)", value: 1830, emoji: "🕳️" }
+    - { label: "Lamprechtsofen (AT)", value: 1735, emoji: "🕳️" }
+    - { label: "Jean-Bernard (FR)", value: 1602, emoji: "🕳️" }
+    - { label: "Hölloch (CH)", value: 939, emoji: "🕳️" }

@@ -1,0 +1,131 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-easy
+  labels:
+    category: weltraum
+    lang: de
+spec:
+  difficulty: 1
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Große Gasriesen sammeln die meisten Monde ein; kleine Gesteinsplaneten haben nur wenige."
+  items:
+    - { label: "Saturn", value: 146, emoji: "🪐" }
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+    - { label: "Erde", value: 1, emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-medium
+  labels:
+    category: weltraum
+    lang: de
+spec:
+  difficulty: 2
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Je größer und weiter außen der Gasplanet, desto mehr Monde; kleine und Zwergplaneten haben kaum welche."
+  items:
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptun", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-hard
+  labels:
+    category: weltraum
+    lang: de
+spec:
+  difficulty: 3
+  question: "Anzahl bekannter Monde"
+  goal: "Meiste zuerst"
+  unit: "Monde"
+  order: desc
+  source: "ca.-Werte (Stand aktuell), vor Einsatz verifizieren"
+  hint: "Größere äußere Planeten binden mehr Monde als die kleinen Zwergplaneten des äußeren Sonnensystems."
+  items:
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptun", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Haumea", value: 2, emoji: "🥚" }
+    - { label: "Eris", value: 1, emoji: "❄️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-easy-en
+  labels:
+    category: weltraum
+    lang: en
+spec:
+  difficulty: 1
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  hint: "Large gas giants collect the most moons; small rocky planets have only a few."
+  items:
+    - { label: "Saturn", value: 146, emoji: "🪐" }
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+    - { label: "Earth", value: 1, emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-medium-en
+  labels:
+    category: weltraum
+    lang: en
+spec:
+  difficulty: 2
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  hint: "The bigger and more distant the gas planet, the more moons; small and dwarf planets have hardly any."
+  items:
+    - { label: "Jupiter", value: 95, emoji: "🪐" }
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptune", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Mars", value: 2, emoji: "🔴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: moons-count-hard-en
+  labels:
+    category: weltraum
+    lang: en
+spec:
+  difficulty: 3
+  question: "Number of known moons"
+  goal: "Most first"
+  unit: "moons"
+  order: desc
+  source: "approx. values (current), verify before use"
+  hint: "Larger outer planets hold more moons than the small dwarf planets of the outer solar system."
+  items:
+    - { label: "Uranus", value: 28, emoji: "🪐" }
+    - { label: "Neptune", value: 16, emoji: "🔵" }
+    - { label: "Pluto", value: 5, emoji: "🌑" }
+    - { label: "Haumea", value: 2, emoji: "🥚" }
+    - { label: "Eris", value: 1, emoji: "❄️" }

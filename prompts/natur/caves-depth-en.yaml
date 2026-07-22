@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: caves-depth-en
+  labels:
+    category: natur
+    lang: en
+spec:
+  difficulty: 3
+  question: "Cave depth"
+  goal: "Deepest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The Caucasus expedition systems reach deeper than the central-European caves; here only metres separate the leaders."
+  items:
+    - { label: "Veryovkina (Georgia)", value: 2212, emoji: "🕳️" }
+    - { label: "Krubera (Georgia)", value: 2197, emoji: "🕳️" }
+    - { label: "Sarma (Georgia)", value: 1830, emoji: "🕳️" }
+    - { label: "Lamprechtsofen (AT)", value: 1735, emoji: "🕳️" }
+    - { label: "Hölloch (CH)", value: 939, emoji: "🕳️" }

@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mountains-height
+  labels:
+    category: natur
+    lang: de
+spec:
+  difficulty: 1
+  question: "Höhe über dem Meer"
+  goal: "Höchste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Der Himalaya überragt die Alpen, und diese wiederum die deutschen Mittelgebirge deutlich."
+  items:
+    - { label: "Everest", value: 8849 }
+    - { label: "K2", value: 8611 }
+    - { label: "Mont Blanc", value: 4809 }
+    - { label: "Zugspitze", value: 2962 }
+    - { label: "Brocken", value: 1141 }

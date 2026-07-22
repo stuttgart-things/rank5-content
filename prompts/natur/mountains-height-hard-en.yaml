@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mountains-height-hard-en
+  labels:
+    category: natur
+    lang: en
+spec:
+  difficulty: 3
+  question: "Height above sea level (eight-thousanders)"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "All are Himalayan and Karakoram eight-thousanders separated by only tens of metres, so exact figures decide."
+  items:
+    - { label: "Everest", value: 8849, emoji: "🏔️" }
+    - { label: "K2", value: 8611, emoji: "🏔️" }
+    - { label: "Kangchenjunga", value: 8586, emoji: "🏔️" }
+    - { label: "Lhotse", value: 8516, emoji: "🏔️" }
+    - { label: "Makalu", value: 8485, emoji: "🏔️" }

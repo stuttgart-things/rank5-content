@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: oceans-area
+  labels:
+    category: natur
+    lang: de
+spec:
+  difficulty: 2
+  question: "Fläche"
+  goal: "Größte zuerst"
+  unit: "Mio km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Die großen Weltmeere übertreffen Rand- und Binnenmeere um ein Vielfaches an Fläche."
+  items:
+    - { label: "Pazifik", value: 165 }
+    - { label: "Atlantik", value: 106 }
+    - { label: "Indischer Ozean", value: 70 }
+    - { label: "Arktischer Ozean", value: 14 }
+    - { label: "Mittelmeer", value: 2.5 }

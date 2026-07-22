@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: caves-depth-easy
+  labels:
+    category: natur
+    lang: de
+spec:
+  difficulty: 1
+  question: "Tiefe der Höhle"
+  goal: "Tiefste zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Extreme Expeditionshöhlen reichen weit tiefer als die für Touristen zugänglichen Schauhöhlen."
+  items:
+    - { label: "Veryovkina (Georgien)", value: 2212, emoji: "🕳️" }
+    - { label: "Lamprechtsofen (AT)", value: 1735, emoji: "🕳️" }
+    - { label: "Hölloch (CH)", value: 939, emoji: "🕳️" }
+    - { label: "Dachstein-Rieseneishöhle", value: 200, emoji: "🕳️" }
+    - { label: "Postojna-Höhle", value: 115, emoji: "🕳️" }

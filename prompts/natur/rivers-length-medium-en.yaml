@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rivers-length-medium-en
+  labels:
+    category: natur
+    lang: en
+spec:
+  difficulty: 2
+  question: "River length"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The farther a river reaches across Africa or Asia, the longer; European rivers stay shorter."
+  items:
+    - { label: "Nile", value: 6650, emoji: "🏞️" }
+    - { label: "Yangtze", value: 6300, emoji: "🏞️" }
+    - { label: "Ob-Irtysh", value: 5410, emoji: "🏞️" }
+    - { label: "Amur", value: 4444, emoji: "🏞️" }
+    - { label: "Danube", value: 2850, emoji: "🏞️" }
