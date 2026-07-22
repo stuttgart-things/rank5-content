@@ -1,0 +1,84 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: escape-velocity
+spec:
+  goal: Höchste zuerst
+  hint: Massereiche Planeten haben eine viel höhere Fluchtgeschwindigkeit als kleine
+    Körper.
+  items:
+  - label: Ceres
+    value: 0.51
+  - label: Pluto
+    value: 1.23
+  - label: Eris
+    value: 1.38
+  - label: Mond
+    value: 2.38
+  - label: Merkur
+    value: 4.25
+  - label: Mars
+    value: 5.03
+  - label: Venus
+    value: 10.36
+  - label: Erde
+    value: 11.19
+  - label: Uranus
+    value: 21.3
+  - label: Neptun
+    value: 23.5
+  - label: Saturn
+    value: 35.5
+  - label: Jupiter
+    value: 59.5
+  order: desc
+  question: Fluchtgeschwindigkeit
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: km/s
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: escape-velocity-en
+spec:
+  goal: Highest first
+  hint: Massive planets have much higher escape velocities than small bodies.
+  items:
+  - label: Ceres
+    value: 0.51
+  - label: Pluto
+    value: 1.23
+  - label: Eris
+    value: 1.38
+  - label: Moon
+    value: 2.38
+  - label: Mercury
+    value: 4.25
+  - label: Mars
+    value: 5.03
+  - label: Venus
+    value: 10.36
+  - label: Earth
+    value: 11.19
+  - label: Uranus
+    value: 21.3
+  - label: Neptune
+    value: 23.5
+  - label: Saturn
+    value: 35.5
+  - label: Jupiter
+    value: 59.5
+  order: desc
+  question: Escape velocity
+  source: approx. values, verify before use
+  unit: km/s

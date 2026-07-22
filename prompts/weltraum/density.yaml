@@ -1,0 +1,95 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: density
+spec:
+  goal: Höchste zuerst
+  hint: Gasplaneten sind viel leichter als Gesteinsplaneten und Monde.
+  items:
+  - label: Saturn
+    value: 0.69
+  - label: Uranus
+    value: 1.27
+  - label: Jupiter
+    value: 1.33
+  - label: Neptun
+    value: 1.64
+  - label: Pluto
+    value: 1.86
+  - label: Titan
+    value: 1.88
+  - label: Ganymed
+    value: 1.94
+  - label: Triton
+    value: 2.06
+  - label: Ceres
+    value: 2.16
+  - label: Eris
+    value: 2.5
+  - label: Europa
+    value: 3.01
+  - label: Mond
+    value: 3.34
+  - label: Io
+    value: 3.53
+  - label: Mars
+    value: 3.93
+  - label: Merkur
+    value: 5.43
+  order: desc
+  question: Dichte
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: g/cm³
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: density-en
+spec:
+  goal: Highest first
+  hint: Gas giants are much less dense than rocky planets and moons.
+  items:
+  - label: Saturn
+    value: 0.69
+  - label: Uranus
+    value: 1.27
+  - label: Jupiter
+    value: 1.33
+  - label: Neptune
+    value: 1.64
+  - label: Pluto
+    value: 1.86
+  - label: Titan
+    value: 1.88
+  - label: Ganymede
+    value: 1.94
+  - label: Triton
+    value: 2.06
+  - label: Ceres
+    value: 2.16
+  - label: Eris
+    value: 2.5
+  - label: Europa
+    value: 3.01
+  - label: Moon
+    value: 3.34
+  - label: Io
+    value: 3.53
+  - label: Mars
+    value: 3.93
+  - label: Mercury
+    value: 5.43
+  order: desc
+  question: Density
+  source: approx. values, verify before use
+  unit: g/cm³
