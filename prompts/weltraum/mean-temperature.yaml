@@ -1,0 +1,97 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: mean-temperature
+spec:
+  goal: Höchste zuerst
+  hint: Venus führt durch Treibhauseffekt, dann folgt Merkur – die Gasriesen und Eiswelten
+    bilden das kalte Ende.
+  items:
+  - label: Venus
+    value: 737
+  - label: Merkur
+    value: 440
+  - label: Erde
+    value: 288
+  - label: Mond
+    value: 250
+  - label: Mars
+    value: 210
+  - label: Jupiter
+    value: 165
+  - label: Saturn
+    value: 134
+  - label: Io
+    value: 130
+  - label: Ganymed
+    value: 110
+  - label: Europa
+    value: 102
+  - label: Titan
+    value: 94
+  - label: Uranus
+    value: 76
+  - label: Enceladus
+    value: 75
+  - label: Neptun
+    value: 72
+  - label: Pluto
+    value: 44
+  order: desc
+  question: Mittlere Temperatur
+  source: ca.-Werte (Oberfläche/Wolkenobergrenze), vor Einsatz verifizieren
+  unit: K
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: mean-temperature-en
+spec:
+  goal: Highest first
+  hint: Venus tops the list due to greenhouse effect, then Mercury – gas giants and
+    icy worlds form the cold end.
+  items:
+  - label: Venus
+    value: 737
+  - label: Mercury
+    value: 440
+  - label: Earth
+    value: 288
+  - label: Moon
+    value: 250
+  - label: Mars
+    value: 210
+  - label: Jupiter
+    value: 165
+  - label: Saturn
+    value: 134
+  - label: Io
+    value: 130
+  - label: Ganymede
+    value: 110
+  - label: Europa
+    value: 102
+  - label: Titan
+    value: 94
+  - label: Uranus
+    value: 76
+  - label: Enceladus
+    value: 75
+  - label: Neptune
+    value: 72
+  - label: Pluto
+    value: 44
+  order: desc
+  question: Mean temperature
+  source: approx. values (surface/cloud-top), verify before use
+  unit: K
