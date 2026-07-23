@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: closest-to-berlin
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Luftlinie nach Berlin"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "ca. Luftlinie in km, vor Einsatz verifizieren"
+  items:
+    - { label: "Prag",       value: 280,  emoji: "🇨🇿" }
+    - { label: "Kopenhagen", value: 355,  emoji: "🇩🇰" }
+    - { label: "Warschau",   value: 520,  emoji: "🇵🇱" }
+    - { label: "Amsterdam",  value: 575,  emoji: "🇳🇱" }
+    - { label: "Brüssel",    value: 650,  emoji: "🇧🇪" }
+    - { label: "Budapest",   value: 690,  emoji: "🇭🇺" }
+    - { label: "Stockholm",  value: 810,  emoji: "🇸🇪" }
+    - { label: "Mailand",    value: 840,  emoji: "🇮🇹" }
+    - { label: "Paris",      value: 880,  emoji: "🇫🇷" }
+    - { label: "London",     value: 930,  emoji: "🇬🇧" }
+    - { label: "Rom",        value: 1180, emoji: "🇮🇹" }
+    - { label: "Barcelona",  value: 1495, emoji: "🇪🇸" }
+    - { label: "Moskau",     value: 1610, emoji: "🇷🇺" }
+    - { label: "Istanbul",   value: 1735, emoji: "🇹🇷" }
+    - { label: "Madrid",     value: 1870, emoji: "🇪🇸" }
+    - { label: "Lissabon",   value: 2310, emoji: "🇵🇹" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: closest-to-berlin-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Distance to Berlin"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "approx. straight-line km, verify before use"
+  items:
+    - { label: "Prague",     value: 280,  emoji: "🇨🇿" }
+    - { label: "Copenhagen", value: 355,  emoji: "🇩🇰" }
+    - { label: "Warsaw",     value: 520,  emoji: "🇵🇱" }
+    - { label: "Amsterdam",  value: 575,  emoji: "🇳🇱" }
+    - { label: "Brussels",   value: 650,  emoji: "🇧🇪" }
+    - { label: "Budapest",   value: 690,  emoji: "🇭🇺" }
+    - { label: "Stockholm",  value: 810,  emoji: "🇸🇪" }
+    - { label: "Milan",      value: 840,  emoji: "🇮🇹" }
+    - { label: "Paris",      value: 880,  emoji: "🇫🇷" }
+    - { label: "London",     value: 930,  emoji: "🇬🇧" }
+    - { label: "Rome",       value: 1180, emoji: "🇮🇹" }
+    - { label: "Barcelona",  value: 1495, emoji: "🇪🇸" }
+    - { label: "Moscow",     value: 1610, emoji: "🇷🇺" }
+    - { label: "Istanbul",   value: 1735, emoji: "🇹🇷" }
+    - { label: "Madrid",     value: 1870, emoji: "🇪🇸" }
+    - { label: "Lisbon",     value: 2310, emoji: "🇵🇹" }
