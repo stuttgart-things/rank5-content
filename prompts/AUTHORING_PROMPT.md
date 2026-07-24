@@ -85,15 +85,30 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 >   Weltraum → **Entfernung zur Sonne**, **Größe/Durchmesser**, **Anzahl Monde**,
 >   **Jahr der Entdeckung/Mission** statt Axialneigung).
 >
-> **Markt/Bekanntheit (wichtig für den deutschen Markt):** Die Items müssen dem
-> **Zielpublikum der Sprache** bekannt sein. Für **deutsche** Fragen: **im
-> deutschsprachigen Raum bekannte** oder **international berühmte** Items wählen —
-> **KEINE US-Detail-Prominenz**, die hier niemand kennt (z. B. obskure SAG-Gewinner,
-> US-Reality-Stars). AAA-Weltstars gehen, aber sobald es zu speziell wird, lieber ein
-> Item wählen, das hier wirklich geläufig ist (deutsche/europäische Sportler:innen,
-> Musik, Politik, Geografie, Marken). Für **englische** Fragen international bekannte
-> Items. Eine Frage muss nicht in beiden Sprachen dieselben Items haben, wenn ein
-> Thema in einem Markt bekannter ist — Bekanntheit vor 1:1-Übersetzung.
+> **Markt/Bekanntheit — DEUTSCHLAND ZUERST (unser wichtigster Markt!):** Die Items
+> müssen dem **Zielpublikum der Sprache** geläufig sein; für **deutsche** Fragen ist
+> der Maßstab der **deutsche/europäische Markt**. **Präsenz-Test je Item:** Hat diese
+> Person/Band/dieser Film/diese Marke im **deutschsprachigen Raum eine spürbare
+> Präsenz** (läuft im deutschen TV/Radio/Kino, in Charts, in Zeitungen, im Regal)?
+> Wenn nein → **anderes Item wählen**. Ein weltberühmtes Item darf rein, aber die
+> **Mehrheit** eines Rosters soll hier verankert sein, nicht nur ein bekannter Name
+> zwischen vier US-Insidern.
+> - **Schauspieler:innen / Filme:** nicht rein an US-Awards hängen (Oscar/SAG allein
+>   sagt hier wenig). Wähle Namen/Filme mit **deutscher Kino-/TV-Präsenz** —
+>   internationale Stars, die hier gelaufen sind, **plus** deutsche/europäische
+>   Größen (z. B. Schweiger, Krüger, Kruse, Waltz, europäische Regie/Filme). **Meiden:**
+>   obskure US-Reality-/Sitcom-Prominenz, reine SAG-/Emmy-Insider.
+> - **Musik:** Acts mit **Airplay/Chart-Präsenz im DACH-Raum** — Weltstars **und**
+>   deutschsprachige/europäische Acts (z. B. Rammstein, Kraftwerk, Helene Fischer,
+>   Herbert Grönemeyer, ABBA), nicht nur US-Billboard-Nischen.
+> - **Marken/Produkte:** was hier **im Regal/auf der Straße** steht (Aldi, Lidl, DM,
+>   VW, Bosch, Miele, Nivea, Haribo), nicht nur US-Retail-Ketten, die es hier nicht gibt.
+> - **Sport:** deutsche/europäische Ligen und Athlet:innen mitdenken (Bundesliga,
+>   Formel 1, Tennis, Biathlon, Handball), nicht nur NFL/MLB/NBA-Detailwissen.
+>
+> Für **englische** Fragen international bekannte Items. Eine Frage muss **nicht** in
+> beiden Sprachen dieselben Items haben — ist ein Thema in einem Markt bekannter, ruhig
+> unterschiedliche Roster: **Bekanntheit vor 1:1-Übersetzung**.
 >
 > **Wichtig:** Der Generator **verwirft Themen automatisch**, sobald ein Dokument
 > **zwei praktisch gleiche Werte** enthält (kleinster Abstand < 2 % der Spanne) — die
