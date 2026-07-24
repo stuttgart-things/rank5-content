@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: city-population-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Welche Stadt hat am nächsten so viele Einwohner wie {origin}?"
+  goal: "Nächste zuerst"
+  unit: "Mio."
+  order: asc
+  source: "ca. Einwohner der Metropolregion in Mio., vor Einsatz verifizieren"
+  items:
+    - { label: "Tokio",        value: 37,  emoji: "🇯🇵" }
+    - { label: "Delhi",        value: 32,  emoji: "🇮🇳" }
+    - { label: "Shanghai",     value: 29,  emoji: "🇨🇳" }
+    - { label: "São Paulo",    value: 22,  emoji: "🇧🇷" }
+    - { label: "Kairo",        value: 21,  emoji: "🇪🇬" }
+    - { label: "New York",     value: 19,  emoji: "🇺🇸" }
+    - { label: "Istanbul",     value: 16,  emoji: "🇹🇷" }
+    - { label: "Moskau",       value: 13,  emoji: "🇷🇺" }
+    - { label: "London",       value: 9,   emoji: "🇬🇧" }
+    - { label: "Berlin",       value: 3.7, emoji: "🇩🇪" }
+    - { label: "Rom",          value: 2.8, emoji: "🇮🇹" }
+    - { label: "Wien",         value: 1.9, emoji: "🇦🇹" }
+    - { label: "Amsterdam",    value: 1.1, emoji: "🇳🇱" }
+    - { label: "Zürich",       value: 0.4, emoji: "🇨🇭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: city-population-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Which city has a population closest to {origin}?"
+  goal: "Nearest first"
+  unit: "M"
+  order: asc
+  source: "approx. metro population in millions, verify before use"
+  items:
+    - { label: "Tokyo",        value: 37,  emoji: "🇯🇵" }
+    - { label: "Delhi",        value: 32,  emoji: "🇮🇳" }
+    - { label: "Shanghai",     value: 29,  emoji: "🇨🇳" }
+    - { label: "São Paulo",    value: 22,  emoji: "🇧🇷" }
+    - { label: "Cairo",        value: 21,  emoji: "🇪🇬" }
+    - { label: "New York",     value: 19,  emoji: "🇺🇸" }
+    - { label: "Istanbul",     value: 16,  emoji: "🇹🇷" }
+    - { label: "Moscow",       value: 13,  emoji: "🇷🇺" }
+    - { label: "London",       value: 9,   emoji: "🇬🇧" }
+    - { label: "Berlin",       value: 3.7, emoji: "🇩🇪" }
+    - { label: "Rome",         value: 2.8, emoji: "🇮🇹" }
+    - { label: "Vienna",       value: 1.9, emoji: "🇦🇹" }
+    - { label: "Amsterdam",    value: 1.1, emoji: "🇳🇱" }
+    - { label: "Zurich",       value: 0.4, emoji: "🇨🇭" }

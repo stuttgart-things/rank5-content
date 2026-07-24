@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: invention-year-distance
+  labels: { category: science, lang: de, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Welche Erfindung liegt zeitlich am nächsten an {origin}?"
+  goal: "Zeitlich nächste zuerst"
+  unit: "Jahre"
+  order: asc
+  source: "gängige Jahresangaben, vor Einsatz verifizieren"
+  items:
+    - { label: "Buchdruck",     value: 1440, emoji: "📖" }
+    - { label: "Dampfmaschine", value: 1769, emoji: "🚂" }
+    - { label: "Fotografie",    value: 1826, emoji: "📷" }
+    - { label: "Telefon",       value: 1876, emoji: "☎️" }
+    - { label: "Glühbirne",     value: 1879, emoji: "💡" }
+    - { label: "Auto",          value: 1886, emoji: "🚗" }
+    - { label: "Film",          value: 1895, emoji: "🎞️" }
+    - { label: "Flugzeug",      value: 1903, emoji: "✈️" }
+    - { label: "Fernsehen",     value: 1927, emoji: "📺" }
+    - { label: "Computer",      value: 1941, emoji: "💻" }
+    - { label: "Transistor",    value: 1947, emoji: "🔌" }
+    - { label: "Internet",      value: 1969, emoji: "🌐" }
+    - { label: "World Wide Web",value: 1989, emoji: "🕸️" }
+    - { label: "Smartphone",    value: 2007, emoji: "📱" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: invention-year-distance-en
+  labels: { category: science, lang: en, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Which invention is closest in time to {origin}?"
+  goal: "Closest in time first"
+  unit: "years"
+  order: asc
+  source: "common dates, verify before use"
+  items:
+    - { label: "Printing press", value: 1440, emoji: "📖" }
+    - { label: "Steam engine",   value: 1769, emoji: "🚂" }
+    - { label: "Photography",    value: 1826, emoji: "📷" }
+    - { label: "Telephone",      value: 1876, emoji: "☎️" }
+    - { label: "Light bulb",     value: 1879, emoji: "💡" }
+    - { label: "Automobile",     value: 1886, emoji: "🚗" }
+    - { label: "Film",           value: 1895, emoji: "🎞️" }
+    - { label: "Airplane",       value: 1903, emoji: "✈️" }
+    - { label: "Television",     value: 1927, emoji: "📺" }
+    - { label: "Computer",       value: 1941, emoji: "💻" }
+    - { label: "Transistor",     value: 1947, emoji: "🔌" }
+    - { label: "Internet",       value: 1969, emoji: "🌐" }
+    - { label: "World Wide Web", value: 1989, emoji: "🕸️" }
+    - { label: "Smartphone",     value: 2007, emoji: "📱" }

@@ -29,7 +29,7 @@
             "status": { "enum": ["draft", "testing", "stable"] },
             "volatile": { "enum": ["true", "false"] },
             "pool": { "enum": ["true", "false"] },
-            "metric": { "enum": ["geo-distance"] }
+            "metric": { "enum": ["geo-distance", "numeric-distance"] }
           },
           "additionalProperties": { "type": "string" }
         }

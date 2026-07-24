@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-weight
+  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Gewicht"
+  goal: "Schwerste zuerst"
+  unit: "kg"
+  order: desc
+  source: "ca. Durchschnittsgewicht, vor Einsatz verifizieren"
+  items:
+    - { label: "Elefant",      value: 6000,   emoji: "🐘" }
+    - { label: "Nashorn",      value: 2300,   emoji: "🦏" }
+    - { label: "Flusspferd",   value: 1500,   emoji: "🦛" }
+    - { label: "Giraffe",      value: 1200,   emoji: "🦒" }
+    - { label: "Eisbär",       value: 450,    emoji: "🐻‍❄️" }
+    - { label: "Löwe",         value: 190,    emoji: "🦁" }
+    - { label: "Gorilla",      value: 160,    emoji: "🦍" }
+    - { label: "Mensch",       value: 70,     emoji: "🧍" }
+    - { label: "Wolf",         value: 45,     emoji: "🐺" }
+    - { label: "Adler",        value: 6,      emoji: "🦅" }
+    - { label: "Hauskatze",    value: 4,      emoji: "🐈" }
+    - { label: "Kaninchen",    value: 2,      emoji: "🐰" }
+    - { label: "Eichhörnchen", value: 0.3,    emoji: "🐿️" }
+    - { label: "Maus",         value: 0.02,   emoji: "🐭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-weight-en
+  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Weight"
+  goal: "Heaviest first"
+  unit: "kg"
+  order: desc
+  source: "approx. average weight, verify before use"
+  items:
+    - { label: "Elephant",   value: 6000,   emoji: "🐘" }
+    - { label: "Rhino",      value: 2300,   emoji: "🦏" }
+    - { label: "Hippo",      value: 1500,   emoji: "🦛" }
+    - { label: "Giraffe",    value: 1200,   emoji: "🦒" }
+    - { label: "Polar bear", value: 450,    emoji: "🐻‍❄️" }
+    - { label: "Lion",       value: 190,    emoji: "🦁" }
+    - { label: "Gorilla",    value: 160,    emoji: "🦍" }
+    - { label: "Human",      value: 70,     emoji: "🧍" }
+    - { label: "Wolf",       value: 45,     emoji: "🐺" }
+    - { label: "Eagle",      value: 6,      emoji: "🦅" }
+    - { label: "House cat",  value: 4,      emoji: "🐈" }
+    - { label: "Rabbit",     value: 2,      emoji: "🐰" }
+    - { label: "Squirrel",   value: 0.3,    emoji: "🐿️" }
+    - { label: "Mouse",      value: 0.02,   emoji: "🐭" }

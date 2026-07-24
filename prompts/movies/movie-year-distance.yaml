@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: movie-year-distance
+  labels: { category: movies, lang: de, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Welcher Film kam zeitlich am nächsten an {origin} heraus?"
+  goal: "Zeitlich nächste zuerst"
+  unit: "Jahre"
+  order: asc
+  source: "Kinostart-Jahre, vor Einsatz verifizieren"
+  items:
+    - { label: "Metropolis",              value: 1927, emoji: "🤖" }
+    - { label: "Casablanca",              value: 1942, emoji: "🎬" }
+    - { label: "Psycho",                  value: 1960, emoji: "🔪" }
+    - { label: "Der Pate",                value: 1972, emoji: "🎩" }
+    - { label: "Star Wars",               value: 1977, emoji: "🚀" }
+    - { label: "Zurück in die Zukunft",   value: 1985, emoji: "🚗" }
+    - { label: "Jurassic Park",           value: 1993, emoji: "🦖" }
+    - { label: "Titanic",                 value: 1997, emoji: "🚢" }
+    - { label: "Matrix",                  value: 1999, emoji: "🕶️" }
+    - { label: "Der Herr der Ringe",      value: 2001, emoji: "💍" }
+    - { label: "Avatar",                  value: 2009, emoji: "🌴" }
+    - { label: "Inception",               value: 2010, emoji: "🌀" }
+    - { label: "Parasite",                value: 2019, emoji: "🏠" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: movie-year-distance-en
+  labels: { category: movies, lang: en, status: testing, pool: "true", metric: numeric-distance }
+spec:
+  question: "Which film came out closest in time to {origin}?"
+  goal: "Closest in time first"
+  unit: "years"
+  order: asc
+  source: "theatrical release years, verify before use"
+  items:
+    - { label: "Metropolis",            value: 1927, emoji: "🤖" }
+    - { label: "Casablanca",            value: 1942, emoji: "🎬" }
+    - { label: "Psycho",                value: 1960, emoji: "🔪" }
+    - { label: "The Godfather",         value: 1972, emoji: "🎩" }
+    - { label: "Star Wars",             value: 1977, emoji: "🚀" }
+    - { label: "Back to the Future",    value: 1985, emoji: "🚗" }
+    - { label: "Jurassic Park",         value: 1993, emoji: "🦖" }
+    - { label: "Titanic",               value: 1997, emoji: "🚢" }
+    - { label: "The Matrix",            value: 1999, emoji: "🕶️" }
+    - { label: "The Lord of the Rings", value: 2001, emoji: "💍" }
+    - { label: "Avatar",                value: 2009, emoji: "🌴" }
+    - { label: "Inception",             value: 2010, emoji: "🌀" }
+    - { label: "Parasite",              value: 2019, emoji: "🏠" }
