@@ -1,0 +1,59 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: europe-capital-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Welche Hauptstadt liegt am nächsten an {origin}?"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+  items:
+    - { label: "Berlin",     lat: 52.52, lon: 13.40, emoji: "🇩🇪" }
+    - { label: "Paris",      lat: 48.86, lon: 2.35,  emoji: "🇫🇷" }
+    - { label: "Madrid",     lat: 40.42, lon: -3.70, emoji: "🇪🇸" }
+    - { label: "Lissabon",   lat: 38.72, lon: -9.14, emoji: "🇵🇹" }
+    - { label: "Rom",        lat: 41.90, lon: 12.50, emoji: "🇮🇹" }
+    - { label: "London",     lat: 51.51, lon: -0.13, emoji: "🇬🇧" }
+    - { label: "Dublin",     lat: 53.35, lon: -6.26, emoji: "🇮🇪" }
+    - { label: "Amsterdam",  lat: 52.37, lon: 4.90,  emoji: "🇳🇱" }
+    - { label: "Wien",       lat: 48.21, lon: 16.37, emoji: "🇦🇹" }
+    - { label: "Warschau",   lat: 52.23, lon: 21.01, emoji: "🇵🇱" }
+    - { label: "Prag",       lat: 50.08, lon: 14.44, emoji: "🇨🇿" }
+    - { label: "Budapest",   lat: 47.50, lon: 19.04, emoji: "🇭🇺" }
+    - { label: "Kopenhagen", lat: 55.68, lon: 12.57, emoji: "🇩🇰" }
+    - { label: "Stockholm",  lat: 59.33, lon: 18.06, emoji: "🇸🇪" }
+    - { label: "Oslo",       lat: 59.91, lon: 10.75, emoji: "🇳🇴" }
+    - { label: "Helsinki",   lat: 60.17, lon: 24.94, emoji: "🇫🇮" }
+    - { label: "Athen",      lat: 37.98, lon: 23.73, emoji: "🇬🇷" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: europe-capital-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Which capital is closest to {origin}?"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "straight-line distance from coordinates (haversine)"
+  items:
+    - { label: "Berlin",     lat: 52.52, lon: 13.40, emoji: "🇩🇪" }
+    - { label: "Paris",      lat: 48.86, lon: 2.35,  emoji: "🇫🇷" }
+    - { label: "Madrid",     lat: 40.42, lon: -3.70, emoji: "🇪🇸" }
+    - { label: "Lisbon",     lat: 38.72, lon: -9.14, emoji: "🇵🇹" }
+    - { label: "Rome",       lat: 41.90, lon: 12.50, emoji: "🇮🇹" }
+    - { label: "London",     lat: 51.51, lon: -0.13, emoji: "🇬🇧" }
+    - { label: "Dublin",     lat: 53.35, lon: -6.26, emoji: "🇮🇪" }
+    - { label: "Amsterdam",  lat: 52.37, lon: 4.90,  emoji: "🇳🇱" }
+    - { label: "Vienna",     lat: 48.21, lon: 16.37, emoji: "🇦🇹" }
+    - { label: "Warsaw",     lat: 52.23, lon: 21.01, emoji: "🇵🇱" }
+    - { label: "Prague",     lat: 50.08, lon: 14.44, emoji: "🇨🇿" }
+    - { label: "Budapest",   lat: 47.50, lon: 19.04, emoji: "🇭🇺" }
+    - { label: "Copenhagen", lat: 55.68, lon: 12.57, emoji: "🇩🇰" }
+    - { label: "Stockholm",  lat: 59.33, lon: 18.06, emoji: "🇸🇪" }
+    - { label: "Oslo",       lat: 59.91, lon: 10.75, emoji: "🇳🇴" }
+    - { label: "Helsinki",   lat: 60.17, lon: 24.94, emoji: "🇫🇮" }
+    - { label: "Athens",     lat: 37.98, lon: 23.73, emoji: "🇬🇷" }

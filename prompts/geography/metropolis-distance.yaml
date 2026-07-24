@@ -1,0 +1,59 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metropolis-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Welche Stadt liegt am nächsten an {origin}?"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+  items:
+    - { label: "Berlin",         lat: 52.52,  lon: 13.40,   emoji: "🇩🇪" }
+    - { label: "London",         lat: 51.51,  lon: -0.13,   emoji: "🇬🇧" }
+    - { label: "Paris",          lat: 48.86,  lon: 2.35,    emoji: "🇫🇷" }
+    - { label: "Madrid",         lat: 40.42,  lon: -3.70,   emoji: "🇪🇸" }
+    - { label: "Rom",            lat: 41.90,  lon: 12.50,   emoji: "🇮🇹" }
+    - { label: "Moskau",         lat: 55.75,  lon: 37.62,   emoji: "🇷🇺" }
+    - { label: "Istanbul",       lat: 41.01,  lon: 28.98,   emoji: "🇹🇷" }
+    - { label: "Kairo",          lat: 30.04,  lon: 31.24,   emoji: "🇪🇬" }
+    - { label: "Dubai",          lat: 25.20,  lon: 55.27,   emoji: "🇦🇪" }
+    - { label: "Mumbai",         lat: 19.08,  lon: 72.88,   emoji: "🇮🇳" }
+    - { label: "Peking",         lat: 39.90,  lon: 116.41,  emoji: "🇨🇳" }
+    - { label: "Tokio",          lat: 35.68,  lon: 139.69,  emoji: "🇯🇵" }
+    - { label: "Sydney",         lat: -33.87, lon: 151.21,  emoji: "🇦🇺" }
+    - { label: "New York",       lat: 40.71,  lon: -74.01,  emoji: "🇺🇸" }
+    - { label: "Rio de Janeiro", lat: -22.91, lon: -43.17,  emoji: "🇧🇷" }
+    - { label: "Kapstadt",       lat: -33.92, lon: 18.42,   emoji: "🇿🇦" }
+    - { label: "Mexiko-Stadt",   lat: 19.43,  lon: -99.13,  emoji: "🇲🇽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metropolis-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Which city is closest to {origin}?"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "straight-line distance from coordinates (haversine)"
+  items:
+    - { label: "Berlin",         lat: 52.52,  lon: 13.40,   emoji: "🇩🇪" }
+    - { label: "London",         lat: 51.51,  lon: -0.13,   emoji: "🇬🇧" }
+    - { label: "Paris",          lat: 48.86,  lon: 2.35,    emoji: "🇫🇷" }
+    - { label: "Madrid",         lat: 40.42,  lon: -3.70,   emoji: "🇪🇸" }
+    - { label: "Rome",           lat: 41.90,  lon: 12.50,   emoji: "🇮🇹" }
+    - { label: "Moscow",         lat: 55.75,  lon: 37.62,   emoji: "🇷🇺" }
+    - { label: "Istanbul",       lat: 41.01,  lon: 28.98,   emoji: "🇹🇷" }
+    - { label: "Cairo",          lat: 30.04,  lon: 31.24,   emoji: "🇪🇬" }
+    - { label: "Dubai",          lat: 25.20,  lon: 55.27,   emoji: "🇦🇪" }
+    - { label: "Mumbai",         lat: 19.08,  lon: 72.88,   emoji: "🇮🇳" }
+    - { label: "Beijing",        lat: 39.90,  lon: 116.41,  emoji: "🇨🇳" }
+    - { label: "Tokyo",          lat: 35.68,  lon: 139.69,  emoji: "🇯🇵" }
+    - { label: "Sydney",         lat: -33.87, lon: 151.21,  emoji: "🇦🇺" }
+    - { label: "New York",       lat: 40.71,  lon: -74.01,  emoji: "🇺🇸" }
+    - { label: "Rio de Janeiro", lat: -22.91, lon: -43.17,  emoji: "🇧🇷" }
+    - { label: "Cape Town",      lat: -33.92, lon: 18.42,   emoji: "🇿🇦" }
+    - { label: "Mexico City",    lat: 19.43,  lon: -99.13,  emoji: "🇲🇽" }

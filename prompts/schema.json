@@ -28,7 +28,8 @@
             "lang": { "type": "string", "minLength": 1 },
             "status": { "enum": ["draft", "testing", "stable"] },
             "volatile": { "enum": ["true", "false"] },
-            "pool": { "enum": ["true", "false"] }
+            "pool": { "enum": ["true", "false"] },
+            "metric": { "enum": ["geo-distance"] }
           },
           "additionalProperties": { "type": "string" }
         }
@@ -53,11 +54,13 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["label", "value"],
+            "required": ["label"],
             "properties": {
               "label": { "type": "string", "minLength": 1 },
               "value": { "type": "number" },
-              "emoji": { "type": "string" }
+              "emoji": { "type": "string" },
+              "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+              "lon": { "type": "number", "minimum": -180, "maximum": 180 }
             }
           }
         }
@@ -94,6 +97,32 @@
           "spec": {
             "required": ["difficulty"],
             "properties": { "items": { "minItems": 5, "maxItems": 5 } }
+          }
+        }
+      }
+    },
+    {
+      "description": "A computed geo-distance pool (labels.metric == geo-distance, ADR 0011) stores coordinates, not values: every item needs lat and lon. The ranking value is derived per draw from the round's origin city.",
+      "if": {
+        "properties": {
+          "metadata": {
+            "properties": {
+              "labels": {
+                "properties": { "metric": { "const": "geo-distance" } },
+                "required": ["metric"]
+              }
+            },
+            "required": ["labels"]
+          }
+        },
+        "required": ["metadata"]
+      },
+      "then": {
+        "properties": {
+          "spec": {
+            "properties": {
+              "items": { "items": { "required": ["lat", "lon"] } }
+            }
           }
         }
       }
