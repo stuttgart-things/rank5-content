@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: arena-capacity
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Fassungsvermögen"
+  goal: "Größtes zuerst"
+  unit: "Plätze"
+  order: desc
+  source: "ca. Zuschauerkapazität, vor Einsatz verifizieren"
+  items:
+    - { label: "Rungrado (Pjöngjang)",   value: 114000, emoji: "🇰🇵" }
+    - { label: "MCG (Melbourne)",        value: 100000, emoji: "🇦🇺" }
+    - { label: "Camp Nou (Barcelona)",   value: 99000,  emoji: "🇪🇸" }
+    - { label: "Soccer City (Jo'burg)",  value: 94000,  emoji: "🇿🇦" }
+    - { label: "Wembley (London)",       value: 90000,  emoji: "🇬🇧" }
+    - { label: "Rose Bowl (Pasadena)",   value: 88000,  emoji: "🇺🇸" }
+    - { label: "Azteca (Mexiko-Stadt)",  value: 87000,  emoji: "🇲🇽" }
+    - { label: "Bernabéu (Madrid)",      value: 85000,  emoji: "🇪🇸" }
+    - { label: "Signal Iduna (Dortmund)",value: 81000,  emoji: "🇩🇪" }
+    - { label: "Maracanã (Rio)",         value: 78000,  emoji: "🇧🇷" }
+    - { label: "San Siro (Mailand)",     value: 75000,  emoji: "🇮🇹" }
+    - { label: "Anfield (Liverpool)",    value: 61000,  emoji: "🇬🇧" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: arena-capacity-en
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Capacity"
+  goal: "Largest first"
+  unit: "seats"
+  order: desc
+  source: "approx. spectator capacity, verify before use"
+  items:
+    - { label: "Rungrado (Pyongyang)",   value: 114000, emoji: "🇰🇵" }
+    - { label: "MCG (Melbourne)",        value: 100000, emoji: "🇦🇺" }
+    - { label: "Camp Nou (Barcelona)",   value: 99000,  emoji: "🇪🇸" }
+    - { label: "Soccer City (Jo'burg)",  value: 94000,  emoji: "🇿🇦" }
+    - { label: "Wembley (London)",       value: 90000,  emoji: "🇬🇧" }
+    - { label: "Rose Bowl (Pasadena)",   value: 88000,  emoji: "🇺🇸" }
+    - { label: "Azteca (Mexico City)",   value: 87000,  emoji: "🇲🇽" }
+    - { label: "Bernabéu (Madrid)",      value: 85000,  emoji: "🇪🇸" }
+    - { label: "Signal Iduna (Dortmund)",value: 81000,  emoji: "🇩🇪" }
+    - { label: "Maracanã (Rio)",         value: 78000,  emoji: "🇧🇷" }
+    - { label: "San Siro (Milan)",       value: 75000,  emoji: "🇮🇹" }
+    - { label: "Anfield (Liverpool)",    value: 61000,  emoji: "🇬🇧" }
