@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-easy
+  labels: { category: music, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Erscheinungsjahr des Songs"
+  goal: "Ältester zuerst"
+  unit: "Jahr"
+  order: asc
+  source: "Single-Veröffentlichung, vor Einsatz verifizieren"
+  hint: "Von den alten Klassikern bis zu den ganz neuen Charthits."
+  items:
+    - { label: "Bohemian Rhapsody",       value: 1975 }
+    - { label: "Billie Jean",             value: 1983 }
+    - { label: "Smells Like Teen Spirit", value: 1991 }
+    - { label: "Rolling in the Deep",     value: 2010 }
+    - { label: "Blinding Lights",         value: 2019 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-medium
+  labels: { category: music, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Erscheinungsjahr des Songs"
+  goal: "Ältester zuerst"
+  unit: "Jahr"
+  order: asc
+  source: "Single-Veröffentlichung, vor Einsatz verifizieren"
+  hint: "Alles Hits der 2000er und 2010er — die Jahre rücken näher zusammen."
+  items:
+    - { label: "Hey Ya!",             value: 2003 }
+    - { label: "Rolling in the Deep", value: 2010 }
+    - { label: "Happy",               value: 2013 }
+    - { label: "Shape of You",        value: 2017 }
+    - { label: "Bad Guy",             value: 2019 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-hard
+  labels: { category: music, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Erscheinungsjahr des Songs"
+  goal: "Ältester zuerst"
+  unit: "Jahr"
+  order: asc
+  source: "Single-Veröffentlichung, vor Einsatz verifizieren"
+  hint: "Lauter 2010er/2020er-Hits — die genauen Jahre liegen dicht beieinander."
+  items:
+    - { label: "Get Lucky",     value: 2013 }
+    - { label: "Uptown Funk",   value: 2014 }
+    - { label: "Shape of You",  value: 2017 }
+    - { label: "Old Town Road", value: 2019 }
+    - { label: "Levitating",    value: 2020 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-easy-en
+  labels: { category: music, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Song release year"
+  goal: "Oldest first"
+  unit: "year"
+  order: asc
+  source: "single release, verify before use"
+  hint: "From the old classics to the brand-new chart hits."
+  items:
+    - { label: "Bohemian Rhapsody",       value: 1975 }
+    - { label: "Billie Jean",             value: 1983 }
+    - { label: "Smells Like Teen Spirit", value: 1991 }
+    - { label: "Rolling in the Deep",     value: 2010 }
+    - { label: "Blinding Lights",         value: 2019 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-medium-en
+  labels: { category: music, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Song release year"
+  goal: "Oldest first"
+  unit: "year"
+  order: asc
+  source: "single release, verify before use"
+  hint: "All 2000s and 2010s hits — the years move closer together."
+  items:
+    - { label: "Hey Ya!",             value: 2003 }
+    - { label: "Rolling in the Deep", value: 2010 }
+    - { label: "Happy",               value: 2013 }
+    - { label: "Shape of You",        value: 2017 }
+    - { label: "Bad Guy",             value: 2019 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: song-release-hard-en
+  labels: { category: music, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Song release year"
+  goal: "Oldest first"
+  unit: "year"
+  order: asc
+  source: "single release, verify before use"
+  hint: "All 2010s/2020s hits — the exact years sit close together."
+  items:
+    - { label: "Get Lucky",     value: 2013 }
+    - { label: "Uptown Funk",   value: 2014 }
+    - { label: "Shape of You",  value: 2017 }
+    - { label: "Old Town Road", value: 2019 }
+    - { label: "Levitating",    value: 2020 }
