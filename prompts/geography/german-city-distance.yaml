@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-city-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Welche Stadt liegt am nächsten an {origin}?"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+  items:
+    - { label: "Berlin",       lat: 52.52, lon: 13.40 }
+    - { label: "Hamburg",      lat: 53.55, lon: 9.99 }
+    - { label: "München",      lat: 48.14, lon: 11.58 }
+    - { label: "Köln",         lat: 50.94, lon: 6.96 }
+    - { label: "Frankfurt",    lat: 50.11, lon: 8.68 }
+    - { label: "Stuttgart",    lat: 48.78, lon: 9.18 }
+    - { label: "Düsseldorf",   lat: 51.23, lon: 6.78 }
+    - { label: "Leipzig",      lat: 51.34, lon: 12.37 }
+    - { label: "Bremen",       lat: 53.08, lon: 8.80 }
+    - { label: "Dresden",      lat: 51.05, lon: 13.74 }
+    - { label: "Hannover",     lat: 52.37, lon: 9.73 }
+    - { label: "Nürnberg",     lat: 49.45, lon: 11.08 }
+    - { label: "Freiburg",     lat: 47.99, lon: 7.85 }
+    - { label: "Rostock",      lat: 54.09, lon: 12.14 }
+    - { label: "Saarbrücken",  lat: 49.24, lon: 6.99 }
+    - { label: "Kiel",         lat: 54.32, lon: 10.14 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-city-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Which city is closest to {origin}?"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "straight-line distance from coordinates (haversine)"
+  items:
+    - { label: "Berlin",       lat: 52.52, lon: 13.40 }
+    - { label: "Hamburg",      lat: 53.55, lon: 9.99 }
+    - { label: "Munich",       lat: 48.14, lon: 11.58 }
+    - { label: "Cologne",      lat: 50.94, lon: 6.96 }
+    - { label: "Frankfurt",    lat: 50.11, lon: 8.68 }
+    - { label: "Stuttgart",    lat: 48.78, lon: 9.18 }
+    - { label: "Düsseldorf",   lat: 51.23, lon: 6.78 }
+    - { label: "Leipzig",      lat: 51.34, lon: 12.37 }
+    - { label: "Bremen",       lat: 53.08, lon: 8.80 }
+    - { label: "Dresden",      lat: 51.05, lon: 13.74 }
+    - { label: "Hanover",      lat: 52.37, lon: 9.73 }
+    - { label: "Nuremberg",    lat: 49.45, lon: 11.08 }
+    - { label: "Freiburg",     lat: 47.99, lon: 7.85 }
+    - { label: "Rostock",      lat: 54.09, lon: 12.14 }
+    - { label: "Saarbrücken",  lat: 49.24, lon: 6.99 }
+    - { label: "Kiel",         lat: 54.32, lon: 10.14 }

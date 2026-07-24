@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: americas-metropolis-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Welche Stadt liegt am nächsten an {origin}?"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+  items:
+    - { label: "New York",      lat: 40.71,  lon: -74.01, emoji: "🇺🇸" }
+    - { label: "Toronto",       lat: 43.65,  lon: -79.38, emoji: "🇨🇦" }
+    - { label: "Mexiko-Stadt",  lat: 19.43,  lon: -99.13, emoji: "🇲🇽" }
+    - { label: "Havanna",       lat: 23.11,  lon: -82.37, emoji: "🇨🇺" }
+    - { label: "Bogotá",        lat: 4.71,   lon: -74.07, emoji: "🇨🇴" }
+    - { label: "Lima",          lat: -12.05, lon: -77.04, emoji: "🇵🇪" }
+    - { label: "Santiago",      lat: -33.45, lon: -70.67, emoji: "🇨🇱" }
+    - { label: "Buenos Aires",  lat: -34.60, lon: -58.38, emoji: "🇦🇷" }
+    - { label: "Rio de Janeiro",lat: -22.91, lon: -43.17, emoji: "🇧🇷" }
+    - { label: "Caracas",       lat: 10.48,  lon: -66.90, emoji: "🇻🇪" }
+    - { label: "Quito",         lat: -0.18,  lon: -78.47, emoji: "🇪🇨" }
+    - { label: "Panama-Stadt",  lat: 8.98,   lon: -79.52, emoji: "🇵🇦" }
+    - { label: "Montevideo",    lat: -34.90, lon: -56.16, emoji: "🇺🇾" }
+    - { label: "La Paz",        lat: -16.50, lon: -68.15, emoji: "🇧🇴" }
+    - { label: "San José",      lat: 9.93,   lon: -84.08, emoji: "🇨🇷" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: americas-metropolis-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Which city is closest to {origin}?"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "straight-line distance from coordinates (haversine)"
+  items:
+    - { label: "New York",      lat: 40.71,  lon: -74.01, emoji: "🇺🇸" }
+    - { label: "Toronto",       lat: 43.65,  lon: -79.38, emoji: "🇨🇦" }
+    - { label: "Mexico City",   lat: 19.43,  lon: -99.13, emoji: "🇲🇽" }
+    - { label: "Havana",        lat: 23.11,  lon: -82.37, emoji: "🇨🇺" }
+    - { label: "Bogotá",        lat: 4.71,   lon: -74.07, emoji: "🇨🇴" }
+    - { label: "Lima",          lat: -12.05, lon: -77.04, emoji: "🇵🇪" }
+    - { label: "Santiago",      lat: -33.45, lon: -70.67, emoji: "🇨🇱" }
+    - { label: "Buenos Aires",  lat: -34.60, lon: -58.38, emoji: "🇦🇷" }
+    - { label: "Rio de Janeiro",lat: -22.91, lon: -43.17, emoji: "🇧🇷" }
+    - { label: "Caracas",       lat: 10.48,  lon: -66.90, emoji: "🇻🇪" }
+    - { label: "Quito",         lat: -0.18,  lon: -78.47, emoji: "🇪🇨" }
+    - { label: "Panama City",   lat: 8.98,   lon: -79.52, emoji: "🇵🇦" }
+    - { label: "Montevideo",    lat: -34.90, lon: -56.16, emoji: "🇺🇾" }
+    - { label: "La Paz",        lat: -16.50, lon: -68.15, emoji: "🇧🇴" }
+    - { label: "San José",      lat: 9.93,   lon: -84.08, emoji: "🇨🇷" }

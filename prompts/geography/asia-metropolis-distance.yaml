@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: asia-metropolis-distance
+  labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Welche Stadt liegt am nächsten an {origin}?"
+  goal: "Nächste zuerst"
+  unit: "km"
+  order: asc
+  source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+  items:
+    - { label: "Tokio",         lat: 35.68, lon: 139.69, emoji: "🇯🇵" }
+    - { label: "Peking",        lat: 39.90, lon: 116.41, emoji: "🇨🇳" }
+    - { label: "Seoul",         lat: 37.57, lon: 126.98, emoji: "🇰🇷" }
+    - { label: "Bangkok",       lat: 13.76, lon: 100.50, emoji: "🇹🇭" }
+    - { label: "Singapur",      lat: 1.35,  lon: 103.82, emoji: "🇸🇬" }
+    - { label: "Jakarta",       lat: -6.21, lon: 106.85, emoji: "🇮🇩" }
+    - { label: "Mumbai",        lat: 19.08, lon: 72.88,  emoji: "🇮🇳" }
+    - { label: "Dubai",         lat: 25.20, lon: 55.27,  emoji: "🇦🇪" }
+    - { label: "Istanbul",      lat: 41.01, lon: 28.98,  emoji: "🇹🇷" }
+    - { label: "Manila",        lat: 14.60, lon: 120.98, emoji: "🇵🇭" }
+    - { label: "Hanoi",         lat: 21.03, lon: 105.85, emoji: "🇻🇳" }
+    - { label: "Hongkong",      lat: 22.32, lon: 114.17, emoji: "🇭🇰" }
+    - { label: "Taipeh",        lat: 25.03, lon: 121.57, emoji: "🇹🇼" }
+    - { label: "Kuala Lumpur",  lat: 3.14,  lon: 101.69, emoji: "🇲🇾" }
+    - { label: "Riad",          lat: 24.71, lon: 46.68,  emoji: "🇸🇦" }
+    - { label: "Teheran",       lat: 35.69, lon: 51.39,  emoji: "🇮🇷" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: asia-metropolis-distance-en
+  labels: { category: geography, lang: en, status: testing, pool: "true", metric: geo-distance }
+spec:
+  question: "Which city is closest to {origin}?"
+  goal: "Nearest first"
+  unit: "km"
+  order: asc
+  source: "straight-line distance from coordinates (haversine)"
+  items:
+    - { label: "Tokyo",         lat: 35.68, lon: 139.69, emoji: "🇯🇵" }
+    - { label: "Beijing",       lat: 39.90, lon: 116.41, emoji: "🇨🇳" }
+    - { label: "Seoul",         lat: 37.57, lon: 126.98, emoji: "🇰🇷" }
+    - { label: "Bangkok",       lat: 13.76, lon: 100.50, emoji: "🇹🇭" }
+    - { label: "Singapore",     lat: 1.35,  lon: 103.82, emoji: "🇸🇬" }
+    - { label: "Jakarta",       lat: -6.21, lon: 106.85, emoji: "🇮🇩" }
+    - { label: "Mumbai",        lat: 19.08, lon: 72.88,  emoji: "🇮🇳" }
+    - { label: "Dubai",         lat: 25.20, lon: 55.27,  emoji: "🇦🇪" }
+    - { label: "Istanbul",      lat: 41.01, lon: 28.98,  emoji: "🇹🇷" }
+    - { label: "Manila",        lat: 14.60, lon: 120.98, emoji: "🇵🇭" }
+    - { label: "Hanoi",         lat: 21.03, lon: 105.85, emoji: "🇻🇳" }
+    - { label: "Hong Kong",     lat: 22.32, lon: 114.17, emoji: "🇭🇰" }
+    - { label: "Taipei",        lat: 25.03, lon: 121.57, emoji: "🇹🇼" }
+    - { label: "Kuala Lumpur",  lat: 3.14,  lon: 101.69, emoji: "🇲🇾" }
+    - { label: "Riyadh",        lat: 24.71, lon: 46.68,  emoji: "🇸🇦" }
+    - { label: "Tehran",        lat: 35.69, lon: 51.39,  emoji: "🇮🇷" }
