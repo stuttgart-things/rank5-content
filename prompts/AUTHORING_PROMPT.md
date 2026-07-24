@@ -63,6 +63,28 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > **höchstens für schwer**, oft gar nicht. Lässt sich ein Attribut für leicht/mittel
 > **nicht klar spreizen, wähle ein anderes Attribut** (nicht nur andere Items).
 >
+> **Allgemeinwissen statt Spezialwissen (entscheidend für ein Partyspiel!):** Nicht
+> nur die **Items**, auch das **gemessene Attribut** muss **alltagsnah** sein — etwas,
+> zu dem eine durchschnittliche Person am Tisch **„so ungefähr" eine Meinung** hat und
+> **mitraten** kann. **Test:** Würde ein:e Partygast ohne Fachstudium die Reihenfolge
+> *plausibel schätzen* können? Wenn man dafür ein **Lehrbuch, eine Formel oder
+> Fachtabellen** bräuchte → **zu speziell, anderes Attribut wählen**. Das gilt **auch
+> wenn die Items berühmt sind**: bekannte Objekte (Planeten, Elemente, Länder) mit
+> einer **Fachmetrik** zu ranken bleibt Spezialwissen.
+> - **Meiden (Fachmetriken):** Axialneigung/Schiefe, siderische Rotationsdauer,
+>   Oberflächengravitation, Atommasse/Ordnungszahl, Schmelz-/Siedepunkte, Bindungs-
+>   /Ionisierungsenergie, Wellenlängen/Frequenzen, pH-Werte, BIP pro Kopf nominal vs.
+>   KKP, obskure Sport-/Finanzkennzahlen. Kurz: alles, was nach **Schulfach-Prüfung**
+>   klingt.
+> - **Bevorzugen (Alltagsgrößen):** Größe, Gewicht, Alter, Baujahr/Erscheinungsjahr,
+>   Preis, Entfernung, Einwohnerzahl, Geschwindigkeit, Dauer, Kalorien/Zucker,
+>   Bekanntheit/Verbreitung, Erscheinungsdatum — Dinge, die man **im Alltag anfasst**
+>   und für die man ein **Bauchgefühl** hat.
+> - **Gegencheck fürs Thema:** Steckt die Kategorie eng im Schulfach (viel Physik/
+>   Chemie/Astronomie), wähle bewusst ein **populäres, greifbares** Attribut (z. B.
+>   Weltraum → **Entfernung zur Sonne**, **Größe/Durchmesser**, **Anzahl Monde**,
+>   **Jahr der Entdeckung/Mission** statt Axialneigung).
+>
 > **Markt/Bekanntheit (wichtig für den deutschen Markt):** Die Items müssen dem
 > **Zielpublikum der Sprache** bekannt sein. Für **deutsche** Fragen: **im
 > deutschsprachigen Raum bekannte** oder **international berühmte** Items wählen —
