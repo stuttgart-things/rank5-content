@@ -181,6 +181,73 @@ Attribut** geordnet werden. Der Server leitet die richtige Reihenfolge aus `valu
 > `metadata.labels: { category: geography, lang: de, status: testing, pool: "true" }`
 > und `spec:` **ohne** `difficulty`, mit 12–15 `items`.
 >
+> **Distanz-Pool-Modus (berechnet, ADR 0011 — nur wenn ausdrücklich verlangt):** Eine
+> Sonderform des Pools, bei der der Server die Reihenfolge **jede Runde neu aus einem
+> zufälligen Bezugspunkt** berechnet. Die Frage trägt den Platzhalter **`{origin}`**;
+> der Server zieht ein Item als Bezug, ersetzt `{origin}` durch dessen Label und rankt
+> **alle anderen** nach **Distanz zu diesem Bezug**. Eine Liste liefert so viele Runden
+> mit je anderer richtiger Reihenfolge: „am nächsten an **Berlin**?" → nächste Runde
+> „an **Paris**?". Zwei Metriken (über `labels.metric` gewählt):
+> - **`metric: geo-distance`** — geografische Luftlinie. Items tragen **`lat` + `lon`**
+>   (statt `value`), der Server rankt nach Haversine-Distanz. `unit: km`. Beispiel:
+>   „Welche Stadt liegt am nächsten an {origin}?".
+> - **`metric: numeric-distance`** — Abstand auf **einer Zahl** (Jahr, Gewicht,
+>   Einwohner …). Items tragen **`value`**, der Server rankt nach **Betrag der Differenz**
+>   zum Bezugswert. Jahre ergeben **chronologische Distanz**: „Welche Erfindung liegt
+>   zeitlich am nächsten an {origin}?".
+>
+> **Format (Distanz-Pool):**
+> - Labels: `pool: "true"` **UND** `metric: geo-distance` bzw. `numeric-distance`;
+>   **OHNE `difficulty`**. Ein Dokument je Sprache (de + en), **identische** Koordinaten/
+>   Werte; nur Labels/Fragetext übersetzt.
+> - Die **`question` MUSS `{origin}` enthalten** (sonst Validierungsfehler). `goal`:
+>   „Nächste zuerst" / „Nearest first"; **`order: asc`** (nächste = kleinste Distanz
+>   zuerst).
+> - **8–20 Items.** `geo-distance`: `label` + `lat` (−90..90) + `lon` (−180..180), i. d. R.
+>   ohne Emoji (Städte). `numeric-distance`: `label` + `value` (+ Emoji je Item wie sonst).
+>
+> **Playability — die wichtigste Regel (der Generator verwirft sonst):** Der Server prüft
+> **jeden möglichen Bezugspunkt** einzeln — **jeder** muss eine sauber sortierbare
+> Fünfer-Runde ergeben (keine zwei gleichen berechneten Distanzen). Praktisch: **keine
+> Ausreißer**, **möglichst gleichmäßige Streuung**. Ein einzelner weit abgelegener Punkt
+> (eine Stadt am anderen Ende der Welt, ein Extremjahr/-gewicht) macht viele Bezugspunkte
+> unsortierbar — dann fliegt die ganze Frage raus. Wähle Items, die **räumlich bzw.
+> zahlenmäßig moderat und gleichmäßig** verteilt sind (z. B. deutsche Großstädte; oder
+> Erfindungen ungefähr gleichmäßig über ~500 Jahre), **nicht** „15 Nachbarstädte + 1 auf
+> einem anderen Kontinent".
+>
+> Beispiel `geo-distance` (ein Dokument; das `-en` spiegelt mit gleichen Koordinaten):
+>
+> ```yaml
+> apiVersion: rank5.sthings.lab/v1
+> kind: RankPrompt
+> metadata:
+>   name: european-capital-distance
+>   labels: { category: geography, lang: de, status: testing, pool: "true", metric: geo-distance }
+> spec:
+>   question: "Welche Hauptstadt liegt am nächsten an {origin}?"
+>   goal: "Nächste zuerst"
+>   unit: "km"
+>   order: asc
+>   source: "Luftlinie aus Koordinaten berechnet (Haversine)"
+>   items:
+>     - { label: "Berlin",  lat: 52.52, lon: 13.40 }
+>     - { label: "Paris",   lat: 48.85, lon: 2.35 }
+>     - { label: "Madrid",  lat: 40.42, lon: -3.70 }
+>     - { label: "Rom",     lat: 41.90, lon: 12.50 }
+>     - { label: "Wien",    lat: 48.21, lon: 16.37 }
+>     - { label: "Warschau",lat: 52.23, lon: 21.01 }
+>     - { label: "Prag",    lat: 50.09, lon: 14.42 }
+>     - { label: "Amsterdam",lat: 52.37, lon: 4.90 }
+>     - { label: "Brüssel", lat: 50.85, lon: 4.35 }
+>     - { label: "Kopenhagen",lat: 55.68, lon: 12.57 }
+>     # … 8–20 gleichmäßig über den Raum verteilte Städte, keine Insel-Ausreißer
+> ```
+>
+> Beispiel `numeric-distance` (Jahre → chronologische Distanz): wie oben, aber
+> `metric: numeric-distance`, Items mit `value: <Jahr>` (+ optional Emoji), und
+> `question: "Welche Erfindung liegt zeitlich am nächsten an {origin}?"`.
+>
 > **Tipp (optional, empfohlen):** Ein kurzer spielerseitiger Hinweis im Feld
 > `hint` — zur **Reihenfolge-Logik** („mehr Hubraum = meist schneller") oder ein
 > **Sachverhalt**, der beim Einordnen hilft. **Ein Satz**, themenspezifisch,
