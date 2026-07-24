@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-easy
+  labels: { category: weltraum, lang: de, status: testing }
+spec:
+  difficulty: 1
+  question: "Umlaufzeit um die Sonne"
+  goal: "Längste zuerst"
+  unit: "Jahre"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je weiter draußen ein Planet kreist, desto länger dauert ein Umlauf um die Sonne."
+  items:
+    - { label: "Neptun",  value: 164.8, emoji: "♆" }
+    - { label: "Saturn",  value: 29.5,  emoji: "♄" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
+    - { label: "Mars",    value: 1.88,  emoji: "♂" }
+    - { label: "Erde",    value: 1,     emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-medium
+  labels: { category: weltraum, lang: de, status: testing }
+spec:
+  difficulty: 2
+  question: "Umlaufzeit um die Sonne"
+  goal: "Längste zuerst"
+  unit: "Jahre"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Je weiter draußen ein Planet kreist, desto länger dauert ein Umlauf um die Sonne."
+  items:
+    - { label: "Uranus",  value: 84,    emoji: "♅" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
+    - { label: "Mars",    value: 1.88,  emoji: "♂" }
+    - { label: "Erde",    value: 1,     emoji: "🌍" }
+    - { label: "Venus",   value: 0.62,  emoji: "♀" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-hard
+  labels: { category: weltraum, lang: de, status: testing }
+spec:
+  difficulty: 3
+  question: "Umlaufzeit um die Sonne"
+  goal: "Längste zuerst"
+  unit: "Jahre"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  hint: "Ganz außen liegen die Eisriesen; die Zwergwelt am Rand braucht am längsten."
+  items:
+    - { label: "Pluto",   value: 248,   emoji: "♇" }
+    - { label: "Neptun",  value: 164.8, emoji: "♆" }
+    - { label: "Uranus",  value: 84,    emoji: "♅" }
+    - { label: "Saturn",  value: 29.5,  emoji: "♄" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-easy-en
+  labels: { category: weltraum, lang: en, status: testing }
+spec:
+  difficulty: 1
+  question: "Orbital period around the Sun"
+  goal: "Longest first"
+  unit: "years"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The farther out a planet orbits, the longer one trip around the Sun takes."
+  items:
+    - { label: "Neptune", value: 164.8, emoji: "♆" }
+    - { label: "Saturn",  value: 29.5,  emoji: "♄" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
+    - { label: "Mars",    value: 1.88,  emoji: "♂" }
+    - { label: "Earth",   value: 1,     emoji: "🌍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-medium-en
+  labels: { category: weltraum, lang: en, status: testing }
+spec:
+  difficulty: 2
+  question: "Orbital period around the Sun"
+  goal: "Longest first"
+  unit: "years"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The farther out a planet orbits, the longer one trip around the Sun takes."
+  items:
+    - { label: "Uranus",  value: 84,    emoji: "♅" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
+    - { label: "Mars",    value: 1.88,  emoji: "♂" }
+    - { label: "Earth",   value: 1,     emoji: "🌍" }
+    - { label: "Venus",   value: 0.62,  emoji: "♀" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: orbital-period-hard-en
+  labels: { category: weltraum, lang: en, status: testing }
+spec:
+  difficulty: 3
+  question: "Orbital period around the Sun"
+  goal: "Longest first"
+  unit: "years"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The ice giants sit farthest out; the dwarf world at the edge takes longest."
+  items:
+    - { label: "Pluto",   value: 248,   emoji: "♇" }
+    - { label: "Neptune", value: 164.8, emoji: "♆" }
+    - { label: "Uranus",  value: 84,    emoji: "♅" }
+    - { label: "Saturn",  value: 29.5,  emoji: "♄" }
+    - { label: "Jupiter", value: 11.9,  emoji: "♃" }
