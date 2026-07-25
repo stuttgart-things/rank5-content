@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-easy
-  labels: { category: science, lang: de, status: testing }
+  labels: { category: science, lang: de, status: stable }
 spec:
   difficulty: 1
   question: "Höhe über dem Meer"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-medium
-  labels: { category: science, lang: de, status: testing }
+  labels: { category: science, lang: de, status: stable }
 spec:
   difficulty: 2
   question: "Höhe über dem Meer"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-hard
-  labels: { category: science, lang: de, status: testing }
+  labels: { category: science, lang: de, status: stable }
 spec:
   difficulty: 3
   question: "Höhe über dem Meer"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-easy-en
-  labels: { category: science, lang: en, status: testing }
+  labels: { category: science, lang: en, status: stable }
 spec:
   difficulty: 1
   question: "Height above sea level"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-medium-en
-  labels: { category: science, lang: en, status: testing }
+  labels: { category: science, lang: en, status: stable }
 spec:
   difficulty: 2
   question: "Height above sea level"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: mountain-height-hard-en
-  labels: { category: science, lang: en, status: testing }
+  labels: { category: science, lang: en, status: stable }
 spec:
   difficulty: 3
   question: "Height above sea level"

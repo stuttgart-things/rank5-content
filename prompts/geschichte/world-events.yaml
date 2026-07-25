@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-easy
-  labels: { category: geschichte, lang: de, status: testing }
+  labels: { category: geschichte, lang: de, status: stable }
 spec:
   difficulty: 1
   question: "Jahr des Ereignisses"
@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-medium
-  labels: { category: geschichte, lang: de, status: testing }
+  labels: { category: geschichte, lang: de, status: stable }
 spec:
   difficulty: 2
   question: "Jahr des Ereignisses"
@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-hard
-  labels: { category: geschichte, lang: de, status: testing }
+  labels: { category: geschichte, lang: de, status: stable }
 spec:
   difficulty: 3
   question: "Jahr des Ereignisses"
@@ -59,7 +59,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-easy-en
-  labels: { category: geschichte, lang: en, status: testing }
+  labels: { category: geschichte, lang: en, status: stable }
 spec:
   difficulty: 1
   question: "Year of the event"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-medium-en
-  labels: { category: geschichte, lang: en, status: testing }
+  labels: { category: geschichte, lang: en, status: stable }
 spec:
   difficulty: 2
   question: "Year of the event"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: world-events-hard-en
-  labels: { category: geschichte, lang: en, status: testing }
+  labels: { category: geschichte, lang: en, status: stable }
 spec:
   difficulty: 3
   question: "Year of the event"

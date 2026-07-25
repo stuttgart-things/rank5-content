@@ -4,7 +4,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: birth-year-easy
 spec:
   difficulty: 1
@@ -37,7 +37,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: birth-year-easy-en
 spec:
   difficulty: 1
@@ -70,7 +70,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: birth-year-hard
 spec:
   difficulty: 3
@@ -103,7 +103,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: birth-year-hard-en
 spec:
   difficulty: 3
@@ -136,7 +136,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: birth-year-medium
 spec:
   difficulty: 2
@@ -169,7 +169,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: birth-year-medium-en
 spec:
   difficulty: 2

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-easy
-  labels: { category: music, lang: de, status: testing }
+  labels: { category: music, lang: de, status: stable }
 spec:
   difficulty: 1
   question: "Erscheinungsjahr des Songs"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-medium
-  labels: { category: music, lang: de, status: testing }
+  labels: { category: music, lang: de, status: stable }
 spec:
   difficulty: 2
   question: "Erscheinungsjahr des Songs"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-hard
-  labels: { category: music, lang: de, status: testing }
+  labels: { category: music, lang: de, status: stable }
 spec:
   difficulty: 3
   question: "Erscheinungsjahr des Songs"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-easy-en
-  labels: { category: music, lang: en, status: testing }
+  labels: { category: music, lang: en, status: stable }
 spec:
   difficulty: 1
   question: "Song release year"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-medium-en
-  labels: { category: music, lang: en, status: testing }
+  labels: { category: music, lang: en, status: stable }
 spec:
   difficulty: 2
   question: "Song release year"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: song-release-hard-en
-  labels: { category: music, lang: en, status: testing }
+  labels: { category: music, lang: en, status: stable }
 spec:
   difficulty: 3
   question: "Song release year"

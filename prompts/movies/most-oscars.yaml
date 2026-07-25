@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-easy
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de, status: stable }
 spec:
   difficulty: 1
   question: "Gewonnene Oscars (ein Film)"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-medium
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de, status: stable }
 spec:
   difficulty: 2
   question: "Gewonnene Oscars (ein Film)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-hard
-  labels: { category: movies, lang: de, status: testing }
+  labels: { category: movies, lang: de, status: stable }
 spec:
   difficulty: 3
   question: "Gewonnene Oscars (ein Film)"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-easy-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en, status: stable }
 spec:
   difficulty: 1
   question: "Academy Awards won (single film)"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-medium-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en, status: stable }
 spec:
   difficulty: 2
   question: "Academy Awards won (single film)"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: most-oscars-hard-en
-  labels: { category: movies, lang: en, status: testing }
+  labels: { category: movies, lang: en, status: stable }
 spec:
   difficulty: 3
   question: "Academy Awards won (single film)"

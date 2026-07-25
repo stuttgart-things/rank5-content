@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-easy
-  labels: { category: geography, lang: de, status: testing }
+  labels: { category: geography, lang: de, status: stable }
 spec:
   difficulty: 1
   question: "Fläche"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-medium
-  labels: { category: geography, lang: de, status: testing }
+  labels: { category: geography, lang: de, status: stable }
 spec:
   difficulty: 2
   question: "Fläche"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-hard
-  labels: { category: geography, lang: de, status: testing }
+  labels: { category: geography, lang: de, status: stable }
 spec:
   difficulty: 3
   question: "Fläche"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-easy-en
-  labels: { category: geography, lang: en, status: testing }
+  labels: { category: geography, lang: en, status: stable }
 spec:
   difficulty: 1
   question: "Area"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-medium-en
-  labels: { category: geography, lang: en, status: testing }
+  labels: { category: geography, lang: en, status: stable }
 spec:
   difficulty: 2
   question: "Area"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-hard-en
-  labels: { category: geography, lang: en, status: testing }
+  labels: { category: geography, lang: en, status: stable }
 spec:
   difficulty: 3
   question: "Area"
