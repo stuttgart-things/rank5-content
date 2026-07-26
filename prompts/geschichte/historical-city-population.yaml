@@ -1,0 +1,127 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-city-population
+spec:
+  goal: Meiste Einwohner zuerst
+  hint: Antike Metropolen lagen oft unter 1 Million, industrielle Großstädte erreichten
+    viele Millionen.
+  items:
+  - emoji: "🏛️"
+    label: Rom (Antike)
+    value: 1000000
+  - emoji: "🕌"
+    label: Konstantinopel
+    value: 500000
+  - emoji: "🏘️"
+    label: Tenochtitlan
+    value: 250000
+  - emoji: "🌉"
+    label: London (1900)
+    value: 6500000
+  - emoji: "🗼"
+    label: Paris (1900)
+    value: 2700000
+  - emoji: "🏯"
+    label: Peking (1800)
+    value: 1100000
+  - emoji: "🏙️"
+    label: Bagdad (900 n. Chr.)
+    value: 1000000
+  - emoji: "🏜️"
+    label: Kairo (1300)
+    value: 500000
+  - emoji: "🎼"
+    label: Wien (1910)
+    value: 2000000
+  - emoji: "🌆"
+    label: Mexiko-Stadt (1950)
+    value: 3000000
+  - emoji: "🌉"
+    label: Istanbul (1950)
+    value: 1000000
+  - emoji: ⛪
+    label: Moskau (1917)
+    value: 1800000
+  - emoji: "🗾"
+    label: Tokio (1940)
+    value: 7000000
+  - emoji: "🗽"
+    label: New York (1950)
+    value: 7900000
+  - emoji: "🏰"
+    label: Berlin (1939)
+    value: 4300000
+  order: desc
+  question: Höchstbevölkerung der Stadt (historisch)
+  source: Historische Schätzungen, vor Einsatz verifizieren
+  unit: Einwohner
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-city-population-en
+spec:
+  goal: Most inhabitants first
+  hint: Ancient metropolises often stayed below 1 million, industrial megacities reached
+    many millions.
+  items:
+  - emoji: "🏛️"
+    label: Rome (Ancient)
+    value: 1000000
+  - emoji: "🕌"
+    label: Constantinople
+    value: 500000
+  - emoji: "🏘️"
+    label: Tenochtitlan
+    value: 250000
+  - emoji: "🌉"
+    label: London (1900)
+    value: 6500000
+  - emoji: "🗼"
+    label: Paris (1900)
+    value: 2700000
+  - emoji: "🏯"
+    label: Beijing (1800)
+    value: 1100000
+  - emoji: "🏙️"
+    label: Baghdad (900 CE)
+    value: 1000000
+  - emoji: "🏜️"
+    label: Cairo (1300)
+    value: 500000
+  - emoji: "🎼"
+    label: Vienna (1910)
+    value: 2000000
+  - emoji: "🌆"
+    label: Mexico City (1950)
+    value: 3000000
+  - emoji: "🌉"
+    label: Istanbul (1950)
+    value: 1000000
+  - emoji: ⛪
+    label: Moscow (1917)
+    value: 1800000
+  - emoji: "🗾"
+    label: Tokyo (1940)
+    value: 7000000
+  - emoji: "🗽"
+    label: New York (1950)
+    value: 7900000
+  - emoji: "🏰"
+    label: Berlin (1939)
+    value: 4300000
+  order: desc
+  question: Peak population of the city (historical)
+  source: Historical estimates, verify before use
+  unit: inhabitants

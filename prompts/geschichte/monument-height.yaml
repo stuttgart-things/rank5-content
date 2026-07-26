@@ -1,0 +1,127 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: monument-height
+spec:
+  goal: Höchstes zuerst
+  hint: Antike und mittelalterliche Bauwerke blieben unter 200 m, moderne Wolkenkratzer
+    übertreffen 300 m deutlich.
+  items:
+  - emoji: "🏜️"
+    label: Cheops-Pyramide (urspr.)
+    value: 146
+  - emoji: ⛪
+    label: Lincoln Cathedral (urspr. Turm)
+    value: 160
+  - emoji: "🗽"
+    label: Washington Monument
+    value: 169
+  - emoji: "🗼"
+    label: Eiffelturm (urspr.)
+    value: 300
+  - emoji: "🏙️"
+    label: Chrysler Building
+    value: 319
+  - emoji: "🏢"
+    label: Empire State Building (Dach)
+    value: 381
+  - emoji: ⛪
+    label: Kölner Dom
+    value: 157
+  - emoji: ⛪
+    label: Ulmer Münster
+    value: 161
+  - emoji: ⛪
+    label: Straßburger Münster
+    value: 142
+  - emoji: ⛪
+    label: Petersdom
+    value: 136
+  - emoji: "🕌"
+    label: Hagia Sophia
+    value: 55
+  - emoji: ⛪
+    label: Notre-Dame Paris (Turmspitze)
+    value: 96
+  - emoji: "🏛️"
+    label: Brandenburger Tor
+    value: 26
+  - emoji: "🏛️"
+    label: Arc de Triomphe
+    value: 50
+  - emoji: "🗽"
+    label: Freiheitsstatue (bis Fackel)
+    value: 93
+  order: desc
+  question: Höhe des historischen Bauwerks
+  source: Historische Bauhöhen, vor Einsatz verifizieren
+  unit: m
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: monument-height-en
+spec:
+  goal: Tallest first
+  hint: Ancient and medieval structures stayed under 200 m, modern skyscrapers exceed
+    300 m by far.
+  items:
+  - emoji: "🏜️"
+    label: Great Pyramid of Giza (orig.)
+    value: 146
+  - emoji: ⛪
+    label: Lincoln Cathedral (orig. spire)
+    value: 160
+  - emoji: "🗽"
+    label: Washington Monument
+    value: 169
+  - emoji: "🗼"
+    label: Eiffel Tower (orig.)
+    value: 300
+  - emoji: "🏙️"
+    label: Chrysler Building
+    value: 319
+  - emoji: "🏢"
+    label: Empire State Building (roof)
+    value: 381
+  - emoji: ⛪
+    label: Cologne Cathedral
+    value: 157
+  - emoji: ⛪
+    label: Ulm Minster
+    value: 161
+  - emoji: ⛪
+    label: Strasbourg Cathedral
+    value: 142
+  - emoji: ⛪
+    label: St. Peter's Basilica
+    value: 136
+  - emoji: "🕌"
+    label: Hagia Sophia
+    value: 55
+  - emoji: ⛪
+    label: Notre-Dame Paris (spire)
+    value: 96
+  - emoji: "🏛️"
+    label: Brandenburg Gate
+    value: 26
+  - emoji: "🏛️"
+    label: Arc de Triomphe
+    value: 50
+  - emoji: "🗽"
+    label: Statue of Liberty (to torch)
+    value: 93
+  order: desc
+  question: Height of the historical monument
+  source: Historical building heights, verify before use
+  unit: m

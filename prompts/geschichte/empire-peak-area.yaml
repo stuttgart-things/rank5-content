@@ -1,0 +1,127 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: empire-peak-area
+spec:
+  goal: Größte Fläche zuerst
+  hint: Kolonialreiche des 19./20. Jahrhunderts erreichten zehn Millionen km², antike
+    Reiche blieben oft darunter.
+  items:
+  - emoji: "👑"
+    label: Britisches Empire
+    value: 35500000
+  - emoji: "🏹"
+    label: Mongolisches Reich
+    value: 24000000
+  - emoji: "🏰"
+    label: Russisches Kaiserreich
+    value: 22800000
+  - emoji: "🐉"
+    label: Qing-Dynastie
+    value: 14700000
+  - emoji: ⚔️
+    label: Spanisches Kolonialreich
+    value: 13700000
+  - emoji: "🗽"
+    label: Französisches Kolonialreich
+    value: 11500000
+  - emoji: ☪️
+    label: Abbasiden-Kalifat
+    value: 11100000
+  - emoji: "🌙"
+    label: Umayyaden-Kalifat
+    value: 11100000
+  - emoji: "🏯"
+    label: Yuan-Dynastie
+    value: 11000000
+  - emoji: "🛡️"
+    label: Portugiesisches Kolonialreich
+    value: 10400000
+  - emoji: "🕌"
+    label: Osmanisches Reich
+    value: 5200000
+  - emoji: "🏛️"
+    label: Römisches Reich
+    value: 5000000
+  - emoji: "🕉️"
+    label: Maurya-Reich
+    value: 5000000
+  - emoji: ⛪
+    label: Byzantinisches Reich
+    value: 2700000
+  - emoji: "🏰"
+    label: Österreich-Ungarn
+    value: 676000
+  order: desc
+  question: Maximale Ausdehnung des Reiches
+  source: Historische Schätzungen, vor Einsatz verifizieren
+  unit: km²
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: empire-peak-area-en
+spec:
+  goal: Largest area first
+  hint: 19th/20th century colonial empires reached tens of millions km², ancient empires
+    often stayed below.
+  items:
+  - emoji: "👑"
+    label: British Empire
+    value: 35500000
+  - emoji: "🏹"
+    label: Mongol Empire
+    value: 24000000
+  - emoji: "🏰"
+    label: Russian Empire
+    value: 22800000
+  - emoji: "🐉"
+    label: Qing Dynasty
+    value: 14700000
+  - emoji: ⚔️
+    label: Spanish Empire
+    value: 13700000
+  - emoji: "🗽"
+    label: French Colonial Empire
+    value: 11500000
+  - emoji: ☪️
+    label: Abbasid Caliphate
+    value: 11100000
+  - emoji: "🌙"
+    label: Umayyad Caliphate
+    value: 11100000
+  - emoji: "🏯"
+    label: Yuan Dynasty
+    value: 11000000
+  - emoji: "🛡️"
+    label: Portuguese Empire
+    value: 10400000
+  - emoji: "🕌"
+    label: Ottoman Empire
+    value: 5200000
+  - emoji: "🏛️"
+    label: Roman Empire
+    value: 5000000
+  - emoji: "🕉️"
+    label: Maurya Empire
+    value: 5000000
+  - emoji: ⛪
+    label: Byzantine Empire
+    value: 2700000
+  - emoji: "🏰"
+    label: Austria-Hungary
+    value: 676000
+  order: desc
+  question: Maximum territorial extent of the empire
+  source: Historical estimates, verify before use
+  unit: km²
