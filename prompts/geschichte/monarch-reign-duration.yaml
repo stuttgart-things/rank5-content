@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: monarch-reign-duration
+spec:
+  goal: Längste zuerst
+  hint: Lange Regenten wie Ludwig XIV. oder Elisabeth II. dominieren die Spitze.
+  items:
+  - emoji: ☀️
+    label: Ludwig XIV.
+    value: 72
+  - emoji: "👑"
+    label: Elisabeth II.
+    value: 70
+  - emoji: "🦅"
+    label: Franz Joseph I.
+    value: 68
+  - emoji: "👸"
+    label: Victoria
+    value: 63
+  - emoji: "🌸"
+    label: Hirohito
+    value: 62
+  - emoji: ⚓
+    label: Christian IV.
+    value: 59
+  - emoji: "🎻"
+    label: Friedrich der Große
+    value: 46
+  - emoji: "🇪🇸"
+    label: Alfonso XIII.
+    value: 44
+  - emoji: "🇷🇺"
+    label: Peter der Große
+    value: 43
+  - emoji: "🌍"
+    label: Karl V.
+    value: 40
+  - emoji: "📜"
+    label: Juan Carlos I.
+    value: 39
+  - emoji: "💎"
+    label: Katharina die Große
+    value: 34
+  - emoji: "🇧🇪"
+    label: Leopold I. (Belgien)
+    value: 34
+  - emoji: "🇩🇪"
+    label: Wilhelm II.
+    value: 30
+  - emoji: "🎖️"
+    label: Napoleon I.
+    value: 10
+  order: desc
+  question: Herrschaftsdauer von Monarchen
+  source: Historische Regierungszeiten, vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: monarch-reign-duration-en
+spec:
+  goal: Longest first
+  hint: Long-reigning monarchs like Louis XIV or Elizabeth II dominate the top.
+  items:
+  - emoji: ☀️
+    label: Louis XIV
+    value: 72
+  - emoji: "👑"
+    label: Elizabeth II
+    value: 70
+  - emoji: "🦅"
+    label: Franz Joseph I
+    value: 68
+  - emoji: "👸"
+    label: Victoria
+    value: 63
+  - emoji: "🌸"
+    label: Hirohito
+    value: 62
+  - emoji: ⚓
+    label: Christian IV
+    value: 59
+  - emoji: "🎻"
+    label: Frederick the Great
+    value: 46
+  - emoji: "🇪🇸"
+    label: Alfonso XIII
+    value: 44
+  - emoji: "🇷🇺"
+    label: Peter the Great
+    value: 43
+  - emoji: "🌍"
+    label: Charles V
+    value: 40
+  - emoji: "📜"
+    label: Juan Carlos I
+    value: 39
+  - emoji: "💎"
+    label: Catherine the Great
+    value: 34
+  - emoji: "🇧🇪"
+    label: Leopold I (Belgium)
+    value: 34
+  - emoji: "🇩🇪"
+    label: Wilhelm II
+    value: 30
+  - emoji: "🎖️"
+    label: Napoleon I
+    value: 10
+  order: desc
+  question: Monarch reign duration
+  source: Historical reign lengths, verify before use
+  unit: years

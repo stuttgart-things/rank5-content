@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-voyage-distance
+spec:
+  goal: Längste zuerst
+  hint: Weltumsegelungen und mehrjährige Expeditionen liegen weit vorn.
+  items:
+  - emoji: "🔬"
+    label: Challenger-Expedition
+    value: 130000
+  - emoji: "🐪"
+    label: Ibn Battutas Reisen
+    value: 117000
+  - emoji: "🚢"
+    label: Zheng Hes Schatzflotten
+    value: 100000
+  - emoji: ⛵
+    label: Joshua Slocum (Einhand)
+    value: 74000
+  - emoji: "🦎"
+    label: Darwins Beagle-Reise
+    value: 70000
+  - emoji: "🌍"
+    label: Magellan/Elcano (Weltumsegelung)
+    value: 60000
+  - emoji: "🗺️"
+    label: James Cook (3. Reise)
+    value: 50000
+  - emoji: ⚔️
+    label: Alexander der Große (Feldzüge)
+    value: 30000
+  - emoji: "🇵🇹"
+    label: Vasco da Gama (Indienfahrt)
+    value: 38600
+  - emoji: "🦬"
+    label: Lewis & Clark (Expedition)
+    value: 13000
+  - emoji: "🇪🇸"
+    label: Columbus (1. Reise)
+    value: 12000
+  - emoji: "🛶"
+    label: Kon-Tiki-Expedition
+    value: 8000
+  - emoji: "🛳️"
+    label: Mayflower-Überfahrt
+    value: 5000
+  - emoji: "🐘"
+    label: Hannibal (Alpenüberquerung)
+    value: 2500
+  order: desc
+  question: Distanz berühmter historischer Reisen
+  source: Historische Routenberechnungen, vor Einsatz verifizieren
+  unit: km
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-voyage-distance-en
+spec:
+  goal: Longest first
+  hint: Circumnavigations and multi-year expeditions lead by a wide margin.
+  items:
+  - emoji: "🔬"
+    label: Challenger expedition
+    value: 130000
+  - emoji: "🐪"
+    label: Ibn Battuta's travels
+    value: 117000
+  - emoji: "🚢"
+    label: Zheng He's treasure fleets
+    value: 100000
+  - emoji: ⛵
+    label: Joshua Slocum (solo circumnavigation)
+    value: 74000
+  - emoji: "🦎"
+    label: Darwin's Beagle voyage
+    value: 70000
+  - emoji: "🌍"
+    label: Magellan/Elcano (circumnavigation)
+    value: 60000
+  - emoji: "🗺️"
+    label: James Cook (3rd voyage)
+    value: 50000
+  - emoji: ⚔️
+    label: Alexander the Great (campaigns)
+    value: 30000
+  - emoji: "🇵🇹"
+    label: Vasco da Gama (India voyage)
+    value: 38600
+  - emoji: "🦬"
+    label: Lewis & Clark Expedition
+    value: 13000
+  - emoji: "🇪🇸"
+    label: Columbus (1st voyage)
+    value: 12000
+  - emoji: "🛶"
+    label: Kon-Tiki expedition
+    value: 8000
+  - emoji: "🛳️"
+    label: Mayflower crossing
+    value: 5000
+  - emoji: "🐘"
+    label: Hannibal (Alps crossing)
+    value: 2500
+  order: desc
+  question: Distance of famous historical voyages
+  source: Historical route calculations, verify before use
+  unit: km

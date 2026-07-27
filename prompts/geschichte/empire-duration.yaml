@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: empire-duration
+spec:
+  goal: Längste zuerst
+  hint: Antike Reiche wie Ägypten oder China reichen oft tausende Jahre.
+  items:
+  - emoji: "🏺"
+    label: Altes Ägypten
+    value: 3070
+  - emoji: "🐉"
+    label: Kaiserreich China
+    value: 2132
+  - emoji: "🏛️"
+    label: Römisch-Byzantinisches Reich
+    value: 1480
+  - emoji: ⛪
+    label: Kirchenstaat
+    value: 1114
+  - emoji: "🦁"
+    label: Republik Venedig
+    value: 1100
+  - emoji: "🦅"
+    label: Heiliges Römisches Reich
+    value: 844
+  - emoji: "🏰"
+    label: Habsburgermonarchie
+    value: 640
+  - emoji: ☪️
+    label: Osmanisches Reich
+    value: 623
+  - emoji: ⛵
+    label: Portugiesisches Kolonialreich
+    value: 584
+  - emoji: "🌊"
+    label: Spanisches Kolonialreich
+    value: 483
+  - emoji: "🇬🇧"
+    label: Britisches Empire
+    value: 414
+  - emoji: "🏮"
+    label: Ming-Dynastie
+    value: 276
+  - emoji: "🀄"
+    label: Qing-Dynastie
+    value: 268
+  - emoji: "🗻"
+    label: Tokugawa-Shogunat
+    value: 265
+  - emoji: "🇷🇺"
+    label: Russisches Kaiserreich
+    value: 196
+  order: desc
+  question: Bestandsdauer historischer Reiche
+  source: Historische Datierungen (Gründung bis Untergang), vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: empire-duration-en
+spec:
+  goal: Longest first
+  hint: Ancient empires like Egypt or China often span thousands of years.
+  items:
+  - emoji: "🏺"
+    label: Ancient Egypt
+    value: 3070
+  - emoji: "🐉"
+    label: Imperial China
+    value: 2132
+  - emoji: "🏛️"
+    label: Roman-Byzantine Empire
+    value: 1480
+  - emoji: ⛪
+    label: Papal States
+    value: 1114
+  - emoji: "🦁"
+    label: Republic of Venice
+    value: 1100
+  - emoji: "🦅"
+    label: Holy Roman Empire
+    value: 844
+  - emoji: "🏰"
+    label: Habsburg Monarchy
+    value: 640
+  - emoji: ☪️
+    label: Ottoman Empire
+    value: 623
+  - emoji: ⛵
+    label: Portuguese Empire
+    value: 584
+  - emoji: "🌊"
+    label: Spanish Empire
+    value: 483
+  - emoji: "🇬🇧"
+    label: British Empire
+    value: 414
+  - emoji: "🏮"
+    label: Ming Dynasty
+    value: 276
+  - emoji: "🀄"
+    label: Qing Dynasty
+    value: 268
+  - emoji: "🗻"
+    label: Tokugawa Shogunate
+    value: 265
+  - emoji: "🇷🇺"
+    label: Russian Empire
+    value: 196
+  order: desc
+  question: Duration of historical empires
+  source: Historical dates (founding to collapse), verify before use
+  unit: years
