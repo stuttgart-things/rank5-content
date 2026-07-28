@@ -1,0 +1,124 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-library-size
+spec:
+  goal: Meiste Medien zuerst
+  items:
+  - emoji: "🇺🇸"
+    label: Library of Congress
+    value: 173000000
+  - emoji: "🇬🇧"
+    label: British Library
+    value: 170000000
+  - emoji: "🗽"
+    label: New York Public Library
+    value: 55000000
+  - emoji: "🇷🇺"
+    label: Russian State Library
+    value: 47000000
+  - emoji: "🇫🇷"
+    label: Bibliothèque nationale de France
+    value: 40000000
+  - emoji: "🇨🇳"
+    label: National Library of China
+    value: 37000000
+  - emoji: "🇪🇸"
+    label: National Library of Spain
+    value: 30000000
+  - emoji: "🎓"
+    label: Harvard Library
+    value: 20000000
+  - emoji: "🏛️"
+    label: Bodleian Library
+    value: 13000000
+  - emoji: "🇦🇹"
+    label: Austrian National Library
+    value: 12000000
+  - emoji: "🇩🇪"
+    label: Berlin State Library
+    value: 11000000
+  - emoji: ⛪
+    label: Vatican Library
+    value: 1175000
+  - emoji: "📜"
+    label: Library of Alexandria (antique peak)
+    value: 500000
+  - emoji: "🏰"
+    label: Herzog August Library Wolfenbüttel
+    value: 1000000
+  - emoji: "🇨🇦"
+    label: Library of Parliament (Canada)
+    value: 600000
+  order: desc
+  question: Bestand historischer Bibliotheken
+  source: ca.-Werte (historische Schätzungen / heutige Bestände), vor Einsatz verifizieren
+  unit: Einheiten (Bände/Scrolls/Objekte)
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-library-size-en
+spec:
+  goal: Most items first
+  items:
+  - emoji: "🇺🇸"
+    label: Library of Congress
+    value: 173000000
+  - emoji: "🇬🇧"
+    label: British Library
+    value: 170000000
+  - emoji: "🗽"
+    label: New York Public Library
+    value: 55000000
+  - emoji: "🇷🇺"
+    label: Russian State Library
+    value: 47000000
+  - emoji: "🇫🇷"
+    label: Bibliothèque nationale de France
+    value: 40000000
+  - emoji: "🇨🇳"
+    label: National Library of China
+    value: 37000000
+  - emoji: "🇪🇸"
+    label: National Library of Spain
+    value: 30000000
+  - emoji: "🎓"
+    label: Harvard Library
+    value: 20000000
+  - emoji: "🏛️"
+    label: Bodleian Library
+    value: 13000000
+  - emoji: "🇦🇹"
+    label: Austrian National Library
+    value: 12000000
+  - emoji: "🇩🇪"
+    label: Berlin State Library
+    value: 11000000
+  - emoji: ⛪
+    label: Vatican Library
+    value: 1175000
+  - emoji: "📜"
+    label: Library of Alexandria (ancient peak)
+    value: 500000
+  - emoji: "🏰"
+    label: Herzog August Library Wolfenbüttel
+    value: 1000000
+  - emoji: "🇨🇦"
+    label: Library of Parliament (Canada)
+    value: 600000
+  order: desc
+  question: Historical library collection sizes
+  source: approx. values (historical estimates / current holdings), verify before
+    use
+  unit: items (volumes/scrolls/objects)

@@ -1,0 +1,117 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-venue-capacity
+spec:
+  goal: Meiste Plätze zuerst
+  items:
+  - emoji: "🏟️"
+    label: Circus Maximus (Rom)
+    value: 250000
+  - emoji: "🏇"
+    label: Hippodrom von Konstantinopel
+    value: 100000
+  - emoji: "🏛️"
+    label: Kolosseum (Rom)
+    value: 80000
+  - emoji: "🏜️"
+    label: Amphitheater von El Djem (Tunesien)
+    value: 35000
+  - emoji: "🎭"
+    label: Verona Arena
+    value: 30000
+  - emoji: "🇫🇷"
+    label: Arena von Nîmes
+    value: 24000
+  - emoji: "🎪"
+    label: Theater des Pompeius (Rom)
+    value: 20000
+  - emoji: "🏰"
+    label: Arles Amphitheater
+    value: 20000
+  - emoji: "🇭🇷"
+    label: Pula Arena (Kroatien)
+    value: 23000
+  - emoji: "🇹🇷"
+    label: Aspendos Theater (Türkei)
+    value: 17000
+  - emoji: "🏛️"
+    label: Theater von Marcellus (Rom)
+    value: 15000
+  - emoji: "🇬🇷"
+    label: Epidaurus Theater (Griechenland)
+    value: 14000
+  - emoji: "🇪🇸"
+    label: Römisches Theater Mérida (Spanien)
+    value: 6000
+  - emoji: "🏺"
+    label: Odeon des Herodes Atticus (Athen)
+    value: 5000
+  order: desc
+  question: Zuschauerkapazität historischer Veranstaltungsorte
+  source: ca.-Werte (archäologische Schätzungen), vor Einsatz verifizieren
+  unit: Zuschauer
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-venue-capacity-en
+spec:
+  goal: Most seats first
+  items:
+  - emoji: "🏟️"
+    label: Circus Maximus (Rome)
+    value: 250000
+  - emoji: "🏇"
+    label: Hippodrome of Constantinople
+    value: 100000
+  - emoji: "🏛️"
+    label: Colosseum (Rome)
+    value: 80000
+  - emoji: "🏜️"
+    label: Amphitheatre of El Jem (Tunisia)
+    value: 35000
+  - emoji: "🎭"
+    label: Verona Arena
+    value: 30000
+  - emoji: "🇫🇷"
+    label: Arena of Nîmes
+    value: 24000
+  - emoji: "🎪"
+    label: Theatre of Pompey (Rome)
+    value: 20000
+  - emoji: "🏰"
+    label: Arles Amphitheatre
+    value: 20000
+  - emoji: "🇭🇷"
+    label: Pula Arena (Croatia)
+    value: 23000
+  - emoji: "🇹🇷"
+    label: Aspendos Theatre (Turkey)
+    value: 17000
+  - emoji: "🏛️"
+    label: Theatre of Marcellus (Rome)
+    value: 15000
+  - emoji: "🇬🇷"
+    label: Epidaurus Theatre (Greece)
+    value: 14000
+  - emoji: "🇪🇸"
+    label: Roman Theatre of Mérida (Spain)
+    value: 6000
+  - emoji: "🏺"
+    label: Odeon of Herodes Atticus (Athens)
+    value: 5000
+  order: desc
+  question: Spectator capacity of historical venues
+  source: approx. values (archaeological estimates), verify before use
+  unit: spectators

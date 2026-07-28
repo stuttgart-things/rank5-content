@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-construction-duration
+spec:
+  goal: Längste Bauzeit zuerst
+  items:
+  - emoji: ⛪
+    label: Kölner Dom
+    value: 632
+  - emoji: ⛪
+    label: Ulmer Münster
+    value: 513
+  - emoji: ⛪
+    label: Mailänder Dom
+    value: 579
+  - emoji: ⛪
+    label: Sagrada Família (Barcelona)
+    value: 142
+  - emoji: ⛪
+    label: Westminster Abbey (London)
+    value: 272
+  - emoji: "🏰"
+    label: Alhambra (Granada)
+    value: 150
+  - emoji: ⛪
+    label: Petersdom (Vatikan)
+    value: 120
+  - emoji: ⛪
+    label: Notre-Dame de Paris
+    value: 182
+  - emoji: "🛕"
+    label: Borobudur (Indonesien)
+    value: 75
+  - emoji: "🛕"
+    label: Angkor Wat (Kambodscha)
+    value: 30
+  - emoji: "🕌"
+    label: Hagia Sophia (Istanbul)
+    value: 5
+  - emoji: "🕌"
+    label: Taj Mahal (Indien)
+    value: 22
+  - emoji: "🏜️"
+    label: Cheops-Pyramide (Gizeh)
+    value: 27
+  - emoji: "🗼"
+    label: Eiffelturm (Paris)
+    value: 2
+  - emoji: "🏙️"
+    label: Empire State Building (New York)
+    value: 1
+  order: desc
+  question: Bauzeit – Baubeginn bis Fertigstellung bzw. heute (inkl. Unterbrechungen)
+  source: ca.-Werte (Kalenderjahre Baubeginn→Fertigstellung bzw. heute, inkl. Unterbrechungen),
+    vor Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-construction-duration-en
+spec:
+  goal: Longest construction first
+  items:
+  - emoji: ⛪
+    label: Cologne Cathedral
+    value: 632
+  - emoji: ⛪
+    label: Ulm Minster
+    value: 513
+  - emoji: ⛪
+    label: Milan Cathedral
+    value: 579
+  - emoji: ⛪
+    label: Sagrada Família (Barcelona)
+    value: 142
+  - emoji: ⛪
+    label: Westminster Abbey (London)
+    value: 272
+  - emoji: "🏰"
+    label: Alhambra (Granada)
+    value: 150
+  - emoji: ⛪
+    label: St. Peter's Basilica (Vatican)
+    value: 120
+  - emoji: ⛪
+    label: Notre-Dame de Paris
+    value: 182
+  - emoji: "🛕"
+    label: Borobudur (Indonesia)
+    value: 75
+  - emoji: "🛕"
+    label: Angkor Wat (Cambodia)
+    value: 30
+  - emoji: "🕌"
+    label: Hagia Sophia (Istanbul)
+    value: 5
+  - emoji: "🕌"
+    label: Taj Mahal (India)
+    value: 22
+  - emoji: "🏜️"
+    label: Great Pyramid of Giza
+    value: 27
+  - emoji: "🗼"
+    label: Eiffel Tower (Paris)
+    value: 2
+  - emoji: "🏙️"
+    label: Empire State Building (New York)
+    value: 1
+  order: desc
+  question: Construction span – groundbreaking to completion or today (incl. interruptions)
+  source: approx. values (calendar years, groundbreaking to completion or today, incl.
+    interruptions), verify before use
+  unit: years
