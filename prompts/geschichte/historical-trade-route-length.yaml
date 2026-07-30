@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-trade-route-length
+spec:
+  goal: Längste zuerst
+  hint: Landwege sind kürzer als ozeanische Rundreisen.
+  items:
+  - emoji: "🌊"
+    label: Via Maris (antike Küstenstraße)
+    value: 300
+  - emoji: "🏜️"
+    label: Königsstraße (Vorderasien)
+    value: 400
+  - emoji: "💎"
+    label: Bernsteinstraße (Kernstrecke)
+    value: 500
+  - emoji: "🧂"
+    label: Salzstraßen (mitteleuropäisch)
+    value: 1000
+  - emoji: "🌿"
+    label: Räucherwerkstraße (Arabien)
+    value: 2000
+  - emoji: "👑"
+    label: Königsstraße (Perserreich)
+    value: 2700
+  - emoji: "🛤️"
+    label: Grand Trunk Road (Südasien)
+    value: 2500
+  - emoji: "🐪"
+    label: Transsaharahandel (Hauptrouten)
+    value: 1500
+  - emoji: "🐎"
+    label: Teepferdstraße (China–Tibet)
+    value: 3000
+  - emoji: "🧣"
+    label: Seidenstraße (Hauptroute)
+    value: 6400
+  - emoji: "🦫"
+    label: Pelzhandel (Nordamerika, Hauptrouten)
+    value: 5000
+  - emoji: "🔺"
+    label: Dreieckshandel (Atlantik, Hin/Rück)
+    value: 12000
+  - emoji: "🛳️"
+    label: Manila-Galeone (Pazifik, Hin/Rück)
+    value: 15000
+  - emoji: "🧭"
+    label: Kaproute (Europa–Indien, Hin/Rück)
+    value: 20000
+  order: desc
+  question: Länge der Handelsroute
+  source: Historische Rekonstruktionen, vor Einsatz verifizieren
+  unit: km
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-trade-route-length-en
+spec:
+  goal: Longest first
+  hint: Land routes are shorter than oceanic round trips.
+  items:
+  - emoji: "🌊"
+    label: Via Maris (ancient coastal road)
+    value: 300
+  - emoji: "🏜️"
+    label: King's Highway (Near East)
+    value: 400
+  - emoji: "💎"
+    label: Amber Road (core stretch)
+    value: 500
+  - emoji: "🧂"
+    label: Salt Roads (Central Europe)
+    value: 1000
+  - emoji: "🌿"
+    label: Incense Route (Arabia)
+    value: 2000
+  - emoji: "👑"
+    label: Royal Road (Persian Empire)
+    value: 2700
+  - emoji: "🛤️"
+    label: Grand Trunk Road (South Asia)
+    value: 2500
+  - emoji: "🐪"
+    label: Trans-Saharan Trade (main routes)
+    value: 1500
+  - emoji: "🐎"
+    label: Tea Horse Road (China–Tibet)
+    value: 3000
+  - emoji: "🧣"
+    label: Silk Road (main route)
+    value: 6400
+  - emoji: "🦫"
+    label: Fur Trade (North America, main routes)
+    value: 5000
+  - emoji: "🔺"
+    label: Triangular Trade (Atlantic, round trip)
+    value: 12000
+  - emoji: "🛳️"
+    label: Manila Galleon (Pacific, round trip)
+    value: 15000
+  - emoji: "🧭"
+    label: Cape Route (Europe–India, round trip)
+    value: 20000
+  order: desc
+  question: Length of the trade route
+  source: Historical reconstructions, verify before use
+  unit: km

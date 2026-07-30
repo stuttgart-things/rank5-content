@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: historical-army-size
+spec:
+  goal: Höchste zuerst
+  hint: Antike Heere waren kleiner als moderne Massenarmeen.
+  items:
+  - emoji: "🛡️"
+    label: Römische Legion (typisch)
+    value: 5000
+  - emoji: "🏛️"
+    label: Heer Alexanders des Großen
+    value: 50000
+  - emoji: ⛵
+    label: Spanische Armada (Landtruppen)
+    value: 30000
+  - emoji: "🐎"
+    label: Mongolisches Heer (Dschingis Khan)
+    value: 100000
+  - emoji: "🕌"
+    label: Osmanisches Klassisches Heer
+    value: 100000
+  - emoji: "🦅"
+    label: Römisches Reich (Gesamtstärke)
+    value: 450000
+  - emoji: "🐉"
+    label: Han-Dynastie (Höchststand)
+    value: 500000
+  - emoji: "🎖️"
+    label: Grande Armée (Russlandfeldzug 1812)
+    value: 600000
+  - emoji: "🏮"
+    label: Ming-Dynastie (Höchststand)
+    value: 1000000
+  - emoji: "🗼"
+    label: Französische Revolutionsarmee
+    value: 800000
+  - emoji: ⚔️
+    label: Deutsches Heer (WWI)
+    value: 4000000
+  - emoji: "🫖"
+    label: Britisches Empire (WWI)
+    value: 5000000
+  - emoji: "🌟"
+    label: US-Heer (WWII)
+    value: 8000000
+  - emoji: ❄️
+    label: Sowjetische Rote Armee (WWII)
+    value: 12000000
+  order: desc
+  question: Höchststärke des Heeres
+  source: Historische Angaben, vor Einsatz verifizieren
+  unit: Soldaten
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: historical-army-size-en
+spec:
+  goal: Highest first
+  hint: Ancient armies were smaller than modern mass armies.
+  items:
+  - emoji: "🛡️"
+    label: Roman Legion (typical)
+    value: 5000
+  - emoji: "🏛️"
+    label: Alexander the Great's Army
+    value: 50000
+  - emoji: ⛵
+    label: Spanish Armada (land forces)
+    value: 30000
+  - emoji: "🐎"
+    label: Mongol Army (Genghis Khan)
+    value: 100000
+  - emoji: "🕌"
+    label: Ottoman Classical Army
+    value: 100000
+  - emoji: "🦅"
+    label: Roman Empire (total standing)
+    value: 450000
+  - emoji: "🐉"
+    label: Han Dynasty (peak)
+    value: 500000
+  - emoji: "🎖️"
+    label: Grande Armée (Russian Campaign 1812)
+    value: 600000
+  - emoji: "🏮"
+    label: Ming Dynasty (peak)
+    value: 1000000
+  - emoji: "🗼"
+    label: French Revolutionary Army
+    value: 800000
+  - emoji: ⚔️
+    label: German Army (WWI)
+    value: 4000000
+  - emoji: "🫖"
+    label: British Empire (WWI)
+    value: 5000000
+  - emoji: "🌟"
+    label: US Army (WWII)
+    value: 8000000
+  - emoji: ❄️
+    label: Soviet Red Army (WWII)
+    value: 12000000
+  order: desc
+  question: Peak army strength
+  source: Historical figures, verify before use
+  unit: soldiers
