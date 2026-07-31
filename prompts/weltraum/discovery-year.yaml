@@ -1,0 +1,121 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: discovery-year-de
+spec:
+  goal: Älteste zuerst
+  hint: Die großen Monde von Jupiter und Saturn wurden schon im 17. Jahrhundert entdeckt,
+    Zwergplaneten erst im 20./21. Jahrhundert.
+  items:
+  - emoji: "🪨"
+    label: Ganymed
+    value: 1610
+  - emoji: "🌫️"
+    label: Titan
+    value: 1655
+  - emoji: "🪐"
+    label: Uranus
+    value: 1781
+  - emoji: ☄️
+    label: Ceres
+    value: 1801
+  - emoji: "🪐"
+    label: Neptun
+    value: 1846
+  - emoji: "🌑"
+    label: Triton
+    value: 1846
+  - emoji: "🪨"
+    label: Phobos
+    value: 1877
+  - emoji: "🪨"
+    label: Deimos
+    value: 1877
+  - emoji: "🪨"
+    label: Pluto
+    value: 1930
+  - emoji: "🌑"
+    label: Miranda
+    value: 1948
+  - emoji: "🌑"
+    label: Nereid
+    value: 1949
+  - emoji: "🌑"
+    label: Charon
+    value: 1978
+  - emoji: "🪨"
+    label: Eris
+    value: 2005
+  - emoji: "🪨"
+    label: Makemake
+    value: 2005
+  order: asc
+  question: Entdeckungsjahr
+  source: Entdeckungsjahre der Himmelskörper, vor Einsatz verifizieren
+  unit: Jahr
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: discovery-year-en
+spec:
+  goal: Oldest first
+  hint: The large moons of Jupiter and Saturn were discovered in the 17th century,
+    dwarf planets only in the 20th/21st.
+  items:
+  - emoji: "🪨"
+    label: Ganymede
+    value: 1610
+  - emoji: "🌫️"
+    label: Titan
+    value: 1655
+  - emoji: "🪐"
+    label: Uranus
+    value: 1781
+  - emoji: ☄️
+    label: Ceres
+    value: 1801
+  - emoji: "🪐"
+    label: Neptune
+    value: 1846
+  - emoji: "🌑"
+    label: Triton
+    value: 1846
+  - emoji: "🪨"
+    label: Phobos
+    value: 1877
+  - emoji: "🪨"
+    label: Deimos
+    value: 1877
+  - emoji: "🪨"
+    label: Pluto
+    value: 1930
+  - emoji: "🌑"
+    label: Miranda
+    value: 1948
+  - emoji: "🌑"
+    label: Nereid
+    value: 1949
+  - emoji: "🌑"
+    label: Charon
+    value: 1978
+  - emoji: "🪨"
+    label: Eris
+    value: 2005
+  - emoji: "🪨"
+    label: Makemake
+    value: 2005
+  order: asc
+  question: Discovery year
+  source: Discovery years of celestial bodies, verify before use
+  unit: year
