@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: de
+    pool: "true"
+    status: testing
+  name: german-artist-birth
+spec:
+  question: Geburtsjahr deutscher Musik-Stars
+  goal: Älteste zuerst
+  hint: Die Schlager- und Rocklegenden sind älter als die Pop- und Rap-Generation.
+  unit: Jahr
+  order: asc
+  source: Geburtsjahr des Künstlers (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🎤"
+    label: Udo Lindenberg
+    value: 1946
+  - emoji: "🎸"
+    label: Marius Müller-Westernhagen
+    value: 1948
+  - emoji: "🐴"
+    label: Peter Maffay
+    value: 1949
+  - emoji: "🎹"
+    label: Herbert Grönemeyer
+    value: 1956
+  - emoji: "🎈"
+    label: Nena
+    value: 1960
+  - emoji: "🎧"
+    label: Campino (Die Toten Hosen)
+    value: 1962
+  - emoji: "🔥"
+    label: Till Lindemann (Rammstein)
+    value: 1963
+  - emoji: "🎙️"
+    label: Xavier Naidoo
+    value: 1971
+  - emoji: "🕶️"
+    label: Jan Delay
+    value: 1976
+  - emoji: "💃"
+    label: Sarah Connor
+    value: 1980
+  - emoji: "🚀"
+    label: Marteria
+    value: 1982
+  - emoji: "❄️"
+    label: Helene Fischer
+    value: 1984
+  - emoji: "🦋"
+    label: Bill Kaulitz (Tokio Hotel)
+    value: 1989
+  - emoji: "🐼"
+    label: Cro
+    value: 1990
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: en
+    pool: "true"
+    status: testing
+  name: german-artist-birth-en
+spec:
+  question: Birth year of German music stars
+  goal: Oldest first
+  hint: The Schlager and rock legends are older than the pop and rap generation.
+  unit: year
+  order: asc
+  source: artist's year of birth (approx. values), verify before use
+  items:
+  - emoji: "🎤"
+    label: Udo Lindenberg
+    value: 1946
+  - emoji: "🎸"
+    label: Marius Müller-Westernhagen
+    value: 1948
+  - emoji: "🐴"
+    label: Peter Maffay
+    value: 1949
+  - emoji: "🎹"
+    label: Herbert Grönemeyer
+    value: 1956
+  - emoji: "🎈"
+    label: Nena
+    value: 1960
+  - emoji: "🎧"
+    label: Campino (Die Toten Hosen)
+    value: 1962
+  - emoji: "🔥"
+    label: Till Lindemann (Rammstein)
+    value: 1963
+  - emoji: "🎙️"
+    label: Xavier Naidoo
+    value: 1971
+  - emoji: "🕶️"
+    label: Jan Delay
+    value: 1976
+  - emoji: "💃"
+    label: Sarah Connor
+    value: 1980
+  - emoji: "🚀"
+    label: Marteria
+    value: 1982
+  - emoji: "❄️"
+    label: Helene Fischer
+    value: 1984
+  - emoji: "🦋"
+    label: Bill Kaulitz (Tokio Hotel)
+    value: 1989
+  - emoji: "🐼"
+    label: Cro
+    value: 1990

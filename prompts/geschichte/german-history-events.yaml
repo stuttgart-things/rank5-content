@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: german-history-events
+spec:
+  question: Jahr wichtiger Ereignisse der deutschen Geschichte
+  goal: Frühestes zuerst
+  hint: Reformation und Kaiserreich liegen weit vor den Ereignissen des 20. Jahrhunderts.
+  unit: Jahr
+  order: asc
+  source: Jahr des Ereignisses (historische Angaben), vor Einsatz verifizieren
+  items:
+  - emoji: "✝️"
+    label: Thesenanschlag / Reformation
+    value: 1517
+  - emoji: "🕊️"
+    label: Westfälischer Friede (Ende Dreißigjähriger Krieg)
+    value: 1648
+  - emoji: "👑"
+    label: Wiener Kongress
+    value: 1815
+  - emoji: "✊"
+    label: Märzrevolution
+    value: 1848
+  - emoji: "🦅"
+    label: Reichsgründung (Deutsches Kaiserreich)
+    value: 1871
+  - emoji: "⚔️"
+    label: Beginn des Ersten Weltkriegs
+    value: 1914
+  - emoji: "🎭"
+    label: Ausrufung der Weimarer Republik
+    value: 1919
+  - emoji: "⛓️"
+    label: Beginn der NS-Diktatur
+    value: 1933
+  - emoji: "💥"
+    label: Beginn des Zweiten Weltkriegs
+    value: 1939
+  - emoji: "🏳️"
+    label: Kriegsende und Kapitulation
+    value: 1945
+  - emoji: "🏛️"
+    label: Gründung von BRD und DDR
+    value: 1949
+  - emoji: "🧱"
+    label: Mauerbau in Berlin
+    value: 1961
+  - emoji: "🔨"
+    label: Mauerfall
+    value: 1989
+  - emoji: "🤝"
+    label: Deutsche Wiedervereinigung
+    value: 1990
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: german-history-events-en
+spec:
+  question: Year of key events in German history
+  goal: Earliest first
+  hint: The Reformation and the Empire come long before the 20th-century events.
+  unit: year
+  order: asc
+  source: year of the event (historical records), verify before use
+  items:
+  - emoji: "✝️"
+    label: Ninety-five Theses / Reformation
+    value: 1517
+  - emoji: "🕊️"
+    label: Peace of Westphalia (end of the Thirty Years' War)
+    value: 1648
+  - emoji: "👑"
+    label: Congress of Vienna
+    value: 1815
+  - emoji: "✊"
+    label: March Revolution
+    value: 1848
+  - emoji: "🦅"
+    label: Founding of the German Empire
+    value: 1871
+  - emoji: "⚔️"
+    label: Start of World War I
+    value: 1914
+  - emoji: "🎭"
+    label: Proclamation of the Weimar Republic
+    value: 1919
+  - emoji: "⛓️"
+    label: Start of the Nazi dictatorship
+    value: 1933
+  - emoji: "💥"
+    label: Start of World War II
+    value: 1939
+  - emoji: "🏳️"
+    label: End of the war and capitulation
+    value: 1945
+  - emoji: "🏛️"
+    label: Founding of West and East Germany
+    value: 1949
+  - emoji: "🧱"
+    label: Construction of the Berlin Wall
+    value: 1961
+  - emoji: "🔨"
+    label: Fall of the Berlin Wall
+    value: 1989
+  - emoji: "🤝"
+    label: German reunification
+    value: 1990
