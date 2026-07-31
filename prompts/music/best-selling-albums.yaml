@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: de
+    pool: "true"
+    status: testing
+  name: best-selling-albums
+spec:
+  question: Meistverkaufte Musikalben
+  goal: Meiste zuerst
+  hint: Verkaufszahlen sind Schätzungen — die Reihenfolge ist aber weitgehend anerkannt.
+  unit: Mio. verkauft
+  order: desc
+  source: geschätzte weltweite Verkäufe (ca.-Werte, umstritten), vor Einsatz verifizieren
+  items:
+  - emoji: "🕺"
+    label: Michael Jackson – Thriller
+    value: 70
+  - emoji: "⚡"
+    label: AC/DC – Back in Black
+    value: 50
+  - emoji: "🌈"
+    label: Pink Floyd – The Dark Side of the Moon
+    value: 45
+  - emoji: "🎤"
+    label: Whitney Houston – The Bodyguard (Soundtrack)
+    value: 44
+  - emoji: "🦇"
+    label: Meat Loaf – Bat Out of Hell
+    value: 43
+  - emoji: "🦅"
+    label: Eagles – Hotel California
+    value: 42
+  - emoji: "🦅"
+    label: Eagles – Their Greatest Hits (1971–1975)
+    value: 41
+  - emoji: "💿"
+    label: Fleetwood Mac – Rumours
+    value: 40
+  - emoji: "🤠"
+    label: Shania Twain – Come On Over
+    value: 39
+  - emoji: "🕺"
+    label: Bee Gees u.a. – Saturday Night Fever (Soundtrack)
+    value: 38
+  - emoji: "🎸"
+    label: Led Zeppelin – Led Zeppelin IV
+    value: 37
+  - emoji: "🌧️"
+    label: Alanis Morissette – Jagged Little Pill
+    value: 33
+  - emoji: "🎤"
+    label: Adele – 21
+    value: 31
+  - emoji: "👶"
+    label: Nirvana – Nevermind
+    value: 30
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: en
+    pool: "true"
+    status: testing
+  name: best-selling-albums-en
+spec:
+  question: Best-selling music albums
+  goal: Most first
+  hint: Sales are estimates — but the overall order is broadly agreed on.
+  unit: M sold
+  order: desc
+  source: estimated worldwide sales (approx. values, disputed), verify before use
+  items:
+  - emoji: "🕺"
+    label: Michael Jackson – Thriller
+    value: 70
+  - emoji: "⚡"
+    label: AC/DC – Back in Black
+    value: 50
+  - emoji: "🌈"
+    label: Pink Floyd – The Dark Side of the Moon
+    value: 45
+  - emoji: "🎤"
+    label: Whitney Houston – The Bodyguard (soundtrack)
+    value: 44
+  - emoji: "🦇"
+    label: Meat Loaf – Bat Out of Hell
+    value: 43
+  - emoji: "🦅"
+    label: Eagles – Hotel California
+    value: 42
+  - emoji: "🦅"
+    label: Eagles – Their Greatest Hits (1971–1975)
+    value: 41
+  - emoji: "💿"
+    label: Fleetwood Mac – Rumours
+    value: 40
+  - emoji: "🤠"
+    label: Shania Twain – Come On Over
+    value: 39
+  - emoji: "🕺"
+    label: Bee Gees et al. – Saturday Night Fever (soundtrack)
+    value: 38
+  - emoji: "🎸"
+    label: Led Zeppelin – Led Zeppelin IV
+    value: 37
+  - emoji: "🌧️"
+    label: Alanis Morissette – Jagged Little Pill
+    value: 33
+  - emoji: "🎤"
+    label: Adele – 21
+    value: 31
+  - emoji: "👶"
+    label: Nirvana – Nevermind
+    value: 30

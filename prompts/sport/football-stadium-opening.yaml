@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: sport
+    lang: de
+    pool: "true"
+    status: testing
+  name: football-stadium-opening
+spec:
+  question: Eröffnung berühmter Fußballstadien
+  goal: Ältestes zuerst
+  hint: Britische Stadien sind meist älter als die modernen Arenen.
+  unit: Jahr
+  order: asc
+  source: Eröffnungsjahr des Stadions (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🇬🇧"
+    label: Stamford Bridge (London)
+    value: 1877
+  - emoji: "🇬🇧"
+    label: Anfield (Liverpool)
+    value: 1884
+  - emoji: "🇬🇧"
+    label: Celtic Park (Glasgow)
+    value: 1892
+  - emoji: "🇬🇧"
+    label: Ibrox Stadium (Glasgow)
+    value: 1899
+  - emoji: "🇬🇧"
+    label: Old Trafford (Manchester)
+    value: 1910
+  - emoji: "🇮🇹"
+    label: San Siro (Mailand)
+    value: 1926
+  - emoji: "🇪🇸"
+    label: Santiago Bernabéu (Madrid)
+    value: 1947
+  - emoji: "🇧🇷"
+    label: Maracanã (Rio de Janeiro)
+    value: 1950
+  - emoji: "🇪🇸"
+    label: Camp Nou (Barcelona)
+    value: 1957
+  - emoji: "🇲🇽"
+    label: Estadio Azteca (Mexiko-Stadt)
+    value: 1966
+  - emoji: "🇩🇪"
+    label: Signal Iduna Park (Dortmund)
+    value: 1974
+  - emoji: "🇩🇪"
+    label: Allianz Arena (München)
+    value: 2005
+  - emoji: "🇬🇧"
+    label: Emirates Stadium (London)
+    value: 2006
+  - emoji: "🇬🇧"
+    label: Wembley-Stadion (Neubau, London)
+    value: 2007
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: sport
+    lang: en
+    pool: "true"
+    status: testing
+  name: football-stadium-opening-en
+spec:
+  question: Opening of famous football stadiums
+  goal: Oldest first
+  hint: British grounds are usually older than the modern arenas.
+  unit: year
+  order: asc
+  source: stadium opening year (approx. values), verify before use
+  items:
+  - emoji: "🇬🇧"
+    label: Stamford Bridge (London)
+    value: 1877
+  - emoji: "🇬🇧"
+    label: Anfield (Liverpool)
+    value: 1884
+  - emoji: "🇬🇧"
+    label: Celtic Park (Glasgow)
+    value: 1892
+  - emoji: "🇬🇧"
+    label: Ibrox Stadium (Glasgow)
+    value: 1899
+  - emoji: "🇬🇧"
+    label: Old Trafford (Manchester)
+    value: 1910
+  - emoji: "🇮🇹"
+    label: San Siro (Milan)
+    value: 1926
+  - emoji: "🇪🇸"
+    label: Santiago Bernabéu (Madrid)
+    value: 1947
+  - emoji: "🇧🇷"
+    label: Maracanã (Rio de Janeiro)
+    value: 1950
+  - emoji: "🇪🇸"
+    label: Camp Nou (Barcelona)
+    value: 1957
+  - emoji: "🇲🇽"
+    label: Estadio Azteca (Mexico City)
+    value: 1966
+  - emoji: "🇩🇪"
+    label: Signal Iduna Park (Dortmund)
+    value: 1974
+  - emoji: "🇩🇪"
+    label: Allianz Arena (Munich)
+    value: 2005
+  - emoji: "🇬🇧"
+    label: Emirates Stadium (London)
+    value: 2006
+  - emoji: "🇬🇧"
+    label: Wembley Stadium (new build, London)
+    value: 2007

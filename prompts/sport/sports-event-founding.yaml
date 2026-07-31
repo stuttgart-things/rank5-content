@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: sport
+    lang: de
+    pool: "true"
+    status: testing
+  name: sports-event-founding
+spec:
+  question: Erste Austragung großer Sportereignisse
+  goal: Ältestes zuerst
+  hint: Die klassischen Turniere sind älter als die TV-Ära-Wettbewerbe.
+  unit: Jahr
+  order: asc
+  source: Jahr der ersten Austragung (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🎾"
+    label: Wimbledon
+    value: 1877
+  - emoji: "🏅"
+    label: Olympische Spiele (Neuzeit)
+    value: 1896
+  - emoji: "🚴"
+    label: Tour de France
+    value: 1903
+  - emoji: "🇮🇹"
+    label: Giro d'Italia
+    value: 1909
+  - emoji: "🏒"
+    label: NHL (Eishockey)
+    value: 1917
+  - emoji: "🏌️"
+    label: Ryder Cup (Golf)
+    value: 1927
+  - emoji: "⚽"
+    label: FIFA-Weltmeisterschaft
+    value: 1930
+  - emoji: "🏀"
+    label: NBA (Basketball)
+    value: 1946
+  - emoji: "🏎️"
+    label: Formel-1-Weltmeisterschaft
+    value: 1950
+  - emoji: "🏆"
+    label: Europapokal der Landesmeister
+    value: 1955
+  - emoji: "🇪🇺"
+    label: UEFA-Europameisterschaft
+    value: 1960
+  - emoji: "🇩🇪"
+    label: Fußball-Bundesliga
+    value: 1963
+  - emoji: "🏈"
+    label: Super Bowl
+    value: 1967
+  - emoji: "🏏"
+    label: Cricket World Cup
+    value: 1975
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: sport
+    lang: en
+    pool: "true"
+    status: testing
+  name: sports-event-founding-en
+spec:
+  question: First edition of major sporting events
+  goal: Oldest first
+  hint: The classic tournaments are older than the TV-era competitions.
+  unit: year
+  order: asc
+  source: year of first edition (approx. values), verify before use
+  items:
+  - emoji: "🎾"
+    label: Wimbledon
+    value: 1877
+  - emoji: "🏅"
+    label: Modern Olympic Games
+    value: 1896
+  - emoji: "🚴"
+    label: Tour de France
+    value: 1903
+  - emoji: "🇮🇹"
+    label: Giro d'Italia
+    value: 1909
+  - emoji: "🏒"
+    label: NHL (ice hockey)
+    value: 1917
+  - emoji: "🏌️"
+    label: Ryder Cup (golf)
+    value: 1927
+  - emoji: "⚽"
+    label: FIFA World Cup
+    value: 1930
+  - emoji: "🏀"
+    label: NBA (basketball)
+    value: 1946
+  - emoji: "🏎️"
+    label: Formula 1 World Championship
+    value: 1950
+  - emoji: "🏆"
+    label: European Cup (Champions League)
+    value: 1955
+  - emoji: "🇪🇺"
+    label: UEFA European Championship
+    value: 1960
+  - emoji: "🇩🇪"
+    label: German Bundesliga
+    value: 1963
+  - emoji: "🏈"
+    label: Super Bowl
+    value: 1967
+  - emoji: "🏏"
+    label: Cricket World Cup
+    value: 1975

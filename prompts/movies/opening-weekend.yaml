@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: de
+    pool: "true"
+    status: testing
+  name: opening-weekend
+spec:
+  question: US-Startwochenende (Opening Weekend)
+  goal: Höchstes zuerst
+  hint: Das Startwochenende ist nur ein Bruchteil des Gesamteinspielergebnisses.
+  unit: Mio. $
+  order: desc
+  source: US-Eröffnungswochenende, inflationsunbereinigt (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🦸"
+    label: "Avengers: Endgame"
+    value: 357
+  - emoji: "🕷️"
+    label: "Spider-Man: No Way Home"
+    value: 260
+  - emoji: "🦸"
+    label: "Avengers: Infinity War"
+    value: 258
+  - emoji: "🌌"
+    label: "Star Wars: Das Erwachen der Macht"
+    value: 248
+  - emoji: "🦖"
+    label: Jurassic World
+    value: 208
+  - emoji: "🦸"
+    label: The Avengers
+    value: 207
+  - emoji: "🐾"
+    label: Black Panther
+    value: 202
+  - emoji: "🎀"
+    label: Barbie
+    value: 162
+  - emoji: "🦇"
+    label: The Dark Knight
+    value: 158
+  - emoji: "🕷️"
+    label: Spider-Man 3
+    value: 151
+  - emoji: "🍄"
+    label: Der Super Mario Bros. Film
+    value: 146
+  - emoji: "🌊"
+    label: "Avatar: The Way of Water"
+    value: 134
+  - emoji: "💙"
+    label: Avatar
+    value: 77
+  - emoji: "🚢"
+    label: Titanic
+    value: 28
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: en
+    pool: "true"
+    status: testing
+  name: opening-weekend-en
+spec:
+  question: US opening weekend
+  goal: Highest first
+  hint: The opening weekend is only a fraction of the total gross.
+  unit: $M
+  order: desc
+  source: US opening weekend, not inflation-adjusted (approx. values), verify before use
+  items:
+  - emoji: "🦸"
+    label: "Avengers: Endgame"
+    value: 357
+  - emoji: "🕷️"
+    label: "Spider-Man: No Way Home"
+    value: 260
+  - emoji: "🦸"
+    label: "Avengers: Infinity War"
+    value: 258
+  - emoji: "🌌"
+    label: "Star Wars: The Force Awakens"
+    value: 248
+  - emoji: "🦖"
+    label: Jurassic World
+    value: 208
+  - emoji: "🦸"
+    label: The Avengers
+    value: 207
+  - emoji: "🐾"
+    label: Black Panther
+    value: 202
+  - emoji: "🎀"
+    label: Barbie
+    value: 162
+  - emoji: "🦇"
+    label: The Dark Knight
+    value: 158
+  - emoji: "🕷️"
+    label: Spider-Man 3
+    value: 151
+  - emoji: "🍄"
+    label: The Super Mario Bros. Movie
+    value: 146
+  - emoji: "🌊"
+    label: "Avatar: The Way of Water"
+    value: 134
+  - emoji: "💙"
+    label: Avatar
+    value: 77
+  - emoji: "🚢"
+    label: Titanic
+    value: 28
