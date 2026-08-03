@@ -1,0 +1,95 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: planet-gravity-weight
+spec:
+  question: Dein Gewicht auf anderen Welten (als 100-kg-Person)
+  goal: Schwerste zuerst
+  hint: Auf dem Jupiter wärst du am schwersten, auf dem Pluto ein Leichtgewicht. Venus und Uranus ziehen fast gleich stark.
+  unit: kg
+  order: desc
+  source: Oberflächengravitation, umgerechnet auf eine 100-kg-Person (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🪐"
+    label: Jupiter
+    value: 253
+  - emoji: "💙"
+    label: Neptun
+    value: 114
+  - emoji: "🪐"
+    label: Saturn
+    value: 106
+  - emoji: "🌍"
+    label: Erde
+    value: 100
+  - emoji: "🌡️"
+    label: Venus
+    value: 90
+  - emoji: "💫"
+    label: Uranus
+    value: 89
+  - emoji: "🔴"
+    label: Mars
+    value: 37.9
+  - emoji: ☀️
+    label: Merkur
+    value: 37.7
+  - emoji: "🌙"
+    label: Mond
+    value: 16.5
+  - emoji: ❄️
+    label: Pluto
+    value: 6.3
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: planet-gravity-weight-en
+spec:
+  question: Your weight on other worlds (as a 100 kg person)
+  goal: Heaviest first
+  hint: On Jupiter you'd be heaviest, on Pluto a featherweight. Venus and Uranus pull almost the same.
+  unit: kg
+  order: desc
+  source: surface gravity, scaled to a 100 kg person (approx. values), verify before use
+  items:
+  - emoji: "🪐"
+    label: Jupiter
+    value: 253
+  - emoji: "💙"
+    label: Neptune
+    value: 114
+  - emoji: "🪐"
+    label: Saturn
+    value: 106
+  - emoji: "🌍"
+    label: Earth
+    value: 100
+  - emoji: "🌡️"
+    label: Venus
+    value: 90
+  - emoji: "💫"
+    label: Uranus
+    value: 89
+  - emoji: "🔴"
+    label: Mars
+    value: 37.9
+  - emoji: ☀️
+    label: Mercury
+    value: 37.7
+  - emoji: "🌙"
+    label: Moon
+    value: 16.5
+  - emoji: ❄️
+    label: Pluto
+    value: 6.3

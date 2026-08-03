@@ -1,0 +1,95 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: average-surface-temperature
+spec:
+  question: Durchschnittliche Oberflächentemperatur
+  goal: Höchste zuerst
+  hint: Die Venus ist durch ihren Treibhauseffekt heißer als der sonnennähere Merkur.
+  unit: °C
+  order: desc
+  source: mittlere Oberflächentemperatur (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🌡️"
+    label: Venus
+    value: 464
+  - emoji: ☀️
+    label: Merkur
+    value: 167
+  - emoji: "🌍"
+    label: Erde
+    value: 15
+  - emoji: "🌙"
+    label: Mond
+    value: -20
+  - emoji: "🔴"
+    label: Mars
+    value: -63
+  - emoji: "🪐"
+    label: Jupiter
+    value: -110
+  - emoji: "🪐"
+    label: Saturn
+    value: -140
+  - emoji: "💫"
+    label: Uranus
+    value: -195
+  - emoji: "💙"
+    label: Neptun
+    value: -200
+  - emoji: ❄️
+    label: Pluto
+    value: -229
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: average-surface-temperature-en
+spec:
+  question: Average surface temperature
+  goal: Highest first
+  hint: Venus is hotter than Mercury even though Mercury is closer to the Sun — the greenhouse effect.
+  unit: °C
+  order: desc
+  source: mean surface temperature (approx. values), verify before use
+  items:
+  - emoji: "🌡️"
+    label: Venus
+    value: 464
+  - emoji: ☀️
+    label: Mercury
+    value: 167
+  - emoji: "🌍"
+    label: Earth
+    value: 15
+  - emoji: "🌙"
+    label: Moon
+    value: -20
+  - emoji: "🔴"
+    label: Mars
+    value: -63
+  - emoji: "🪐"
+    label: Jupiter
+    value: -110
+  - emoji: "🪐"
+    label: Saturn
+    value: -140
+  - emoji: "💫"
+    label: Uranus
+    value: -195
+  - emoji: "💙"
+    label: Neptune
+    value: -200
+  - emoji: ❄️
+    label: Pluto
+    value: -229

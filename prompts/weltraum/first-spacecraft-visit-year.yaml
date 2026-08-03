@@ -1,0 +1,83 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: first-spacecraft-visit-year
+spec:
+  question: Jahr des ersten Raumsonden-Besuchs
+  goal: Spätester Besuch zuerst
+  hint: Die Raumfahrt begann 1959 am Mond; die äußeren Planeten kamen in den 70ern und 80ern dran, Pluto erst 2015.
+  unit: Jahr
+  order: desc
+  source: Jahr des ersten Vorbeiflugs oder Besuchs einer Raumsonde (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🌙"
+    label: Mond
+    value: 1959
+  - emoji: "🌡️"
+    label: Venus
+    value: 1962
+  - emoji: "🔴"
+    label: Mars
+    value: 1965
+  - emoji: "🪐"
+    label: Jupiter
+    value: 1973
+  - emoji: "🪐"
+    label: Saturn
+    value: 1979
+  - emoji: "💫"
+    label: Uranus
+    value: 1986
+  - emoji: "💙"
+    label: Neptun
+    value: 1989
+  - emoji: ❄️
+    label: Pluto
+    value: 2015
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: first-spacecraft-visit-year-en
+spec:
+  question: Year of first spacecraft visit
+  goal: Most recent visit first
+  hint: The space age began at the Moon in 1959; the outer planets followed in the 1970s and 80s, Pluto only in 2015.
+  unit: year
+  order: desc
+  source: year of the first flyby or visit by a spacecraft (approx. values), verify before use
+  items:
+  - emoji: "🌙"
+    label: Moon
+    value: 1959
+  - emoji: "🌡️"
+    label: Venus
+    value: 1962
+  - emoji: "🔴"
+    label: Mars
+    value: 1965
+  - emoji: "🪐"
+    label: Jupiter
+    value: 1973
+  - emoji: "🪐"
+    label: Saturn
+    value: 1979
+  - emoji: "💫"
+    label: Uranus
+    value: 1986
+  - emoji: "💙"
+    label: Neptune
+    value: 1989
+  - emoji: ❄️
+    label: Pluto
+    value: 2015
