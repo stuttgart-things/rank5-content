@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: programming-languages-year-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Year of release"
+  goal: "Oldest first"
+  unit: ""
+  order: asc
+  source: "exact values"
+  hint: "Low-level classics stem from earlier decades; modern languages appeared only in the 21st century."
+  items:
+    - { label: "C", value: 1972 }
+    - { label: "Python", value: 1991 }
+    - { label: "Java", value: 1995 }
+    - { label: "Go", value: 2009 }
+    - { label: "Rust", value: 2015 }

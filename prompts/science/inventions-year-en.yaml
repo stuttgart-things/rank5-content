@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: inventions-year-en
+  labels:
+    category: science
+    lang: en
+spec:
+  difficulty: 2
+  question: "Year of invention"
+  goal: "Oldest first"
+  unit: ""
+  order: asc
+  source: "approx. values, verify before use"
+  hint: "Mechanical and printed inventions came before electrical and digital technologies."
+  items:
+    - { label: "Printing press", value: 1450, emoji: "📖" }
+    - { label: "Steam engine", value: 1712, emoji: "🚂" }
+    - { label: "Telephone", value: 1876, emoji: "📞" }
+    - { label: "Television", value: 1927, emoji: "📺" }
+    - { label: "World Wide Web", value: 1991, emoji: "🌐" }

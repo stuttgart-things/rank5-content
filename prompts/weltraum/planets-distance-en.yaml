@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: planets-distance-en
+  labels:
+    category: weltraum
+    lang: en
+spec:
+  difficulty: 1
+  question: "Distance from the Sun"
+  goal: "Closest first"
+  unit: "million km"
+  order: asc
+  source: "approx. values, verify before use"
+  hint: "The inner rocky planets orbit close to the Sun; distances grow sharply outward."
+  items:
+    - { label: "Mercury", value: 58 }
+    - { label: "Venus", value: 108 }
+    - { label: "Earth", value: 150 }
+    - { label: "Mars", value: 228 }
+    - { label: "Jupiter", value: 778 }

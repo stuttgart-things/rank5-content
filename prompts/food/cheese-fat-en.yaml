@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: cheese-fat-en
+  labels:
+    category: food
+    lang: en
+spec:
+  difficulty: 2
+  question: "Fat per 100 g"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "Hard, long-aged cheeses contain more fat than fresh, soft varieties."
+  items:
+    - { label: "Cheddar", value: 34 }
+    - { label: "Parmesan", value: 30 }
+    - { label: "Gouda", value: 28 }
+    - { label: "Feta", value: 21 }
+    - { label: "Mozzarella", value: 16 }
