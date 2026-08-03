@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: invention-year-distance
-  labels: { category: science, lang: de, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: science, lang: de, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Welche Erfindung liegt zeitlich am nächsten an {origin}?"
   goal: "Zeitlich nächste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: invention-year-distance-en
-  labels: { category: science, lang: en, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: science, lang: en, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Which invention is closest in time to {origin}?"
   goal: "Closest in time first"

@@ -5,7 +5,7 @@ metadata:
     category: science
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: everyday-temperature
 spec:
   question: Temperatur im Alltag
@@ -53,7 +53,7 @@ metadata:
     category: science
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: everyday-temperature-en
 spec:
   question: Everyday temperatures

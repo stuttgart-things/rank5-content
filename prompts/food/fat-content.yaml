@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: food-fat
-  labels: { category: food, lang: de, status: testing, pool: "true" }
+  labels: { category: food, lang: de, status: stable, pool: "true" }
 spec:
   question: "Fett pro 100 g"
   goal: "Meiste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: food-fat-en
-  labels: { category: food, lang: en, status: testing, pool: "true" }
+  labels: { category: food, lang: en, status: stable, pool: "true" }
 spec:
   question: "Fat per 100 g"
   goal: "Most first"

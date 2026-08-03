@@ -5,7 +5,7 @@ metadata:
     category: science
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: scientist-birth-year
 spec:
   question: Geburtsjahr berühmter Forscher
@@ -59,7 +59,7 @@ metadata:
     category: science
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: scientist-birth-year-en
 spec:
   question: Birth year of famous scientists
