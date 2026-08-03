@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: science
+    lang: de
+    pool: "true"
+    status: testing
+  name: scientist-birth-year
+spec:
+  question: Geburtsjahr berühmter Forscher
+  goal: Älteste zuerst
+  hint: Galileo und Newton kommen lange vor den Erfindern der Elektrizität und der modernen Physik.
+  unit: Jahr
+  order: asc
+  source: Geburtsjahr (historische Angaben), vor Einsatz verifizieren
+  items:
+  - emoji: "🔭"
+    label: Galileo Galilei
+    value: 1564
+  - emoji: "🍎"
+    label: Isaac Newton
+    value: 1643
+  - emoji: "🪁"
+    label: Benjamin Franklin
+    value: 1706
+  - emoji: "🔋"
+    label: Alessandro Volta
+    value: 1745
+  - emoji: "🧲"
+    label: Michael Faraday
+    value: 1791
+  - emoji: "🐒"
+    label: Charles Darwin
+    value: 1809
+  - emoji: "🧨"
+    label: Alfred Nobel
+    value: 1833
+  - emoji: "💡"
+    label: Thomas Edison
+    value: 1847
+  - emoji: "⚡"
+    label: Nikola Tesla
+    value: 1856
+  - emoji: "☢️"
+    label: Marie Curie
+    value: 1867
+  - emoji: "🧠"
+    label: Albert Einstein
+    value: 1879
+  - emoji: "🌌"
+    label: Stephen Hawking
+    value: 1942
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: science
+    lang: en
+    pool: "true"
+    status: testing
+  name: scientist-birth-year-en
+spec:
+  question: Birth year of famous scientists
+  goal: Oldest first
+  hint: Galileo and Newton come long before the pioneers of electricity and modern physics.
+  unit: year
+  order: asc
+  source: year of birth (historical records), verify before use
+  items:
+  - emoji: "🔭"
+    label: Galileo Galilei
+    value: 1564
+  - emoji: "🍎"
+    label: Isaac Newton
+    value: 1643
+  - emoji: "🪁"
+    label: Benjamin Franklin
+    value: 1706
+  - emoji: "🔋"
+    label: Alessandro Volta
+    value: 1745
+  - emoji: "🧲"
+    label: Michael Faraday
+    value: 1791
+  - emoji: "🐒"
+    label: Charles Darwin
+    value: 1809
+  - emoji: "🧨"
+    label: Alfred Nobel
+    value: 1833
+  - emoji: "💡"
+    label: Thomas Edison
+    value: 1847
+  - emoji: "⚡"
+    label: Nikola Tesla
+    value: 1856
+  - emoji: "☢️"
+    label: Marie Curie
+    value: 1867
+  - emoji: "🧠"
+    label: Albert Einstein
+    value: 1879
+  - emoji: "🌌"
+    label: Stephen Hawking
+    value: 1942

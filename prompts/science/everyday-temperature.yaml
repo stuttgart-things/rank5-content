@@ -1,0 +1,95 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: science
+    lang: de
+    pool: "true"
+    status: testing
+  name: everyday-temperature
+spec:
+  question: Temperatur im Alltag
+  goal: Heißeste zuerst
+  hint: Was ist heißer – dein Kaffee oder dein Fieber? Vom Gefrierpunkt bis zum Backofen.
+  unit: °C
+  order: desc
+  source: typische Alltagstemperaturen (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🔥"
+    label: Backofen (Pizza)
+    value: 250
+  - emoji: "🍟"
+    label: Fritteuse
+    value: 175
+  - emoji: "🫖"
+    label: Kochendes Wasser
+    value: 100
+  - emoji: ☕
+    label: Heißer Kaffee
+    value: 75
+  - emoji: "🚿"
+    label: Heißes Duschwasser
+    value: 42
+  - emoji: "🤒"
+    label: Fieber
+    value: 39
+  - emoji: "🌡️"
+    label: Körpertemperatur
+    value: 37
+  - emoji: "🛋️"
+    label: Zimmertemperatur
+    value: 21
+  - emoji: "🧊"
+    label: Kühlschrank
+    value: 5
+  - emoji: ❄️
+    label: Gefrierpunkt (Eis)
+    value: 0
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: science
+    lang: en
+    pool: "true"
+    status: testing
+  name: everyday-temperature-en
+spec:
+  question: Everyday temperatures
+  goal: Hottest first
+  hint: What's hotter – your coffee or your fever? From freezing point to the oven.
+  unit: °C
+  order: desc
+  source: typical everyday temperatures (approx. values), verify before use
+  items:
+  - emoji: "🔥"
+    label: Oven (pizza)
+    value: 250
+  - emoji: "🍟"
+    label: Deep fryer
+    value: 175
+  - emoji: "🫖"
+    label: Boiling water
+    value: 100
+  - emoji: ☕
+    label: Hot coffee
+    value: 75
+  - emoji: "🚿"
+    label: Hot shower water
+    value: 42
+  - emoji: "🤒"
+    label: Fever
+    value: 39
+  - emoji: "🌡️"
+    label: Body temperature
+    value: 37
+  - emoji: "🛋️"
+    label: Room temperature
+    value: 21
+  - emoji: "🧊"
+    label: Fridge
+    value: 5
+  - emoji: ❄️
+    label: Freezing point (ice)
+    value: 0
