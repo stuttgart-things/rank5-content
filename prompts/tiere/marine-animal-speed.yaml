@@ -1,0 +1,101 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: tiere
+    lang: de
+    pool: "true"
+    status: testing
+  name: marine-animal-speed
+spec:
+  question: Schnellste Meerestiere
+  goal: Schnellste zuerst
+  hint: Segelfisch und Schwertfisch sind die Sprinter des Meeres; Wale und Pinguine deutlich langsamer.
+  unit: km/h
+  order: desc
+  source: Höchstgeschwindigkeit im Wasser (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🐠"
+    label: Segelfisch
+    value: 110
+  - emoji: "🗡️"
+    label: Schwertfisch
+    value: 90
+  - emoji: "🐟"
+    label: Marlin
+    value: 80
+  - emoji: "🍣"
+    label: Thunfisch
+    value: 75
+  - emoji: "🦈"
+    label: Mako-Hai
+    value: 74
+  - emoji: "🐋"
+    label: Orca
+    value: 56
+  - emoji: "🐬"
+    label: Delfin
+    value: 55
+  - emoji: "🎣"
+    label: Lachs
+    value: 45
+  - emoji: "🦭"
+    label: Seelöwe
+    value: 40
+  - emoji: "🐳"
+    label: Finnwal
+    value: 37
+  - emoji: "🐧"
+    label: Eselspinguin
+    value: 36
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: tiere
+    lang: en
+    pool: "true"
+    status: testing
+  name: marine-animal-speed-en
+spec:
+  question: Fastest marine animals
+  goal: Fastest first
+  hint: Sailfish and swordfish are the ocean's sprinters; whales and penguins are much slower.
+  unit: km/h
+  order: desc
+  source: top speed in water (approx. values), verify before use
+  items:
+  - emoji: "🐠"
+    label: Sailfish
+    value: 110
+  - emoji: "🗡️"
+    label: Swordfish
+    value: 90
+  - emoji: "🐟"
+    label: Marlin
+    value: 80
+  - emoji: "🍣"
+    label: Tuna
+    value: 75
+  - emoji: "🦈"
+    label: Mako shark
+    value: 74
+  - emoji: "🐋"
+    label: Orca
+    value: 56
+  - emoji: "🐬"
+    label: Dolphin
+    value: 55
+  - emoji: "🎣"
+    label: Salmon
+    value: 45
+  - emoji: "🦭"
+    label: Sea lion
+    value: 40
+  - emoji: "🐳"
+    label: Fin whale
+    value: 37
+  - emoji: "🐧"
+    label: Gentoo penguin
+    value: 36

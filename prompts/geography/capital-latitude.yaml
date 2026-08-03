@@ -1,0 +1,119 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geography
+    lang: de
+    pool: "true"
+    status: testing
+  name: capital-latitude
+spec:
+  question: Nördlichste Hauptstadt
+  goal: Nördlichste zuerst
+  hint: Die nordischen Hauptstädte liegen weit über Berlin; Richtung Süden wird es schnell wärmer.
+  unit: °N
+  order: desc
+  source: geografische Breite der Hauptstadt (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🇮🇸"
+    label: Reykjavík
+    value: 64
+  - emoji: "🇳🇴"
+    label: Oslo
+    value: 60
+  - emoji: "🇸🇪"
+    label: Stockholm
+    value: 59
+  - emoji: "🇷🇺"
+    label: Moskau
+    value: 56
+  - emoji: "🇩🇰"
+    label: Kopenhagen
+    value: 55
+  - emoji: "🇩🇪"
+    label: Berlin
+    value: 52
+  - emoji: "🇬🇧"
+    label: London
+    value: 51
+  - emoji: "🇫🇷"
+    label: Paris
+    value: 49
+  - emoji: "🇦🇹"
+    label: Wien
+    value: 48
+  - emoji: "🇮🇹"
+    label: Rom
+    value: 42
+  - emoji: "🇪🇸"
+    label: Madrid
+    value: 40
+  - emoji: "🇬🇷"
+    label: Athen
+    value: 38
+  - emoji: "🇪🇬"
+    label: Kairo
+    value: 30
+  - emoji: "🇲🇽"
+    label: Mexiko-Stadt
+    value: 19
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geography
+    lang: en
+    pool: "true"
+    status: testing
+  name: capital-latitude-en
+spec:
+  question: Northernmost capital city
+  goal: Northernmost first
+  hint: The Nordic capitals sit well above Berlin; heading south it warms up fast.
+  unit: °N
+  order: desc
+  source: latitude of the capital (approx. values), verify before use
+  items:
+  - emoji: "🇮🇸"
+    label: Reykjavík
+    value: 64
+  - emoji: "🇳🇴"
+    label: Oslo
+    value: 60
+  - emoji: "🇸🇪"
+    label: Stockholm
+    value: 59
+  - emoji: "🇷🇺"
+    label: Moscow
+    value: 56
+  - emoji: "🇩🇰"
+    label: Copenhagen
+    value: 55
+  - emoji: "🇩🇪"
+    label: Berlin
+    value: 52
+  - emoji: "🇬🇧"
+    label: London
+    value: 51
+  - emoji: "🇫🇷"
+    label: Paris
+    value: 49
+  - emoji: "🇦🇹"
+    label: Vienna
+    value: 48
+  - emoji: "🇮🇹"
+    label: Rome
+    value: 42
+  - emoji: "🇪🇸"
+    label: Madrid
+    value: 40
+  - emoji: "🇬🇷"
+    label: Athens
+    value: 38
+  - emoji: "🇪🇬"
+    label: Cairo
+    value: 30
+  - emoji: "🇲🇽"
+    label: Mexico City
+    value: 19

@@ -1,0 +1,125 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: food
+    lang: de
+    pool: "true"
+    status: testing
+  name: water-content
+spec:
+  question: Wassergehalt von Lebensmitteln
+  goal: Meiste zuerst
+  hint: Gurke und Salat bestehen fast nur aus Wasser; Honig und Nüsse kaum.
+  unit: "% Wasser"
+  order: desc
+  source: Wasseranteil pro 100 g (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🥒"
+    label: Gurke
+    value: 96
+  - emoji: "🥬"
+    label: Kopfsalat
+    value: 95
+  - emoji: "🍅"
+    label: Tomate
+    value: 94
+  - emoji: "🍉"
+    label: Wassermelone
+    value: 92
+  - emoji: "🍓"
+    label: Erdbeere
+    value: 91
+  - emoji: "🍊"
+    label: Orange
+    value: 87
+  - emoji: "🍎"
+    label: Apfel
+    value: 84
+  - emoji: "🥔"
+    label: Kartoffel (gekocht)
+    value: 77
+  - emoji: "🥚"
+    label: Ei
+    value: 75
+  - emoji: "🍌"
+    label: Banane
+    value: 74
+  - emoji: "🍗"
+    label: Hähnchenbrust
+    value: 65
+  - emoji: "🧀"
+    label: Gouda
+    value: 40
+  - emoji: "🍞"
+    label: Brot
+    value: 37
+  - emoji: "🍯"
+    label: Honig
+    value: 17
+  - emoji: "🌰"
+    label: Mandel
+    value: 4
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: food
+    lang: en
+    pool: "true"
+    status: testing
+  name: water-content-en
+spec:
+  question: Water content of foods
+  goal: Most first
+  hint: Cucumber and lettuce are almost all water; honey and nuts barely any.
+  unit: "% water"
+  order: desc
+  source: water share per 100 g (approx. values), verify before use
+  items:
+  - emoji: "🥒"
+    label: Cucumber
+    value: 96
+  - emoji: "🥬"
+    label: Lettuce
+    value: 95
+  - emoji: "🍅"
+    label: Tomato
+    value: 94
+  - emoji: "🍉"
+    label: Watermelon
+    value: 92
+  - emoji: "🍓"
+    label: Strawberry
+    value: 91
+  - emoji: "🍊"
+    label: Orange
+    value: 87
+  - emoji: "🍎"
+    label: Apple
+    value: 84
+  - emoji: "🥔"
+    label: Potato (boiled)
+    value: 77
+  - emoji: "🥚"
+    label: Egg
+    value: 75
+  - emoji: "🍌"
+    label: Banana
+    value: 74
+  - emoji: "🍗"
+    label: Chicken breast
+    value: 65
+  - emoji: "🧀"
+    label: Gouda
+    value: 40
+  - emoji: "🍞"
+    label: Bread
+    value: 37
+  - emoji: "🍯"
+    label: Honey
+    value: 17
+  - emoji: "🌰"
+    label: Almond
+    value: 4
