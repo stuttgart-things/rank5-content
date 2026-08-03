@@ -4,7 +4,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: age-at-death-easy
 spec:
   difficulty: 1
@@ -29,7 +29,7 @@ spec:
     value: 28
   order: desc
   question: Alter bei Tod
-  source: ca.-Werte, vor Einsatz verifizieren
+  source: Sterbealter in Jahren
   unit: Jahre
 ---
 apiVersion: rank5.sthings.lab/v1
@@ -38,7 +38,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: age-at-death-easy-en
 spec:
   difficulty: 1
@@ -63,7 +63,7 @@ spec:
     value: 28
   order: desc
   question: Age at death
-  source: approx. values, verify before use
+  source: age at death in years
   unit: years
 ---
 apiVersion: rank5.sthings.lab/v1
@@ -72,7 +72,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: age-at-death-hard
 spec:
   difficulty: 3
@@ -97,7 +97,7 @@ spec:
     value: 76
   order: desc
   question: Alter bei Tod
-  source: ca.-Werte, vor Einsatz verifizieren
+  source: Sterbealter in Jahren
   unit: Jahre
 ---
 apiVersion: rank5.sthings.lab/v1
@@ -106,7 +106,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: age-at-death-hard-en
 spec:
   difficulty: 3
@@ -130,7 +130,7 @@ spec:
     value: 76
   order: desc
   question: Age at death
-  source: approx. values, verify before use
+  source: age at death in years
   unit: years
 ---
 apiVersion: rank5.sthings.lab/v1
@@ -139,12 +139,12 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: testing
+    status: stable
   name: age-at-death-medium
 spec:
   difficulty: 2
   goal: Höchstes Alter zuerst
-  hint: Alle starben zwischen 79 und 94 – die großen Hollywood-Stars der Goldenen
+  hint: Alle starben zwischen 79 und 96 – die großen Hollywood-Stars der Goldenen
     Ära.
   items:
   - emoji: "🏆"
@@ -164,7 +164,7 @@ spec:
     value: 79
   order: desc
   question: Alter bei Tod
-  source: ca.-Werte, vor Einsatz verifizieren
+  source: Sterbealter in Jahren
   unit: Jahre
 ---
 apiVersion: rank5.sthings.lab/v1
@@ -173,7 +173,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: testing
+    status: stable
   name: age-at-death-medium-en
 spec:
   difficulty: 2
@@ -197,5 +197,5 @@ spec:
     value: 79
   order: desc
   question: Age at death
-  source: approx. values, verify before use
+  source: age at death in years
   unit: years
