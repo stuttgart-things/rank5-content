@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-weight
-  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
 spec:
   question: "Gewicht"
   goal: "Schwerste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-weight-en
-  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
 spec:
   question: "Weight"
   goal: "Heaviest first"

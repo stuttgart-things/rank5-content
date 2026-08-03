@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: oceans-area-en
+  labels:
+    category: natur
+    lang: en
+spec:
+  difficulty: 2
+  question: "Area"
+  goal: "Largest first"
+  unit: "million km²"
+  order: desc
+  source: "approx. values, verify before use"
+  hint: "The great oceans dwarf the marginal and inland seas in area."
+  items:
+    - { label: "Pacific", value: 165 }
+    - { label: "Atlantic", value: 106 }
+    - { label: "Indian Ocean", value: 70 }
+    - { label: "Arctic Ocean", value: 14 }
+    - { label: "Mediterranean Sea", value: 2.5 }

@@ -5,7 +5,7 @@ metadata:
     category: geschichte
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: empire-duration
 spec:
   goal: Längste zuerst
@@ -68,7 +68,7 @@ metadata:
     category: geschichte
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: empire-duration-en
 spec:
   goal: Longest first

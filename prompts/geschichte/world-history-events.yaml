@@ -5,7 +5,7 @@ metadata:
     category: geschichte
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: world-history-events
 spec:
   question: Jahr großer Ereignisse der Weltgeschichte
@@ -62,7 +62,7 @@ metadata:
     category: geschichte
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: world-history-events-en
 spec:
   question: Year of major events in world history

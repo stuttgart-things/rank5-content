@@ -5,7 +5,7 @@ metadata:
     category: geography
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: capital-latitude
 spec:
   question: Nördlichste Hauptstadt
@@ -65,7 +65,7 @@ metadata:
     category: geography
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: capital-latitude-en
 spec:
   question: Northernmost capital city

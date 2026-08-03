@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-cities-population
-  labels: { category: geography, lang: de, status: testing, pool: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
 spec:
   question: "Einwohnerzahl"
   goal: "Meiste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-cities-population-en
-  labels: { category: geography, lang: en, status: testing, pool: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
 spec:
   question: "Population"
   goal: "Most first"

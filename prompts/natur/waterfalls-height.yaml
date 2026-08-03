@@ -5,7 +5,7 @@ metadata:
     category: natur
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: waterfalls-height
 spec:
   question: Höhe berühmter Wasserfälle
@@ -59,7 +59,7 @@ metadata:
     category: natur
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: waterfalls-height-en
 spec:
   question: Height of famous waterfalls
