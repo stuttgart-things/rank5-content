@@ -1,0 +1,113 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: de
+    pool: "true"
+    status: testing
+  name: world-history-events
+spec:
+  question: Jahr großer Ereignisse der Weltgeschichte
+  goal: Frühestes zuerst
+  hint: Die Antike liegt Jahrtausende zurück; von Buchdruck bis Mondlandung wird es dann eng.
+  unit: Jahr
+  order: asc
+  source: Jahr des Ereignisses (historische Angaben, negativ = v. Chr.), vor Einsatz verifizieren
+  items:
+  - emoji: "🔺"
+    label: Bau der Cheops-Pyramide
+    value: -2560
+  - emoji: "🏛️"
+    label: Gründung Roms (der Sage nach)
+    value: -753
+  - emoji: "🦅"
+    label: Fall des Weströmischen Reiches
+    value: 476
+  - emoji: "👑"
+    label: Kaiserkrönung Karls des Großen
+    value: 800
+  - emoji: "📖"
+    label: Gutenbergs Buchdruck
+    value: 1450
+  - emoji: "⛵"
+    label: Kolumbus erreicht Amerika
+    value: 1492
+  - emoji: "✝️"
+    label: Beginn der Reformation
+    value: 1517
+  - emoji: "🇺🇸"
+    label: Amerikanische Unabhängigkeitserklärung
+    value: 1776
+  - emoji: "✊"
+    label: Französische Revolution
+    value: 1789
+  - emoji: "🏳️"
+    label: Ende des Ersten Weltkriegs
+    value: 1918
+  - emoji: "🚀"
+    label: Erste Mondlandung
+    value: 1969
+  - emoji: "🧱"
+    label: Fall der Berliner Mauer
+    value: 1989
+  - emoji: "🌐"
+    label: Start des World Wide Web
+    value: 1991
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: geschichte
+    lang: en
+    pool: "true"
+    status: testing
+  name: world-history-events-en
+spec:
+  question: Year of major events in world history
+  goal: Earliest first
+  hint: Antiquity is millennia back; from the printing press to the Moon landing it gets tight.
+  unit: year
+  order: asc
+  source: year of the event (historical records, negative = BC), verify before use
+  items:
+  - emoji: "🔺"
+    label: Building of the Great Pyramid
+    value: -2560
+  - emoji: "🏛️"
+    label: Founding of Rome (by legend)
+    value: -753
+  - emoji: "🦅"
+    label: Fall of the Western Roman Empire
+    value: 476
+  - emoji: "👑"
+    label: Coronation of Charlemagne
+    value: 800
+  - emoji: "📖"
+    label: Gutenberg's printing press
+    value: 1450
+  - emoji: "⛵"
+    label: Columbus reaches the Americas
+    value: 1492
+  - emoji: "✝️"
+    label: Start of the Reformation
+    value: 1517
+  - emoji: "🇺🇸"
+    label: American Declaration of Independence
+    value: 1776
+  - emoji: "✊"
+    label: French Revolution
+    value: 1789
+  - emoji: "🏳️"
+    label: End of World War I
+    value: 1918
+  - emoji: "🚀"
+    label: First Moon landing
+    value: 1969
+  - emoji: "🧱"
+    label: Fall of the Berlin Wall
+    value: 1989
+  - emoji: "🌐"
+    label: Launch of the World Wide Web
+    value: 1991

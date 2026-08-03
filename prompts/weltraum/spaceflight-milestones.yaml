@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: spaceflight-milestones
+spec:
+  question: Meilensteine der Raumfahrt
+  goal: Frühestes zuerst
+  hint: Erst Satellit, dann Mensch, dann Mond – die Teleskope und privaten Raketen kamen viel später.
+  unit: Jahr
+  order: asc
+  source: Jahr des Ereignisses (Raumfahrtgeschichte), vor Einsatz verifizieren
+  items:
+  - emoji: "🛰️"
+    label: Sputnik 1 (erster Satellit)
+    value: 1957
+  - emoji: "👨‍🚀"
+    label: Juri Gagarin (erster Mensch im All)
+    value: 1961
+  - emoji: "🌙"
+    label: Apollo 11 (erste Mondlandung)
+    value: 1969
+  - emoji: "🛸"
+    label: Saljut 1 (erste Raumstation)
+    value: 1971
+  - emoji: "🚀"
+    label: Space Shuttle (Erstflug)
+    value: 1981
+  - emoji: "🔭"
+    label: Hubble-Weltraumteleskop
+    value: 1990
+  - emoji: "🏗️"
+    label: Baubeginn der ISS
+    value: 1998
+  - emoji: "🎟️"
+    label: Erster Weltraumtourist
+    value: 2001
+  - emoji: "🤖"
+    label: Mars-Rover Curiosity landet
+    value: 2012
+  - emoji: "🔽"
+    label: Erste Landung einer Falcon 9 (SpaceX)
+    value: 2015
+  - emoji: "⚫"
+    label: Erstes Foto eines Schwarzen Lochs
+    value: 2019
+  - emoji: "✨"
+    label: James-Webb-Weltraumteleskop
+    value: 2021
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: spaceflight-milestones-en
+spec:
+  question: Milestones of spaceflight
+  goal: Earliest first
+  hint: First a satellite, then a human, then the Moon – the telescopes and private rockets came much later.
+  unit: year
+  order: asc
+  source: year of the event (spaceflight history), verify before use
+  items:
+  - emoji: "🛰️"
+    label: Sputnik 1 (first satellite)
+    value: 1957
+  - emoji: "👨‍🚀"
+    label: Yuri Gagarin (first human in space)
+    value: 1961
+  - emoji: "🌙"
+    label: Apollo 11 (first Moon landing)
+    value: 1969
+  - emoji: "🛸"
+    label: Salyut 1 (first space station)
+    value: 1971
+  - emoji: "🚀"
+    label: Space Shuttle (first flight)
+    value: 1981
+  - emoji: "🔭"
+    label: Hubble Space Telescope
+    value: 1990
+  - emoji: "🏗️"
+    label: Start of ISS construction
+    value: 1998
+  - emoji: "🎟️"
+    label: First space tourist
+    value: 2001
+  - emoji: "🤖"
+    label: Mars rover Curiosity lands
+    value: 2012
+  - emoji: "🔽"
+    label: First landing of a Falcon 9 (SpaceX)
+    value: 2015
+  - emoji: "⚫"
+    label: First photo of a black hole
+    value: 2019
+  - emoji: "✨"
+    label: James Webb Space Telescope
+    value: 2021

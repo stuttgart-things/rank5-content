@@ -1,0 +1,107 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: natur
+    lang: de
+    pool: "true"
+    status: testing
+  name: waterfalls-height
+spec:
+  question: Höhe berühmter Wasserfälle
+  goal: Höchster zuerst
+  hint: Der Salto Ángel stürzt fast einen Kilometer; die breiten Fälle wie Niagara sind eher niedrig.
+  unit: m
+  order: desc
+  source: Gesamthöhe des Wasserfalls (ca.-Werte), vor Einsatz verifizieren
+  items:
+  - emoji: "🇻🇪"
+    label: Salto Ángel (Venezuela)
+    value: 979
+  - emoji: "🇿🇦"
+    label: Tugela-Fälle (Südafrika)
+    value: 948
+  - emoji: "🇺🇸"
+    label: Yosemite Falls (USA)
+    value: 739
+  - emoji: "🇳🇿"
+    label: Sutherland Falls (Neuseeland)
+    value: 580
+  - emoji: "🇦🇹"
+    label: Krimmler Wasserfälle (Österreich)
+    value: 380
+  - emoji: "🇦🇺"
+    label: Wallaman Falls (Australien)
+    value: 268
+  - emoji: "🇬🇾"
+    label: Kaieteur-Fälle (Guyana)
+    value: 226
+  - emoji: "🇿🇼"
+    label: Victoriafälle (Sambia/Simbabwe)
+    value: 108
+  - emoji: "🇦🇷"
+    label: Iguazú-Fälle (Argentinien/Brasilien)
+    value: 82
+  - emoji: "🇺🇸"
+    label: Niagarafälle (USA/Kanada)
+    value: 51
+  - emoji: "🇮🇸"
+    label: Gullfoss (Island)
+    value: 32
+  - emoji: "🇨🇭"
+    label: Rheinfall (Schweiz)
+    value: 23
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: natur
+    lang: en
+    pool: "true"
+    status: testing
+  name: waterfalls-height-en
+spec:
+  question: Height of famous waterfalls
+  goal: Tallest first
+  hint: Angel Falls drops almost a kilometre; the wide falls like Niagara are fairly low.
+  unit: m
+  order: desc
+  source: total height of the waterfall (approx. values), verify before use
+  items:
+  - emoji: "🇻🇪"
+    label: Angel Falls (Venezuela)
+    value: 979
+  - emoji: "🇿🇦"
+    label: Tugela Falls (South Africa)
+    value: 948
+  - emoji: "🇺🇸"
+    label: Yosemite Falls (USA)
+    value: 739
+  - emoji: "🇳🇿"
+    label: Sutherland Falls (New Zealand)
+    value: 580
+  - emoji: "🇦🇹"
+    label: Krimml Falls (Austria)
+    value: 380
+  - emoji: "🇦🇺"
+    label: Wallaman Falls (Australia)
+    value: 268
+  - emoji: "🇬🇾"
+    label: Kaieteur Falls (Guyana)
+    value: 226
+  - emoji: "🇿🇼"
+    label: Victoria Falls (Zambia/Zimbabwe)
+    value: 108
+  - emoji: "🇦🇷"
+    label: Iguazú Falls (Argentina/Brazil)
+    value: 82
+  - emoji: "🇺🇸"
+    label: Niagara Falls (USA/Canada)
+    value: 51
+  - emoji: "🇮🇸"
+    label: Gullfoss (Iceland)
+    value: 32
+  - emoji: "🇨🇭"
+    label: Rhine Falls (Switzerland)
+    value: 23
