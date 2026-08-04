@@ -49,10 +49,10 @@ spec:
     value: 12000
   - emoji: "🛳️"
     label: Manila-Galeone (Pazifik, Hin/Rück)
-    value: 15000
+    value: 23000
   - emoji: "🧭"
     label: Kaproute (Europa–Indien, Hin/Rück)
-    value: 20000
+    value: 25000
   order: desc
   question: Länge der Handelsroute
   source: Historische Rekonstruktionen, vor Einsatz verifizieren
@@ -109,10 +109,10 @@ spec:
     value: 12000
   - emoji: "🛳️"
     label: Manila Galleon (Pacific, round trip)
-    value: 15000
+    value: 23000
   - emoji: "🧭"
     label: Cape Route (Europe–India, round trip)
-    value: 20000
+    value: 25000
   order: desc
   question: Length of the trade route
   source: Historical reconstructions, verify before use
