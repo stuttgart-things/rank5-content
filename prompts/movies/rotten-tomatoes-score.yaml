@@ -1,0 +1,93 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: de
+    pool: "true"
+    status: testing
+  name: rotten-tomatoes-score
+spec:
+  goal: Höchste zuerst
+  items:
+  - label: Toy Story
+    value: 100
+  - label: Paddington 2
+    value: 99
+  - label: 'Spider-Man: Across the Spider-Verse'
+    value: 95
+  - label: The Dark Knight
+    value: 94
+  - label: Parasite
+    value: 98
+  - label: Get Out
+    value: 98
+  - label: 'Mad Max: Fury Road'
+    value: 97
+  - label: Everything Everywhere All at Once
+    value: 93
+  - label: Inception
+    value: 87
+  - label: The Matrix
+    value: 88
+  - label: Gladiator
+    value: 80
+  - label: Suicide Squad (2016)
+    value: 26
+  - label: 'Batman v Superman: Dawn of Justice'
+    value: 29
+  - label: Catwoman
+    value: 9
+  - label: 'Ballistic: Ecks vs. Sever'
+    value: 0
+  order: desc
+  question: Rotten Tomatoes Tomatometer (Kritikerwert)
+  source: Tomatometer-Kritikerwert bei Rotten Tomatoes, vor Einsatz verifizieren
+  unit: '%'
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: en
+    pool: "true"
+    status: testing
+  name: rotten-tomatoes-score-en
+spec:
+  goal: Highest first
+  items:
+  - label: Toy Story
+    value: 100
+  - label: Paddington 2
+    value: 99
+  - label: 'Spider-Man: Across the Spider-Verse'
+    value: 95
+  - label: The Dark Knight
+    value: 94
+  - label: Parasite
+    value: 98
+  - label: Get Out
+    value: 98
+  - label: 'Mad Max: Fury Road'
+    value: 97
+  - label: Everything Everywhere All at Once
+    value: 93
+  - label: Inception
+    value: 87
+  - label: The Matrix
+    value: 88
+  - label: Gladiator
+    value: 80
+  - label: Suicide Squad (2016)
+    value: 26
+  - label: 'Batman v Superman: Dawn of Justice'
+    value: 29
+  - label: Catwoman
+    value: 9
+  - label: 'Ballistic: Ecks vs. Sever'
+    value: 0
+  order: desc
+  question: Rotten Tomatoes Tomatometer (critics score)
+  source: Tomatometer critics score at Rotten Tomatoes, verify before use
+  unit: '%'

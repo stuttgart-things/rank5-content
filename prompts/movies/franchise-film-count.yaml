@@ -1,0 +1,117 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: de
+    pool: "true"
+    status: testing
+  name: franchise-film-count
+spec:
+  goal: Meiste zuerst
+  items:
+  - emoji: "🤺"
+    label: James Bond (Eon)
+    value: 25
+  - emoji: "🦸"
+    label: Marvel Cinematic Universe
+    value: 34
+  - emoji: "🦖"
+    label: Godzilla (Toho)
+    value: 33
+  - emoji: "🔪"
+    label: Friday the 13th
+    value: 12
+  - emoji: "🎃"
+    label: Halloween
+    value: 13
+  - emoji: "🚀"
+    label: Star Wars (Skywalker-Saga)
+    value: 9
+  - emoji: "🧙"
+    label: Harry Potter
+    value: 8
+  - emoji: "🚗"
+    label: Fast & Furious
+    value: 10
+  - emoji: "🕶️"
+    label: 'Mission: Impossible'
+    value: 7
+  - emoji: "🥊"
+    label: Rocky / Creed
+    value: 9
+  - emoji: "👽"
+    label: Alien
+    value: 6
+  - emoji: "🤖"
+    label: Terminator
+    value: 6
+  - emoji: "🦕"
+    label: Jurassic Park / World
+    value: 6
+  - emoji: "🍷"
+    label: Der Pate
+    value: 3
+  order: desc
+  question: Anzahl Filme in der Filmreihe
+  source: Kinofilme der Hauptreihe (ohne Spin-offs/TV), vor Einsatz verifizieren
+  unit: Filme
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: en
+    pool: "true"
+    status: testing
+  name: franchise-film-count-en
+spec:
+  goal: Most first
+  items:
+  - emoji: "🤺"
+    label: James Bond (Eon)
+    value: 25
+  - emoji: "🦸"
+    label: Marvel Cinematic Universe
+    value: 34
+  - emoji: "🦖"
+    label: Godzilla (Toho)
+    value: 33
+  - emoji: "🔪"
+    label: Friday the 13th
+    value: 12
+  - emoji: "🎃"
+    label: Halloween
+    value: 13
+  - emoji: "🚀"
+    label: Star Wars (Skywalker Saga)
+    value: 9
+  - emoji: "🧙"
+    label: Harry Potter
+    value: 8
+  - emoji: "🚗"
+    label: Fast & Furious
+    value: 10
+  - emoji: "🕶️"
+    label: 'Mission: Impossible'
+    value: 7
+  - emoji: "🥊"
+    label: Rocky / Creed
+    value: 9
+  - emoji: "👽"
+    label: Alien
+    value: 6
+  - emoji: "🤖"
+    label: Terminator
+    value: 6
+  - emoji: "🦕"
+    label: Jurassic Park / World
+    value: 6
+  - emoji: "🍷"
+    label: The Godfather
+    value: 3
+  order: desc
+  question: Number of films in the franchise
+  source: Theatrical mainline entries (no spin-offs/TV), verify before use
+  unit: films

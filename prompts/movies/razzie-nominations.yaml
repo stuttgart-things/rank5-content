@@ -1,0 +1,117 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: de
+    pool: "true"
+    status: testing
+  name: razzie-nominations
+spec:
+  goal: Meiste zuerst
+  items:
+  - emoji: "🤡"
+    label: Jack and Jill
+    value: 12
+  - emoji: "💃"
+    label: Showgirls
+    value: 13
+  - emoji: "🦇"
+    label: Batman & Robin
+    value: 11
+  - emoji: "🧛"
+    label: 'The Twilight Saga: Breaking Dawn Part 2'
+    value: 11
+  - emoji: "🔪"
+    label: I Know Who Killed Me
+    value: 9
+  - emoji: "👽"
+    label: Battlefield Earth
+    value: 9
+  - emoji: "🐱"
+    label: Cats (2019)
+    value: 9
+  - emoji: "🗑️"
+    label: Gigli
+    value: 9
+  - emoji: "🤐"
+    label: Fifty Shades of Grey
+    value: 6
+  - emoji: "👾"
+    label: Pixels
+    value: 6
+  - emoji: "🤖"
+    label: 'Transformers: Revenge of the Fallen'
+    value: 7
+  - emoji: "🤠"
+    label: The Lone Ranger
+    value: 5
+  - emoji: "🦸"
+    label: Fantastic Four (2015)
+    value: 5
+  - emoji: "🏆"
+    label: Der Pate
+    value: 0
+  order: desc
+  question: Goldene-Himbeere-Nominierungen (Razzies)
+  source: Offizielle Razzie-Nominierungen pro Film, vor Einsatz verifizieren
+  unit: Nominierungen
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: movies
+    lang: en
+    pool: "true"
+    status: testing
+  name: razzie-nominations-en
+spec:
+  goal: Most first
+  items:
+  - emoji: "🤡"
+    label: Jack and Jill
+    value: 12
+  - emoji: "💃"
+    label: Showgirls
+    value: 13
+  - emoji: "🦇"
+    label: Batman & Robin
+    value: 11
+  - emoji: "🧛"
+    label: 'The Twilight Saga: Breaking Dawn Part 2'
+    value: 11
+  - emoji: "🔪"
+    label: I Know Who Killed Me
+    value: 9
+  - emoji: "👽"
+    label: Battlefield Earth
+    value: 9
+  - emoji: "🐱"
+    label: Cats (2019)
+    value: 9
+  - emoji: "🗑️"
+    label: Gigli
+    value: 9
+  - emoji: "🤐"
+    label: Fifty Shades of Grey
+    value: 6
+  - emoji: "👾"
+    label: Pixels
+    value: 6
+  - emoji: "🤖"
+    label: 'Transformers: Revenge of the Fallen'
+    value: 7
+  - emoji: "🤠"
+    label: The Lone Ranger
+    value: 5
+  - emoji: "🦸"
+    label: Fantastic Four (2015)
+    value: 5
+  - emoji: "🏆"
+    label: The Godfather
+    value: 0
+  order: desc
+  question: Razzie nominations (Golden Raspberries)
+  source: Official Razzie nominations per film, verify before use
+  unit: nominations
