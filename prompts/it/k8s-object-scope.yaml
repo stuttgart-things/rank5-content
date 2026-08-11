@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: k8s-object-scope
+spec:
+  difficulty: 2
+  goal: Kleinste Einheit zuerst
+  hint: Ein Pod bündelt Container, ein Deployment verwaltet Pods, ein Namespace gruppiert Objekte, ein Cluster umfasst alles.
+  question: Kubernetes-Objekt nach Geltungsbereich (klein → groß)
+  order: asc
+  source: Kubernetes-Objektmodell (Verschachtelung)
+  unit: Ebene
+  items:
+  - { label: "Container", value: 1, emoji: "📦" }
+  - { label: "Pod", value: 2, emoji: "🫛" }
+  - { label: "Deployment", value: 3, emoji: "🚀" }
+  - { label: "Namespace", value: 4, emoji: "🗂️" }
+  - { label: "Cluster", value: 5, emoji: "☸️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: k8s-object-scope-en
+spec:
+  difficulty: 2
+  goal: Smallest unit first
+  hint: A pod groups containers, a deployment manages pods, a namespace groups objects, a cluster contains everything.
+  question: Kubernetes object by scope (small → large)
+  order: asc
+  source: Kubernetes object model (nesting)
+  unit: level
+  items:
+  - { label: "Container", value: 1, emoji: "📦" }
+  - { label: "Pod", value: 2, emoji: "🫛" }
+  - { label: "Deployment", value: 3, emoji: "🚀" }
+  - { label: "Namespace", value: 4, emoji: "🗂️" }
+  - { label: "Cluster", value: 5, emoji: "☸️" }

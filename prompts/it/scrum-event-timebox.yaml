@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: scrum-event-timebox
+spec:
+  difficulty: 2
+  goal: Längstes zuerst
+  hint: Der Sprint ist der Rahmen für alles andere; das Planning ist das längste Meeting, das Daily mit 15 Minuten das kürzeste.
+  question: Scrum-Event nach maximaler Dauer (1-Monats-Sprint)
+  order: desc
+  source: Scrum Guide (Timeboxes für einen Monats-Sprint)
+  unit: Minuten
+  items:
+  - { label: "Sprint", value: 43200, emoji: "🏃" }
+  - { label: "Sprint Planning", value: 480, emoji: "🗓️" }
+  - { label: "Sprint Review", value: 240, emoji: "🔍" }
+  - { label: "Sprint Retrospective", value: 180, emoji: "🔄" }
+  - { label: "Daily Scrum", value: 15, emoji: "☀️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: scrum-event-timebox-en
+spec:
+  difficulty: 2
+  goal: Longest first
+  hint: The Sprint is the container for everything else; Planning is the longest meeting, the Daily the shortest at 15 minutes.
+  question: Scrum event by maximum length (one-month Sprint)
+  order: desc
+  source: Scrum Guide (time-boxes for a one-month Sprint)
+  unit: minutes
+  items:
+  - { label: "Sprint", value: 43200, emoji: "🏃" }
+  - { label: "Sprint Planning", value: 480, emoji: "🗓️" }
+  - { label: "Sprint Review", value: 240, emoji: "🔍" }
+  - { label: "Sprint Retrospective", value: 180, emoji: "🔄" }
+  - { label: "Daily Scrum", value: 15, emoji: "☀️" }

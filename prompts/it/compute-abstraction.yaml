@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: compute-abstraction
+spec:
+  difficulty: 2
+  goal: Hardwarenah zuerst
+  hint: Bare Metal ist die Hardware selbst; jede Stufe versteckt mehr davon, Serverless am meisten.
+  question: Abstraktionsgrad (hardwarenah → abstrakt)
+  order: asc
+  source: gängiges Platform-Engineering-Spektrum (redaktionelle Ordnung)
+  unit: Stufe
+  items:
+  - { label: "Bare Metal", value: 1, emoji: "🧱" }
+  - { label: "Virtuelle Maschine (IaaS)", value: 2, emoji: "🖥️" }
+  - { label: "Container", value: 3, emoji: "📦" }
+  - { label: "Platform as a Service (PaaS)", value: 4, emoji: "🏗️" }
+  - { label: "Serverless (FaaS)", value: 5, emoji: "λ" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: compute-abstraction-en
+spec:
+  difficulty: 2
+  goal: Closest to hardware first
+  hint: Bare metal is the hardware itself; each step hides more of it, serverless the most.
+  question: Level of abstraction (close to hardware → abstract)
+  order: asc
+  source: common platform-engineering spectrum (editorial ordering)
+  unit: level
+  items:
+  - { label: "Bare metal", value: 1, emoji: "🧱" }
+  - { label: "Virtual machine (IaaS)", value: 2, emoji: "🖥️" }
+  - { label: "Container", value: 3, emoji: "📦" }
+  - { label: "Platform as a Service (PaaS)", value: 4, emoji: "🏗️" }
+  - { label: "Serverless (FaaS)", value: 5, emoji: "λ" }

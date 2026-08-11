@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: big-o-growth
+spec:
+  difficulty: 2
+  goal: Langsamstes Wachstum zuerst
+  hint: Konstant und logarithmisch skalieren am besten; quadratisch wird teuer, exponentiell explodiert.
+  question: Algorithmische Komplexität nach Wachstum
+  order: asc
+  source: Landau-Notation (mathematische Wachstumsordnung)
+  unit: Rang
+  items:
+  - { label: "O(1) – konstant", value: 1, emoji: "🟢" }
+  - { label: "O(log n) – logarithmisch", value: 2, emoji: "🔎" }
+  - { label: "O(n) – linear", value: 3, emoji: "➡️" }
+  - { label: "O(n²) – quadratisch", value: 4, emoji: "🟧" }
+  - { label: "O(2ⁿ) – exponentiell", value: 5, emoji: "💣" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: big-o-growth-en
+spec:
+  difficulty: 2
+  goal: Slowest growth first
+  hint: Constant and logarithmic scale best; quadratic gets expensive, exponential explodes.
+  question: Algorithmic complexity by growth
+  order: asc
+  source: Big-O notation (mathematical growth order)
+  unit: rank
+  items:
+  - { label: "O(1) – constant", value: 1, emoji: "🟢" }
+  - { label: "O(log n) – logarithmic", value: 2, emoji: "🔎" }
+  - { label: "O(n) – linear", value: 3, emoji: "➡️" }
+  - { label: "O(n²) – quadratic", value: 4, emoji: "🟧" }
+  - { label: "O(2ⁿ) – exponential", value: 5, emoji: "💣" }

@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: latency-numbers
+spec:
+  difficulty: 2
+  goal: Schnellste zuerst
+  hint: Cache misst in Nanosekunden, RAM in Hunderten davon, SSD in Mikrosekunden, Platte und Netz in Millisekunden — Größenordnungen auseinander.
+  question: Typische Zugriffszeit (Latenz)
+  order: asc
+  source: "„Latency Numbers Every Programmer Should Know“, gerundete Größenordnungen"
+  unit: ns
+  items:
+  - { label: "L1-Cache-Referenz", value: 1, emoji: "⚡" }
+  - { label: "Hauptspeicher (RAM)", value: 100, emoji: "🧠" }
+  - { label: "SSD zufälliger Lesezugriff", value: 16000, emoji: "💾" }
+  - { label: "Netz-Roundtrip im Rechenzentrum", value: 500000, emoji: "🌐" }
+  - { label: "Festplatten-Suchzeit (HDD seek)", value: 10000000, emoji: "💽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: latency-numbers-en
+spec:
+  difficulty: 2
+  goal: Fastest first
+  hint: Cache is nanoseconds, RAM hundreds of them, SSD microseconds, disk and network milliseconds — orders of magnitude apart.
+  question: Typical access time (latency)
+  order: asc
+  source: "\"Latency Numbers Every Programmer Should Know\", rounded orders of magnitude"
+  unit: ns
+  items:
+  - { label: "L1 cache reference", value: 1, emoji: "⚡" }
+  - { label: "Main memory (RAM)", value: 100, emoji: "🧠" }
+  - { label: "SSD random read", value: 16000, emoji: "💾" }
+  - { label: "Network round-trip in a datacenter", value: 500000, emoji: "🌐" }
+  - { label: "Disk seek (HDD)", value: 10000000, emoji: "💽" }

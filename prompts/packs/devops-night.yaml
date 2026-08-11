@@ -26,6 +26,13 @@ spec:
     - aws-service-launch
     - cloud-provider-launch
     - cloud-native-release
+    # concept rankings (not year-based) — platform, k8s, programming, agile, networking
+    - compute-abstraction
+    - k8s-object-scope
+    - big-o-growth
+    - latency-numbers
+    - scrum-event-timebox
+    - osi-layer
     # accessible mix-ins (existing stable, bilingual themes)
     - inventions-year
     - buildings-height

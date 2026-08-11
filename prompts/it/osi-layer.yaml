@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: osi-layer
+spec:
+  difficulty: 3
+  goal: Unterste Schicht zuerst
+  hint: Bits auf dem Kabel ganz unten (Schicht 1), Anwendungsprotokolle ganz oben (Schicht 7).
+  question: OSI-Schicht der Technologie
+  order: asc
+  source: OSI-Referenzmodell (ISO/IEC 7498-1)
+  unit: Schicht
+  items:
+  - { label: "Kabel / Bitübertragung (Physical)", value: 1, emoji: "🔌" }
+  - { label: "Ethernet / MAC (Data Link)", value: 2, emoji: "🔗" }
+  - { label: "IP (Network)", value: 3, emoji: "🌐" }
+  - { label: "TCP (Transport)", value: 4, emoji: "🚚" }
+  - { label: "HTTP (Application)", value: 7, emoji: "📄" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: osi-layer-en
+spec:
+  difficulty: 3
+  goal: Lowest layer first
+  hint: Bits on the wire at the very bottom (layer 1), application protocols at the very top (layer 7).
+  question: OSI layer of the technology
+  order: asc
+  source: OSI reference model (ISO/IEC 7498-1)
+  unit: layer
+  items:
+  - { label: "Cable / bit transmission (Physical)", value: 1, emoji: "🔌" }
+  - { label: "Ethernet / MAC (Data Link)", value: 2, emoji: "🔗" }
+  - { label: "IP (Network)", value: 3, emoji: "🌐" }
+  - { label: "TCP (Transport)", value: 4, emoji: "🚚" }
+  - { label: "HTTP (Application)", value: 7, emoji: "📄" }
