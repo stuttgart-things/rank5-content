@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rank5.sthings.lab/schemas/rank-pack.json",
+  "title": "RankPack",
+  "description": "A rank5 content pack (ADR 0017): a versioned, independently releasable SELECTION over the prompt catalog. A pack REFERENCES themes by slug (N:M) — it does not own them; a theme keeps its single home in its category folder and may belong to several packs. Pack and category are orthogonal, so spec.categories is descriptive, not a scope. Cross-file rules — every referenced theme resolves to an existing prompt, pack-name uniqueness, language completeness, category derivation, and status monotonicity (a stable pack references no draft/testing theme) — are enforced by the validator, not expressible in JSON Schema alone.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["apiVersion", "kind", "metadata", "spec"],
+  "properties": {
+    "apiVersion": { "const": "rank5.sthings.lab/v1" },
+    "kind": { "const": "RankPack" },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Unique pack slug; the release identity.",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "labels": {
+          "type": "object",
+          "properties": {
+            "lang": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+    "spec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "themes"],
+      "properties": {
+        "version": {
+          "type": "string",
+          "description": "Immutable semver release stamp. An async match pins the (slug, content) set of this version so it does not drift over days; later augmented by a content digest (OCI).",
+          "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$"
+        },
+        "status": {
+          "description": "Release gate for the pack as a whole (default stable). A pack may not be more stable than its themes — enforced by the validator (status monotonicity).",
+          "enum": ["draft", "testing", "stable"]
+        },
+        "langs": {
+          "type": "array",
+          "description": "Languages the pack ships. Every referenced theme must have a variant in each — enforced by the validator.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "categories": {
+          "type": "array",
+          "description": "DESCRIPTIVE — the set of categories the referenced themes span (a pack may cross categories, e.g. a monthly drop). Derivable from members; if given, must equal them — enforced by the validator.",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "license": { "type": "string" },
+        "source": { "type": "string" },
+        "description": { "type": "string" },
+        "themes": {
+          "type": "array",
+          "description": "Language-neutral theme keys (the base slug, without a -en suffix). The importer resolves each to its per-language prompt variants filtered by spec.langs. N:M — a theme key may also appear in other packs.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        }
+      }
+    }
+  }
+}
