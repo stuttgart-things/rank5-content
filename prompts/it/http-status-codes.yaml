@@ -1,0 +1,65 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: http-status-codes
+spec:
+  goal: Kleinster Code zuerst
+  hint: 1xx Info, 2xx Erfolg, 3xx Weiterleitung, 4xx Client-Fehler, 5xx Server-Fehler – die Hunderterstelle ordnet grob.
+  question: HTTP-Statuscode
+  order: asc
+  source: RFC 9110 / IANA HTTP Status Codes
+  unit: Code
+  items:
+  - { label: "Continue", value: 100, emoji: "⏳" }
+  - { label: "OK", value: 200, emoji: "✅" }
+  - { label: "Created", value: 201, emoji: "🆕" }
+  - { label: "No Content", value: 204, emoji: "🕳️" }
+  - { label: "Moved Permanently", value: 301, emoji: "➡️" }
+  - { label: "Not Modified", value: 304, emoji: "♻️" }
+  - { label: "Bad Request", value: 400, emoji: "🚫" }
+  - { label: "Unauthorized", value: 401, emoji: "🔑" }
+  - { label: "Forbidden", value: 403, emoji: "⛔" }
+  - { label: "Not Found", value: 404, emoji: "🔍" }
+  - { label: "I'm a teapot", value: 418, emoji: "🫖" }
+  - { label: "Too Many Requests", value: 429, emoji: "🐢" }
+  - { label: "Internal Server Error", value: 500, emoji: "💥" }
+  - { label: "Bad Gateway", value: 502, emoji: "🚧" }
+  - { label: "Service Unavailable", value: 503, emoji: "🔌" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: http-status-codes-en
+spec:
+  goal: Lowest code first
+  hint: 1xx info, 2xx success, 3xx redirect, 4xx client error, 5xx server error – the hundreds digit roughly orders them.
+  question: HTTP status code
+  order: asc
+  source: RFC 9110 / IANA HTTP Status Codes
+  unit: code
+  items:
+  - { label: "Continue", value: 100, emoji: "⏳" }
+  - { label: "OK", value: 200, emoji: "✅" }
+  - { label: "Created", value: 201, emoji: "🆕" }
+  - { label: "No Content", value: 204, emoji: "🕳️" }
+  - { label: "Moved Permanently", value: 301, emoji: "➡️" }
+  - { label: "Not Modified", value: 304, emoji: "♻️" }
+  - { label: "Bad Request", value: 400, emoji: "🚫" }
+  - { label: "Unauthorized", value: 401, emoji: "🔑" }
+  - { label: "Forbidden", value: 403, emoji: "⛔" }
+  - { label: "Not Found", value: 404, emoji: "🔍" }
+  - { label: "I'm a teapot", value: 418, emoji: "🫖" }
+  - { label: "Too Many Requests", value: 429, emoji: "🐢" }
+  - { label: "Internal Server Error", value: 500, emoji: "💥" }
+  - { label: "Bad Gateway", value: 502, emoji: "🚧" }
+  - { label: "Service Unavailable", value: 503, emoji: "🔌" }

@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: cloud-native-release
+spec:
+  goal: Ältestes zuerst
+  hint: Prometheus und etcd bildeten das Fundament; Service-Mesh (Istio) und Developer-Portale (Backstage) sind die jüngsten CNCF-Bausteine.
+  question: Erscheinungsjahr des Cloud-Native-Projekts
+  order: asc
+  source: erste Open-Source-Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Prometheus", value: 2012, emoji: "🔥" }
+  - { label: "etcd", value: 2013, emoji: "🗝️" }
+  - { label: "Kubernetes", value: 2014, emoji: "☸️" }
+  - { label: "Helm", value: 2015, emoji: "⎈" }
+  - { label: "Envoy", value: 2016, emoji: "📨" }
+  - { label: "Istio", value: 2017, emoji: "🕸️" }
+  - { label: "Argo CD", value: 2018, emoji: "🐙" }
+  - { label: "OpenTelemetry", value: 2019, emoji: "🔭" }
+  - { label: "Backstage", value: 2020, emoji: "🎭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: cloud-native-release-en
+spec:
+  goal: Oldest first
+  hint: Prometheus and etcd laid the foundation; service mesh (Istio) and developer portals (Backstage) are the youngest CNCF building blocks.
+  question: Cloud-native project release year
+  order: asc
+  source: first open-source releases, verify before use
+  unit: year
+  items:
+  - { label: "Prometheus", value: 2012, emoji: "🔥" }
+  - { label: "etcd", value: 2013, emoji: "🗝️" }
+  - { label: "Kubernetes", value: 2014, emoji: "☸️" }
+  - { label: "Helm", value: 2015, emoji: "⎈" }
+  - { label: "Envoy", value: 2016, emoji: "📨" }
+  - { label: "Istio", value: 2017, emoji: "🕸️" }
+  - { label: "Argo CD", value: 2018, emoji: "🐙" }
+  - { label: "OpenTelemetry", value: 2019, emoji: "🔭" }
+  - { label: "Backstage", value: 2020, emoji: "🎭" }

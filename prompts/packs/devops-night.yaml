@@ -1,0 +1,33 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPack
+metadata:
+  name: devops-night
+  labels:
+    lang: multi
+spec:
+  version: 1.0.0
+  status: stable
+  langs: [de, en]
+  # descriptive — the categories the referenced themes span
+  categories: [it, science, geography, food]
+  license: "internal"
+  source: "Kuratiert für eine IT/DevOps-Session — Werte vor Einsatz prüfen"
+  description: >-
+    A DevOps/IT quiz night: four IT themes (default ports, DevOps tool release
+    years, HTTP status codes, programming-language ages) plus a handful of
+    broadly accessible crowd-pleasers so a mixed group stays in the game.
+  themes:
+    # IT / DevOps core
+    - well-known-ports
+    - devops-tool-release
+    - http-status-codes
+    - language-release-year
+    # cloud & Kubernetes
+    - aws-service-launch
+    - cloud-provider-launch
+    - cloud-native-release
+    # accessible mix-ins (existing stable, bilingual themes)
+    - inventions-year
+    - buildings-height
+    - cities-population
+    - coffee-caffeine

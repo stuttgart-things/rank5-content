@@ -1,0 +1,61 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: language-release-year
+spec:
+  goal: Älteste zuerst
+  hint: Fortran und C sind Urgesteine; Go, Rust, Kotlin und Swift gehören zur jüngsten Generation.
+  question: Erscheinungsjahr der Programmiersprache
+  order: asc
+  source: allgemein anerkannte Erst-Erscheinungsjahre, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Fortran", value: 1957, emoji: "🧮" }
+  - { label: "Lisp", value: 1958, emoji: "🧠" }
+  - { label: "C", value: 1972, emoji: "⚙️" }
+  - { label: "C++", value: 1985, emoji: "➕" }
+  - { label: "Perl", value: 1987, emoji: "🐪" }
+  - { label: "Python", value: 1991, emoji: "🐍" }
+  - { label: "Java", value: 1995, emoji: "☕" }
+  - { label: "C#", value: 2000, emoji: "🎼" }
+  - { label: "Go", value: 2009, emoji: "🐹" }
+  - { label: "Rust", value: 2010, emoji: "🦀" }
+  - { label: "Kotlin", value: 2011, emoji: "🟣" }
+  - { label: "TypeScript", value: 2012, emoji: "🔷" }
+  - { label: "Swift", value: 2014, emoji: "🐦" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: language-release-year-en
+spec:
+  goal: Oldest first
+  hint: Fortran and C are the old guard; Go, Rust, Kotlin and Swift are the youngest generation.
+  question: Programming language release year
+  order: asc
+  source: widely accepted first-appearance years, verify before use
+  unit: year
+  items:
+  - { label: "Fortran", value: 1957, emoji: "🧮" }
+  - { label: "Lisp", value: 1958, emoji: "🧠" }
+  - { label: "C", value: 1972, emoji: "⚙️" }
+  - { label: "C++", value: 1985, emoji: "➕" }
+  - { label: "Perl", value: 1987, emoji: "🐪" }
+  - { label: "Python", value: 1991, emoji: "🐍" }
+  - { label: "Java", value: 1995, emoji: "☕" }
+  - { label: "C#", value: 2000, emoji: "🎼" }
+  - { label: "Go", value: 2009, emoji: "🐹" }
+  - { label: "Rust", value: 2010, emoji: "🦀" }
+  - { label: "Kotlin", value: 2011, emoji: "🟣" }
+  - { label: "TypeScript", value: 2012, emoji: "🔷" }
+  - { label: "Swift", value: 2014, emoji: "🐦" }

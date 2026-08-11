@@ -1,0 +1,63 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: well-known-ports
+spec:
+  goal: Kleinster Port zuerst
+  hint: Die klassischen Dienste (SSH, HTTP, HTTPS) haben niedrige Nummern; Datenbanken und Tools liegen deutlich höher.
+  question: Standard-Port (TCP)
+  order: asc
+  source: IANA / offizielle Defaults, vor Einsatz verifizieren
+  unit: Port
+  items:
+  - { label: "SSH", value: 22, emoji: "🔒" }
+  - { label: "SMTP", value: 25, emoji: "✉️" }
+  - { label: "DNS", value: 53, emoji: "🌐" }
+  - { label: "HTTP", value: 80, emoji: "🌐" }
+  - { label: "HTTPS", value: 443, emoji: "🔒" }
+  - { label: "Grafana", value: 3000, emoji: "📊" }
+  - { label: "MySQL", value: 3306, emoji: "🗄️" }
+  - { label: "RDP", value: 3389, emoji: "🖥️" }
+  - { label: "PostgreSQL", value: 5432, emoji: "🐘" }
+  - { label: "Redis", value: 6379, emoji: "🗄️" }
+  - { label: "Kubernetes API-Server", value: 6443, emoji: "☸️" }
+  - { label: "HTTP-Proxy (alt)", value: 8080, emoji: "🌐" }
+  - { label: "Prometheus", value: 9090, emoji: "🔥" }
+  - { label: "MongoDB", value: 27017, emoji: "🍃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: well-known-ports-en
+spec:
+  goal: Lowest port first
+  hint: The classic services (SSH, HTTP, HTTPS) use low numbers; databases and tools sit much higher.
+  question: Default port (TCP)
+  order: asc
+  source: IANA / official defaults, verify before use
+  unit: port
+  items:
+  - { label: "SSH", value: 22, emoji: "🔒" }
+  - { label: "SMTP", value: 25, emoji: "✉️" }
+  - { label: "DNS", value: 53, emoji: "🌐" }
+  - { label: "HTTP", value: 80, emoji: "🌐" }
+  - { label: "HTTPS", value: 443, emoji: "🔒" }
+  - { label: "Grafana", value: 3000, emoji: "📊" }
+  - { label: "MySQL", value: 3306, emoji: "🗄️" }
+  - { label: "RDP", value: 3389, emoji: "🖥️" }
+  - { label: "PostgreSQL", value: 5432, emoji: "🐘" }
+  - { label: "Redis", value: 6379, emoji: "🗄️" }
+  - { label: "Kubernetes API server", value: 6443, emoji: "☸️" }
+  - { label: "HTTP proxy (alt)", value: 8080, emoji: "🌐" }
+  - { label: "Prometheus", value: 9090, emoji: "🔥" }
+  - { label: "MongoDB", value: 27017, emoji: "🍃" }

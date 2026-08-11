@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: cloud-provider-launch
+spec:
+  goal: Ältestes zuerst
+  hint: AWS hat den Public-Cloud-Markt eröffnet; Azure und die GCP-Compute-Angebote kamen Jahre später nach.
+  question: Start-Jahr des Cloud-Anbieters
+  order: asc
+  source: öffentliche Verfügbarkeit / GA, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Linode", value: 2003, emoji: "🟩" }
+  - { label: "AWS", value: 2006, emoji: "🟧" }
+  - { label: "Google App Engine", value: 2008, emoji: "🔵" }
+  - { label: "Alibaba Cloud", value: 2009, emoji: "🟠" }
+  - { label: "Microsoft Azure", value: 2010, emoji: "🔷" }
+  - { label: "DigitalOcean", value: 2011, emoji: "💧" }
+  - { label: "Google Compute Engine", value: 2013, emoji: "🔵" }
+  - { label: "Oracle Cloud", value: 2016, emoji: "🔴" }
+  - { label: "Hetzner Cloud", value: 2017, emoji: "🟥" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: cloud-provider-launch-en
+spec:
+  goal: Oldest first
+  hint: AWS opened the public-cloud market; Azure and the GCP compute offerings followed years later.
+  question: Cloud provider launch year
+  order: asc
+  source: public availability / GA, verify before use
+  unit: year
+  items:
+  - { label: "Linode", value: 2003, emoji: "🟩" }
+  - { label: "AWS", value: 2006, emoji: "🟧" }
+  - { label: "Google App Engine", value: 2008, emoji: "🔵" }
+  - { label: "Alibaba Cloud", value: 2009, emoji: "🟠" }
+  - { label: "Microsoft Azure", value: 2010, emoji: "🔷" }
+  - { label: "DigitalOcean", value: 2011, emoji: "💧" }
+  - { label: "Google Compute Engine", value: 2013, emoji: "🔵" }
+  - { label: "Oracle Cloud", value: 2016, emoji: "🔴" }
+  - { label: "Hetzner Cloud", value: 2017, emoji: "🟥" }

@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: aws-service-launch
+spec:
+  goal: Ältestes zuerst
+  hint: S3 und EC2 waren die ersten Bausteine; Serverless (Lambda, Fargate) und managed Kubernetes (EKS) kamen erst viel später.
+  question: Launch-Jahr des AWS-Dienstes
+  order: asc
+  source: AWS-Ankündigungen / GA-Termine, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "S3", value: 2006, emoji: "🪣" }
+  - { label: "SimpleDB", value: 2007, emoji: "🗄️" }
+  - { label: "CloudFront", value: 2008, emoji: "🌍" }
+  - { label: "RDS", value: 2009, emoji: "🛢️" }
+  - { label: "DynamoDB", value: 2012, emoji: "⚡" }
+  - { label: "Redshift", value: 2013, emoji: "📊" }
+  - { label: "Lambda", value: 2014, emoji: "λ" }
+  - { label: "Aurora", value: 2015, emoji: "🌌" }
+  - { label: "Fargate", value: 2017, emoji: "📦" }
+  - { label: "EKS", value: 2018, emoji: "☸️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: aws-service-launch-en
+spec:
+  goal: Oldest first
+  hint: S3 and EC2 were the first building blocks; serverless (Lambda, Fargate) and managed Kubernetes (EKS) came much later.
+  question: AWS service launch year
+  order: asc
+  source: AWS announcements / GA dates, verify before use
+  unit: year
+  items:
+  - { label: "S3", value: 2006, emoji: "🪣" }
+  - { label: "SimpleDB", value: 2007, emoji: "🗄️" }
+  - { label: "CloudFront", value: 2008, emoji: "🌍" }
+  - { label: "RDS", value: 2009, emoji: "🛢️" }
+  - { label: "DynamoDB", value: 2012, emoji: "⚡" }
+  - { label: "Redshift", value: 2013, emoji: "📊" }
+  - { label: "Lambda", value: 2014, emoji: "λ" }
+  - { label: "Aurora", value: 2015, emoji: "🌌" }
+  - { label: "Fargate", value: 2017, emoji: "📦" }
+  - { label: "EKS", value: 2018, emoji: "☸️" }
