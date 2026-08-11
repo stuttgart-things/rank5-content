@@ -1,0 +1,59 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: unix-signals
+spec:
+  goal: Kleinste Nummer zuerst
+  hint: SIGHUP ist 1, SIGINT (Strg+C) ist 2, das unaufhaltsame SIGKILL ist 9, das höfliche SIGTERM ist 15.
+  question: Nummer des Unix-Signals
+  order: asc
+  source: Linux/POSIX Signalnummern (signal(7))
+  unit: Signal-Nr.
+  items:
+  - { label: "SIGHUP", value: 1, emoji: "📴" }
+  - { label: "SIGINT (Strg+C)", value: 2, emoji: "✋" }
+  - { label: "SIGQUIT", value: 3, emoji: "🚪" }
+  - { label: "SIGILL", value: 4, emoji: "❓" }
+  - { label: "SIGTRAP", value: 5, emoji: "🪤" }
+  - { label: "SIGABRT", value: 6, emoji: "🛑" }
+  - { label: "SIGFPE", value: 8, emoji: "➗" }
+  - { label: "SIGKILL", value: 9, emoji: "💀" }
+  - { label: "SIGSEGV", value: 11, emoji: "💥" }
+  - { label: "SIGPIPE", value: 13, emoji: "🚰" }
+  - { label: "SIGALRM", value: 14, emoji: "⏰" }
+  - { label: "SIGTERM", value: 15, emoji: "🙏" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: unix-signals-en
+spec:
+  goal: Lowest number first
+  hint: SIGHUP is 1, SIGINT (Ctrl+C) is 2, the unstoppable SIGKILL is 9, the polite SIGTERM is 15.
+  question: Unix signal number
+  order: asc
+  source: Linux/POSIX signal numbers (signal(7))
+  unit: signal no.
+  items:
+  - { label: "SIGHUP", value: 1, emoji: "📴" }
+  - { label: "SIGINT (Ctrl+C)", value: 2, emoji: "✋" }
+  - { label: "SIGQUIT", value: 3, emoji: "🚪" }
+  - { label: "SIGILL", value: 4, emoji: "❓" }
+  - { label: "SIGTRAP", value: 5, emoji: "🪤" }
+  - { label: "SIGABRT", value: 6, emoji: "🛑" }
+  - { label: "SIGFPE", value: 8, emoji: "➗" }
+  - { label: "SIGKILL", value: 9, emoji: "💀" }
+  - { label: "SIGSEGV", value: 11, emoji: "💥" }
+  - { label: "SIGPIPE", value: 13, emoji: "🚰" }
+  - { label: "SIGALRM", value: 14, emoji: "⏰" }
+  - { label: "SIGTERM", value: 15, emoji: "🙏" }

@@ -33,6 +33,9 @@ spec:
     - latency-numbers
     - scrum-event-timebox
     - osi-layer
+    # number pools (varied draws) — signal & ASCII values
+    - unix-signals
+    - ascii-values
     # accessible mix-ins (existing stable, bilingual themes)
     - inventions-year
     - buildings-height

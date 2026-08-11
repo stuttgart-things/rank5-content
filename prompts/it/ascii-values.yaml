@@ -1,0 +1,59 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: ascii-values
+spec:
+  goal: Kleinster Wert zuerst
+  hint: Leerzeichen ist 32, Ziffern (48–57) kommen vor Großbuchstaben (65–90), die vor Kleinbuchstaben (97–122).
+  question: ASCII-Wert des Zeichens
+  order: asc
+  source: US-ASCII (ANSI X3.4)
+  unit: ASCII
+  items:
+  - { label: "Leerzeichen", value: 32, emoji: "␣" }
+  - { label: "! (Ausrufezeichen)", value: 33, emoji: "❗" }
+  - { label: "# (Raute)", value: 35, emoji: "#️⃣" }
+  - { label: "0 (Ziffer null)", value: 48, emoji: "0️⃣" }
+  - { label: "9 (Ziffer neun)", value: 57, emoji: "9️⃣" }
+  - { label: "? (Fragezeichen)", value: 63, emoji: "❓" }
+  - { label: "@ (At-Zeichen)", value: 64, emoji: "📧" }
+  - { label: "A (großes A)", value: 65, emoji: "🅰️" }
+  - { label: "Z (großes Z)", value: 90, emoji: "🇿" }
+  - { label: "a (kleines a)", value: 97, emoji: "🔡" }
+  - { label: "z (kleines z)", value: 122, emoji: "🔡" }
+  - { label: "~ (Tilde)", value: 126, emoji: "〜" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: ascii-values-en
+spec:
+  goal: Lowest value first
+  hint: Space is 32, digits (48–57) come before uppercase (65–90), which come before lowercase (97–122).
+  question: ASCII value of the character
+  order: asc
+  source: US-ASCII (ANSI X3.4)
+  unit: ASCII
+  items:
+  - { label: "Space", value: 32, emoji: "␣" }
+  - { label: "! (exclamation mark)", value: 33, emoji: "❗" }
+  - { label: "# (hash)", value: 35, emoji: "#️⃣" }
+  - { label: "0 (digit zero)", value: 48, emoji: "0️⃣" }
+  - { label: "9 (digit nine)", value: 57, emoji: "9️⃣" }
+  - { label: "? (question mark)", value: 63, emoji: "❓" }
+  - { label: "@ (at sign)", value: 64, emoji: "📧" }
+  - { label: "A (capital A)", value: 65, emoji: "🅰️" }
+  - { label: "Z (capital Z)", value: 90, emoji: "🇿" }
+  - { label: "a (lowercase a)", value: 97, emoji: "🔡" }
+  - { label: "z (lowercase z)", value: 122, emoji: "🔡" }
+  - { label: "~ (tilde)", value: 126, emoji: "〜" }
