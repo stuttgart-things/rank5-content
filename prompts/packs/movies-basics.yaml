@@ -1,0 +1,21 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPack
+metadata:
+  name: movies-basics
+  labels:
+    lang: multi
+spec:
+  version: 1.0.0
+  status: stable
+  langs: [de, en]
+  categories: [movies]
+  source: "Werte ca. — vor Einsatz verifizieren (siehe die einzelnen Themen)"
+  description: >-
+    Evergreen movie-ranking themes: box office, Oscars, production budget,
+    release year and running time. All bilingual (de/en) and vetted (stable).
+  themes:
+    - box-office
+    - most-oscars
+    - production-budget
+    - release-year
+    - running-time
