@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: subnet-hosts
+spec:
+  difficulty: 2
+  goal: Wenigste Hosts zuerst
+  hint: Je größer die Präfixlänge (/30), desto kleiner das Netz; jede Bit-Verringerung verdoppelt grob die nutzbaren Adressen.
+  question: IPv4-Subnetz nach nutzbaren Host-Adressen
+  order: asc
+  source: IPv4-Adressarithmetik (2^Hostbits − 2)
+  unit: Hosts
+  items:
+  - { label: "/30", value: 2, emoji: "🔗" }
+  - { label: "/28", value: 14, emoji: "🧩" }
+  - { label: "/26", value: 62, emoji: "🏠" }
+  - { label: "/24", value: 254, emoji: "🏢" }
+  - { label: "/16", value: 65534, emoji: "🌆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: subnet-hosts-en
+spec:
+  difficulty: 2
+  goal: Fewest hosts first
+  hint: The larger the prefix length (/30), the smaller the network; each bit you drop roughly doubles the usable addresses.
+  question: IPv4 subnet by usable host addresses
+  order: asc
+  source: IPv4 address arithmetic (2^host-bits − 2)
+  unit: hosts
+  items:
+  - { label: "/30", value: 2, emoji: "🔗" }
+  - { label: "/28", value: 14, emoji: "🧩" }
+  - { label: "/26", value: 62, emoji: "🏠" }
+  - { label: "/24", value: 254, emoji: "🏢" }
+  - { label: "/16", value: 65534, emoji: "🌆" }

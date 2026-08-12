@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: iac-tool-release
+spec:
+  goal: Ältestes zuerst
+  hint: CFEngine begründete Configuration Management; Puppet und Chef folgten, Ansible und Terraform prägen die moderne IaC-Ära.
+  question: Erscheinungsjahr des IaC-/Config-Management-Tools
+  order: asc
+  source: erste öffentliche Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "CFEngine", value: 1993, emoji: "⚙️" }
+  - { label: "Puppet", value: 2005, emoji: "🎪" }
+  - { label: "Chef", value: 2009, emoji: "👨‍🍳" }
+  - { label: "Vagrant", value: 2010, emoji: "📦" }
+  - { label: "SaltStack", value: 2011, emoji: "🧂" }
+  - { label: "Ansible", value: 2012, emoji: "🅰️" }
+  - { label: "Packer", value: 2013, emoji: "🧳" }
+  - { label: "Terraform", value: 2014, emoji: "🌍" }
+  - { label: "Pulumi", value: 2018, emoji: "🧱" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: iac-tool-release-en
+spec:
+  goal: Oldest first
+  hint: CFEngine founded configuration management; Puppet and Chef followed, and Ansible and Terraform define the modern IaC era.
+  question: IaC / config-management tool release year
+  order: asc
+  source: first public releases, verify before use
+  unit: year
+  items:
+  - { label: "CFEngine", value: 1993, emoji: "⚙️" }
+  - { label: "Puppet", value: 2005, emoji: "🎪" }
+  - { label: "Chef", value: 2009, emoji: "👨‍🍳" }
+  - { label: "Vagrant", value: 2010, emoji: "📦" }
+  - { label: "SaltStack", value: 2011, emoji: "🧂" }
+  - { label: "Ansible", value: 2012, emoji: "🅰️" }
+  - { label: "Packer", value: 2013, emoji: "🧳" }
+  - { label: "Terraform", value: 2014, emoji: "🌍" }
+  - { label: "Pulumi", value: 2018, emoji: "🧱" }

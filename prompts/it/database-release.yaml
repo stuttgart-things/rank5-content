@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: database-release
+spec:
+  goal: Ältestes zuerst
+  hint: Die relationalen Klassiker (Oracle, MySQL, PostgreSQL) kamen zuerst; die NoSQL- und Such-Engines sind deutlich jünger.
+  question: Erscheinungsjahr der Datenbank
+  order: asc
+  source: erste öffentliche Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Oracle", value: 1979, emoji: "🔶" }
+  - { label: "IBM Db2", value: 1983, emoji: "🔵" }
+  - { label: "Microsoft SQL Server", value: 1989, emoji: "🟦" }
+  - { label: "MySQL", value: 1995, emoji: "🐬" }
+  - { label: "PostgreSQL", value: 1996, emoji: "🐘" }
+  - { label: "SQLite", value: 2000, emoji: "📦" }
+  - { label: "CouchDB", value: 2005, emoji: "🛋️" }
+  - { label: "Cassandra", value: 2008, emoji: "💍" }
+  - { label: "MongoDB", value: 2009, emoji: "🍃" }
+  - { label: "Elasticsearch", value: 2010, emoji: "🔍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: database-release-en
+spec:
+  goal: Oldest first
+  hint: The relational classics (Oracle, MySQL, PostgreSQL) came first; the NoSQL and search engines are much younger.
+  question: Database release year
+  order: asc
+  source: first public releases, verify before use
+  unit: year
+  items:
+  - { label: "Oracle", value: 1979, emoji: "🔶" }
+  - { label: "IBM Db2", value: 1983, emoji: "🔵" }
+  - { label: "Microsoft SQL Server", value: 1989, emoji: "🟦" }
+  - { label: "MySQL", value: 1995, emoji: "🐬" }
+  - { label: "PostgreSQL", value: 1996, emoji: "🐘" }
+  - { label: "SQLite", value: 2000, emoji: "📦" }
+  - { label: "CouchDB", value: 2005, emoji: "🛋️" }
+  - { label: "Cassandra", value: 2008, emoji: "💍" }
+  - { label: "MongoDB", value: 2009, emoji: "🍃" }
+  - { label: "Elasticsearch", value: 2010, emoji: "🔍" }

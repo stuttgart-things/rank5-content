@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: linux-distro-release
+spec:
+  goal: Ältestes zuerst
+  hint: Debian und Red Hat sind die Urgesteine; Ubuntu machte Linux massentauglich, Alpine und Manjaro sind die jüngeren Vertreter.
+  question: Erscheinungsjahr der Linux-Distribution
+  order: asc
+  source: erste öffentliche Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Debian", value: 1993, emoji: "🌀" }
+  - { label: "Red Hat Linux", value: 1994, emoji: "🎩" }
+  - { label: "SUSE", value: 1996, emoji: "🦎" }
+  - { label: "Mandrake", value: 1998, emoji: "💠" }
+  - { label: "Gentoo", value: 2002, emoji: "🐧" }
+  - { label: "Fedora", value: 2003, emoji: "🧢" }
+  - { label: "Ubuntu", value: 2004, emoji: "🟠" }
+  - { label: "Alpine", value: 2005, emoji: "🏔️" }
+  - { label: "Linux Mint", value: 2006, emoji: "🌿" }
+  - { label: "Manjaro", value: 2011, emoji: "🟢" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: linux-distro-release-en
+spec:
+  goal: Oldest first
+  hint: Debian and Red Hat are the veterans; Ubuntu made Linux mainstream, while Alpine and Manjaro are the younger arrivals.
+  question: Linux distribution release year
+  order: asc
+  source: first public releases, verify before use
+  unit: year
+  items:
+  - { label: "Debian", value: 1993, emoji: "🌀" }
+  - { label: "Red Hat Linux", value: 1994, emoji: "🎩" }
+  - { label: "SUSE", value: 1996, emoji: "🦎" }
+  - { label: "Mandrake", value: 1998, emoji: "💠" }
+  - { label: "Gentoo", value: 2002, emoji: "🐧" }
+  - { label: "Fedora", value: 2003, emoji: "🧢" }
+  - { label: "Ubuntu", value: 2004, emoji: "🟠" }
+  - { label: "Alpine", value: 2005, emoji: "🏔️" }
+  - { label: "Linux Mint", value: 2006, emoji: "🌿" }
+  - { label: "Manjaro", value: 2011, emoji: "🟢" }

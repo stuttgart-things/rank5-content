@@ -1,7 +1,7 @@
 apiVersion: rank5.sthings.lab/v1
 kind: RankPack
 metadata:
-  name: devops-night
+  name: devops-nightly
   labels:
     lang: multi
 spec:
@@ -26,6 +26,12 @@ spec:
     - aws-service-launch
     - cloud-provider-launch
     - cloud-native-release
+    # ecosystem release years — databases, distros, IaC tooling
+    - database-release
+    - linux-distro-release
+    - iac-tool-release
+    # networking concept (not year-based)
+    - subnet-hosts
     # concept rankings (not year-based) — platform, k8s, programming, agile, networking
     - compute-abstraction
     - k8s-object-scope
