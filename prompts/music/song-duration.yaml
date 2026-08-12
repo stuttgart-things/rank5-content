@@ -5,7 +5,7 @@ metadata:
     category: music
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: song-duration-de
 spec:
   goal: Längste zuerst
@@ -61,7 +61,7 @@ metadata:
     category: music
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: song-duration-en
 spec:
   goal: Longest first

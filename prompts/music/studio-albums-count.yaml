@@ -5,7 +5,7 @@ metadata:
     category: music
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: studio-albums-count-de
 spec:
   goal: Meiste zuerst
@@ -67,7 +67,7 @@ metadata:
     category: music
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: studio-albums-count-en
 spec:
   goal: Most first
