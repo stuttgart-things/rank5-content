@@ -1,0 +1,114 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: de
+    pool: "true"
+    status: testing
+  name: studio-albums-count-de
+spec:
+  goal: Meiste zuerst
+  items:
+  - emoji: "🔥"
+    label: Rammstein
+    value: 8
+  - emoji: "👑"
+    label: Michael Jackson
+    value: 10
+  - emoji: ⚔️
+    label: Metallica
+    value: 11
+  - emoji: "🩸"
+    label: Die Ärzte
+    value: 13
+  - emoji: "🍎"
+    label: The Beatles
+    value: 12
+  - emoji: "👑"
+    label: Madonna
+    value: 14
+  - emoji: "👑"
+    label: Queen
+    value: 15
+  - emoji: "🌈"
+    label: Pink Floyd
+    value: 16
+  - emoji: "🎤"
+    label: Herbert Grönemeyer
+    value: 17
+  - emoji: "🤘"
+    label: Die Toten Hosen
+    value: 18
+  - emoji: ⚡
+    label: AC/DC
+    value: 19
+  - emoji: "🎸"
+    label: Peter Maffay
+    value: 22
+  - emoji: "👅"
+    label: Rolling Stones
+    value: 24
+  - emoji: "🥃"
+    label: Udo Lindenberg
+    value: 25
+  - emoji: "👽"
+    label: David Bowie
+    value: 26
+  order: desc
+  question: Anzahl Studioalben
+  source: ca.-Werte (offizielle Studioalben), vor Einsatz verifizieren
+  unit: Alben
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: en
+    pool: "true"
+    status: testing
+  name: studio-albums-count-en
+spec:
+  goal: Most first
+  items:
+  - emoji: "🌹"
+    label: Guns N' Roses
+    value: 6
+  - emoji: ⚔️
+    label: Metallica
+    value: 11
+  - emoji: "🍎"
+    label: The Beatles
+    value: 12
+  - emoji: "👑"
+    label: Madonna
+    value: 14
+  - emoji: "👑"
+    label: Queen
+    value: 15
+  - emoji: "🌳"
+    label: U2
+    value: 16
+  - emoji: "🇺🇸"
+    label: Bruce Springsteen
+    value: 21
+  - emoji: "👅"
+    label: Rolling Stones
+    value: 24
+  - emoji: "👽"
+    label: David Bowie
+    value: 26
+  - emoji: "🎸"
+    label: Paul McCartney
+    value: 27
+  - emoji: "🎹"
+    label: Elton John
+    value: 31
+  - emoji: "🎤"
+    label: Bob Dylan
+    value: 39
+  order: desc
+  question: Number of studio albums
+  source: approx. values (official studio albums), verify before use
+  unit: albums

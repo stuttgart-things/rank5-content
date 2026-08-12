@@ -1,0 +1,115 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: de
+    pool: "true"
+    status: testing
+  name: artist-active-years-de
+spec:
+  goal: Längste zuerst
+  items:
+  - emoji: "🍎"
+    label: The Beatles
+    value: 10
+  - emoji: "👑"
+    label: Queen
+    value: 21
+  - emoji: "🔥"
+    label: Rammstein
+    value: 30
+  - emoji: "🎤"
+    label: Herbert Grönemeyer
+    value: 40
+  - emoji: "🩸"
+    label: Die Ärzte
+    value: 41
+  - emoji: "👑"
+    label: Madonna
+    value: 42
+  - emoji: "🤘"
+    label: Die Toten Hosen
+    value: 44
+  - emoji: "👑"
+    label: Michael Jackson
+    value: 45
+  - emoji: ⚔️
+    label: Metallica
+    value: 43
+  - emoji: ⚡
+    label: AC/DC
+    value: 51
+  - emoji: "🎸"
+    label: Peter Maffay
+    value: 54
+  - emoji: "👽"
+    label: David Bowie
+    value: 53
+  - emoji: "🥃"
+    label: Udo Lindenberg
+    value: 55
+  - emoji: "👠"
+    label: Tina Turner
+    value: 58
+  - emoji: "👅"
+    label: Rolling Stones
+    value: 62
+  order: desc
+  question: Jahre künstlerischer Aktivität
+  source: ca.-Werte (Erstveröffentlichung bis heutiges Jahr bzw. Karriereende), vor
+    Einsatz verifizieren
+  unit: Jahre
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: en
+    pool: "true"
+    status: testing
+  name: artist-active-years-en
+spec:
+  goal: Longest first
+  items:
+  - emoji: "🍎"
+    label: The Beatles
+    value: 10
+  - emoji: "👑"
+    label: Queen
+    value: 21
+  - emoji: "🌹"
+    label: Guns N' Roses
+    value: 38
+  - emoji: "💜"
+    label: Prince
+    value: 39
+  - emoji: "👑"
+    label: Madonna
+    value: 42
+  - emoji: ⚔️
+    label: Metallica
+    value: 43
+  - emoji: "🌳"
+    label: U2
+    value: 48
+  - emoji: "🇺🇸"
+    label: Bruce Springsteen
+    value: 52
+  - emoji: "👽"
+    label: David Bowie
+    value: 53
+  - emoji: "🎹"
+    label: Elton John
+    value: 55
+  - emoji: "👅"
+    label: Rolling Stones
+    value: 62
+  - emoji: "🎤"
+    label: Bob Dylan
+    value: 63
+  order: desc
+  question: Years active
+  source: approx. values (first release to present or career end), verify before use
+  unit: years

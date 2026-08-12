@@ -1,0 +1,108 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: de
+    pool: "true"
+    status: testing
+  name: song-duration-de
+spec:
+  goal: Längste zuerst
+  items:
+  - emoji: "🧨"
+    label: Smells Like Teen Spirit (Nirvana)
+    value: 301
+  - emoji: "🎹"
+    label: Rock Me Amadeus (Falco)
+    value: 201
+  - emoji: "🕵️"
+    label: Der Kommissar (Falco)
+    value: 224
+  - emoji: "🎈"
+    label: 99 Luftballons (Nena)
+    value: 233
+  - emoji: "🚀"
+    label: Major Tom (Peter Schilling)
+    value: 298
+  - emoji: "👨"
+    label: Männer (Herbert Grönemeyer)
+    value: 280
+  - emoji: "👑"
+    label: Bohemian Rhapsody (Queen)
+    value: 355
+  - emoji: "🤖"
+    label: Paranoid Android (Radiohead)
+    value: 383
+  - emoji: "🏨"
+    label: Hotel California (Eagles)
+    value: 390
+  - emoji: "🎶"
+    label: Hey Jude (The Beatles)
+    value: 431
+  - emoji: "🏰"
+    label: Stairway to Heaven (Led Zeppelin)
+    value: 482
+  - emoji: "🌧️"
+    label: November Rain (Guns N' Roses)
+    value: 537
+  - emoji: ⏳
+    label: Child in Time (Deep Purple)
+    value: 618
+  order: desc
+  question: Länge des Songs
+  source: ca.-Werte (Single-/Album-Version), vor Einsatz verifizieren
+  unit: Sekunden
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: music
+    lang: en
+    pool: "true"
+    status: testing
+  name: song-duration-en
+spec:
+  goal: Longest first
+  items:
+  - emoji: "🧨"
+    label: Smells Like Teen Spirit (Nirvana)
+    value: 301
+  - emoji: "👟"
+    label: Billie Jean (Michael Jackson)
+    value: 294
+  - emoji: "👑"
+    label: Bohemian Rhapsody (Queen)
+    value: 355
+  - emoji: "🏨"
+    label: Hotel California (Eagles)
+    value: 390
+  - emoji: "🌩️"
+    label: Riders on the Storm (The Doors)
+    value: 428
+  - emoji: "🎶"
+    label: Hey Jude (The Beatles)
+    value: 431
+  - emoji: "🏰"
+    label: Stairway to Heaven (Led Zeppelin)
+    value: 482
+  - emoji: "🥧"
+    label: American Pie (Don McLean)
+    value: 516
+  - emoji: "💜"
+    label: Purple Rain (Prince)
+    value: 521
+  - emoji: "🌧️"
+    label: November Rain (Guns N' Roses)
+    value: 537
+  - emoji: "🐦"
+    label: Free Bird (Lynyrd Skynyrd)
+    value: 548
+  - emoji: ⏳
+    label: Child in Time (Deep Purple)
+    value: 618
+  order: desc
+  question: Song duration
+  source: approx. values (single/album version), verify before use
+  unit: seconds
