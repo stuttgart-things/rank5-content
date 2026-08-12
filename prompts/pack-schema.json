@@ -32,7 +32,11 @@
     "spec": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["version", "themes"],
+      "required": ["version"],
+      "anyOf": [
+        { "required": ["themes"] },
+        { "required": ["includes"] }
+      ],
       "properties": {
         "version": {
           "type": "string",
@@ -62,6 +66,17 @@
         "themes": {
           "type": "array",
           "description": "Language-neutral theme keys (the base slug, without a -en suffix). The importer resolves each to its per-language prompt variants filtered by spec.langs. N:M — a theme key may also appear in other packs.",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "includes": {
+          "type": "array",
+          "description": "Names of other packs whose themes are merged into this one (ADR 0018). The effective theme set is the transitive union of spec.themes and every included pack's effective themes; cycles and unknown names are errors — enforced by the validator. Lets a monthly pack compose weekly packs without re-listing their themes.",
           "minItems": 1,
           "uniqueItems": true,
           "items": {
