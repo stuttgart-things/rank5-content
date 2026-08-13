@@ -1,0 +1,29 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPack
+metadata:
+  name: 2026-08
+  labels:
+    lang: multi
+spec:
+  version: 1.0.0
+  status: stable
+  langs: [de, en]
+  license: "internal"
+  source: "Monats-Drop August 2026 — komponiert aus kuratierten Packs + frischen Musik-Pools"
+  # A monthly built by COMPOSITION (ADR 0018): `includes` pulls the referenced
+  # packs' themes transitively, so the two curated packs need not be re-listed.
+  # `themes` adds this month's fresh music pools on top. The effective theme set
+  # is the union of both — the Draw picks a monthly with an unchanged single join.
+  description: >-
+    August 2026 monthly selection: composes the curated devops-nightly and
+    movies-basics packs and adds the month's fresh music pools (artist active
+    years, song duration, studio-album counts). One pick for a broad August
+    game night.
+  includes:
+    - devops-nightly
+    - movies-basics
+  themes:
+    # frische August-Musik-Pools (auf stable befördert)
+    - artist-active-years
+    - song-duration
+    - studio-albums-count

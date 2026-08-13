@@ -6,7 +6,7 @@ metadata:
     lang: de
     pool: "true"
     status: stable
-  name: artist-active-years-de
+  name: artist-active-years
 spec:
   goal: Längste zuerst
   items:

@@ -6,7 +6,7 @@ metadata:
     lang: de
     pool: "true"
     status: stable
-  name: song-duration-de
+  name: song-duration
 spec:
   goal: Längste zuerst
   items:

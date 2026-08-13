@@ -6,7 +6,7 @@ metadata:
     lang: de
     pool: "true"
     status: stable
-  name: studio-albums-count-de
+  name: studio-albums-count
 spec:
   goal: Meiste zuerst
   items:
