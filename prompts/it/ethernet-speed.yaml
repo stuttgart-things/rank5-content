@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: ethernet-speed
+spec:
+  difficulty: 1
+  goal: Langsamstes zuerst
+  hint: Jede Generation verzehnfacht grob die Bandbreite — von 10 Mbit/s bis 100 Gbit/s.
+  question: Ethernet-Standard nach Bandbreite
+  order: asc
+  source: IEEE-802.3-Nenngeschwindigkeiten
+  unit: Mbit/s
+  items:
+  - { label: "Ethernet", value: 10, emoji: "🐢" }
+  - { label: "Fast Ethernet", value: 100, emoji: "🚶" }
+  - { label: "Gigabit Ethernet", value: 1000, emoji: "🚗" }
+  - { label: "10-Gigabit Ethernet", value: 10000, emoji: "🚄" }
+  - { label: "100-Gigabit Ethernet", value: 100000, emoji: "🚀" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: ethernet-speed-en
+spec:
+  difficulty: 1
+  goal: Slowest first
+  hint: Each generation roughly tenfolds the bandwidth — from 10 Mbit/s to 100 Gbit/s.
+  question: Ethernet standard by bandwidth
+  order: asc
+  source: IEEE 802.3 nominal speeds
+  unit: Mbit/s
+  items:
+  - { label: "Ethernet", value: 10, emoji: "🐢" }
+  - { label: "Fast Ethernet", value: 100, emoji: "🚶" }
+  - { label: "Gigabit Ethernet", value: 1000, emoji: "🚗" }
+  - { label: "10-Gigabit Ethernet", value: 10000, emoji: "🚄" }
+  - { label: "100-Gigabit Ethernet", value: 100000, emoji: "🚀" }

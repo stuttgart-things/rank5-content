@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: ci-cd-tool-release
+spec:
+  goal: Ältestes zuerst
+  hint: CruiseControl und Hudson begründeten Continuous Integration; Jenkins (Hudson-Fork), GitLab CI und GitHub Actions prägen die moderne CI/CD-Landschaft.
+  question: Erscheinungsjahr des CI/CD-Tools
+  order: asc
+  source: erste öffentliche Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "CruiseControl", value: 2001, emoji: "🚢" }
+  - { label: "Hudson", value: 2005, emoji: "🤖" }
+  - { label: "TeamCity", value: 2006, emoji: "🏙️" }
+  - { label: "Bamboo", value: 2007, emoji: "🎋" }
+  - { label: "Jenkins", value: 2011, emoji: "🤵" }
+  - { label: "GitLab CI", value: 2012, emoji: "🦊" }
+  - { label: "Drone", value: 2014, emoji: "🚁" }
+  - { label: "GitHub Actions", value: 2019, emoji: "🐙" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: ci-cd-tool-release-en
+spec:
+  goal: Oldest first
+  hint: CruiseControl and Hudson founded continuous integration; Jenkins (a Hudson fork), GitLab CI and GitHub Actions define the modern CI/CD landscape.
+  question: CI/CD tool release year
+  order: asc
+  source: first public releases, verify before use
+  unit: year
+  items:
+  - { label: "CruiseControl", value: 2001, emoji: "🚢" }
+  - { label: "Hudson", value: 2005, emoji: "🤖" }
+  - { label: "TeamCity", value: 2006, emoji: "🏙️" }
+  - { label: "Bamboo", value: 2007, emoji: "🎋" }
+  - { label: "Jenkins", value: 2011, emoji: "🤵" }
+  - { label: "GitLab CI", value: 2012, emoji: "🦊" }
+  - { label: "Drone", value: 2014, emoji: "🚁" }
+  - { label: "GitHub Actions", value: 2019, emoji: "🐙" }

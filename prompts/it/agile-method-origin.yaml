@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: agile-method-origin
+spec:
+  difficulty: 2
+  goal: Ältestes zuerst
+  hint: Scrum und XP kamen vor dem Agilen Manifest (2001); Kanban für Software und das Skalierungs-Framework SAFe sind jünger.
+  question: Entstehungsjahr der agilen Methode / des Frameworks
+  order: asc
+  source: erste Veröffentlichung/Prägung, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Scrum", value: 1995, emoji: "🏉" }
+  - { label: "Extreme Programming (XP)", value: 1999, emoji: "⚡" }
+  - { label: "Agiles Manifest", value: 2001, emoji: "📜" }
+  - { label: "Kanban (Software)", value: 2007, emoji: "📊" }
+  - { label: "SAFe", value: 2011, emoji: "🛡️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: agile-method-origin-en
+spec:
+  difficulty: 2
+  goal: Oldest first
+  hint: Scrum and XP predate the Agile Manifesto (2001); Kanban for software and the SAFe scaling framework are younger.
+  question: Agile method / framework origin year
+  order: asc
+  source: first publication/coinage, verify before use
+  unit: year
+  items:
+  - { label: "Scrum", value: 1995, emoji: "🏉" }
+  - { label: "Extreme Programming (XP)", value: 1999, emoji: "⚡" }
+  - { label: "Agile Manifesto", value: 2001, emoji: "📜" }
+  - { label: "Kanban (software)", value: 2007, emoji: "📊" }
+  - { label: "SAFe", value: 2011, emoji: "🛡️" }

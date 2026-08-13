@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: file-permission-bits
+spec:
+  difficulty: 2
+  goal: Wenigste Rechte zuerst
+  hint: Jede Stelle summiert r=4, w=2, x=1 — von keinen Rechten (0) bis voll rwx (7).
+  question: Unix-Dateirechte (eine Stelle) nach Oktalwert
+  order: asc
+  source: chmod-Oktalnotation (r=4, w=2, x=1)
+  unit: Oktalwert
+  items:
+  - { label: "--- (keine)", value: 0, emoji: "🚫" }
+  - { label: "--x (nur ausführen)", value: 1, emoji: "▶️" }
+  - { label: "r-- (nur lesen)", value: 4, emoji: "👁️" }
+  - { label: "rw- (lesen+schreiben)", value: 6, emoji: "✏️" }
+  - { label: "rwx (voll)", value: 7, emoji: "🔓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: file-permission-bits-en
+spec:
+  difficulty: 2
+  goal: Fewest rights first
+  hint: Each digit sums r=4, w=2, x=1 — from no rights (0) to full rwx (7).
+  question: Unix file permissions (one digit) by octal value
+  order: asc
+  source: chmod octal notation (r=4, w=2, x=1)
+  unit: octal value
+  items:
+  - { label: "--- (none)", value: 0, emoji: "🚫" }
+  - { label: "--x (execute only)", value: 1, emoji: "▶️" }
+  - { label: "r-- (read only)", value: 4, emoji: "👁️" }
+  - { label: "rw- (read+write)", value: 6, emoji: "✏️" }
+  - { label: "rwx (full)", value: 7, emoji: "🔓" }

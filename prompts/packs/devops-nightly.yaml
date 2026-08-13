@@ -26,12 +26,19 @@ spec:
     - aws-service-launch
     - cloud-provider-launch
     - cloud-native-release
-    # ecosystem release years — databases, distros, IaC tooling
+    # ecosystem release years — databases, distros, IaC & runtimes, CI/CD, kernel
     - database-release
     - linux-distro-release
     - iac-tool-release
-    # networking concept (not year-based)
+    - container-runtime-release
+    - ci-cd-tool-release
+    - linux-kernel-release
+    # agile methods / frameworks by origin year
+    - agile-method-origin
+    # networking & Linux concepts (not year-based)
     - subnet-hosts
+    - ethernet-speed
+    - file-permission-bits
     # concept rankings (not year-based) — platform, k8s, programming, agile, networking
     - compute-abstraction
     - k8s-object-scope

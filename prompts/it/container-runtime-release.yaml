@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: container-runtime-release
+spec:
+  goal: Ältestes zuerst
+  hint: OpenVZ und LXC brachten Container-Isolation vor Docker; runc, containerd und CRI-O sind die jüngeren, standardisierten Bausteine darunter.
+  question: Erscheinungsjahr der Container-/Runtime-Technologie
+  order: asc
+  source: erste öffentliche Releases, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "OpenVZ", value: 2005, emoji: "🧱" }
+  - { label: "LXC", value: 2008, emoji: "📦" }
+  - { label: "Docker", value: 2013, emoji: "🐳" }
+  - { label: "rkt", value: 2014, emoji: "🚀" }
+  - { label: "runc", value: 2015, emoji: "⚙️" }
+  - { label: "CRI-O", value: 2016, emoji: "🔗" }
+  - { label: "containerd", value: 2017, emoji: "🧰" }
+  - { label: "Podman", value: 2018, emoji: "🦭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: container-runtime-release-en
+spec:
+  goal: Oldest first
+  hint: OpenVZ and LXC brought container isolation before Docker; runc, containerd and CRI-O are the younger, standardized building blocks beneath it.
+  question: Container / runtime technology release year
+  order: asc
+  source: first public releases, verify before use
+  unit: year
+  items:
+  - { label: "OpenVZ", value: 2005, emoji: "🧱" }
+  - { label: "LXC", value: 2008, emoji: "📦" }
+  - { label: "Docker", value: 2013, emoji: "🐳" }
+  - { label: "rkt", value: 2014, emoji: "🚀" }
+  - { label: "runc", value: 2015, emoji: "⚙️" }
+  - { label: "CRI-O", value: 2016, emoji: "🔗" }
+  - { label: "containerd", value: 2017, emoji: "🧰" }
+  - { label: "Podman", value: 2018, emoji: "🦭" }

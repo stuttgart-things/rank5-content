@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    pool: "true"
+    status: stable
+  name: linux-kernel-release
+spec:
+  goal: Ältestes zuerst
+  hint: Die 2.x-Reihe prägte die 1990er/2000er; 3.0 kam 2011, danach folgten die Hauptversionen in raschem, jährlichem Takt.
+  question: Erscheinungsjahr der Linux-Kernel-Hauptversion
+  order: asc
+  source: kernel.org Release-Historie, vor Einsatz verifizieren
+  unit: Jahr
+  items:
+  - { label: "Kernel 1.0", value: 1994 }
+  - { label: "Kernel 2.0", value: 1996 }
+  - { label: "Kernel 2.2", value: 1999 }
+  - { label: "Kernel 2.4", value: 2001 }
+  - { label: "Kernel 2.6", value: 2003 }
+  - { label: "Kernel 3.0", value: 2011 }
+  - { label: "Kernel 4.0", value: 2015 }
+  - { label: "Kernel 5.0", value: 2019 }
+  - { label: "Kernel 6.0", value: 2022 }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    pool: "true"
+    status: stable
+  name: linux-kernel-release-en
+spec:
+  goal: Oldest first
+  hint: The 2.x line defined the 1990s/2000s; 3.0 landed in 2011, after which the major versions arrived in a brisk, roughly yearly cadence.
+  question: Linux kernel major-version release year
+  order: asc
+  source: kernel.org release history, verify before use
+  unit: year
+  items:
+  - { label: "Kernel 1.0", value: 1994 }
+  - { label: "Kernel 2.0", value: 1996 }
+  - { label: "Kernel 2.2", value: 1999 }
+  - { label: "Kernel 2.4", value: 2001 }
+  - { label: "Kernel 2.6", value: 2003 }
+  - { label: "Kernel 3.0", value: 2011 }
+  - { label: "Kernel 4.0", value: 2015 }
+  - { label: "Kernel 5.0", value: 2019 }
+  - { label: "Kernel 6.0", value: 2022 }
