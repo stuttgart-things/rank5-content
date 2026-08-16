@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: hash-output-size
+spec:
+  difficulty: 2
+  goal: Kürzeste Ausgabe zuerst
+  hint: Bei SHA steht die Zahl im Namen für die Bit-Länge; MD5 (128) und SHA-1 (160) sind kürzer und gelten als veraltet.
+  question: Hash-Funktion nach Ausgabelänge
+  order: asc
+  source: Standard-Digest-Längen (Bit)
+  unit: Bit
+  items:
+  - { label: "MD5", value: 128, emoji: "🔓" }
+  - { label: "SHA-1", value: 160, emoji: "⚠️" }
+  - { label: "SHA-256", value: 256, emoji: "🔒" }
+  - { label: "SHA-384", value: 384, emoji: "🔐" }
+  - { label: "SHA-512", value: 512, emoji: "🛡️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: hash-output-size-en
+spec:
+  difficulty: 2
+  goal: Shortest output first
+  hint: For SHA the number in the name is the bit length; MD5 (128) and SHA-1 (160) are shorter and considered obsolete.
+  question: Hash function by output length
+  order: asc
+  source: standard digest lengths (bits)
+  unit: bit
+  items:
+  - { label: "MD5", value: 128, emoji: "🔓" }
+  - { label: "SHA-1", value: 160, emoji: "⚠️" }
+  - { label: "SHA-256", value: 256, emoji: "🔒" }
+  - { label: "SHA-384", value: 384, emoji: "🔐" }
+  - { label: "SHA-512", value: 512, emoji: "🛡️" }

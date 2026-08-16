@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: cloud-instance-size
+spec:
+  difficulty: 2
+  goal: Wenigster RAM zuerst
+  hint: Die T-Shirt-Größen der AWS-t3-Familie verdoppeln grob den Arbeitsspeicher pro Stufe — von nano bis large.
+  question: AWS-t3-Instanzgröße nach Arbeitsspeicher
+  order: asc
+  source: AWS t3-Familie (Speicher in GiB), vor Einsatz verifizieren
+  unit: GiB
+  items:
+  - { label: "t3.nano", value: 0.5, emoji: "🐜" }
+  - { label: "t3.micro", value: 1, emoji: "🐁" }
+  - { label: "t3.small", value: 2, emoji: "🐈" }
+  - { label: "t3.medium", value: 4, emoji: "🐕" }
+  - { label: "t3.large", value: 8, emoji: "🐘" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: cloud-instance-size-en
+spec:
+  difficulty: 2
+  goal: Least RAM first
+  hint: The AWS t3 family's t-shirt sizes roughly double the memory each step — from nano to large.
+  question: AWS t3 instance size by memory
+  order: asc
+  source: AWS t3 family (memory in GiB), verify before use
+  unit: GiB
+  items:
+  - { label: "t3.nano", value: 0.5, emoji: "🐜" }
+  - { label: "t3.micro", value: 1, emoji: "🐁" }
+  - { label: "t3.small", value: 2, emoji: "🐈" }
+  - { label: "t3.medium", value: 4, emoji: "🐕" }
+  - { label: "t3.large", value: 8, emoji: "🐘" }

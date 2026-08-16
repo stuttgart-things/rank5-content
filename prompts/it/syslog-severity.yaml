@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: syslog-severity
+spec:
+  difficulty: 2
+  goal: Schwerste zuerst
+  hint: Beim Syslog-Standard (RFC 5424) heißt kleinere Zahl höherer Schweregrad — Emergency ist 0, Debug ist 7.
+  question: Syslog-Schweregrad nach Dringlichkeit
+  order: asc
+  source: RFC 5424 (Syslog severity levels)
+  unit: Level
+  items:
+  - { label: "Emergency (0)", value: 0, emoji: "🚨" }
+  - { label: "Critical (2)", value: 2, emoji: "⛔" }
+  - { label: "Error (3)", value: 3, emoji: "❌" }
+  - { label: "Warning (4)", value: 4, emoji: "⚠️" }
+  - { label: "Debug (7)", value: 7, emoji: "🐛" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: syslog-severity-en
+spec:
+  difficulty: 2
+  goal: Most severe first
+  hint: In the syslog standard (RFC 5424) a lower number means a higher severity — Emergency is 0, Debug is 7.
+  question: Syslog severity level by urgency
+  order: asc
+  source: RFC 5424 (syslog severity levels)
+  unit: level
+  items:
+  - { label: "Emergency (0)", value: 0, emoji: "🚨" }
+  - { label: "Critical (2)", value: 2, emoji: "⛔" }
+  - { label: "Error (3)", value: 3, emoji: "❌" }
+  - { label: "Warning (4)", value: 4, emoji: "⚠️" }
+  - { label: "Debug (7)", value: 7, emoji: "🐛" }

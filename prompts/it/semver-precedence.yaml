@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: semver-precedence
+spec:
+  difficulty: 2
+  goal: Früheste Version zuerst
+  hint: Pre-Releases (alpha < beta < rc) kommen laut SemVer VOR dem finalen Release; danach zählt die höhere Versionsnummer.
+  question: SemVer-Versionen nach Vorrang
+  order: asc
+  source: semver.org (Precedence-Regeln)
+  unit: Rang
+  items:
+  - { label: "1.0.0-alpha", value: 1, emoji: "🌱" }
+  - { label: "1.0.0-beta", value: 2, emoji: "🧪" }
+  - { label: "1.0.0-rc.1", value: 3, emoji: "🚦" }
+  - { label: "1.0.0", value: 4, emoji: "✅" }
+  - { label: "1.1.0", value: 5, emoji: "⬆️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: semver-precedence-en
+spec:
+  difficulty: 2
+  goal: Earliest version first
+  hint: Pre-releases (alpha < beta < rc) come BEFORE the final release in SemVer; after that the higher version number wins.
+  question: SemVer versions by precedence
+  order: asc
+  source: semver.org (precedence rules)
+  unit: rank
+  items:
+  - { label: "1.0.0-alpha", value: 1, emoji: "🌱" }
+  - { label: "1.0.0-beta", value: 2, emoji: "🧪" }
+  - { label: "1.0.0-rc.1", value: 3, emoji: "🚦" }
+  - { label: "1.0.0", value: 4, emoji: "✅" }
+  - { label: "1.1.0", value: 5, emoji: "⬆️" }

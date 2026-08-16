@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: process-nice-priority
+spec:
+  difficulty: 3
+  goal: Höchste Priorität zuerst
+  hint: Beim Unix-nice-Wert ist niedriger aggressiver — −20 bekommt am meisten CPU, +19 ist am „nettesten“ und weicht zurück.
+  question: Prozess-Priorität nach nice-Wert
+  order: asc
+  source: Unix/Linux nice-Bereich (−20 … 19)
+  unit: nice-Wert
+  items:
+  - { label: "nice −20", value: -20, emoji: "🏎️" }
+  - { label: "nice −10", value: -10, emoji: "🚗" }
+  - { label: "nice 0 (Standard)", value: 0, emoji: "🚶" }
+  - { label: "nice 10", value: 10, emoji: "🐌" }
+  - { label: "nice 19", value: 19, emoji: "💤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: process-nice-priority-en
+spec:
+  difficulty: 3
+  goal: Highest priority first
+  hint: With the Unix nice value, lower is more aggressive — −20 gets the most CPU, +19 is the "nicest" and yields.
+  question: Process priority by nice value
+  order: asc
+  source: Unix/Linux nice range (−20 … 19)
+  unit: nice value
+  items:
+  - { label: "nice −20", value: -20, emoji: "🏎️" }
+  - { label: "nice −10", value: -10, emoji: "🚗" }
+  - { label: "nice 0 (default)", value: 0, emoji: "🚶" }
+  - { label: "nice 10", value: 10, emoji: "🐌" }
+  - { label: "nice 19", value: 19, emoji: "💤" }

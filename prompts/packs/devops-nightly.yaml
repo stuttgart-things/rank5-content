@@ -39,6 +39,12 @@ spec:
     - subnet-hosts
     - ethernet-speed
     - file-permission-bits
+    # ops / versioning / security concepts (not year-based)
+    - syslog-severity
+    - semver-precedence
+    - process-nice-priority
+    - cloud-instance-size
+    - hash-output-size
     # concept rankings (not year-based) — platform, k8s, programming, agile, networking
     - compute-abstraction
     - k8s-object-scope
