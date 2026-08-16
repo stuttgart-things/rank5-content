@@ -45,6 +45,10 @@ spec:
     - process-nice-priority
     - cloud-instance-size
     - hash-output-size
+    # containerisation concepts (not year-based)
+    - container-isolation-strength
+    - docker-image-size
+    - deploy-strategy-risk
     # concept rankings (not year-based) — platform, k8s, programming, agile, networking
     - compute-abstraction
     - k8s-object-scope

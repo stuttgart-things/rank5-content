@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: container-isolation-strength
+spec:
+  difficulty: 3
+  goal: Schwächste Isolation zuerst
+  hint: chroot trennt nur das Dateisystem; Container teilen den Host-Kernel; gVisor und Micro-VMs schieben eine zusätzliche Grenze ein; eine volle VM isoliert am stärksten.
+  question: Container-Isolationsmechanismus nach Stärke
+  order: asc
+  source: gängiges Isolations-Spektrum (redaktionelle Ordnung)
+  unit: Stufe
+  items:
+  - { label: "chroot", value: 1, emoji: "🚪" }
+  - { label: "Container (Namespaces + cgroups)", value: 2, emoji: "📦" }
+  - { label: "gVisor (User-Space-Kernel)", value: 3, emoji: "🧅" }
+  - { label: "Kata Containers (Micro-VM)", value: 4, emoji: "🫙" }
+  - { label: "Virtuelle Maschine", value: 5, emoji: "🖥️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: container-isolation-strength-en
+spec:
+  difficulty: 3
+  goal: Weakest isolation first
+  hint: chroot only separates the filesystem; containers share the host kernel; gVisor and micro-VMs add another boundary; a full VM isolates the most.
+  question: Container isolation mechanism by strength
+  order: asc
+  source: common isolation spectrum (editorial ordering)
+  unit: level
+  items:
+  - { label: "chroot", value: 1, emoji: "🚪" }
+  - { label: "Container (namespaces + cgroups)", value: 2, emoji: "📦" }
+  - { label: "gVisor (userspace kernel)", value: 3, emoji: "🧅" }
+  - { label: "Kata Containers (micro-VM)", value: 4, emoji: "🫙" }
+  - { label: "Virtual machine", value: 5, emoji: "🖥️" }

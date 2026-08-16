@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: docker-image-size
+spec:
+  difficulty: 2
+  goal: Kleinstes Image zuerst
+  hint: Minimal-Images (BusyBox, Alpine) sind winzig; volle Sprach-Laufzeiten (Go, Node) bringen Hunderte MB bis über ein GB mit.
+  question: Docker-Basis-Image nach Größe
+  order: asc
+  source: ca.-Größen offizieller Images (unkomprimiert), stark versionsabhängig — vor Einsatz verifizieren
+  unit: MB
+  items:
+  - { label: "busybox", value: 5, emoji: "🧰" }
+  - { label: "alpine", value: 8, emoji: "🏔️" }
+  - { label: "debian-slim", value: 74, emoji: "🌀" }
+  - { label: "golang", value: 800, emoji: "🐹" }
+  - { label: "node", value: 1100, emoji: "🟩" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: docker-image-size-en
+spec:
+  difficulty: 2
+  goal: Smallest image first
+  hint: Minimal images (BusyBox, Alpine) are tiny; full language runtimes (Go, Node) carry hundreds of MB to over a GB.
+  question: Docker base image by size
+  order: asc
+  source: approx. sizes of official images (uncompressed), highly version-dependent — verify before use
+  unit: MB
+  items:
+  - { label: "busybox", value: 5, emoji: "🧰" }
+  - { label: "alpine", value: 8, emoji: "🏔️" }
+  - { label: "debian-slim", value: 74, emoji: "🌀" }
+  - { label: "golang", value: 800, emoji: "🐹" }
+  - { label: "node", value: 1100, emoji: "🟩" }

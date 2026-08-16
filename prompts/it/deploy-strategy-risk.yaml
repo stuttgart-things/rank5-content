@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: deploy-strategy-risk
+spec:
+  difficulty: 3
+  goal: Störendste zuerst
+  hint: Recreate nimmt alles offline; Rolling tauscht schrittweise; Blue-Green schaltet komplett um; Canary testet an wenigen; Shadow spiegelt Traffic ohne Nutzerwirkung.
+  question: Deployment-Strategie nach Störwirkung / Blast-Radius
+  order: asc
+  source: gängige Rollout-Strategien (redaktionelle Ordnung nach Störwirkung)
+  unit: Rang
+  items:
+  - { label: "Recreate (Downtime)", value: 1, emoji: "💥" }
+  - { label: "Rolling Update", value: 2, emoji: "🔄" }
+  - { label: "Blue-Green", value: 3, emoji: "🟦" }
+  - { label: "Canary", value: 4, emoji: "🐤" }
+  - { label: "Shadow / Mirror", value: 5, emoji: "👻" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: deploy-strategy-risk-en
+spec:
+  difficulty: 3
+  goal: Most disruptive first
+  hint: Recreate takes everything offline; Rolling swaps gradually; Blue-Green switches wholesale; Canary tests on a few; Shadow mirrors traffic with no user impact.
+  question: Deployment strategy by disruption / blast radius
+  order: asc
+  source: common rollout strategies (editorial ordering by disruption)
+  unit: rank
+  items:
+  - { label: "Recreate (downtime)", value: 1, emoji: "💥" }
+  - { label: "Rolling update", value: 2, emoji: "🔄" }
+  - { label: "Blue-Green", value: 3, emoji: "🟦" }
+  - { label: "Canary", value: 4, emoji: "🐤" }
+  - { label: "Shadow / Mirror", value: 5, emoji: "👻" }
