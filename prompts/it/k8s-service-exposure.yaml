@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: k8s-service-exposure
+spec:
+  difficulty: 3
+  goal: Am wenigsten exponiert zuerst
+  hint: Headless und ClusterIP bleiben im Cluster; NodePort öffnet einen Port je Node; LoadBalancer vergibt eine externe IP; Ingress terminiert externen HTTP-Verkehr.
+  question: Kubernetes-Netzwerk-Exposition nach externer Reichweite
+  order: asc
+  source: Kubernetes Service- und Ingress-Exposition (redaktionelle Ordnung nach Reichweite)
+  unit: Stufe
+  items:
+  - { label: "Headless (kein VIP)", value: 1, emoji: "🕳️" }
+  - { label: "ClusterIP", value: 2, emoji: "🏠" }
+  - { label: "NodePort", value: 3, emoji: "🚪" }
+  - { label: "LoadBalancer", value: 4, emoji: "🌐" }
+  - { label: "Ingress", value: 5, emoji: "🚦" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: k8s-service-exposure-en
+spec:
+  difficulty: 3
+  goal: Least exposed first
+  hint: Headless and ClusterIP stay inside the cluster; NodePort opens a port on every node; LoadBalancer gets an external IP; Ingress terminates external HTTP traffic.
+  question: Kubernetes network exposure by external reach
+  order: asc
+  source: Kubernetes service and ingress exposure (editorial ordering by reach)
+  unit: level
+  items:
+  - { label: "Headless (no VIP)", value: 1, emoji: "🕳️" }
+  - { label: "ClusterIP", value: 2, emoji: "🏠" }
+  - { label: "NodePort", value: 3, emoji: "🚪" }
+  - { label: "LoadBalancer", value: 4, emoji: "🌐" }
+  - { label: "Ingress", value: 5, emoji: "🚦" }

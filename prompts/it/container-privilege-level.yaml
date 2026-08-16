@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: container-privilege-level
+spec:
+  difficulty: 3
+  goal: Am wenigsten privilegiert zuerst
+  hint: Weniger Rechte = kleinere Angriffsfläche — von rootless mit read-only-Dateisystem bis zu --privileged mit vollem Host-Zugriff.
+  question: Container-Sicherheitskontext nach Privilegien
+  order: asc
+  source: Container-Sicherheitskontext / Capabilities (redaktionelle Ordnung)
+  unit: Stufe
+  items:
+  - { label: "Read-only, keine Capabilities", value: 1, emoji: "🔒" }
+  - { label: "Non-root (Standard-Caps gedroppt)", value: 2, emoji: "🛡️" }
+  - { label: "Root im Container", value: 3, emoji: "👤" }
+  - { label: "Added Capabilities (NET_ADMIN …)", value: 4, emoji: "➕" }
+  - { label: "Privileged (--privileged)", value: 5, emoji: "🔓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: container-privilege-level-en
+spec:
+  difficulty: 3
+  goal: Least privileged first
+  hint: Fewer rights = smaller attack surface — from rootless with a read-only filesystem to --privileged with full host access.
+  question: Container security context by privilege
+  order: asc
+  source: container security context / capabilities (editorial ordering)
+  unit: level
+  items:
+  - { label: "Read-only, no capabilities", value: 1, emoji: "🔒" }
+  - { label: "Non-root (default caps dropped)", value: 2, emoji: "🛡️" }
+  - { label: "Root in container", value: 3, emoji: "👤" }
+  - { label: "Added capabilities (NET_ADMIN …)", value: 4, emoji: "➕" }
+  - { label: "Privileged (--privileged)", value: 5, emoji: "🔓" }

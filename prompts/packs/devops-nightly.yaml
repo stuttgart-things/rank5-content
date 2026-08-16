@@ -49,6 +49,9 @@ spec:
     - container-isolation-strength
     - docker-image-size
     - deploy-strategy-risk
+    - container-privilege-level
+    - k8s-service-exposure
+    - k8s-storage-durability
     # concept rankings (not year-based) — platform, k8s, programming, agile, networking
     - compute-abstraction
     - k8s-object-scope

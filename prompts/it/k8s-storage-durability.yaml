@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: de
+    status: stable
+  name: k8s-storage-durability
+spec:
+  difficulty: 3
+  goal: Kurzlebigste zuerst
+  hint: emptyDir verschwindet mit dem Pod; hostPath hängt am Node; ein PersistentVolume überlebt Pods; Netzwerk- und Cloud-Storage überdauern sogar den Cluster.
+  question: Kubernetes-Storage nach Datenlebensdauer
+  order: asc
+  source: Kubernetes-Storage-Optionen nach Persistenz (redaktionelle Ordnung)
+  unit: Stufe
+  items:
+  - { label: "emptyDir (lebt mit dem Pod)", value: 1, emoji: "💨" }
+  - { label: "hostPath (lebt mit dem Node)", value: 2, emoji: "🖥️" }
+  - { label: "PersistentVolume (überlebt Pods)", value: 3, emoji: "💾" }
+  - { label: "Netzwerk-Storage (NFS/Ceph)", value: 4, emoji: "🗄️" }
+  - { label: "Cloud-Object-Storage (S3)", value: 5, emoji: "☁️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: it
+    lang: en
+    status: stable
+  name: k8s-storage-durability-en
+spec:
+  difficulty: 3
+  goal: Shortest-lived first
+  hint: emptyDir vanishes with the pod; hostPath is tied to the node; a PersistentVolume outlives pods; network and cloud storage outlast even the cluster.
+  question: Kubernetes storage by data lifetime
+  order: asc
+  source: Kubernetes storage options by persistence (editorial ordering)
+  unit: level
+  items:
+  - { label: "emptyDir (lives with the pod)", value: 1, emoji: "💨" }
+  - { label: "hostPath (lives with the node)", value: 2, emoji: "🖥️" }
+  - { label: "PersistentVolume (outlives pods)", value: 3, emoji: "💾" }
+  - { label: "Network storage (NFS/Ceph)", value: 4, emoji: "🗄️" }
+  - { label: "Cloud object storage (S3)", value: 5, emoji: "☁️" }
