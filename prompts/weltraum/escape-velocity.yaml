@@ -1,0 +1,95 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: escape-velocity-pool
+spec:
+  goal: Höchste zuerst
+  hint: Massereiche Planeten haben hohe Fluchtgeschwindigkeiten, kleine Monde niedrige.
+  items:
+  - label: Jupiter
+    value: 59.5
+  - label: Saturn
+    value: 35.5
+  - label: Neptun
+    value: 23.5
+  - label: Uranus
+    value: 21.3
+  - label: Erde
+    value: 11.2
+  - label: Venus
+    value: 10.4
+  - label: Mars
+    value: 5.03
+  - label: Merkur
+    value: 4.25
+  - label: Ganymed
+    value: 2.74
+  - label: Titan
+    value: 2.64
+  - label: Io
+    value: 2.56
+  - label: Mond
+    value: 2.38
+  - label: Europa
+    value: 2.02
+  - label: Triton
+    value: 1.46
+  - label: Pluto
+    value: 1.23
+  order: desc
+  question: Fluchtgeschwindigkeit
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: km/s
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: escape-velocity-pool-en
+spec:
+  goal: Highest first
+  hint: Massive planets have high escape velocities, small moons low.
+  items:
+  - label: Jupiter
+    value: 59.5
+  - label: Saturn
+    value: 35.5
+  - label: Neptune
+    value: 23.5
+  - label: Uranus
+    value: 21.3
+  - label: Earth
+    value: 11.2
+  - label: Venus
+    value: 10.4
+  - label: Mars
+    value: 5.03
+  - label: Mercury
+    value: 4.25
+  - label: Ganymede
+    value: 2.74
+  - label: Titan
+    value: 2.64
+  - label: Io
+    value: 2.56
+  - label: Moon
+    value: 2.38
+  - label: Europa
+    value: 2.02
+  - label: Triton
+    value: 1.46
+  - label: Pluto
+    value: 1.23
+  order: desc
+  question: Escape velocity
+  source: approx. values, verify before use
+  unit: km/s

@@ -1,0 +1,83 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: de
+    pool: "true"
+    status: testing
+  name: orbital-speed-pool
+spec:
+  goal: Höchste zuerst
+  hint: Innere Planeten umkreisen die Sonne schneller als äußere.
+  items:
+  - label: Merkur
+    value: 47.36
+  - label: Venus
+    value: 35.02
+  - label: Erde
+    value: 29.78
+  - label: Mars
+    value: 24.07
+  - label: Vesta
+    value: 19.34
+  - label: Ceres
+    value: 17.88
+  - label: Pallas
+    value: 17.65
+  - label: Jupiter
+    value: 13.07
+  - label: Saturn
+    value: 9.69
+  - label: Uranus
+    value: 6.81
+  - label: Neptun
+    value: 5.43
+  - label: Pluto
+    value: 4.74
+  order: desc
+  question: Bahngeschwindigkeit
+  source: ca.-Werte, vor Einsatz verifizieren
+  unit: km/s
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  labels:
+    category: weltraum
+    lang: en
+    pool: "true"
+    status: testing
+  name: orbital-speed-pool-en
+spec:
+  goal: Highest first
+  hint: Inner planets orbit the Sun faster than outer ones.
+  items:
+  - label: Mercury
+    value: 47.36
+  - label: Venus
+    value: 35.02
+  - label: Earth
+    value: 29.78
+  - label: Mars
+    value: 24.07
+  - label: Vesta
+    value: 19.34
+  - label: Ceres
+    value: 17.88
+  - label: Pallas
+    value: 17.65
+  - label: Jupiter
+    value: 13.07
+  - label: Saturn
+    value: 9.69
+  - label: Uranus
+    value: 6.81
+  - label: Neptune
+    value: 5.43
+  - label: Pluto
+    value: 4.74
+  order: desc
+  question: Orbital speed
+  source: approx. values, verify before use
+  unit: km/s
