@@ -6,7 +6,7 @@ metadata:
     lang: de
     pool: "true"
     status: testing
-  name: discovery-year-de
+  name: discovery-year
 spec:
   goal: Älteste zuerst
   hint: Die großen Monde von Jupiter und Saturn wurden schon im 17. Jahrhundert entdeckt,
