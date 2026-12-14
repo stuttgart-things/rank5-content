@@ -25,6 +25,7 @@ kind: RankPrompt
 metadata:
   name: metals-melting-point-medium
   labels:
+    status: testing
     category: science
     lang: de
 spec:
@@ -92,6 +93,7 @@ kind: RankPrompt
 metadata:
   name: metals-melting-point-medium-en
   labels:
+    status: testing
     category: science
     lang: en
 spec:

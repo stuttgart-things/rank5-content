@@ -47,6 +47,7 @@ kind: RankPrompt
 metadata:
   name: gestation-hard
   labels:
+    status: testing
     category: tiere
     lang: de
 spec:
@@ -113,6 +114,7 @@ kind: RankPrompt
 metadata:
   name: gestation-hard-en
   labels:
+    status: testing
     category: tiere
     lang: en
 spec:

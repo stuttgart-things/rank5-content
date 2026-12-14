@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: band-founding-hard
-  labels: { category: music, lang: de }
+  labels: { status: testing, category: music, lang: de }
 spec:
   difficulty: 3
   question: "Gründungsjahr der Band"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: band-founding-hard-en
-  labels: { category: music, lang: en }
+  labels: { status: testing, category: music, lang: en }
 spec:
   difficulty: 3
   question: "Band's founding year"

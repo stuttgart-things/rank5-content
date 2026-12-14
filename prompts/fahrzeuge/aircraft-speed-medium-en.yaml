@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: aircraft-speed-medium-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:

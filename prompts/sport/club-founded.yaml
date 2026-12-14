@@ -21,7 +21,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-founded-medium
-  labels: { category: sport, lang: de }
+  labels: { status: testing, category: sport, lang: de }
 spec:
   difficulty: 2
   question: "Gründungsjahr"
@@ -78,7 +78,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: club-founded-medium-en
-  labels: { category: sport, lang: en }
+  labels: { status: testing, category: sport, lang: en }
 spec:
   difficulty: 2
   question: "Year founded"

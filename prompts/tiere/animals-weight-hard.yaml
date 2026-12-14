@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: animals-weight-hard
   labels:
+    status: testing
     category: tiere
     lang: de
 spec:

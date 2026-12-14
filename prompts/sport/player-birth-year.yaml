@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-hard
-  labels: { category: sport, lang: de }
+  labels: { status: testing, category: sport, lang: de }
 spec:
   difficulty: 3
   question: "Geburtsjahr"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: player-birth-year-hard-en
-  labels: { category: sport, lang: en }
+  labels: { status: testing, category: sport, lang: en }
 spec:
   difficulty: 3
   question: "Year of birth"

@@ -72,7 +72,7 @@ metadata:
   labels:
     category: celebrities
     lang: de
-    status: stable
+    status: testing
   name: age-at-death-hard
 spec:
   difficulty: 3
@@ -106,7 +106,7 @@ metadata:
   labels:
     category: celebrities
     lang: en
-    status: stable
+    status: testing
   name: age-at-death-hard-en
 spec:
   difficulty: 3

@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: rivers-length-hard-en
   labels:
+    status: testing
     category: natur
     lang: en
 spec:
