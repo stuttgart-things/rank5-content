@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nuts-seeds-fiber
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Ballaststoffe pro 100 g (Nüsse & Kerne)"
+  goal: "Meiste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Chiasamen", value: 34, emoji: "🌱" }
+    - { label: "Leinsamen", value: 27, emoji: "🌾" }
+    - { label: "Kokosraspeln", value: 16, emoji: "🥥" }
+    - { label: "Mandel", value: 12.5, emoji: "🌰" }
+    - { label: "Pistazie", value: 10.6, emoji: "🥜" }
+    - { label: "Haselnuss", value: 9.7, emoji: "🌰" }
+    - { label: "Macadamia", value: 8.6, emoji: "🌰" }
+    - { label: "Paranuss", value: 7.5, emoji: "🌰" }
+    - { label: "Walnuss", value: 6.7, emoji: "🌰" }
+    - { label: "Kürbiskerne", value: 6, emoji: "🎃" }
+    - { label: "Cashew", value: 3.3, emoji: "🥜" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nuts-seeds-fiber-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Dietary fibre per 100 g (nuts & seeds)"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Chia seeds", value: 34, emoji: "🌱" }
+    - { label: "Flaxseed", value: 27, emoji: "🌾" }
+    - { label: "Desiccated coconut", value: 16, emoji: "🥥" }
+    - { label: "Almond", value: 12.5, emoji: "🌰" }
+    - { label: "Pistachio", value: 10.6, emoji: "🥜" }
+    - { label: "Hazelnut", value: 9.7, emoji: "🌰" }
+    - { label: "Macadamia", value: 8.6, emoji: "🌰" }
+    - { label: "Brazil nut", value: 7.5, emoji: "🌰" }
+    - { label: "Walnut", value: 6.7, emoji: "🌰" }
+    - { label: "Pumpkin seeds", value: 6, emoji: "🎃" }
+    - { label: "Cashew", value: 3.3, emoji: "🥜" }

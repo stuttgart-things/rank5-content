@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: everyday-sugar
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Zuckergehalt im Alltag (pro 100 g)"
+  goal: "Meiste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Honig", value: 82, emoji: "🍯" }
+    - { label: "Datteln (getrocknet)", value: 63, emoji: "🌴" }
+    - { label: "Nutella", value: 56, emoji: "🍫" }
+    - { label: "Gummibärchen", value: 46, emoji: "🐻" }
+    - { label: "Ketchup", value: 23, emoji: "🍅" }
+    - { label: "Fruchtjoghurt", value: 13, emoji: "🥛" }
+    - { label: "Banane", value: 12, emoji: "🍌" }
+    - { label: "Apfel", value: 10, emoji: "🍎" }
+    - { label: "Cornflakes", value: 8, emoji: "🥣" }
+    - { label: "Vollmilch", value: 4.8, emoji: "🥛" }
+    - { label: "Tomate", value: 2.6, emoji: "🍅" }
+    - { label: "Gurke", value: 1.7, emoji: "🥒" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: everyday-sugar-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Everyday sugar content (per 100 g)"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Honey", value: 82, emoji: "🍯" }
+    - { label: "Dates (dried)", value: 63, emoji: "🌴" }
+    - { label: "Nutella", value: 56, emoji: "🍫" }
+    - { label: "Gummy bears", value: 46, emoji: "🐻" }
+    - { label: "Ketchup", value: 23, emoji: "🍅" }
+    - { label: "Fruit yoghurt", value: 13, emoji: "🥛" }
+    - { label: "Banana", value: 12, emoji: "🍌" }
+    - { label: "Apple", value: 10, emoji: "🍎" }
+    - { label: "Cornflakes", value: 8, emoji: "🥣" }
+    - { label: "Whole milk", value: 4.8, emoji: "🥛" }
+    - { label: "Tomato", value: 2.6, emoji: "🍅" }
+    - { label: "Cucumber", value: 1.7, emoji: "🥒" }

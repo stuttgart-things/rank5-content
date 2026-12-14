@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dfb-goals
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Länderspieltore für Deutschland (Männer)"
+  goal: "Meiste zuerst"
+  unit: "Tore"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Miroslav Klose", value: 71, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 68, emoji: "⚽" }
+    - { label: "Lukas Podolski", value: 49, emoji: "⚽" }
+    - { label: "Rudi Völler", value: 47, emoji: "⚽" }
+    - { label: "Karl-Heinz Rummenigge", value: 45, emoji: "⚽" }
+    - { label: "Uwe Seeler", value: 43, emoji: "⚽" }
+    - { label: "Michael Ballack", value: 42, emoji: "⚽" }
+    - { label: "Oliver Bierhoff", value: 37, emoji: "⚽" }
+    - { label: "Fritz Walter", value: 33, emoji: "⚽" }
+    - { label: "Bastian Schweinsteiger", value: 24, emoji: "⚽" }
+    - { label: "Mesut Özil", value: 23, emoji: "⚽" }
+    - { label: "Toni Kroos", value: 17, emoji: "⚽" }
+    - { label: "Philipp Lahm", value: 5, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dfb-goals-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Goals for the German national team (men)"
+  goal: "Most first"
+  unit: "goals"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Miroslav Klose", value: 71, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 68, emoji: "⚽" }
+    - { label: "Lukas Podolski", value: 49, emoji: "⚽" }
+    - { label: "Rudi Völler", value: 47, emoji: "⚽" }
+    - { label: "Karl-Heinz Rummenigge", value: 45, emoji: "⚽" }
+    - { label: "Uwe Seeler", value: 43, emoji: "⚽" }
+    - { label: "Michael Ballack", value: 42, emoji: "⚽" }
+    - { label: "Oliver Bierhoff", value: 37, emoji: "⚽" }
+    - { label: "Fritz Walter", value: 33, emoji: "⚽" }
+    - { label: "Bastian Schweinsteiger", value: 24, emoji: "⚽" }
+    - { label: "Mesut Özil", value: 23, emoji: "⚽" }
+    - { label: "Toni Kroos", value: 17, emoji: "⚽" }
+    - { label: "Philipp Lahm", value: 5, emoji: "⚽" }

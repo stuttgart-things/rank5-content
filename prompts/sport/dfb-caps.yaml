@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dfb-caps
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Länderspiele für Deutschland (Männer)"
+  goal: "Meiste zuerst"
+  unit: "Spiele"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Lothar Matthäus", value: 150, emoji: "⚽" }
+    - { label: "Miroslav Klose", value: 137, emoji: "⚽" }
+    - { label: "Thomas Müller", value: 131, emoji: "⚽" }
+    - { label: "Lukas Podolski", value: 130, emoji: "⚽" }
+    - { label: "Manuel Neuer", value: 124, emoji: "🧤" }
+    - { label: "Bastian Schweinsteiger", value: 121, emoji: "⚽" }
+    - { label: "Toni Kroos", value: 114, emoji: "⚽" }
+    - { label: "Philipp Lahm", value: 113, emoji: "⚽" }
+    - { label: "Jürgen Klinsmann", value: 108, emoji: "⚽" }
+    - { label: "Per Mertesacker", value: 104, emoji: "⚽" }
+    - { label: "Franz Beckenbauer", value: 103, emoji: "⚽" }
+    - { label: "Michael Ballack", value: 98, emoji: "⚽" }
+    - { label: "Mesut Özil", value: 92, emoji: "⚽" }
+    - { label: "Rudi Völler", value: 90, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 62, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dfb-caps-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Caps for the German national team (men)"
+  goal: "Most first"
+  unit: "caps"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Lothar Matthäus", value: 150, emoji: "⚽" }
+    - { label: "Miroslav Klose", value: 137, emoji: "⚽" }
+    - { label: "Thomas Müller", value: 131, emoji: "⚽" }
+    - { label: "Lukas Podolski", value: 130, emoji: "⚽" }
+    - { label: "Manuel Neuer", value: 124, emoji: "🧤" }
+    - { label: "Bastian Schweinsteiger", value: 121, emoji: "⚽" }
+    - { label: "Toni Kroos", value: 114, emoji: "⚽" }
+    - { label: "Philipp Lahm", value: 113, emoji: "⚽" }
+    - { label: "Jürgen Klinsmann", value: 108, emoji: "⚽" }
+    - { label: "Per Mertesacker", value: 104, emoji: "⚽" }
+    - { label: "Franz Beckenbauer", value: 103, emoji: "⚽" }
+    - { label: "Michael Ballack", value: 98, emoji: "⚽" }
+    - { label: "Mesut Özil", value: 92, emoji: "⚽" }
+    - { label: "Rudi Völler", value: 90, emoji: "⚽" }
+    - { label: "Gerd Müller", value: 62, emoji: "⚽" }

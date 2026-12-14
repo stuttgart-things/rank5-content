@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-celebrity-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Geburtsjahr deutscher Promis"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Otto Waalkes", value: 1948, emoji: "😂" }
+    - { label: "Thomas Gottschalk", value: 1950, emoji: "📺" }
+    - { label: "Dieter Bohlen", value: 1954, emoji: "🎤" }
+    - { label: "Günther Jauch", value: 1956, emoji: "📺" }
+    - { label: "Nena", value: 1960, emoji: "🎈" }
+    - { label: "Til Schweiger", value: 1963, emoji: "🎬" }
+    - { label: "Hape Kerkeling", value: 1964, emoji: "😂" }
+    - { label: "Stefan Raab", value: 1966, emoji: "📺" }
+    - { label: "Michael Schumacher", value: 1969, emoji: "🏎" }
+    - { label: "Heidi Klum", value: 1973, emoji: "👠" }
+    - { label: "Barbara Schöneberger", value: 1974, emoji: "📺" }
+    - { label: "Diane Kruger", value: 1976, emoji: "🎬" }
+    - { label: "Joko Winterscheidt", value: 1978, emoji: "📺" }
+    - { label: "Jan Böhmermann", value: 1981, emoji: "📺" }
+    - { label: "Helene Fischer", value: 1984, emoji: "🎤" }
+    - { label: "Lena Meyer-Landrut", value: 1991, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-celebrity-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Birth year of German celebrities"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Otto Waalkes", value: 1948, emoji: "😂" }
+    - { label: "Thomas Gottschalk", value: 1950, emoji: "📺" }
+    - { label: "Dieter Bohlen", value: 1954, emoji: "🎤" }
+    - { label: "Günther Jauch", value: 1956, emoji: "📺" }
+    - { label: "Nena", value: 1960, emoji: "🎈" }
+    - { label: "Til Schweiger", value: 1963, emoji: "🎬" }
+    - { label: "Hape Kerkeling", value: 1964, emoji: "😂" }
+    - { label: "Stefan Raab", value: 1966, emoji: "📺" }
+    - { label: "Michael Schumacher", value: 1969, emoji: "🏎" }
+    - { label: "Heidi Klum", value: 1973, emoji: "👠" }
+    - { label: "Barbara Schöneberger", value: 1974, emoji: "📺" }
+    - { label: "Diane Kruger", value: 1976, emoji: "🎬" }
+    - { label: "Joko Winterscheidt", value: 1978, emoji: "📺" }
+    - { label: "Jan Böhmermann", value: 1981, emoji: "📺" }
+    - { label: "Helene Fischer", value: 1984, emoji: "🎤" }
+    - { label: "Lena Meyer-Landrut", value: 1991, emoji: "🎤" }

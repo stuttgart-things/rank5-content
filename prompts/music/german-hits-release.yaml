@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-hits-release
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr deutscher Hits"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Marmor, Stein und Eisen bricht (Drafi Deutscher)", value: 1965, emoji: "🎶" }
+    - { label: "Griechischer Wein (Udo Jürgens)", value: 1974, emoji: "🍷" }
+    - { label: "Skandal im Sperrbezirk (Spider Murphy Gang)", value: 1981, emoji: "🎸" }
+    - { label: "Da Da Da (Trio)", value: 1982, emoji: "🎹" }
+    - { label: "99 Luftballons (Nena)", value: 1983, emoji: "🎈" }
+    - { label: "1000 und 1 Nacht (Klaus Lage)", value: 1984, emoji: "🌙" }
+    - { label: "Schrei nach Liebe (Die Ärzte)", value: 1993, emoji: "🎸" }
+    - { label: "Du hast (Rammstein)", value: 1997, emoji: "🔥" }
+    - { label: "Mensch (Herbert Grönemeyer)", value: 2002, emoji: "🎹" }
+    - { label: "Ein Kompliment (Sportfreunde Stiller)", value: 2006, emoji: "💐" }
+    - { label: "Ein Stern (DJ Ötzi & Nik P.)", value: 2007, emoji: "⭐" }
+    - { label: "Satellite (Lena)", value: 2010, emoji: "🛰" }
+    - { label: "Nur noch kurz die Welt retten (Tim Bendzko)", value: 2011, emoji: "🌍" }
+    - { label: "Tage wie diese (Die Toten Hosen)", value: 2012, emoji: "🎸" }
+    - { label: "Atemlos durch die Nacht (Helene Fischer)", value: 2013, emoji: "💃" }
+    - { label: "Auf uns (Andreas Bourani)", value: 2014, emoji: "🥂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-hits-release-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of German hits"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Marmor, Stein und Eisen bricht (Drafi Deutscher)", value: 1965, emoji: "🎶" }
+    - { label: "Griechischer Wein (Udo Jürgens)", value: 1974, emoji: "🍷" }
+    - { label: "Skandal im Sperrbezirk (Spider Murphy Gang)", value: 1981, emoji: "🎸" }
+    - { label: "Da Da Da (Trio)", value: 1982, emoji: "🎹" }
+    - { label: "99 Luftballons (Nena)", value: 1983, emoji: "🎈" }
+    - { label: "1000 und 1 Nacht (Klaus Lage)", value: 1984, emoji: "🌙" }
+    - { label: "Schrei nach Liebe (Die Ärzte)", value: 1993, emoji: "🎸" }
+    - { label: "Du hast (Rammstein)", value: 1997, emoji: "🔥" }
+    - { label: "Mensch (Herbert Grönemeyer)", value: 2002, emoji: "🎹" }
+    - { label: "Ein Kompliment (Sportfreunde Stiller)", value: 2006, emoji: "💐" }
+    - { label: "Ein Stern (DJ Ötzi & Nik P.)", value: 2007, emoji: "⭐" }
+    - { label: "Satellite (Lena)", value: 2010, emoji: "🛰" }
+    - { label: "Nur noch kurz die Welt retten (Tim Bendzko)", value: 2011, emoji: "🌍" }
+    - { label: "Tage wie diese (Die Toten Hosen)", value: 2012, emoji: "🎸" }
+    - { label: "Atemlos durch die Nacht (Helene Fischer)", value: 2013, emoji: "💃" }
+    - { label: "Auf uns (Andreas Bourani)", value: 2014, emoji: "🥂" }

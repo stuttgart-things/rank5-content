@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Kinostart deutscher Filme"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Die Feuerzangenbowle", value: 1944, emoji: "🎓" }
+    - { label: "Das Boot", value: 1981, emoji: "⚓" }
+    - { label: "Die unendliche Geschichte", value: 1984, emoji: "🐉" }
+    - { label: "Otto – Der Film", value: 1985, emoji: "😂" }
+    - { label: "Der bewegte Mann", value: 1994, emoji: "🎬" }
+    - { label: "Lola rennt", value: 1998, emoji: "🏃" }
+    - { label: "Der Schuh des Manitu", value: 2001, emoji: "🤠" }
+    - { label: "Good Bye, Lenin!", value: 2003, emoji: "🇩🇪" }
+    - { label: "Das Leben der Anderen", value: 2006, emoji: "🎧" }
+    - { label: "Keinohrhasen", value: 2007, emoji: "🐰" }
+    - { label: "Die Welle", value: 2008, emoji: "🌊" }
+    - { label: "Kokowääh", value: 2011, emoji: "👧" }
+    - { label: "Fack ju Göhte", value: 2013, emoji: "🏫" }
+    - { label: "Honig im Kopf", value: 2014, emoji: "🍯" }
+    - { label: "Toni Erdmann", value: 2016, emoji: "🎭" }
+    - { label: "Systemsprenger", value: 2019, emoji: "💥" }
+    - { label: "Im Westen nichts Neues", value: 2022, emoji: "🪖" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of German films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Punch Bowl (Die Feuerzangenbowle)", value: 1944, emoji: "🎓" }
+    - { label: "Das Boot", value: 1981, emoji: "⚓" }
+    - { label: "The NeverEnding Story", value: 1984, emoji: "🐉" }
+    - { label: "Otto – The Movie", value: 1985, emoji: "😂" }
+    - { label: "Maybe… Maybe Not (Der bewegte Mann)", value: 1994, emoji: "🎬" }
+    - { label: "Run Lola Run", value: 1998, emoji: "🏃" }
+    - { label: "Manitou's Shoe", value: 2001, emoji: "🤠" }
+    - { label: "Good Bye, Lenin!", value: 2003, emoji: "🇩🇪" }
+    - { label: "The Lives of Others", value: 2006, emoji: "🎧" }
+    - { label: "Rabbit Without Ears (Keinohrhasen)", value: 2007, emoji: "🐰" }
+    - { label: "The Wave (Die Welle)", value: 2008, emoji: "🌊" }
+    - { label: "Kokowääh", value: 2011, emoji: "👧" }
+    - { label: "Suck Me Shakespeer (Fack ju Göhte)", value: 2013, emoji: "🏫" }
+    - { label: "Head Full of Honey", value: 2014, emoji: "🍯" }
+    - { label: "Toni Erdmann", value: 2016, emoji: "🎭" }
+    - { label: "System Crasher", value: 2019, emoji: "💥" }
+    - { label: "All Quiet on the Western Front", value: 2022, emoji: "🪖" }

@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nuts-seeds-protein
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Eiweiß pro 100 g (Nüsse & Kerne)"
+  goal: "Meiste zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Hanfsamen (geschält)", value: 31.6, emoji: "🌱" }
+    - { label: "Kürbiskerne", value: 30.2, emoji: "🎃" }
+    - { label: "Erdnuss", value: 25.8, emoji: "🥜" }
+    - { label: "Mandel", value: 21.2, emoji: "🌰" }
+    - { label: "Pistazie", value: 20.2, emoji: "🥜" }
+    - { label: "Cashew", value: 18.2, emoji: "🥜" }
+    - { label: "Chiasamen", value: 16.5, emoji: "🌱" }
+    - { label: "Walnuss", value: 15.2, emoji: "🌰" }
+    - { label: "Haselnuss", value: 15, emoji: "🌰" }
+    - { label: "Paranuss", value: 14.3, emoji: "🌰" }
+    - { label: "Pekannuss", value: 9.2, emoji: "🌰" }
+    - { label: "Macadamia", value: 7.9, emoji: "🌰" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nuts-seeds-protein-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Protein per 100 g (nuts & seeds)"
+  goal: "Most first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Hemp seeds (hulled)", value: 31.6, emoji: "🌱" }
+    - { label: "Pumpkin seeds", value: 30.2, emoji: "🎃" }
+    - { label: "Peanut", value: 25.8, emoji: "🥜" }
+    - { label: "Almond", value: 21.2, emoji: "🌰" }
+    - { label: "Pistachio", value: 20.2, emoji: "🥜" }
+    - { label: "Cashew", value: 18.2, emoji: "🥜" }
+    - { label: "Chia seeds", value: 16.5, emoji: "🌱" }
+    - { label: "Walnut", value: 15.2, emoji: "🌰" }
+    - { label: "Hazelnut", value: 15, emoji: "🌰" }
+    - { label: "Brazil nut", value: 14.3, emoji: "🌰" }
+    - { label: "Pecan", value: 9.2, emoji: "🌰" }
+    - { label: "Macadamia", value: 7.9, emoji: "🌰" }
