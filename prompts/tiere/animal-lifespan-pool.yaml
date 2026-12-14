@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-lifespan-pool
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Lebenserwartung von Tieren"
+  goal: "Längste zuerst"
+  unit: "Jahre"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Riesenschildkröte", value: 150, emoji: "🐢" }
+    - { label: "Mensch", value: 80, emoji: "🧍" }
+    - { label: "Elefant", value: 65, emoji: "🐘" }
+    - { label: "Ara (Papagei)", value: 50, emoji: "🦜" }
+    - { label: "Pferd", value: 28, emoji: "🐴" }
+    - { label: "Kuh", value: 20, emoji: "🐄" }
+    - { label: "Katze", value: 15, emoji: "🐱" }
+    - { label: "Hund", value: 13, emoji: "🐶" }
+    - { label: "Kaninchen", value: 9, emoji: "🐰" }
+    - { label: "Meerschweinchen", value: 6, emoji: "🐹" }
+    - { label: "Maus", value: 2, emoji: "🐭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-lifespan-pool-en
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Life expectancy of animals"
+  goal: "Longest first"
+  unit: "years"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Giant tortoise", value: 150, emoji: "🐢" }
+    - { label: "Human", value: 80, emoji: "🧍" }
+    - { label: "Elephant", value: 65, emoji: "🐘" }
+    - { label: "Macaw (parrot)", value: 50, emoji: "🦜" }
+    - { label: "Horse", value: 28, emoji: "🐴" }
+    - { label: "Cow", value: 20, emoji: "🐄" }
+    - { label: "Cat", value: 15, emoji: "🐱" }
+    - { label: "Dog", value: 13, emoji: "🐶" }
+    - { label: "Rabbit", value: 9, emoji: "🐰" }
+    - { label: "Guinea pig", value: 6, emoji: "🐹" }
+    - { label: "Mouse", value: 2, emoji: "🐭" }

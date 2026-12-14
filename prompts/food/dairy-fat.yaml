@@ -1,0 +1,43 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dairy-fat
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fettgehalt von Milchprodukten"
+  goal: "Meiste zuerst"
+  unit: "%"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Butter", value: 82, emoji: "🧈" }
+    - { label: "Mascarpone", value: 42, emoji: "🍰" }
+    - { label: "Schlagsahne", value: 30, emoji: "🍦" }
+    - { label: "Schmand", value: 24, emoji: "🥣" }
+    - { label: "Mozzarella", value: 18, emoji: "🧀" }
+    - { label: "Kaffeesahne", value: 10, emoji: "☕" }
+    - { label: "Vollmilch", value: 3.5, emoji: "🥛" }
+    - { label: "Fettarme Milch", value: 1.5, emoji: "🥛" }
+    - { label: "Magerquark", value: 0.3, emoji: "🥄" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dairy-fat-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Fat content of dairy products"
+  goal: "Most first"
+  unit: "%"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Butter", value: 82, emoji: "🧈" }
+    - { label: "Mascarpone", value: 42, emoji: "🍰" }
+    - { label: "Whipping cream", value: 30, emoji: "🍦" }
+    - { label: "Schmand (sour cream, 24 %)", value: 24, emoji: "🥣" }
+    - { label: "Mozzarella", value: 18, emoji: "🧀" }
+    - { label: "Coffee cream", value: 10, emoji: "☕" }
+    - { label: "Whole milk", value: 3.5, emoji: "🥛" }
+    - { label: "Low-fat milk", value: 1.5, emoji: "🥛" }
+    - { label: "Low-fat quark", value: 0.3, emoji: "🥄" }

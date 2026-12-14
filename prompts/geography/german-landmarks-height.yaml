@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-landmarks-height
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Höhe deutscher Bauwerke"
+  goal: "Höchstes zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Berliner Fernsehturm", value: 368, emoji: "📡" }
+    - { label: "Olympiaturm München", value: 291, emoji: "📡" }
+    - { label: "Commerzbank Tower (Frankfurt)", value: 259, emoji: "🏙" }
+    - { label: "Ulmer Münster", value: 162, emoji: "⛪" }
+    - { label: "Kölner Dom", value: 157, emoji: "⛪" }
+    - { label: "Hamburger Michel", value: 132, emoji: "⛪" }
+    - { label: "Elbphilharmonie", value: 110, emoji: "🎼" }
+    - { label: "Frauenkirche Dresden", value: 91, emoji: "⛪" }
+    - { label: "Siegessäule (Berlin)", value: 67, emoji: "🗽" }
+    - { label: "Hermannsdenkmal", value: 53, emoji: "🗿" }
+    - { label: "Brandenburger Tor", value: 26, emoji: "🏛" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-landmarks-height-en
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Height of German landmarks"
+  goal: "Tallest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Berlin TV Tower", value: 368, emoji: "📡" }
+    - { label: "Olympic Tower Munich", value: 291, emoji: "📡" }
+    - { label: "Commerzbank Tower (Frankfurt)", value: 259, emoji: "🏙" }
+    - { label: "Ulm Minster", value: 162, emoji: "⛪" }
+    - { label: "Cologne Cathedral", value: 157, emoji: "⛪" }
+    - { label: "St. Michael's Church (Hamburg)", value: 132, emoji: "⛪" }
+    - { label: "Elbphilharmonie", value: 110, emoji: "🎼" }
+    - { label: "Frauenkirche Dresden", value: 91, emoji: "⛪" }
+    - { label: "Victory Column (Berlin)", value: 67, emoji: "🗽" }
+    - { label: "Hermann Monument", value: 53, emoji: "🗿" }
+    - { label: "Brandenburg Gate", value: 26, emoji: "🏛" }
