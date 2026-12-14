@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-winter-hosts
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Jahr der Olympischen Winterspiele"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Chamonix (erste Winterspiele)", value: 1924, emoji: "⛷️" }
+    - { label: "Garmisch-Partenkirchen", value: 1936, emoji: "⛷️" }
+    - { label: "Cortina d’Ampezzo", value: 1956, emoji: "⛷️" }
+    - { label: "Innsbruck (erstmals)", value: 1964, emoji: "⛷️" }
+    - { label: "Grenoble", value: 1968, emoji: "⛷️" }
+    - { label: "Lake Placid („Miracle on Ice“)", value: 1980, emoji: "⛷️" }
+    - { label: "Sarajevo", value: 1984, emoji: "⛷️" }
+    - { label: "Calgary", value: 1988, emoji: "⛷️" }
+    - { label: "Albertville", value: 1992, emoji: "⛷️" }
+    - { label: "Lillehammer", value: 1994, emoji: "⛷️" }
+    - { label: "Nagano", value: 1998, emoji: "⛷️" }
+    - { label: "Salt Lake City", value: 2002, emoji: "⛷️" }
+    - { label: "Turin", value: 2006, emoji: "⛷️" }
+    - { label: "Vancouver", value: 2010, emoji: "⛷️" }
+    - { label: "Sotschi", value: 2014, emoji: "⛷️" }
+    - { label: "Mailand/Cortina", value: 2026, emoji: "⛷️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-winter-hosts-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year of the Winter Olympics"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Chamonix (first Winter Games)", value: 1924, emoji: "⛷️" }
+    - { label: "Garmisch-Partenkirchen", value: 1936, emoji: "⛷️" }
+    - { label: "Cortina d’Ampezzo", value: 1956, emoji: "⛷️" }
+    - { label: "Innsbruck (first time)", value: 1964, emoji: "⛷️" }
+    - { label: "Grenoble", value: 1968, emoji: "⛷️" }
+    - { label: "Lake Placid (“Miracle on Ice”)", value: 1980, emoji: "⛷️" }
+    - { label: "Sarajevo", value: 1984, emoji: "⛷️" }
+    - { label: "Calgary", value: 1988, emoji: "⛷️" }
+    - { label: "Albertville", value: 1992, emoji: "⛷️" }
+    - { label: "Lillehammer", value: 1994, emoji: "⛷️" }
+    - { label: "Nagano", value: 1998, emoji: "⛷️" }
+    - { label: "Salt Lake City", value: 2002, emoji: "⛷️" }
+    - { label: "Turin", value: 2006, emoji: "⛷️" }
+    - { label: "Vancouver", value: 2010, emoji: "⛷️" }
+    - { label: "Sochi", value: 2014, emoji: "⛷️" }
+    - { label: "Milan/Cortina", value: 2026, emoji: "⛷️" }

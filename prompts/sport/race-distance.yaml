@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: race-distance
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Länge der Wettkampfstrecke"
+  goal: "Längste zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Ironman komplett (Schwimmen, Rad, Laufen)", value: 226, emoji: "🏅" }
+    - { label: "Ironman-Radstrecke", value: 180, emoji: "🚴" }
+    - { label: "Marathon", value: 42.195, emoji: "🏃" }
+    - { label: "Triathlon-Radstrecke (Olympia)", value: 40, emoji: "🚲" }
+    - { label: "Halbmarathon", value: 21.1, emoji: "👟" }
+    - { label: "10.000-m-Lauf", value: 10, emoji: "🏃‍♀️" }
+    - { label: "5.000-m-Lauf", value: 5, emoji: "⏱️" }
+    - { label: "Ironman-Schwimmstrecke", value: 3.8, emoji: "🏊" }
+    - { label: "1.500-m-Lauf", value: 1.5, emoji: "🥇" }
+    - { label: "Eine Runde im Leichtathletikstadion", value: 0.4, emoji: "🏟️" }
+    - { label: "100-m-Sprint", value: 0.1, emoji: "💨" }
+    - { label: "Eine Bahn im Olympia-Schwimmbecken", value: 0.05, emoji: "🏊‍♀️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: race-distance-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Length of the race distance"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Full Ironman (swim, bike, run)", value: 226, emoji: "🏅" }
+    - { label: "Ironman bike leg", value: 180, emoji: "🚴" }
+    - { label: "Marathon", value: 42.195, emoji: "🏃" }
+    - { label: "Triathlon bike leg (Olympic)", value: 40, emoji: "🚲" }
+    - { label: "Half marathon", value: 21.1, emoji: "👟" }
+    - { label: "10,000 m race", value: 10, emoji: "🏃‍♀️" }
+    - { label: "5,000 m race", value: 5, emoji: "⏱️" }
+    - { label: "Ironman swim leg", value: 3.8, emoji: "🏊" }
+    - { label: "1,500 m race", value: 1.5, emoji: "🥇" }
+    - { label: "One lap of an athletics track", value: 0.4, emoji: "🏟️" }
+    - { label: "100 m sprint", value: 0.1, emoji: "💨" }
+    - { label: "One length of an Olympic pool", value: 0.05, emoji: "🏊‍♀️" }

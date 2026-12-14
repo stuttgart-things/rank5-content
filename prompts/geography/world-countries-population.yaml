@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-countries-population
+  labels: { category: geography, lang: de, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Einwohnerzahl von Ländern der Welt"
+  goal: "Meiste zuerst"
+  unit: "Mio."
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Indien", value: 1450, emoji: "🇮🇳" }
+    - { label: "China", value: 1410, emoji: "🇨🇳" }
+    - { label: "USA", value: 340, emoji: "🇺🇸" }
+    - { label: "Indonesien", value: 280, emoji: "🇮🇩" }
+    - { label: "Brasilien", value: 212, emoji: "🇧🇷" }
+    - { label: "Russland", value: 146, emoji: "🇷🇺" }
+    - { label: "Japan", value: 124, emoji: "🇯🇵" }
+    - { label: "Türkei", value: 86, emoji: "🇹🇷" }
+    - { label: "Deutschland", value: 84, emoji: "🇩🇪" }
+    - { label: "Südafrika", value: 63, emoji: "🇿🇦" }
+    - { label: "Argentinien", value: 46, emoji: "🇦🇷" }
+    - { label: "Kanada", value: 41, emoji: "🇨🇦" }
+    - { label: "Australien", value: 27, emoji: "🇦🇺" }
+    - { label: "Neuseeland", value: 5.3, emoji: "🇳🇿" }
+    - { label: "Island", value: 0.39, emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-countries-population-en
+  labels: { category: geography, lang: en, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Population of countries around the world"
+  goal: "Most first"
+  unit: "million"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "India", value: 1450, emoji: "🇮🇳" }
+    - { label: "China", value: 1410, emoji: "🇨🇳" }
+    - { label: "USA", value: 340, emoji: "🇺🇸" }
+    - { label: "Indonesia", value: 280, emoji: "🇮🇩" }
+    - { label: "Brazil", value: 212, emoji: "🇧🇷" }
+    - { label: "Russia", value: 146, emoji: "🇷🇺" }
+    - { label: "Japan", value: 124, emoji: "🇯🇵" }
+    - { label: "Turkey", value: 86, emoji: "🇹🇷" }
+    - { label: "Germany", value: 84, emoji: "🇩🇪" }
+    - { label: "South Africa", value: 63, emoji: "🇿🇦" }
+    - { label: "Argentina", value: 46, emoji: "🇦🇷" }
+    - { label: "Canada", value: 41, emoji: "🇨🇦" }
+    - { label: "Australia", value: 27, emoji: "🇦🇺" }
+    - { label: "New Zealand", value: 5.3, emoji: "🇳🇿" }
+    - { label: "Iceland", value: 0.39, emoji: "🇮🇸" }

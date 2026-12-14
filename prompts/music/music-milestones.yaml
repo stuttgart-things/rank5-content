@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: music-milestones
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Jahr des Musik-Meilensteins"
+  goal: "Frühester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Edison erfindet den Phonographen", value: 1877, emoji: "📯" }
+    - { label: "Erster Eurovision Song Contest", value: 1956, emoji: "🎤" }
+    - { label: "Erste Grammy-Verleihung", value: 1959, emoji: "🏆" }
+    - { label: "Philips stellt die Musikkassette vor", value: 1963, emoji: "📼" }
+    - { label: "Woodstock-Festival", value: 1969, emoji: "🌼" }
+    - { label: "Trennung der Beatles", value: 1970, emoji: "💔" }
+    - { label: "Sony bringt den Walkman", value: 1979, emoji: "🎧" }
+    - { label: "MTV geht auf Sendung", value: 1981, emoji: "📺" }
+    - { label: "Die CD kommt auf den Markt", value: 1982, emoji: "💿" }
+    - { label: "Live Aid", value: 1985, emoji: "🌍" }
+    - { label: "Erste Love Parade in Berlin", value: 1989, emoji: "🕺" }
+    - { label: "Napster startet", value: 1999, emoji: "💻" }
+    - { label: "Apple stellt den iPod vor", value: 2001, emoji: "🍏" }
+    - { label: "YouTube startet", value: 2005, emoji: "▶" }
+    - { label: "Spotify startet", value: 2008, emoji: "🟢" }
+    - { label: "Eröffnung der Elbphilharmonie", value: 2017, emoji: "🏛" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: music-milestones-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year of the music milestone"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Edison invents the phonograph", value: 1877, emoji: "📯" }
+    - { label: "First Eurovision Song Contest", value: 1956, emoji: "🎤" }
+    - { label: "First Grammy Awards", value: 1959, emoji: "🏆" }
+    - { label: "Philips introduces the compact cassette", value: 1963, emoji: "📼" }
+    - { label: "Woodstock festival", value: 1969, emoji: "🌼" }
+    - { label: "The Beatles break up", value: 1970, emoji: "💔" }
+    - { label: "Sony launches the Walkman", value: 1979, emoji: "🎧" }
+    - { label: "MTV goes on air", value: 1981, emoji: "📺" }
+    - { label: "The CD goes on sale", value: 1982, emoji: "💿" }
+    - { label: "Live Aid", value: 1985, emoji: "🌍" }
+    - { label: "First Love Parade in Berlin", value: 1989, emoji: "🕺" }
+    - { label: "Napster launches", value: 1999, emoji: "💻" }
+    - { label: "Apple unveils the iPod", value: 2001, emoji: "🍏" }
+    - { label: "YouTube launches", value: 2005, emoji: "▶" }
+    - { label: "Spotify launches", value: 2008, emoji: "🟢" }
+    - { label: "Elbphilharmonie opens", value: 2017, emoji: "🏛" }

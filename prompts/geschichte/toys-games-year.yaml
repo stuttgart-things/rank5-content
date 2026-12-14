@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: toys-games-year
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Seit wann gibt es …? (Spielzeug & Spiele)"
+  goal: "Ältestes zuerst"
+  unit: "Jahr"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Monopoly", value: 1935, emoji: "🎩" }
+    - { label: "LEGO-Stein (heutige Form)", value: 1958, emoji: "🧱" }
+    - { label: "Barbie", value: 1959, emoji: "👱‍♀️" }
+    - { label: "UNO (Kartenspiel)", value: 1971, emoji: "🃏" }
+    - { label: "Playmobil", value: 1974, emoji: "🧸" }
+    - { label: "Pac-Man", value: 1980, emoji: "🟡" }
+    - { label: "Tetris", value: 1984, emoji: "🧩" }
+    - { label: "Super Mario Bros.", value: 1985, emoji: "🍄" }
+    - { label: "Game Boy", value: 1989, emoji: "🎮" }
+    - { label: "PlayStation", value: 1994, emoji: "🕹️" }
+    - { label: "Die Siedler von Catan", value: 1995, emoji: "🐑" }
+    - { label: "Tamagotchi", value: 1996, emoji: "🥚" }
+    - { label: "Nintendo Wii", value: 2006, emoji: "📺" }
+    - { label: "Nintendo Switch", value: 2017, emoji: "🔴" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: toys-games-year-en
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Since when does it exist? (toys & games)"
+  goal: "Oldest first"
+  unit: "year"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Monopoly", value: 1935, emoji: "🎩" }
+    - { label: "LEGO brick (modern form)", value: 1958, emoji: "🧱" }
+    - { label: "Barbie", value: 1959, emoji: "👱‍♀️" }
+    - { label: "UNO (card game)", value: 1971, emoji: "🃏" }
+    - { label: "Playmobil", value: 1974, emoji: "🧸" }
+    - { label: "Pac-Man", value: 1980, emoji: "🟡" }
+    - { label: "Tetris", value: 1984, emoji: "🧩" }
+    - { label: "Super Mario Bros.", value: 1985, emoji: "🍄" }
+    - { label: "Game Boy", value: 1989, emoji: "🎮" }
+    - { label: "PlayStation", value: 1994, emoji: "🕹️" }
+    - { label: "Catan (Settlers of Catan)", value: 1995, emoji: "🐑" }
+    - { label: "Tamagotchi", value: 1996, emoji: "🥚" }
+    - { label: "Nintendo Wii", value: 2006, emoji: "📺" }
+    - { label: "Nintendo Switch", value: 2017, emoji: "🔴" }

@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: equipment-height
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie hoch ist das? (offizielles Regelmaß)"
+  goal: "Höchste zuerst"
+  unit: "cm"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Turmspringen: 10-m-Turm", value: 1000, emoji: "🤿" }
+    - { label: "Basketballkorb", value: 305, emoji: "🏀" }
+    - { label: "3-m-Sprungbrett", value: 300, emoji: "🏊" }
+    - { label: "Fußballtor (Oberkante)", value: 244, emoji: "⚽" }
+    - { label: "Volleyballnetz (Männer)", value: 243, emoji: "🏐" }
+    - { label: "Volleyballnetz (Frauen)", value: 224, emoji: "🏐" }
+    - { label: "Handballtor (Oberkante)", value: 200, emoji: "🤾" }
+    - { label: "Dartscheibe (Mitte des Bullseye)", value: 173, emoji: "🎯" }
+    - { label: "Badmintonnetz (Mitte)", value: 152, emoji: "🏸" }
+    - { label: "Eishockeytor (Oberkante)", value: 122, emoji: "🏒" }
+    - { label: "Tennisnetz (Mitte)", value: 91, emoji: "🎾" }
+    - { label: "Tischtennisplatte", value: 76, emoji: "🏓" }
+    - { label: "Tischtennisnetz", value: 15.25, emoji: "🏓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: equipment-height-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How high is it? (official regulation)"
+  goal: "Highest first"
+  unit: "cm"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Diving: 10 m platform", value: 1000, emoji: "🤿" }
+    - { label: "Basketball hoop", value: 305, emoji: "🏀" }
+    - { label: "3 m springboard", value: 300, emoji: "🏊" }
+    - { label: "Football (soccer) goal (crossbar)", value: 244, emoji: "⚽" }
+    - { label: "Volleyball net (men)", value: 243, emoji: "🏐" }
+    - { label: "Volleyball net (women)", value: 224, emoji: "🏐" }
+    - { label: "Handball goal (crossbar)", value: 200, emoji: "🤾" }
+    - { label: "Dartboard (centre of bullseye)", value: 173, emoji: "🎯" }
+    - { label: "Badminton net (centre)", value: 152, emoji: "🏸" }
+    - { label: "Ice hockey goal (crossbar)", value: 122, emoji: "🏒" }
+    - { label: "Tennis net (centre)", value: 91, emoji: "🎾" }
+    - { label: "Table tennis table", value: 76, emoji: "🏓" }
+    - { label: "Table tennis net", value: 15.25, emoji: "🏓" }

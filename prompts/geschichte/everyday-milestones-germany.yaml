@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: everyday-milestones-germany
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Seit wann gibt es das in Deutschland?"
+  goal: "Frühestes zuerst"
+  unit: "Jahr"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Frauenwahlrecht", value: 1918, emoji: "🗳️" }
+    - { label: "Erste Autobahn (Köln–Bonn)", value: 1932, emoji: "🛣️" }
+    - { label: "D-Mark", value: 1948, emoji: "💵" }
+    - { label: "Farbfernsehen", value: 1967, emoji: "📺" }
+    - { label: "Sommerzeit (Wiedereinführung)", value: 1980, emoji: "🕐" }
+    - { label: "Fünfstellige Postleitzahlen", value: 1993, emoji: "📮" }
+    - { label: "Euro-Bargeld", value: 2002, emoji: "💶" }
+    - { label: "Pfand auf Einwegflaschen", value: 2003, emoji: "♻️" }
+    - { label: "Personalausweis im Scheckkartenformat mit Chip", value: 2010, emoji: "🪪" }
+    - { label: "Wehrpflicht ausgesetzt", value: 2011, emoji: "🪖" }
+    - { label: "Gesetzlicher Mindestlohn", value: 2015, emoji: "💰" }
+    - { label: "Ehe für alle", value: 2017, emoji: "💍" }
+    - { label: "Deutschlandticket", value: 2023, emoji: "🎫" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: everyday-milestones-germany-en
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Since when has Germany had this?"
+  goal: "Earliest first"
+  unit: "year"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Women's suffrage", value: 1918, emoji: "🗳️" }
+    - { label: "First Autobahn (Cologne–Bonn)", value: 1932, emoji: "🛣️" }
+    - { label: "Deutsche Mark", value: 1948, emoji: "💵" }
+    - { label: "Colour television", value: 1967, emoji: "📺" }
+    - { label: "Daylight saving time (reintroduced)", value: 1980, emoji: "🕐" }
+    - { label: "Five-digit postcodes", value: 1993, emoji: "📮" }
+    - { label: "Euro cash", value: 2002, emoji: "💶" }
+    - { label: "Deposit on single-use bottles", value: 2003, emoji: "♻️" }
+    - { label: "Credit-card-sized ID card with chip", value: 2010, emoji: "🪪" }
+    - { label: "Conscription suspended", value: 2011, emoji: "🪖" }
+    - { label: "Statutory minimum wage", value: 2015, emoji: "💰" }
+    - { label: "Same-sex marriage", value: 2017, emoji: "💍" }
+    - { label: "Deutschlandticket (€49 public transport pass)", value: 2023, emoji: "🎫" }

@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: christmas-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Weihnachtsfilmen"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Ist das Leben nicht schön?", value: 1946, emoji: "🔔" }
+    - { label: "Drei Haselnüsse für Aschenbrödel", value: 1973, emoji: "🌰" }
+    - { label: "Der kleine Lord", value: 1980, emoji: "🎩" }
+    - { label: "Gremlins – Kleine Monster", value: 1984, emoji: "👹" }
+    - { label: "Stirb langsam", value: 1988, emoji: "💥" }
+    - { label: "Schöne Bescherung", value: 1989, emoji: "🎄" }
+    - { label: "Kevin – Allein zu Haus", value: 1990, emoji: "🏠" }
+    - { label: "Kevin – Allein in New York", value: 1992, emoji: "🗽" }
+    - { label: "Nightmare Before Christmas", value: 1993, emoji: "🎃" }
+    - { label: "Santa Clause – Eine schöne Bescherung", value: 1994, emoji: "🎅" }
+    - { label: "Der Grinch (mit Jim Carrey)", value: 2000, emoji: "💚" }
+    - { label: "Tatsächlich… Liebe", value: 2003, emoji: "❤️" }
+    - { label: "Der Polarexpress", value: 2004, emoji: "🚂" }
+    - { label: "Liebe braucht keine Ferien", value: 2006, emoji: "🏡" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: christmas-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of Christmas films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "It's a Wonderful Life", value: 1946, emoji: "🔔" }
+    - { label: "Three Wishes for Cinderella", value: 1973, emoji: "🌰" }
+    - { label: "Little Lord Fauntleroy", value: 1980, emoji: "🎩" }
+    - { label: "Gremlins", value: 1984, emoji: "👹" }
+    - { label: "Die Hard", value: 1988, emoji: "💥" }
+    - { label: "National Lampoon's Christmas Vacation", value: 1989, emoji: "🎄" }
+    - { label: "Home Alone", value: 1990, emoji: "🏠" }
+    - { label: "Home Alone 2: Lost in New York", value: 1992, emoji: "🗽" }
+    - { label: "The Nightmare Before Christmas", value: 1993, emoji: "🎃" }
+    - { label: "The Santa Clause", value: 1994, emoji: "🎅" }
+    - { label: "How the Grinch Stole Christmas (Jim Carrey)", value: 2000, emoji: "💚" }
+    - { label: "Love Actually", value: 2003, emoji: "❤️" }
+    - { label: "The Polar Express", value: 2004, emoji: "🚂" }
+    - { label: "The Holiday", value: 2006, emoji: "🏡" }

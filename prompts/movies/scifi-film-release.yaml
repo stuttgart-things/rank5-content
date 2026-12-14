@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: scifi-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Science-Fiction-Filmen"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "2001: Odyssee im Weltraum", value: 1968, emoji: "🛰️" }
+    - { label: "Unheimliche Begegnung der dritten Art", value: 1977, emoji: "🛸" }
+    - { label: "Alien", value: 1979, emoji: "👾" }
+    - { label: "E.T. – Der Außerirdische", value: 1982, emoji: "👽" }
+    - { label: "Terminator", value: 1984, emoji: "🤖" }
+    - { label: "Zurück in die Zukunft", value: 1985, emoji: "⏰" }
+    - { label: "Terminator 2 – Tag der Abrechnung", value: 1991, emoji: "🦾" }
+    - { label: "Independence Day", value: 1996, emoji: "🇺🇸" }
+    - { label: "Men in Black", value: 1997, emoji: "🕶️" }
+    - { label: "Matrix", value: 1999, emoji: "💊" }
+    - { label: "Avatar – Aufbruch nach Pandora", value: 2009, emoji: "🔵" }
+    - { label: "Inception", value: 2010, emoji: "🌀" }
+    - { label: "Interstellar", value: 2014, emoji: "🪐" }
+    - { label: "Der Marsianer", value: 2015, emoji: "🥔" }
+    - { label: "Dune", value: 2021, emoji: "🏜️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: scifi-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of science fiction films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "2001: A Space Odyssey", value: 1968, emoji: "🛰️" }
+    - { label: "Close Encounters of the Third Kind", value: 1977, emoji: "🛸" }
+    - { label: "Alien", value: 1979, emoji: "👾" }
+    - { label: "E.T. the Extra-Terrestrial", value: 1982, emoji: "👽" }
+    - { label: "The Terminator", value: 1984, emoji: "🤖" }
+    - { label: "Back to the Future", value: 1985, emoji: "⏰" }
+    - { label: "Terminator 2: Judgment Day", value: 1991, emoji: "🦾" }
+    - { label: "Independence Day", value: 1996, emoji: "🇺🇸" }
+    - { label: "Men in Black", value: 1997, emoji: "🕶️" }
+    - { label: "The Matrix", value: 1999, emoji: "💊" }
+    - { label: "Avatar", value: 2009, emoji: "🔵" }
+    - { label: "Inception", value: 2010, emoji: "🌀" }
+    - { label: "Interstellar", value: 2014, emoji: "🪐" }
+    - { label: "The Martian", value: 2015, emoji: "🥔" }
+    - { label: "Dune", value: 2021, emoji: "🏜️" }

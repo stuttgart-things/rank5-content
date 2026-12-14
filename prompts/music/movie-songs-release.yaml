@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: movie-songs-release
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Filmsongs"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Over the Rainbow (Der Zauberer von Oz)", value: 1939, emoji: "🌈" }
+    - { label: "Moon River (Frühstück bei Tiffany)", value: 1961, emoji: "🌙" }
+    - { label: "Goldfinger (James Bond)", value: 1964, emoji: "🥇" }
+    - { label: "Stayin' Alive (Saturday Night Fever)", value: 1977, emoji: "🕺" }
+    - { label: "Eye of the Tiger (Rocky III)", value: 1982, emoji: "🐯" }
+    - { label: "Flashdance... What a Feeling (Flashdance)", value: 1983, emoji: "💃" }
+    - { label: "Ghostbusters (Ghostbusters)", value: 1984, emoji: "👻" }
+    - { label: "Take My Breath Away (Top Gun)", value: 1986, emoji: "✈" }
+    - { label: "(I've Had) The Time of My Life (Dirty Dancing)", value: 1987, emoji: "💃" }
+    - { label: "(Everything I Do) I Do It for You (Robin Hood)", value: 1991, emoji: "🏹" }
+    - { label: "Can You Feel the Love Tonight (Der König der Löwen)", value: 1994, emoji: "🦁" }
+    - { label: "Lose Yourself (8 Mile)", value: 2002, emoji: "🎤" }
+    - { label: "Skyfall (James Bond)", value: 2012, emoji: "🔫" }
+    - { label: "Let It Go (Die Eiskönigin)", value: 2013, emoji: "❄" }
+    - { label: "See You Again (Fast & Furious 7)", value: 2015, emoji: "🚗" }
+    - { label: "Shallow (A Star Is Born)", value: 2018, emoji: "⭐" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: movie-songs-release-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of movie songs"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Over the Rainbow (The Wizard of Oz)", value: 1939, emoji: "🌈" }
+    - { label: "Moon River (Breakfast at Tiffany's)", value: 1961, emoji: "🌙" }
+    - { label: "Goldfinger (James Bond)", value: 1964, emoji: "🥇" }
+    - { label: "Stayin' Alive (Saturday Night Fever)", value: 1977, emoji: "🕺" }
+    - { label: "Eye of the Tiger (Rocky III)", value: 1982, emoji: "🐯" }
+    - { label: "Flashdance... What a Feeling (Flashdance)", value: 1983, emoji: "💃" }
+    - { label: "Ghostbusters (Ghostbusters)", value: 1984, emoji: "👻" }
+    - { label: "Take My Breath Away (Top Gun)", value: 1986, emoji: "✈" }
+    - { label: "(I've Had) The Time of My Life (Dirty Dancing)", value: 1987, emoji: "💃" }
+    - { label: "(Everything I Do) I Do It for You (Robin Hood)", value: 1991, emoji: "🏹" }
+    - { label: "Can You Feel the Love Tonight (The Lion King)", value: 1994, emoji: "🦁" }
+    - { label: "Lose Yourself (8 Mile)", value: 2002, emoji: "🎤" }
+    - { label: "Skyfall (James Bond)", value: 2012, emoji: "🔫" }
+    - { label: "Let It Go (Frozen)", value: 2013, emoji: "❄" }
+    - { label: "See You Again (Fast & Furious 7)", value: 2015, emoji: "🚗" }
+    - { label: "Shallow (A Star Is Born)", value: 2018, emoji: "⭐" }

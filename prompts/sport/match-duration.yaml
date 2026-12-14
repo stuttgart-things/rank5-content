@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: match-duration
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Reguläre Spielzeit (ohne Pausen)"
+  goal: "Längste zuerst"
+  unit: "min"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Fußball mit Verlängerung", value: 120, emoji: "⏱️" }
+    - { label: "Fußball", value: 90, emoji: "⚽" }
+    - { label: "Rugby", value: 80, emoji: "🏉" }
+    - { label: "Handball", value: 60, emoji: "🤾" }
+    - { label: "Eishockey", value: 60, emoji: "🏒" }
+    - { label: "American Football", value: 60, emoji: "🏈" }
+    - { label: "Basketball (NBA)", value: 48, emoji: "🏀" }
+    - { label: "Basketball (Bundesliga/FIBA)", value: 40, emoji: "⛹️" }
+    - { label: "Profi-Boxkampf über 12 Runden", value: 36, emoji: "🥊" }
+    - { label: "Wasserball", value: 32, emoji: "🤽" }
+    - { label: "Rugby Sevens", value: 14, emoji: "🏉" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: match-duration-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Regulation playing time (excluding breaks)"
+  goal: "Longest first"
+  unit: "min"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Football (soccer) with extra time", value: 120, emoji: "⏱️" }
+    - { label: "Football (soccer)", value: 90, emoji: "⚽" }
+    - { label: "Rugby union", value: 80, emoji: "🏉" }
+    - { label: "Handball", value: 60, emoji: "🤾" }
+    - { label: "Ice hockey", value: 60, emoji: "🏒" }
+    - { label: "American football", value: 60, emoji: "🏈" }
+    - { label: "Basketball (NBA)", value: 48, emoji: "🏀" }
+    - { label: "Basketball (FIBA/Europe)", value: 40, emoji: "⛹️" }
+    - { label: "12-round pro boxing match", value: 36, emoji: "🥊" }
+    - { label: "Water polo", value: 32, emoji: "🤽" }
+    - { label: "Rugby sevens", value: 14, emoji: "🏉" }

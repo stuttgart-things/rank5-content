@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: team-size
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Spieler pro Team gleichzeitig auf dem Feld"
+  goal: "Meiste zuerst"
+  unit: "Spieler"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Rugby", value: 15, emoji: "🏉" }
+    - { label: "Fußball", value: 11, emoji: "⚽" }
+    - { label: "American Football", value: 11, emoji: "🏈" }
+    - { label: "Feldhockey", value: 11, emoji: "🏑" }
+    - { label: "Baseball", value: 9, emoji: "⚾" }
+    - { label: "Handball", value: 7, emoji: "🤾" }
+    - { label: "Wasserball", value: 7, emoji: "🤽" }
+    - { label: "Eishockey", value: 6, emoji: "🏒" }
+    - { label: "Volleyball", value: 6, emoji: "🏐" }
+    - { label: "Basketball", value: 5, emoji: "🏀" }
+    - { label: "Curling", value: 4, emoji: "🥌" }
+    - { label: "Beachvolleyball", value: 2, emoji: "🏖️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: team-size-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Players per team on the field at once"
+  goal: "Most first"
+  unit: "players"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Rugby union", value: 15, emoji: "🏉" }
+    - { label: "Football (soccer)", value: 11, emoji: "⚽" }
+    - { label: "American football", value: 11, emoji: "🏈" }
+    - { label: "Field hockey", value: 11, emoji: "🏑" }
+    - { label: "Baseball", value: 9, emoji: "⚾" }
+    - { label: "Handball", value: 7, emoji: "🤾" }
+    - { label: "Water polo", value: 7, emoji: "🤽" }
+    - { label: "Ice hockey", value: 6, emoji: "🏒" }
+    - { label: "Volleyball", value: 6, emoji: "🏐" }
+    - { label: "Basketball", value: 5, emoji: "🏀" }
+    - { label: "Curling", value: 4, emoji: "🥌" }
+    - { label: "Beach volleyball", value: 2, emoji: "🏖️" }

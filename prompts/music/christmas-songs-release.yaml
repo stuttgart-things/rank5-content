@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: christmas-songs-release
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Weihnachtssongs"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "White Christmas (Bing Crosby)", value: 1942, emoji: "❄" }
+    - { label: "Rudolph the Red-Nosed Reindeer (Gene Autry)", value: 1949, emoji: "🦌" }
+    - { label: "Jingle Bell Rock (Bobby Helms)", value: 1957, emoji: "🔔" }
+    - { label: "Rockin' Around the Christmas Tree (Brenda Lee)", value: 1958, emoji: "🎄" }
+    - { label: "Feliz Navidad (José Feliciano)", value: 1970, emoji: "🎁" }
+    - { label: "Happy Xmas (War Is Over) (John Lennon)", value: 1971, emoji: "🕊" }
+    - { label: "Merry Xmas Everybody (Slade)", value: 1973, emoji: "🎅" }
+    - { label: "Wonderful Christmastime (Paul McCartney)", value: 1979, emoji: "✨" }
+    - { label: "Last Christmas (Wham!)", value: 1984, emoji: "💔" }
+    - { label: "Fairytale of New York (The Pogues)", value: 1987, emoji: "🗽" }
+    - { label: "All I Want for Christmas Is You (Mariah Carey)", value: 1994, emoji: "💝" }
+    - { label: "Wonderful Dream – Holidays Are Coming (Melanie Thornton)", value: 2001, emoji: "🚚" }
+    - { label: "Mistletoe (Justin Bieber)", value: 2011, emoji: "🌿" }
+    - { label: "Santa Tell Me (Ariana Grande)", value: 2014, emoji: "🤶" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: christmas-songs-release-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of Christmas songs"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "White Christmas (Bing Crosby)", value: 1942, emoji: "❄" }
+    - { label: "Rudolph the Red-Nosed Reindeer (Gene Autry)", value: 1949, emoji: "🦌" }
+    - { label: "Jingle Bell Rock (Bobby Helms)", value: 1957, emoji: "🔔" }
+    - { label: "Rockin' Around the Christmas Tree (Brenda Lee)", value: 1958, emoji: "🎄" }
+    - { label: "Feliz Navidad (José Feliciano)", value: 1970, emoji: "🎁" }
+    - { label: "Happy Xmas (War Is Over) (John Lennon)", value: 1971, emoji: "🕊" }
+    - { label: "Merry Xmas Everybody (Slade)", value: 1973, emoji: "🎅" }
+    - { label: "Wonderful Christmastime (Paul McCartney)", value: 1979, emoji: "✨" }
+    - { label: "Last Christmas (Wham!)", value: 1984, emoji: "💔" }
+    - { label: "Fairytale of New York (The Pogues)", value: 1987, emoji: "🗽" }
+    - { label: "All I Want for Christmas Is You (Mariah Carey)", value: 1994, emoji: "💝" }
+    - { label: "Wonderful Dream – Holidays Are Coming (Melanie Thornton)", value: 2001, emoji: "🚚" }
+    - { label: "Mistletoe (Justin Bieber)", value: 2011, emoji: "🌿" }
+    - { label: "Santa Tell Me (Ariana Grande)", value: 2014, emoji: "🤶" }

@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tv-series-seasons
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Anzahl Staffeln abgeschlossener Serien"
+  goal: "Meiste zuerst"
+  unit: "Staffeln"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Dallas (Original)", value: 14, emoji: "🤠" }
+    - { label: "The Big Bang Theory", value: 12, emoji: "🔬" }
+    - { label: "Two and a Half Men", value: 12, emoji: "🍸" }
+    - { label: "Eine schrecklich nette Familie", value: 11, emoji: "🛋️" }
+    - { label: "Friends", value: 10, emoji: "☕" }
+    - { label: "How I Met Your Mother", value: 9, emoji: "🍺" }
+    - { label: "King of Queens", value: 9, emoji: "🚚" }
+    - { label: "Game of Thrones", value: 8, emoji: "🐉" }
+    - { label: "Desperate Housewives", value: 8, emoji: "🏘️" }
+    - { label: "Mad Men", value: 7, emoji: "🚬" }
+    - { label: "Die Sopranos", value: 6, emoji: "🍝" }
+    - { label: "Lost", value: 6, emoji: "🏝️" }
+    - { label: "Breaking Bad", value: 5, emoji: "🧪" }
+    - { label: "Stranger Things", value: 5, emoji: "🚲" }
+    - { label: "Stromberg", value: 5, emoji: "📎" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tv-series-seasons-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Number of seasons of finished TV series"
+  goal: "Most first"
+  unit: "seasons"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Dallas (original)", value: 14, emoji: "🤠" }
+    - { label: "The Big Bang Theory", value: 12, emoji: "🔬" }
+    - { label: "Two and a Half Men", value: 12, emoji: "🍸" }
+    - { label: "Married… with Children", value: 11, emoji: "🛋️" }
+    - { label: "Friends", value: 10, emoji: "☕" }
+    - { label: "How I Met Your Mother", value: 9, emoji: "🍺" }
+    - { label: "The King of Queens", value: 9, emoji: "🚚" }
+    - { label: "Game of Thrones", value: 8, emoji: "🐉" }
+    - { label: "Desperate Housewives", value: 8, emoji: "🏘️" }
+    - { label: "Mad Men", value: 7, emoji: "🚬" }
+    - { label: "The Sopranos", value: 6, emoji: "🍝" }
+    - { label: "Lost", value: 6, emoji: "🏝️" }
+    - { label: "Breaking Bad", value: 5, emoji: "🧪" }
+    - { label: "Stranger Things", value: 5, emoji: "🚲" }
+    - { label: "Stromberg", value: 5, emoji: "📎" }

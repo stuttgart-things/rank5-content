@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: lakes-area
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fläche bekannter Seen"
+  goal: "Größter zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Kaspisches Meer", value: 371000, emoji: "🌊" }
+    - { label: "Oberer See (Lake Superior)", value: 82100, emoji: "🇺🇸" }
+    - { label: "Victoriasee", value: 68800, emoji: "🦛" }
+    - { label: "Baikalsee", value: 31500, emoji: "🇷🇺" }
+    - { label: "Ladogasee", value: 17700, emoji: "🧊" }
+    - { label: "Titicacasee", value: 8400, emoji: "🦙" }
+    - { label: "Genfer See", value: 580, emoji: "⛲" }
+    - { label: "Bodensee", value: 536, emoji: "⛵" }
+    - { label: "Gardasee", value: 370, emoji: "🍕" }
+    - { label: "Lago Maggiore", value: 212, emoji: "🏞️" }
+    - { label: "Müritz", value: 117, emoji: "🦆" }
+    - { label: "Chiemsee", value: 80, emoji: "🏰" }
+    - { label: "Starnberger See", value: 56, emoji: "🚣" }
+    - { label: "Ammersee", value: 47, emoji: "🦢" }
+    - { label: "Steinhuder Meer", value: 29, emoji: "🛶" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: lakes-area-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Area of well-known lakes"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Caspian Sea", value: 371000, emoji: "🌊" }
+    - { label: "Lake Superior", value: 82100, emoji: "🇺🇸" }
+    - { label: "Lake Victoria", value: 68800, emoji: "🦛" }
+    - { label: "Lake Baikal", value: 31500, emoji: "🇷🇺" }
+    - { label: "Lake Ladoga", value: 17700, emoji: "🧊" }
+    - { label: "Lake Titicaca", value: 8400, emoji: "🦙" }
+    - { label: "Lake Geneva", value: 580, emoji: "⛲" }
+    - { label: "Lake Constance", value: 536, emoji: "⛵" }
+    - { label: "Lake Garda", value: 370, emoji: "🍕" }
+    - { label: "Lake Maggiore", value: 212, emoji: "🏞️" }
+    - { label: "Müritz", value: 117, emoji: "🦆" }
+    - { label: "Chiemsee", value: 80, emoji: "🏰" }
+    - { label: "Lake Starnberg", value: 56, emoji: "🚣" }
+    - { label: "Ammersee", value: 47, emoji: "🦢" }
+    - { label: "Steinhuder Meer", value: 29, emoji: "🛶" }

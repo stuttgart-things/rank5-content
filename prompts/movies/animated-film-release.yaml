@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animated-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Zeichentrick- & Animationsfilmen (ohne Disney/Pixar)"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Asterix erobert Rom", value: 1976, emoji: "🛡️" }
+    - { label: "Das letzte Einhorn", value: 1982, emoji: "🦄" }
+    - { label: "Feivel, der Mauswanderer", value: 1986, emoji: "🐭" }
+    - { label: "In einem Land vor unserer Zeit", value: 1988, emoji: "🦕" }
+    - { label: "Werner – Beinhart!", value: 1990, emoji: "🏍️" }
+    - { label: "Chicken Run – Hennen rennen", value: 2000, emoji: "🐔" }
+    - { label: "Shrek – Der tollkühne Held", value: 2001, emoji: "🧅" }
+    - { label: "Ice Age", value: 2002, emoji: "🦣" }
+    - { label: "Madagascar", value: 2005, emoji: "🦁" }
+    - { label: "Die Simpsons – Der Film", value: 2007, emoji: "🍩" }
+    - { label: "Kung Fu Panda", value: 2008, emoji: "🐼" }
+    - { label: "Drachenzähmen leicht gemacht", value: 2010, emoji: "🐉" }
+    - { label: "Ich – Einfach unverbesserlich", value: 2010, emoji: "🍌" }
+    - { label: "Minions", value: 2015, emoji: "👓" }
+    - { label: "Der Super Mario Bros. Film", value: 2023, emoji: "🍄" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animated-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of animated films (not Disney/Pixar)"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Twelve Tasks of Asterix", value: 1976, emoji: "🛡️" }
+    - { label: "The Last Unicorn", value: 1982, emoji: "🦄" }
+    - { label: "An American Tail", value: 1986, emoji: "🐭" }
+    - { label: "The Land Before Time", value: 1988, emoji: "🦕" }
+    - { label: "Werner – Beinhart!", value: 1990, emoji: "🏍️" }
+    - { label: "Chicken Run", value: 2000, emoji: "🐔" }
+    - { label: "Shrek", value: 2001, emoji: "🧅" }
+    - { label: "Ice Age", value: 2002, emoji: "🦣" }
+    - { label: "Madagascar", value: 2005, emoji: "🦁" }
+    - { label: "The Simpsons Movie", value: 2007, emoji: "🍩" }
+    - { label: "Kung Fu Panda", value: 2008, emoji: "🐼" }
+    - { label: "How to Train Your Dragon", value: 2010, emoji: "🐉" }
+    - { label: "Despicable Me", value: 2010, emoji: "🍌" }
+    - { label: "Minions", value: 2015, emoji: "👓" }
+    - { label: "The Super Mario Bros. Movie", value: 2023, emoji: "🍄" }

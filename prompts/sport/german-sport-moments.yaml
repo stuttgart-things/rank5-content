@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-sport-moments
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Große deutsche Sportmomente: In welchem Jahr war das?"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Boris Becker gewinnt mit 17 Wimbledon", value: 1985, emoji: "🎾" }
+    - { label: "Steffi Graf holt den „Golden Slam“", value: 1988, emoji: "🎾" }
+    - { label: "Michael Schumachers erster Formel-1-Titel", value: 1994, emoji: "🏎️" }
+    - { label: "Bierhoffs Golden Goal: Deutschland Europameister", value: 1996, emoji: "⚽" }
+    - { label: "Jan Ullrich gewinnt die Tour de France", value: 1997, emoji: "🚴" }
+    - { label: "DFB-Frauen erstmals Weltmeisterinnen", value: 2003, emoji: "⚽" }
+    - { label: "Handball-Wintermärchen: Weltmeister im eigenen Land", value: 2007, emoji: "🤾" }
+    - { label: "Sebastian Vettels erster Formel-1-Titel", value: 2010, emoji: "🏎️" }
+    - { label: "Dirk Nowitzki wird NBA-Champion", value: 2011, emoji: "🏀" }
+    - { label: "Champions-League-Finale Bayern gegen Dortmund in Wembley", value: 2013, emoji: "🏆" }
+    - { label: "Nico Rosberg wird Formel-1-Weltmeister", value: 2016, emoji: "🏎️" }
+    - { label: "Angelique Kerber gewinnt Wimbledon", value: 2018, emoji: "🎾" }
+    - { label: "Bayer Leverkusen ungeschlagen Deutscher Meister", value: 2024, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-sport-moments-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Great German sporting moments: which year was it?"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Boris Becker wins Wimbledon aged 17", value: 1985, emoji: "🎾" }
+    - { label: "Steffi Graf wins the “Golden Slam”", value: 1988, emoji: "🎾" }
+    - { label: "Michael Schumacher's first F1 title", value: 1994, emoji: "🏎️" }
+    - { label: "Bierhoff's golden goal: Germany win the Euros", value: 1996, emoji: "⚽" }
+    - { label: "Jan Ullrich wins the Tour de France", value: 1997, emoji: "🚴" }
+    - { label: "Germany women win their first World Cup", value: 2003, emoji: "⚽" }
+    - { label: "Germany win the handball World Cup at home", value: 2007, emoji: "🤾" }
+    - { label: "Sebastian Vettel's first F1 title", value: 2010, emoji: "🏎️" }
+    - { label: "Dirk Nowitzki becomes NBA champion", value: 2011, emoji: "🏀" }
+    - { label: "Champions League final Bayern vs Dortmund at Wembley", value: 2013, emoji: "🏆" }
+    - { label: "Nico Rosberg becomes F1 world champion", value: 2016, emoji: "🏎️" }
+    - { label: "Angelique Kerber wins Wimbledon", value: 2018, emoji: "🎾" }
+    - { label: "Bayer Leverkusen win the Bundesliga unbeaten", value: 2024, emoji: "⚽" }

@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: eurovision-winners
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Jahr des ESC-Siegs"
+  goal: "Frühester Sieg zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Poupée de cire, poupée de son (France Gall)", value: 1965, emoji: "🇱🇺" }
+    - { label: "Merci, Chérie (Udo Jürgens)", value: 1966, emoji: "🇦🇹" }
+    - { label: "Après toi (Vicky Leandros)", value: 1972, emoji: "🇱🇺" }
+    - { label: "Waterloo (ABBA)", value: 1974, emoji: "🇸🇪" }
+    - { label: "Ein bisschen Frieden (Nicole)", value: 1982, emoji: "🇩🇪" }
+    - { label: "Ne partez pas sans moi (Céline Dion)", value: 1988, emoji: "🇨🇭" }
+    - { label: "Diva (Dana International)", value: 1998, emoji: "🇮🇱" }
+    - { label: "Wild Dances (Ruslana)", value: 2004, emoji: "🇺🇦" }
+    - { label: "Hard Rock Hallelujah (Lordi)", value: 2006, emoji: "🇫🇮" }
+    - { label: "Satellite (Lena)", value: 2010, emoji: "🇩🇪" }
+    - { label: "Euphoria (Loreen)", value: 2012, emoji: "🇸🇪" }
+    - { label: "Rise Like a Phoenix (Conchita Wurst)", value: 2014, emoji: "🇦🇹" }
+    - { label: "Zitti e buoni (Måneskin)", value: 2021, emoji: "🇮🇹" }
+    - { label: "Tattoo (Loreen)", value: 2023, emoji: "🇸🇪" }
+    - { label: "The Code (Nemo)", value: 2024, emoji: "🇨🇭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: eurovision-winners-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year of the Eurovision win"
+  goal: "Earliest win first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Poupée de cire, poupée de son (France Gall)", value: 1965, emoji: "🇱🇺" }
+    - { label: "Merci, Chérie (Udo Jürgens)", value: 1966, emoji: "🇦🇹" }
+    - { label: "Après toi (Vicky Leandros)", value: 1972, emoji: "🇱🇺" }
+    - { label: "Waterloo (ABBA)", value: 1974, emoji: "🇸🇪" }
+    - { label: "Ein bisschen Frieden (Nicole)", value: 1982, emoji: "🇩🇪" }
+    - { label: "Ne partez pas sans moi (Céline Dion)", value: 1988, emoji: "🇨🇭" }
+    - { label: "Diva (Dana International)", value: 1998, emoji: "🇮🇱" }
+    - { label: "Wild Dances (Ruslana)", value: 2004, emoji: "🇺🇦" }
+    - { label: "Hard Rock Hallelujah (Lordi)", value: 2006, emoji: "🇫🇮" }
+    - { label: "Satellite (Lena)", value: 2010, emoji: "🇩🇪" }
+    - { label: "Euphoria (Loreen)", value: 2012, emoji: "🇸🇪" }
+    - { label: "Rise Like a Phoenix (Conchita Wurst)", value: 2014, emoji: "🇦🇹" }
+    - { label: "Zitti e buoni (Måneskin)", value: 2021, emoji: "🇮🇹" }
+    - { label: "Tattoo (Loreen)", value: 2023, emoji: "🇸🇪" }
+    - { label: "The Code (Nemo)", value: 2024, emoji: "🇨🇭" }

@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: islands-area
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fläche bekannter Inseln"
+  goal: "Größte zuerst"
+  unit: "km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Grönland", value: 2166000, emoji: "🧊" }
+    - { label: "Borneo", value: 743000, emoji: "🦧" }
+    - { label: "Madagaskar", value: 587000, emoji: "🐒" }
+    - { label: "Großbritannien", value: 209000, emoji: "🇬🇧" }
+    - { label: "Island", value: 103000, emoji: "🌋" }
+    - { label: "Irland", value: 84400, emoji: "☘️" }
+    - { label: "Sizilien", value: 25700, emoji: "🍋" }
+    - { label: "Sardinien", value: 24100, emoji: "🏖️" }
+    - { label: "Zypern", value: 9250, emoji: "🇨🇾" }
+    - { label: "Korsika", value: 8680, emoji: "⛰️" }
+    - { label: "Kreta", value: 8340, emoji: "🏛️" }
+    - { label: "Mallorca", value: 3640, emoji: "🌞" }
+    - { label: "Teneriffa", value: 2030, emoji: "🌋" }
+    - { label: "Gran Canaria", value: 1560, emoji: "🏝️" }
+    - { label: "Rügen", value: 926, emoji: "🪨" }
+    - { label: "Sylt", value: 99, emoji: "🌊" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: islands-area-en
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Area of well-known islands"
+  goal: "Largest first"
+  unit: "km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Greenland", value: 2166000, emoji: "🧊" }
+    - { label: "Borneo", value: 743000, emoji: "🦧" }
+    - { label: "Madagascar", value: 587000, emoji: "🐒" }
+    - { label: "Great Britain", value: 209000, emoji: "🇬🇧" }
+    - { label: "Iceland", value: 103000, emoji: "🌋" }
+    - { label: "Ireland", value: 84400, emoji: "☘️" }
+    - { label: "Sicily", value: 25700, emoji: "🍋" }
+    - { label: "Sardinia", value: 24100, emoji: "🏖️" }
+    - { label: "Cyprus", value: 9250, emoji: "🇨🇾" }
+    - { label: "Corsica", value: 8680, emoji: "⛰️" }
+    - { label: "Crete", value: 8340, emoji: "🏛️" }
+    - { label: "Mallorca", value: 3640, emoji: "🌞" }
+    - { label: "Tenerife", value: 2030, emoji: "🌋" }
+    - { label: "Gran Canaria", value: 1560, emoji: "🏝️" }
+    - { label: "Rügen", value: 926, emoji: "🪨" }
+    - { label: "Sylt", value: 99, emoji: "🌊" }

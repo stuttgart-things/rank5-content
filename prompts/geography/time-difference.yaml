@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: time-difference
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Zeitverschiebung zu Deutschland (im Januar)"
+  goal: "Am weitesten zurück zuerst"
+  unit: "Std."
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Honolulu", value: -11, emoji: "🌺" }
+    - { label: "Los Angeles", value: -9, emoji: "🌴" }
+    - { label: "Mexiko-Stadt", value: -7, emoji: "🇲🇽" }
+    - { label: "New York", value: -6, emoji: "🗽" }
+    - { label: "Rio de Janeiro", value: -4, emoji: "🇧🇷" }
+    - { label: "London", value: -1, emoji: "🇬🇧" }
+    - { label: "Moskau", value: 2, emoji: "🇷🇺" }
+    - { label: "Dubai", value: 3, emoji: "🇦🇪" }
+    - { label: "Neu-Delhi", value: 4.5, emoji: "🇮🇳" }
+    - { label: "Bangkok", value: 6, emoji: "🇹🇭" }
+    - { label: "Peking", value: 7, emoji: "🇨🇳" }
+    - { label: "Tokio", value: 8, emoji: "🇯🇵" }
+    - { label: "Sydney", value: 10, emoji: "🇦🇺" }
+    - { label: "Auckland", value: 12, emoji: "🇳🇿" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: time-difference-en
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Time difference to Germany (in January)"
+  goal: "Furthest behind first"
+  unit: "h"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Honolulu", value: -11, emoji: "🌺" }
+    - { label: "Los Angeles", value: -9, emoji: "🌴" }
+    - { label: "Mexico City", value: -7, emoji: "🇲🇽" }
+    - { label: "New York", value: -6, emoji: "🗽" }
+    - { label: "Rio de Janeiro", value: -4, emoji: "🇧🇷" }
+    - { label: "London", value: -1, emoji: "🇬🇧" }
+    - { label: "Moscow", value: 2, emoji: "🇷🇺" }
+    - { label: "Dubai", value: 3, emoji: "🇦🇪" }
+    - { label: "New Delhi", value: 4.5, emoji: "🇮🇳" }
+    - { label: "Bangkok", value: 6, emoji: "🇹🇭" }
+    - { label: "Beijing", value: 7, emoji: "🇨🇳" }
+    - { label: "Tokyo", value: 8, emoji: "🇯🇵" }
+    - { label: "Sydney", value: 10, emoji: "🇦🇺" }
+    - { label: "Auckland", value: 12, emoji: "🇳🇿" }

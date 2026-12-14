@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: music-legends-death-year
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Todesjahr von Musiklegenden"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Jimi Hendrix", value: 1970, emoji: "🎸" }
+    - { label: "Jim Morrison (The Doors)", value: 1971, emoji: "🚪" }
+    - { label: "Elvis Presley", value: 1977, emoji: "🕺" }
+    - { label: "John Lennon", value: 1980, emoji: "🕊" }
+    - { label: "Bob Marley", value: 1981, emoji: "🇯🇲" }
+    - { label: "Freddie Mercury", value: 1991, emoji: "👑" }
+    - { label: "Kurt Cobain", value: 1994, emoji: "🎸" }
+    - { label: "Falco", value: 1998, emoji: "🎹" }
+    - { label: "Johnny Cash", value: 2003, emoji: "🖤" }
+    - { label: "Michael Jackson", value: 2009, emoji: "🧤" }
+    - { label: "Amy Winehouse", value: 2011, emoji: "🍷" }
+    - { label: "Whitney Houston", value: 2012, emoji: "🎤" }
+    - { label: "Udo Jürgens", value: 2014, emoji: "🎹" }
+    - { label: "David Bowie", value: 2016, emoji: "⚡" }
+    - { label: "Avicii", value: 2018, emoji: "🎧" }
+    - { label: "Tina Turner", value: 2023, emoji: "💃" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: music-legends-death-year-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year music legends died"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Jimi Hendrix", value: 1970, emoji: "🎸" }
+    - { label: "Jim Morrison (The Doors)", value: 1971, emoji: "🚪" }
+    - { label: "Elvis Presley", value: 1977, emoji: "🕺" }
+    - { label: "John Lennon", value: 1980, emoji: "🕊" }
+    - { label: "Bob Marley", value: 1981, emoji: "🇯🇲" }
+    - { label: "Freddie Mercury", value: 1991, emoji: "👑" }
+    - { label: "Kurt Cobain", value: 1994, emoji: "🎸" }
+    - { label: "Falco", value: 1998, emoji: "🎹" }
+    - { label: "Johnny Cash", value: 2003, emoji: "🖤" }
+    - { label: "Michael Jackson", value: 2009, emoji: "🧤" }
+    - { label: "Amy Winehouse", value: 2011, emoji: "🍷" }
+    - { label: "Whitney Houston", value: 2012, emoji: "🎤" }
+    - { label: "Udo Jürgens", value: 2014, emoji: "🎹" }
+    - { label: "David Bowie", value: 2016, emoji: "⚡" }
+    - { label: "Avicii", value: 2018, emoji: "🎧" }
+    - { label: "Tina Turner", value: 2023, emoji: "💃" }

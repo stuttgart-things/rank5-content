@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fantasy-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Fantasy-Filmen"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Der Zauberer von Oz", value: 1939, emoji: "🌈" }
+    - { label: "Conan der Barbar", value: 1982, emoji: "⚔️" }
+    - { label: "Die Reise ins Labyrinth", value: 1986, emoji: "🌀" }
+    - { label: "Willow", value: 1988, emoji: "🧙" }
+    - { label: "Edward mit den Scherenhänden", value: 1990, emoji: "✂️" }
+    - { label: "Die Mumie", value: 1999, emoji: "🏺" }
+    - { label: "Harry Potter und der Stein der Weisen", value: 2001, emoji: "⚡" }
+    - { label: "Der Herr der Ringe: Die Gefährten", value: 2001, emoji: "💍" }
+    - { label: "Fluch der Karibik", value: 2003, emoji: "🏴‍☠️" }
+    - { label: "Harry Potter und der Gefangene von Askaban", value: 2004, emoji: "🦌" }
+    - { label: "Die Chroniken von Narnia: Der König von Narnia", value: 2005, emoji: "🦁" }
+    - { label: "Twilight – Biss zum Morgengrauen", value: 2008, emoji: "🧛" }
+    - { label: "Harry Potter und die Heiligtümer des Todes – Teil 2", value: 2011, emoji: "🪄" }
+    - { label: "Der Hobbit: Eine unerwartete Reise", value: 2012, emoji: "🏔️" }
+    - { label: "Phantastische Tierwesen und wo sie zu finden sind", value: 2016, emoji: "🧳" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fantasy-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of fantasy films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Wizard of Oz", value: 1939, emoji: "🌈" }
+    - { label: "Conan the Barbarian", value: 1982, emoji: "⚔️" }
+    - { label: "Labyrinth", value: 1986, emoji: "🌀" }
+    - { label: "Willow", value: 1988, emoji: "🧙" }
+    - { label: "Edward Scissorhands", value: 1990, emoji: "✂️" }
+    - { label: "The Mummy", value: 1999, emoji: "🏺" }
+    - { label: "Harry Potter and the Philosopher's Stone", value: 2001, emoji: "⚡" }
+    - { label: "The Lord of the Rings: The Fellowship of the Ring", value: 2001, emoji: "💍" }
+    - { label: "Pirates of the Caribbean: The Curse of the Black Pearl", value: 2003, emoji: "🏴‍☠️" }
+    - { label: "Harry Potter and the Prisoner of Azkaban", value: 2004, emoji: "🦌" }
+    - { label: "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe", value: 2005, emoji: "🦁" }
+    - { label: "Twilight", value: 2008, emoji: "🧛" }
+    - { label: "Harry Potter and the Deathly Hallows – Part 2", value: 2011, emoji: "🪄" }
+    - { label: "The Hobbit: An Unexpected Journey", value: 2012, emoji: "🏔️" }
+    - { label: "Fantastic Beasts and Where to Find Them", value: 2016, emoji: "🧳" }

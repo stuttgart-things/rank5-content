@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: how-many
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie viele sind es?"
+  goal: "Meiste zuerst"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Minuten an einem Tag", value: 1440, emoji: "⏰" }
+    - { label: "Tage in einem Schaltjahr", value: 366, emoji: "📅" }
+    - { label: "Knochen eines Erwachsenen", value: 206, emoji: "🦴" }
+    - { label: "Tasten eines Klaviers", value: 88, emoji: "🎹" }
+    - { label: "Felder auf einem Schachbrett", value: 64, emoji: "♟️" }
+    - { label: "Karten im Pokerblatt (ohne Joker)", value: 52, emoji: "🃏" }
+    - { label: "Chromosomen des Menschen", value: 46, emoji: "🧬" }
+    - { label: "Zähne eines Erwachsenen (mit Weisheitszähnen)", value: 32, emoji: "😁" }
+    - { label: "Buchstaben im Alphabet (ohne Umlaute & ß)", value: 26, emoji: "🔤" }
+    - { label: "Augen eines Würfels (Summe aller Seiten)", value: 21, emoji: "🎲" }
+    - { label: "Milchzähne eines Kindes", value: 20, emoji: "🦷" }
+    - { label: "Bundesländer in Deutschland", value: 16, emoji: "🇩🇪" }
+    - { label: "Sterne auf der Europaflagge", value: 12, emoji: "🇪🇺" }
+    - { label: "Beine einer Spinne", value: 8, emoji: "🕷️" }
+    - { label: "Saiten einer Gitarre", value: 6, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: how-many-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How many are there?"
+  goal: "Most first"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Minutes in a day", value: 1440, emoji: "⏰" }
+    - { label: "Days in a leap year", value: 366, emoji: "📅" }
+    - { label: "Bones in an adult", value: 206, emoji: "🦴" }
+    - { label: "Keys on a piano", value: 88, emoji: "🎹" }
+    - { label: "Squares on a chessboard", value: 64, emoji: "♟️" }
+    - { label: "Cards in a poker deck (no jokers)", value: 52, emoji: "🃏" }
+    - { label: "Human chromosomes", value: 46, emoji: "🧬" }
+    - { label: "Adult teeth (incl. wisdom teeth)", value: 32, emoji: "😁" }
+    - { label: "Letters in the English alphabet", value: 26, emoji: "🔤" }
+    - { label: "Pips on a die (all sides added up)", value: 21, emoji: "🎲" }
+    - { label: "Baby teeth of a child", value: 20, emoji: "🦷" }
+    - { label: "German federal states", value: 16, emoji: "🇩🇪" }
+    - { label: "Stars on the European flag", value: 12, emoji: "🇪🇺" }
+    - { label: "Legs of a spider", value: 8, emoji: "🕷️" }
+    - { label: "Strings on a guitar", value: 6, emoji: "🎸" }

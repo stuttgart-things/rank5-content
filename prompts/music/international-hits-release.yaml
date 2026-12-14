@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: international-hits-release
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr internationaler Hits"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Yesterday (The Beatles)", value: 1965, emoji: "🎸" }
+    - { label: "Hey Jude (The Beatles)", value: 1968, emoji: "🎹" }
+    - { label: "Imagine (John Lennon)", value: 1971, emoji: "🕊" }
+    - { label: "Dancing Queen (ABBA)", value: 1976, emoji: "💃" }
+    - { label: "Y.M.C.A. (Village People)", value: 1978, emoji: "👷" }
+    - { label: "Like a Virgin (Madonna)", value: 1984, emoji: "👰" }
+    - { label: "I Will Always Love You (Whitney Houston)", value: 1992, emoji: "💖" }
+    - { label: "Wonderwall (Oasis)", value: 1995, emoji: "🧱" }
+    - { label: "Wannabe (Spice Girls)", value: 1996, emoji: "🌶" }
+    - { label: "...Baby One More Time (Britney Spears)", value: 1998, emoji: "🎒" }
+    - { label: "Crazy in Love (Beyoncé)", value: 2003, emoji: "💛" }
+    - { label: "Umbrella (Rihanna)", value: 2007, emoji: "☂" }
+    - { label: "Gangnam Style (PSY)", value: 2012, emoji: "🐎" }
+    - { label: "Shape of You (Ed Sheeran)", value: 2017, emoji: "🎸" }
+    - { label: "Bad Guy (Billie Eilish)", value: 2019, emoji: "😈" }
+    - { label: "Flowers (Miley Cyrus)", value: 2023, emoji: "🌸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: international-hits-release-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of international hits"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Yesterday (The Beatles)", value: 1965, emoji: "🎸" }
+    - { label: "Hey Jude (The Beatles)", value: 1968, emoji: "🎹" }
+    - { label: "Imagine (John Lennon)", value: 1971, emoji: "🕊" }
+    - { label: "Dancing Queen (ABBA)", value: 1976, emoji: "💃" }
+    - { label: "Y.M.C.A. (Village People)", value: 1978, emoji: "👷" }
+    - { label: "Like a Virgin (Madonna)", value: 1984, emoji: "👰" }
+    - { label: "I Will Always Love You (Whitney Houston)", value: 1992, emoji: "💖" }
+    - { label: "Wonderwall (Oasis)", value: 1995, emoji: "🧱" }
+    - { label: "Wannabe (Spice Girls)", value: 1996, emoji: "🌶" }
+    - { label: "...Baby One More Time (Britney Spears)", value: 1998, emoji: "🎒" }
+    - { label: "Crazy in Love (Beyoncé)", value: 2003, emoji: "💛" }
+    - { label: "Umbrella (Rihanna)", value: 2007, emoji: "☂" }
+    - { label: "Gangnam Style (PSY)", value: 2012, emoji: "🐎" }
+    - { label: "Shape of You (Ed Sheeran)", value: 2017, emoji: "🎸" }
+    - { label: "Bad Guy (Billie Eilish)", value: 2019, emoji: "😈" }
+    - { label: "Flowers (Miley Cyrus)", value: 2023, emoji: "🌸" }

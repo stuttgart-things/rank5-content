@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tom-hanks-films
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Filmen mit Tom Hanks"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Splash – Jungfrau am Haken", value: 1984, emoji: "🧜" }
+    - { label: "Big", value: 1988, emoji: "🎹" }
+    - { label: "Philadelphia", value: 1993, emoji: "⚖️" }
+    - { label: "Forrest Gump", value: 1994, emoji: "🍫" }
+    - { label: "Apollo 13", value: 1995, emoji: "🚀" }
+    - { label: "Der Soldat James Ryan", value: 1998, emoji: "🪖" }
+    - { label: "The Green Mile", value: 1999, emoji: "🐭" }
+    - { label: "Cast Away – Verschollen", value: 2000, emoji: "🏐" }
+    - { label: "Catch Me If You Can", value: 2002, emoji: "✈️" }
+    - { label: "Terminal", value: 2004, emoji: "🧳" }
+    - { label: "The Da Vinci Code – Sakrileg", value: 2006, emoji: "🖼️" }
+    - { label: "Captain Phillips", value: 2013, emoji: "🚢" }
+    - { label: "Sully", value: 2016, emoji: "🛬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tom-hanks-films-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of Tom Hanks films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Splash", value: 1984, emoji: "🧜" }
+    - { label: "Big", value: 1988, emoji: "🎹" }
+    - { label: "Philadelphia", value: 1993, emoji: "⚖️" }
+    - { label: "Forrest Gump", value: 1994, emoji: "🍫" }
+    - { label: "Apollo 13", value: 1995, emoji: "🚀" }
+    - { label: "Saving Private Ryan", value: 1998, emoji: "🪖" }
+    - { label: "The Green Mile", value: 1999, emoji: "🐭" }
+    - { label: "Cast Away", value: 2000, emoji: "🏐" }
+    - { label: "Catch Me If You Can", value: 2002, emoji: "✈️" }
+    - { label: "The Terminal", value: 2004, emoji: "🧳" }
+    - { label: "The Da Vinci Code", value: 2006, emoji: "🖼️" }
+    - { label: "Captain Phillips", value: 2013, emoji: "🚢" }
+    - { label: "Sully", value: 2016, emoji: "🛬" }
