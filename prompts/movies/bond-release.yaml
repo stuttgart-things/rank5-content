@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bond-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von James-Bond-Filmen"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "James Bond jagt Dr. No", value: 1962, emoji: "🔫" }
+    - { label: "Goldfinger", value: 1964, emoji: "🔫" }
+    - { label: "Feuerball", value: 1965, emoji: "🔫" }
+    - { label: "Man lebt nur zweimal", value: 1967, emoji: "🔫" }
+    - { label: "Im Geheimdienst Ihrer Majestät", value: 1969, emoji: "🔫" }
+    - { label: "Leben und sterben lassen", value: 1973, emoji: "🔫" }
+    - { label: "Der Spion, der mich liebte", value: 1977, emoji: "🔫" }
+    - { label: "Moonraker", value: 1979, emoji: "🔫" }
+    - { label: "Octopussy", value: 1983, emoji: "🔫" }
+    - { label: "Der Hauch des Todes", value: 1987, emoji: "🔫" }
+    - { label: "GoldenEye", value: 1995, emoji: "🔫" }
+    - { label: "Die Welt ist nicht genug", value: 1999, emoji: "🔫" }
+    - { label: "Casino Royale (mit Daniel Craig)", value: 2006, emoji: "🔫" }
+    - { label: "Skyfall", value: 2012, emoji: "🔫" }
+    - { label: "Spectre", value: 2015, emoji: "🔫" }
+    - { label: "Keine Zeit zu sterben", value: 2021, emoji: "🔫" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bond-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of James Bond films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Dr. No", value: 1962, emoji: "🔫" }
+    - { label: "Goldfinger", value: 1964, emoji: "🔫" }
+    - { label: "Thunderball", value: 1965, emoji: "🔫" }
+    - { label: "You Only Live Twice", value: 1967, emoji: "🔫" }
+    - { label: "On Her Majesty's Secret Service", value: 1969, emoji: "🔫" }
+    - { label: "Live and Let Die", value: 1973, emoji: "🔫" }
+    - { label: "The Spy Who Loved Me", value: 1977, emoji: "🔫" }
+    - { label: "Moonraker", value: 1979, emoji: "🔫" }
+    - { label: "Octopussy", value: 1983, emoji: "🔫" }
+    - { label: "The Living Daylights", value: 1987, emoji: "🔫" }
+    - { label: "GoldenEye", value: 1995, emoji: "🔫" }
+    - { label: "The World Is Not Enough", value: 1999, emoji: "🔫" }
+    - { label: "Casino Royale (Daniel Craig)", value: 2006, emoji: "🔫" }
+    - { label: "Skyfall", value: 2012, emoji: "🔫" }
+    - { label: "Spectre", value: 2015, emoji: "🔫" }
+    - { label: "No Time to Die", value: 2021, emoji: "🔫" }

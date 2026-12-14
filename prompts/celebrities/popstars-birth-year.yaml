@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: popstars-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Geburtsjahr internationaler Popstars"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Elvis Presley", value: 1935, emoji: "🎤" }
+    - { label: "Paul McCartney", value: 1942, emoji: "🎸" }
+    - { label: "Freddie Mercury", value: 1946, emoji: "👑" }
+    - { label: "Elton John", value: 1947, emoji: "🎹" }
+    - { label: "Madonna", value: 1958, emoji: "💃" }
+    - { label: "Jon Bon Jovi", value: 1962, emoji: "🎸" }
+    - { label: "Kylie Minogue", value: 1968, emoji: "💃" }
+    - { label: "Robbie Williams", value: 1974, emoji: "🎤" }
+    - { label: "Shakira", value: 1977, emoji: "💃" }
+    - { label: "Beyoncé", value: 1981, emoji: "🐝" }
+    - { label: "Lady Gaga", value: 1986, emoji: "🎤" }
+    - { label: "Rihanna", value: 1988, emoji: "☂" }
+    - { label: "Taylor Swift", value: 1989, emoji: "🎤" }
+    - { label: "Ed Sheeran", value: 1991, emoji: "🎸" }
+    - { label: "Justin Bieber", value: 1994, emoji: "🎤" }
+    - { label: "Billie Eilish", value: 2001, emoji: "🎤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: popstars-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Birth year of international pop stars"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Elvis Presley", value: 1935, emoji: "🎤" }
+    - { label: "Paul McCartney", value: 1942, emoji: "🎸" }
+    - { label: "Freddie Mercury", value: 1946, emoji: "👑" }
+    - { label: "Elton John", value: 1947, emoji: "🎹" }
+    - { label: "Madonna", value: 1958, emoji: "💃" }
+    - { label: "Jon Bon Jovi", value: 1962, emoji: "🎸" }
+    - { label: "Kylie Minogue", value: 1968, emoji: "💃" }
+    - { label: "Robbie Williams", value: 1974, emoji: "🎤" }
+    - { label: "Shakira", value: 1977, emoji: "💃" }
+    - { label: "Beyoncé", value: 1981, emoji: "🐝" }
+    - { label: "Lady Gaga", value: 1986, emoji: "🎤" }
+    - { label: "Rihanna", value: 1988, emoji: "☂" }
+    - { label: "Taylor Swift", value: 1989, emoji: "🎤" }
+    - { label: "Ed Sheeran", value: 1991, emoji: "🎸" }
+    - { label: "Justin Bieber", value: 1994, emoji: "🎤" }
+    - { label: "Billie Eilish", value: 2001, emoji: "🎤" }

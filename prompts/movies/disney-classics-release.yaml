@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: disney-classics-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Disney-Zeichentrickfilmen (US-Start)"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Schneewittchen und die sieben Zwerge", value: 1937, emoji: "🍎" }
+    - { label: "Pinocchio", value: 1940, emoji: "🤥" }
+    - { label: "Bambi", value: 1942, emoji: "🦌" }
+    - { label: "Cinderella", value: 1950, emoji: "👠" }
+    - { label: "Susi und Strolch", value: 1955, emoji: "🐕" }
+    - { label: "Dornröschen", value: 1959, emoji: "🌹" }
+    - { label: "101 Dalmatiner", value: 1961, emoji: "🐶" }
+    - { label: "Das Dschungelbuch", value: 1967, emoji: "🐻" }
+    - { label: "Robin Hood", value: 1973, emoji: "🦊" }
+    - { label: "Arielle, die Meerjungfrau", value: 1989, emoji: "🧜" }
+    - { label: "Die Schöne und das Biest", value: 1991, emoji: "🌹" }
+    - { label: "Der König der Löwen", value: 1994, emoji: "🦁" }
+    - { label: "Mulan", value: 1998, emoji: "🗡" }
+    - { label: "Rapunzel – Neu verföhnt", value: 2010, emoji: "👸" }
+    - { label: "Die Eiskönigin", value: 2013, emoji: "❄" }
+    - { label: "Zoomania", value: 2016, emoji: "🐰" }
+    - { label: "Encanto", value: 2021, emoji: "🦋" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: disney-classics-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of Disney animated films (US)"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Snow White and the Seven Dwarfs", value: 1937, emoji: "🍎" }
+    - { label: "Pinocchio", value: 1940, emoji: "🤥" }
+    - { label: "Bambi", value: 1942, emoji: "🦌" }
+    - { label: "Cinderella", value: 1950, emoji: "👠" }
+    - { label: "Lady and the Tramp", value: 1955, emoji: "🐕" }
+    - { label: "Sleeping Beauty", value: 1959, emoji: "🌹" }
+    - { label: "One Hundred and One Dalmatians", value: 1961, emoji: "🐶" }
+    - { label: "The Jungle Book", value: 1967, emoji: "🐻" }
+    - { label: "Robin Hood", value: 1973, emoji: "🦊" }
+    - { label: "The Little Mermaid", value: 1989, emoji: "🧜" }
+    - { label: "Beauty and the Beast", value: 1991, emoji: "🌹" }
+    - { label: "The Lion King", value: 1994, emoji: "🦁" }
+    - { label: "Mulan", value: 1998, emoji: "🗡" }
+    - { label: "Tangled", value: 2010, emoji: "👸" }
+    - { label: "Frozen", value: 2013, emoji: "❄" }
+    - { label: "Zootopia", value: 2016, emoji: "🐰" }
+    - { label: "Encanto", value: 2021, emoji: "🦋" }

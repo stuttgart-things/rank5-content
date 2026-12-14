@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-club-founding
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Gründungsjahr deutscher Fußballvereine"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Hamburger SV", value: 1887, emoji: "⚽" }
+    - { label: "Hertha BSC", value: 1892, emoji: "⚽" }
+    - { label: "VfB Stuttgart", value: 1893, emoji: "⚽" }
+    - { label: "Hannover 96", value: 1896, emoji: "⚽" }
+    - { label: "Werder Bremen", value: 1899, emoji: "⚽" }
+    - { label: "FC Bayern München", value: 1900, emoji: "⚽" }
+    - { label: "FC Schalke 04", value: 1904, emoji: "⚽" }
+    - { label: "1. FSV Mainz 05", value: 1905, emoji: "⚽" }
+    - { label: "FC Augsburg", value: 1907, emoji: "⚽" }
+    - { label: "Borussia Dortmund", value: 1909, emoji: "⚽" }
+    - { label: "FC St. Pauli", value: 1910, emoji: "⚽" }
+    - { label: "VfL Wolfsburg", value: 1945, emoji: "⚽" }
+    - { label: "1. FC Köln", value: 1948, emoji: "⚽" }
+    - { label: "Dynamo Dresden", value: 1953, emoji: "⚽" }
+    - { label: "1. FC Union Berlin", value: 1966, emoji: "⚽" }
+    - { label: "RB Leipzig", value: 2009, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-club-founding-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Founding year of German football clubs"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Hamburger SV", value: 1887, emoji: "⚽" }
+    - { label: "Hertha BSC", value: 1892, emoji: "⚽" }
+    - { label: "VfB Stuttgart", value: 1893, emoji: "⚽" }
+    - { label: "Hannover 96", value: 1896, emoji: "⚽" }
+    - { label: "Werder Bremen", value: 1899, emoji: "⚽" }
+    - { label: "FC Bayern München", value: 1900, emoji: "⚽" }
+    - { label: "FC Schalke 04", value: 1904, emoji: "⚽" }
+    - { label: "1. FSV Mainz 05", value: 1905, emoji: "⚽" }
+    - { label: "FC Augsburg", value: 1907, emoji: "⚽" }
+    - { label: "Borussia Dortmund", value: 1909, emoji: "⚽" }
+    - { label: "FC St. Pauli", value: 1910, emoji: "⚽" }
+    - { label: "VfL Wolfsburg", value: 1945, emoji: "⚽" }
+    - { label: "1. FC Köln", value: 1948, emoji: "⚽" }
+    - { label: "Dynamo Dresden", value: 1953, emoji: "⚽" }
+    - { label: "1. FC Union Berlin", value: 1966, emoji: "⚽" }
+    - { label: "RB Leipzig", value: 2009, emoji: "⚽" }

@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-states-population
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Einwohner der Bundesländer"
+  goal: "Meiste zuerst"
+  unit: "Mio."
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Nordrhein-Westfalen", value: 18, emoji: "🏭" }
+    - { label: "Bayern", value: 13.2, emoji: "🥨" }
+    - { label: "Baden-Württemberg", value: 11.1, emoji: "🚗" }
+    - { label: "Niedersachsen", value: 8, emoji: "🐎" }
+    - { label: "Hessen", value: 6.3, emoji: "🏦" }
+    - { label: "Rheinland-Pfalz", value: 4.1, emoji: "🍷" }
+    - { label: "Berlin", value: 3.8, emoji: "🐻" }
+    - { label: "Schleswig-Holstein", value: 2.9, emoji: "⚓" }
+    - { label: "Brandenburg", value: 2.6, emoji: "🌲" }
+    - { label: "Sachsen-Anhalt", value: 2.2, emoji: "🏰" }
+    - { label: "Hamburg", value: 1.9, emoji: "⚓" }
+    - { label: "Mecklenburg-Vorpommern", value: 1.6, emoji: "🌊" }
+    - { label: "Saarland", value: 1, emoji: "⚒" }
+    - { label: "Bremen", value: 0.7, emoji: "🐓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-states-population-en
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Population of German states"
+  goal: "Most first"
+  unit: "million"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "North Rhine-Westphalia", value: 18, emoji: "🏭" }
+    - { label: "Bavaria", value: 13.2, emoji: "🥨" }
+    - { label: "Baden-Württemberg", value: 11.1, emoji: "🚗" }
+    - { label: "Lower Saxony", value: 8, emoji: "🐎" }
+    - { label: "Hesse", value: 6.3, emoji: "🏦" }
+    - { label: "Rhineland-Palatinate", value: 4.1, emoji: "🍷" }
+    - { label: "Berlin", value: 3.8, emoji: "🐻" }
+    - { label: "Schleswig-Holstein", value: 2.9, emoji: "⚓" }
+    - { label: "Brandenburg", value: 2.6, emoji: "🌲" }
+    - { label: "Saxony-Anhalt", value: 2.2, emoji: "🏰" }
+    - { label: "Hamburg", value: 1.9, emoji: "⚓" }
+    - { label: "Mecklenburg-Western Pomerania", value: 1.6, emoji: "🌊" }
+    - { label: "Saarland", value: 1, emoji: "⚒" }
+    - { label: "Bremen", value: 0.7, emoji: "🐓" }

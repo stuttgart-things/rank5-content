@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-sports-stars-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Geburtsjahr deutscher Sportstars"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Franz Beckenbauer", value: 1945, emoji: "⚽" }
+    - { label: "Bernhard Langer", value: 1957, emoji: "⛳" }
+    - { label: "Lothar Matthäus", value: 1961, emoji: "⚽" }
+    - { label: "Henry Maske", value: 1964, emoji: "🥊" }
+    - { label: "Katarina Witt", value: 1965, emoji: "⛸" }
+    - { label: "Boris Becker", value: 1967, emoji: "🎾" }
+    - { label: "Steffi Graf", value: 1969, emoji: "🎾" }
+    - { label: "Jan Ullrich", value: 1973, emoji: "🚴" }
+    - { label: "Dirk Nowitzki", value: 1978, emoji: "🏀" }
+    - { label: "Timo Boll", value: 1981, emoji: "🏓" }
+    - { label: "Manuel Neuer", value: 1986, emoji: "🧤" }
+    - { label: "Sebastian Vettel", value: 1987, emoji: "🏎" }
+    - { label: "Angelique Kerber", value: 1988, emoji: "🎾" }
+    - { label: "Thomas Müller", value: 1989, emoji: "⚽" }
+    - { label: "Alexander Zverev", value: 1997, emoji: "🎾" }
+    - { label: "Jamal Musiala", value: 2003, emoji: "⚽" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-sports-stars-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Birth year of German sports stars"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Franz Beckenbauer", value: 1945, emoji: "⚽" }
+    - { label: "Bernhard Langer", value: 1957, emoji: "⛳" }
+    - { label: "Lothar Matthäus", value: 1961, emoji: "⚽" }
+    - { label: "Henry Maske", value: 1964, emoji: "🥊" }
+    - { label: "Katarina Witt", value: 1965, emoji: "⛸" }
+    - { label: "Boris Becker", value: 1967, emoji: "🎾" }
+    - { label: "Steffi Graf", value: 1969, emoji: "🎾" }
+    - { label: "Jan Ullrich", value: 1973, emoji: "🚴" }
+    - { label: "Dirk Nowitzki", value: 1978, emoji: "🏀" }
+    - { label: "Timo Boll", value: 1981, emoji: "🏓" }
+    - { label: "Manuel Neuer", value: 1986, emoji: "🧤" }
+    - { label: "Sebastian Vettel", value: 1987, emoji: "🏎" }
+    - { label: "Angelique Kerber", value: 1988, emoji: "🎾" }
+    - { label: "Thomas Müller", value: 1989, emoji: "⚽" }
+    - { label: "Alexander Zverev", value: 1997, emoji: "🎾" }
+    - { label: "Jamal Musiala", value: 2003, emoji: "⚽" }

@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: pixar-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Pixar-Filmen"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Toy Story", value: 1995, emoji: "🤠" }
+    - { label: "Das große Krabbeln", value: 1998, emoji: "🐜" }
+    - { label: "Die Monster AG", value: 2001, emoji: "👹" }
+    - { label: "Findet Nemo", value: 2003, emoji: "🐠" }
+    - { label: "Die Unglaublichen", value: 2004, emoji: "🦸" }
+    - { label: "Cars", value: 2006, emoji: "🏎" }
+    - { label: "Ratatouille", value: 2007, emoji: "🐀" }
+    - { label: "WALL·E", value: 2008, emoji: "🤖" }
+    - { label: "Oben", value: 2009, emoji: "🎈" }
+    - { label: "Toy Story 3", value: 2010, emoji: "🤠" }
+    - { label: "Merida – Legende der Highlands", value: 2012, emoji: "🏹" }
+    - { label: "Alles steht Kopf", value: 2015, emoji: "🧠" }
+    - { label: "Coco", value: 2017, emoji: "💀" }
+    - { label: "Soul", value: 2020, emoji: "🎷" }
+    - { label: "Elemental", value: 2023, emoji: "🔥" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: pixar-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of Pixar films"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Toy Story", value: 1995, emoji: "🤠" }
+    - { label: "A Bug's Life", value: 1998, emoji: "🐜" }
+    - { label: "Monsters, Inc.", value: 2001, emoji: "👹" }
+    - { label: "Finding Nemo", value: 2003, emoji: "🐠" }
+    - { label: "The Incredibles", value: 2004, emoji: "🦸" }
+    - { label: "Cars", value: 2006, emoji: "🏎" }
+    - { label: "Ratatouille", value: 2007, emoji: "🐀" }
+    - { label: "WALL·E", value: 2008, emoji: "🤖" }
+    - { label: "Up", value: 2009, emoji: "🎈" }
+    - { label: "Toy Story 3", value: 2010, emoji: "🤠" }
+    - { label: "Brave", value: 2012, emoji: "🏹" }
+    - { label: "Inside Out", value: 2015, emoji: "🧠" }
+    - { label: "Coco", value: 2017, emoji: "💀" }
+    - { label: "Soul", value: 2020, emoji: "🎷" }
+    - { label: "Elemental", value: 2023, emoji: "🔥" }

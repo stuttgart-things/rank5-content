@@ -1,0 +1,43 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: chancellors
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Amtsantritt der Bundeskanzler"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Konrad Adenauer", value: 1949, emoji: "🇩🇪" }
+    - { label: "Ludwig Erhard", value: 1963, emoji: "🇩🇪" }
+    - { label: "Kurt Georg Kiesinger", value: 1966, emoji: "🇩🇪" }
+    - { label: "Willy Brandt", value: 1969, emoji: "🇩🇪" }
+    - { label: "Helmut Schmidt", value: 1974, emoji: "🇩🇪" }
+    - { label: "Helmut Kohl", value: 1982, emoji: "🇩🇪" }
+    - { label: "Gerhard Schröder", value: 1998, emoji: "🇩🇪" }
+    - { label: "Angela Merkel", value: 2005, emoji: "🇩🇪" }
+    - { label: "Olaf Scholz", value: 2021, emoji: "🇩🇪" }
+    - { label: "Friedrich Merz", value: 2025, emoji: "🇩🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: chancellors-en
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Took office as German chancellor"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Konrad Adenauer", value: 1949, emoji: "🇩🇪" }
+    - { label: "Ludwig Erhard", value: 1963, emoji: "🇩🇪" }
+    - { label: "Kurt Georg Kiesinger", value: 1966, emoji: "🇩🇪" }
+    - { label: "Willy Brandt", value: 1969, emoji: "🇩🇪" }
+    - { label: "Helmut Schmidt", value: 1974, emoji: "🇩🇪" }
+    - { label: "Helmut Kohl", value: 1982, emoji: "🇩🇪" }
+    - { label: "Gerhard Schröder", value: 1998, emoji: "🇩🇪" }
+    - { label: "Angela Merkel", value: 2005, emoji: "🇩🇪" }
+    - { label: "Olaf Scholz", value: 2021, emoji: "🇩🇪" }
+    - { label: "Friedrich Merz", value: 2025, emoji: "🇩🇪" }

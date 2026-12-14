@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tv-series-premiere
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erstausstrahlung bekannter Serien (Original)"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Bonanza", value: 1959, emoji: "🐎" }
+    - { label: "Raumschiff Enterprise", value: 1966, emoji: "🖖" }
+    - { label: "Dallas", value: 1978, emoji: "🤠" }
+    - { label: "Die Simpsons", value: 1989, emoji: "🍩" }
+    - { label: "Akte X", value: 1993, emoji: "👽" }
+    - { label: "Friends", value: 1994, emoji: "☕" }
+    - { label: "Die Sopranos", value: 1999, emoji: "🍝" }
+    - { label: "Lost", value: 2004, emoji: "🏝" }
+    - { label: "How I Met Your Mother", value: 2005, emoji: "🍺" }
+    - { label: "The Big Bang Theory", value: 2007, emoji: "🔬" }
+    - { label: "Breaking Bad", value: 2008, emoji: "🧪" }
+    - { label: "Game of Thrones", value: 2011, emoji: "🐉" }
+    - { label: "House of Cards", value: 2013, emoji: "🏛" }
+    - { label: "Stranger Things", value: 2016, emoji: "🚲" }
+    - { label: "Squid Game", value: 2021, emoji: "🦑" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tv-series-premiere-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Original premiere of famous TV series"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Bonanza", value: 1959, emoji: "🐎" }
+    - { label: "Star Trek", value: 1966, emoji: "🖖" }
+    - { label: "Dallas", value: 1978, emoji: "🤠" }
+    - { label: "The Simpsons", value: 1989, emoji: "🍩" }
+    - { label: "The X-Files", value: 1993, emoji: "👽" }
+    - { label: "Friends", value: 1994, emoji: "☕" }
+    - { label: "The Sopranos", value: 1999, emoji: "🍝" }
+    - { label: "Lost", value: 2004, emoji: "🏝" }
+    - { label: "How I Met Your Mother", value: 2005, emoji: "🍺" }
+    - { label: "The Big Bang Theory", value: 2007, emoji: "🔬" }
+    - { label: "Breaking Bad", value: 2008, emoji: "🧪" }
+    - { label: "Game of Thrones", value: 2011, emoji: "🐉" }
+    - { label: "House of Cards", value: 2013, emoji: "🏛" }
+    - { label: "Stranger Things", value: 2016, emoji: "🚲" }
+    - { label: "Squid Game", value: 2021, emoji: "🦑" }

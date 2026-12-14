@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vitamin-c-pool
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Vitamin C pro 100 g (Obst & Gemüse)"
+  goal: "Meiste zuerst"
+  unit: "mg"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Guave", value: 228, emoji: "🍈" }
+    - { label: "Schwarze Johannisbeere", value: 181, emoji: "🫐" }
+    - { label: "Rote Paprika", value: 128, emoji: "🫑" }
+    - { label: "Kiwi", value: 93, emoji: "🥝" }
+    - { label: "Brokkoli", value: 89, emoji: "🥦" }
+    - { label: "Erdbeere", value: 59, emoji: "🍓" }
+    - { label: "Orange", value: 53, emoji: "🍊" }
+    - { label: "Ananas", value: 48, emoji: "🍍" }
+    - { label: "Mango", value: 36, emoji: "🥭" }
+    - { label: "Spinat", value: 28, emoji: "🥬" }
+    - { label: "Kartoffel", value: 20, emoji: "🥔" }
+    - { label: "Tomate", value: 14, emoji: "🍅" }
+    - { label: "Banane", value: 9, emoji: "🍌" }
+    - { label: "Apfel", value: 5, emoji: "🍎" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vitamin-c-pool-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Vitamin C per 100 g (fruit & veg)"
+  goal: "Most first"
+  unit: "mg"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Guava", value: 228, emoji: "🍈" }
+    - { label: "Blackcurrant", value: 181, emoji: "🫐" }
+    - { label: "Red bell pepper", value: 128, emoji: "🫑" }
+    - { label: "Kiwi", value: 93, emoji: "🥝" }
+    - { label: "Broccoli", value: 89, emoji: "🥦" }
+    - { label: "Strawberry", value: 59, emoji: "🍓" }
+    - { label: "Orange", value: 53, emoji: "🍊" }
+    - { label: "Pineapple", value: 48, emoji: "🍍" }
+    - { label: "Mango", value: 36, emoji: "🥭" }
+    - { label: "Spinach", value: 28, emoji: "🥬" }
+    - { label: "Potato", value: 20, emoji: "🥔" }
+    - { label: "Tomato", value: 14, emoji: "🍅" }
+    - { label: "Banana", value: 9, emoji: "🍌" }
+    - { label: "Apple", value: 5, emoji: "🍎" }

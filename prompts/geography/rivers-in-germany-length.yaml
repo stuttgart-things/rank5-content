@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rivers-in-germany-length
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Gesamtlänge von Flüssen in Deutschland"
+  goal: "Längster zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Rhein", value: 1233, emoji: "🌊" }
+    - { label: "Elbe", value: 1094, emoji: "🌊" }
+    - { label: "Oder", value: 866, emoji: "🌊" }
+    - { label: "Mosel", value: 544, emoji: "🌊" }
+    - { label: "Main", value: 527, emoji: "🌊" }
+    - { label: "Inn", value: 517, emoji: "🌊" }
+    - { label: "Saale", value: 413, emoji: "🌊" }
+    - { label: "Spree", value: 400, emoji: "🌊" }
+    - { label: "Ems", value: 371, emoji: "🌊" }
+    - { label: "Neckar", value: 362, emoji: "🌊" }
+    - { label: "Isar", value: 292, emoji: "🌊" }
+    - { label: "Lech", value: 256, emoji: "🌊" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rivers-in-germany-length-en
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Total length of rivers in Germany"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Rhine", value: 1233, emoji: "🌊" }
+    - { label: "Elbe", value: 1094, emoji: "🌊" }
+    - { label: "Oder", value: 866, emoji: "🌊" }
+    - { label: "Moselle", value: 544, emoji: "🌊" }
+    - { label: "Main", value: 527, emoji: "🌊" }
+    - { label: "Inn", value: 517, emoji: "🌊" }
+    - { label: "Saale", value: 413, emoji: "🌊" }
+    - { label: "Spree", value: 400, emoji: "🌊" }
+    - { label: "Ems", value: 371, emoji: "🌊" }
+    - { label: "Neckar", value: 362, emoji: "🌊" }
+    - { label: "Isar", value: 292, emoji: "🌊" }
+    - { label: "Lech", value: 256, emoji: "🌊" }

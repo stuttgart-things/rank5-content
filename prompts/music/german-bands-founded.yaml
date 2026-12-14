@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-bands-founded
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Gründungsjahr deutscher Bands"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Scorpions", value: 1965, emoji: "🦂" }
+    - { label: "Kraftwerk", value: 1970, emoji: "🤖" }
+    - { label: "BAP", value: 1976, emoji: "🎸" }
+    - { label: "Böhse Onkelz", value: 1980, emoji: "🎸" }
+    - { label: "Die Toten Hosen", value: 1982, emoji: "💀" }
+    - { label: "Modern Talking", value: 1983, emoji: "🎤" }
+    - { label: "Rammstein", value: 1994, emoji: "🔥" }
+    - { label: "Sportfreunde Stiller", value: 1996, emoji: "⚽" }
+    - { label: "Seeed", value: 1998, emoji: "🎺" }
+    - { label: "Wir sind Helden", value: 2000, emoji: "🦸" }
+    - { label: "AnnenMayKantereit", value: 2011, emoji: "🎹" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-bands-founded-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Founding year of German bands"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Scorpions", value: 1965, emoji: "🦂" }
+    - { label: "Kraftwerk", value: 1970, emoji: "🤖" }
+    - { label: "BAP", value: 1976, emoji: "🎸" }
+    - { label: "Böhse Onkelz", value: 1980, emoji: "🎸" }
+    - { label: "Die Toten Hosen", value: 1982, emoji: "💀" }
+    - { label: "Modern Talking", value: 1983, emoji: "🎤" }
+    - { label: "Rammstein", value: 1994, emoji: "🔥" }
+    - { label: "Sportfreunde Stiller", value: 1996, emoji: "⚽" }
+    - { label: "Seeed", value: 1998, emoji: "🎺" }
+    - { label: "Wir sind Helden", value: 2000, emoji: "🦸" }
+    - { label: "AnnenMayKantereit", value: 2011, emoji: "🎹" }
