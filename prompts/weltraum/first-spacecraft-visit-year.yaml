@@ -5,7 +5,7 @@ metadata:
     category: weltraum
     lang: de
     pool: "true"
-    status: stable
+    status: testing
   name: first-spacecraft-visit-year
 spec:
   question: Jahr des ersten Raumsonden-Besuchs
@@ -47,7 +47,7 @@ metadata:
     category: weltraum
     lang: en
     pool: "true"
-    status: stable
+    status: testing
   name: first-spacecraft-visit-year-en
 spec:
   question: Year of first spacecraft visit

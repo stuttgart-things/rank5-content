@@ -1,0 +1,43 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-inventions
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Deutsche Erfindungen – in welchem Jahr?"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Buchdruck (Gutenberg)", value: 1450, emoji: "📖" }
+    - { label: "Laufmaschine (Drais)", value: 1817, emoji: "🚲" }
+    - { label: "Patent-Motorwagen (Benz)", value: 1886, emoji: "🚗" }
+    - { label: "Röntgenstrahlen", value: 1895, emoji: "☢" }
+    - { label: "Aspirin", value: 1897, emoji: "💊" }
+    - { label: "Erster Zeppelin-Aufstieg", value: 1900, emoji: "🎈" }
+    - { label: "Kaffeefilter (Melitta)", value: 1908, emoji: "☕" }
+    - { label: "Gummibärchen (Haribo)", value: 1922, emoji: "🐻" }
+    - { label: "Computer Z3 (Zuse)", value: 1941, emoji: "💻" }
+    - { label: "Dübel (Fischer)", value: 1958, emoji: "🔩" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-inventions-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "German inventions – which year?"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Printing press (Gutenberg)", value: 1450, emoji: "📖" }
+    - { label: "Running machine (Drais)", value: 1817, emoji: "🚲" }
+    - { label: "Patent motor car (Benz)", value: 1886, emoji: "🚗" }
+    - { label: "X-rays", value: 1895, emoji: "☢" }
+    - { label: "Aspirin", value: 1897, emoji: "💊" }
+    - { label: "First Zeppelin flight", value: 1900, emoji: "🎈" }
+    - { label: "Coffee filter (Melitta)", value: 1908, emoji: "☕" }
+    - { label: "Gummy bears (Haribo)", value: 1922, emoji: "🐻" }
+    - { label: "Z3 computer (Zuse)", value: 1941, emoji: "💻" }
+    - { label: "Wall plug (Fischer)", value: 1958, emoji: "🔩" }

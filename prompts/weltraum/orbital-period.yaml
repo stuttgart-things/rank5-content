@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-easy
-  labels: { category: weltraum, lang: de, status: stable }
+  labels: { category: weltraum, lang: de, status: testing }
 spec:
   difficulty: 1
   question: "Umlaufzeit um die Sonne"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-medium
-  labels: { category: weltraum, lang: de, status: stable }
+  labels: { category: weltraum, lang: de, status: testing }
 spec:
   difficulty: 2
   question: "Umlaufzeit um die Sonne"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-hard
-  labels: { category: weltraum, lang: de, status: stable }
+  labels: { category: weltraum, lang: de, status: testing }
 spec:
   difficulty: 3
   question: "Umlaufzeit um die Sonne"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-easy-en
-  labels: { category: weltraum, lang: en, status: stable }
+  labels: { category: weltraum, lang: en, status: testing }
 spec:
   difficulty: 1
   question: "Orbital period around the Sun"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-medium-en
-  labels: { category: weltraum, lang: en, status: stable }
+  labels: { category: weltraum, lang: en, status: testing }
 spec:
   difficulty: 2
   question: "Orbital period around the Sun"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: orbital-period-hard-en
-  labels: { category: weltraum, lang: en, status: stable }
+  labels: { category: weltraum, lang: en, status: testing }
 spec:
   difficulty: 3
   question: "Orbital period around the Sun"

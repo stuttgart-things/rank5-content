@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brands-since
+  labels: { category: food, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Seit wann gibt es …? (Marke oder Produkt)"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Coca-Cola", value: 1886, emoji: "🥤" }
+    - { label: "Bahlsen", value: 1889, emoji: "🍪" }
+    - { label: "Dr. Oetker", value: 1891, emoji: "🍰" }
+    - { label: "Milka", value: 1901, emoji: "🐄" }
+    - { label: "Ritter Sport", value: 1912, emoji: "🍫" }
+    - { label: "Haribo", value: 1920, emoji: "🐻" }
+    - { label: "Club-Mate", value: 1924, emoji: "🧉" }
+    - { label: "Fanta", value: 1940, emoji: "🍊" }
+    - { label: "Hanuta", value: 1959, emoji: "🍫" }
+    - { label: "Nutella", value: 1964, emoji: "🍫" }
+    - { label: "Kinder Schokolade", value: 1967, emoji: "🍫" }
+    - { label: "Capri-Sonne", value: 1969, emoji: "🧃" }
+    - { label: "Knoppers", value: 1983, emoji: "🍪" }
+    - { label: "Red Bull", value: 1987, emoji: "🐂" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: brands-since-en
+  labels: { category: food, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Since when does it exist? (brand or product)"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Coca-Cola", value: 1886, emoji: "🥤" }
+    - { label: "Bahlsen", value: 1889, emoji: "🍪" }
+    - { label: "Dr. Oetker", value: 1891, emoji: "🍰" }
+    - { label: "Milka", value: 1901, emoji: "🐄" }
+    - { label: "Ritter Sport", value: 1912, emoji: "🍫" }
+    - { label: "Haribo", value: 1920, emoji: "🐻" }
+    - { label: "Club-Mate", value: 1924, emoji: "🧉" }
+    - { label: "Fanta", value: 1940, emoji: "🍊" }
+    - { label: "Hanuta", value: 1959, emoji: "🍫" }
+    - { label: "Nutella", value: 1964, emoji: "🍫" }
+    - { label: "Kinder Schokolade", value: 1967, emoji: "🍫" }
+    - { label: "Capri-Sonne", value: 1969, emoji: "🧃" }
+    - { label: "Knoppers", value: 1983, emoji: "🍪" }
+    - { label: "Red Bull", value: 1987, emoji: "🐂" }

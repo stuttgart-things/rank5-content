@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: fahrrad-typen-gewicht
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:

@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-easy
   labels:
+    status: testing
     category: weltraum
     lang: de
 spec:
@@ -25,6 +26,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-medium
   labels:
+    status: testing
     category: weltraum
     lang: de
 spec:
@@ -47,6 +49,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-hard
   labels:
+    status: testing
     category: weltraum
     lang: de
 spec:
@@ -69,6 +72,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-easy-en
   labels:
+    status: testing
     category: weltraum
     lang: en
 spec:
@@ -91,6 +95,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-medium-en
   labels:
+    status: testing
     category: weltraum
     lang: en
 spec:
@@ -113,6 +118,7 @@ kind: RankPrompt
 metadata:
   name: moons-count-hard-en
   labels:
+    status: testing
     category: weltraum
     lang: en
 spec:

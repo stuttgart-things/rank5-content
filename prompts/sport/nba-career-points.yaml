@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nba-career-points-medium
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "NBA-Karrierepunkte (Hauptrunde)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nba-career-points-hard
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "NBA-Karrierepunkte (Hauptrunde)"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nba-career-points-medium-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "NBA career points (regular season)"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nba-career-points-hard-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "NBA career points (regular season)"

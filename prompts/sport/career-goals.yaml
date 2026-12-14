@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-easy
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Karrieretore (Verein & Nationalteam)"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-medium
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Karrieretore (Verein & Nationalteam)"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-hard
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Karrieretore (Verein & Nationalteam)"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-easy-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Career goals (club & country)"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-medium-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Career goals (club & country)"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: career-goals-hard-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Career goals (club & country)"

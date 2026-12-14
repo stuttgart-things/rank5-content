@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sprint-100m-hard
-  labels: { category: sport, lang: de, volatile: "true" }
+  labels: { status: testing, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "100-m-Bestzeit der Männer"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sprint-100m-hard-en
-  labels: { category: sport, lang: en, volatile: "true" }
+  labels: { status: testing, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Men's 100 m personal best"

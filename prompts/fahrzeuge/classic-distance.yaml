@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-easy
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -25,6 +26,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-medium
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -47,6 +49,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-hard
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -69,6 +72,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-easy-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:
@@ -91,6 +95,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-medium-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:
@@ -113,6 +118,7 @@ kind: RankPrompt
 metadata:
   name: classic-distance-hard-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:

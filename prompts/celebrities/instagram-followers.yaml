@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-easy
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Instagram-Follower"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-medium
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Instagram-Follower"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-hard
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Instagram-Follower"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-easy-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Instagram followers"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-medium-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Instagram followers"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instagram-followers-hard-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Instagram followers"

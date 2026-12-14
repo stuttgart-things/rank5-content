@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-cup-moments
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fußball-WM: In welchem Jahr war das?"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Erste Fußball-WM (Uruguay)", value: 1930, emoji: "🏆" }
+    - { label: "Wunder von Bern", value: 1954, emoji: "🏆" }
+    - { label: "Wembley-Tor", value: 1966, emoji: "🏆" }
+    - { label: "BRD wird Weltmeister im eigenen Land", value: 1974, emoji: "🏆" }
+    - { label: "Maradonas „Hand Gottes“", value: 1986, emoji: "🏆" }
+    - { label: "Deutschland Weltmeister in Italien", value: 1990, emoji: "🏆" }
+    - { label: "WM in den USA", value: 1994, emoji: "🏆" }
+    - { label: "Erste WM in Asien (Japan/Südkorea)", value: 2002, emoji: "🏆" }
+    - { label: "Sommermärchen in Deutschland", value: 2006, emoji: "🏆" }
+    - { label: "Erste WM in Afrika", value: 2010, emoji: "🏆" }
+    - { label: "Götze-Tor: Deutschland Weltmeister in Brasilien", value: 2014, emoji: "🏆" }
+    - { label: "Frankreich Weltmeister in Russland", value: 2018, emoji: "🏆" }
+    - { label: "Messi wird Weltmeister (Katar)", value: 2022, emoji: "🏆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-cup-moments-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Football World Cup: which year was it?"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "First World Cup (Uruguay)", value: 1930, emoji: "🏆" }
+    - { label: "Miracle of Bern", value: 1954, emoji: "🏆" }
+    - { label: "Wembley goal", value: 1966, emoji: "🏆" }
+    - { label: "West Germany win at home", value: 1974, emoji: "🏆" }
+    - { label: "Maradona's 'Hand of God'", value: 1986, emoji: "🏆" }
+    - { label: "Germany win in Italy", value: 1990, emoji: "🏆" }
+    - { label: "World Cup in the USA", value: 1994, emoji: "🏆" }
+    - { label: "First World Cup in Asia (Japan/South Korea)", value: 2002, emoji: "🏆" }
+    - { label: "Summer fairy tale in Germany", value: 2006, emoji: "🏆" }
+    - { label: "First World Cup in Africa", value: 2010, emoji: "🏆" }
+    - { label: "Götze's goal: Germany win in Brazil", value: 2014, emoji: "🏆" }
+    - { label: "France win in Russia", value: 2018, emoji: "🏆" }
+    - { label: "Messi wins the World Cup (Qatar)", value: 2022, emoji: "🏆" }

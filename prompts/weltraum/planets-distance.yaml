@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: planets-distance
   labels:
+    status: testing
     category: weltraum
     lang: de
 spec:

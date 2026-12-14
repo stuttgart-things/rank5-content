@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: caves-depth
   labels:
+    status: testing
     category: natur
     lang: de
 spec:

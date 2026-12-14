@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: tunnels-length-hard-en
   labels:
+    status: testing
     category: geography
     lang: en
 spec:

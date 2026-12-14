@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-easy
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 1
   question: "Geschätztes Vermögen"
@@ -22,7 +22,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-medium
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 2
   question: "Geschätztes Vermögen"
@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-hard
-  labels: { category: celebrities, lang: de, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Geschätztes Vermögen"
@@ -62,7 +62,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-easy-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 1
   question: "Estimated net worth"
@@ -82,7 +82,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-medium-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 2
   question: "Estimated net worth"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: net-worth-hard-en
-  labels: { category: celebrities, lang: en, volatile: "true" }
+  labels: { status: testing, category: celebrities, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Estimated net worth"

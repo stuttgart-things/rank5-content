@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-easy
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -25,6 +26,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-medium
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -47,6 +49,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-hard
   labels:
+    status: testing
     category: fahrzeuge
     lang: de
 spec:
@@ -69,6 +72,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-easy-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:
@@ -91,6 +95,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-medium-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:
@@ -113,6 +118,7 @@ kind: RankPrompt
 metadata:
   name: discipline-speed-hard-en
   labels:
+    status: testing
     category: fahrzeuge
     lang: en
 spec:

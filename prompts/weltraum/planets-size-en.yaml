@@ -3,6 +3,7 @@ kind: RankPrompt
 metadata:
   name: planets-size-en
   labels:
+    status: testing
     category: weltraum
     lang: en
 spec:
