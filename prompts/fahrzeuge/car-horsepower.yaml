@@ -5,7 +5,7 @@ metadata:
     category: fahrzeuge
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: car-horsepower
 spec:
   goal: Stärkste zuerst
@@ -69,7 +69,7 @@ metadata:
     category: fahrzeuge
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: car-horsepower-en
 spec:
   goal: Highest power first

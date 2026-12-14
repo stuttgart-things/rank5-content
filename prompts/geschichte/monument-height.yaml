@@ -5,7 +5,7 @@ metadata:
     category: geschichte
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: monument-height
 spec:
   goal: Höchstes zuerst
@@ -15,9 +15,6 @@ spec:
   - emoji: "🏜️"
     label: Cheops-Pyramide (urspr.)
     value: 146
-  - emoji: ⛪
-    label: Lincoln Cathedral (urspr. Turm)
-    value: 160
   - emoji: "🗽"
     label: Washington Monument
     value: 169
@@ -69,7 +66,7 @@ metadata:
     category: geschichte
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: monument-height-en
 spec:
   goal: Tallest first
@@ -79,9 +76,6 @@ spec:
   - emoji: "🏜️"
     label: Great Pyramid of Giza (orig.)
     value: 146
-  - emoji: ⛪
-    label: Lincoln Cathedral (orig. spire)
-    value: 160
   - emoji: "🗽"
     label: Washington Monument
     value: 169

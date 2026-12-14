@@ -5,7 +5,7 @@ metadata:
     category: geschichte
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: empire-peak-area
 spec:
   goal: Größte Fläche zuerst
@@ -30,15 +30,9 @@ spec:
   - emoji: "🗽"
     label: Französisches Kolonialreich
     value: 11500000
-  - emoji: ☪️
-    label: Abbasiden-Kalifat
-    value: 11100000
   - emoji: "🌙"
     label: Umayyaden-Kalifat
     value: 11100000
-  - emoji: "🏯"
-    label: Yuan-Dynastie
-    value: 11000000
   - emoji: "🛡️"
     label: Portugiesisches Kolonialreich
     value: 10400000
@@ -47,9 +41,6 @@ spec:
     value: 5200000
   - emoji: "🏛️"
     label: Römisches Reich
-    value: 5000000
-  - emoji: "🕉️"
-    label: Maurya-Reich
     value: 5000000
   - emoji: ⛪
     label: Byzantinisches Reich
@@ -69,7 +60,7 @@ metadata:
     category: geschichte
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: empire-peak-area-en
 spec:
   goal: Largest area first
@@ -94,15 +85,9 @@ spec:
   - emoji: "🗽"
     label: French Colonial Empire
     value: 11500000
-  - emoji: ☪️
-    label: Abbasid Caliphate
-    value: 11100000
   - emoji: "🌙"
     label: Umayyad Caliphate
     value: 11100000
-  - emoji: "🏯"
-    label: Yuan Dynasty
-    value: 11000000
   - emoji: "🛡️"
     label: Portuguese Empire
     value: 10400000
@@ -111,9 +96,6 @@ spec:
     value: 5200000
   - emoji: "🏛️"
     label: Roman Empire
-    value: 5000000
-  - emoji: "🕉️"
-    label: Maurya Empire
     value: 5000000
   - emoji: ⛪
     label: Byzantine Empire

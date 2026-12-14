@@ -5,7 +5,7 @@ metadata:
     category: weltraum
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: average-surface-temperature
 spec:
   question: Durchschnittliche Oberflächentemperatur
@@ -53,7 +53,7 @@ metadata:
     category: weltraum
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: average-surface-temperature-en
 spec:
   question: Average surface temperature

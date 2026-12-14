@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: car-acceleration
-  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
 spec:
   question: "0–100 km/h"
   goal: "Schnellste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: car-acceleration-en
-  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
 spec:
   question: "0–100 km/h"
   goal: "Fastest first"

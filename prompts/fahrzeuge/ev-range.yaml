@@ -5,7 +5,8 @@ metadata:
     category: fahrzeuge
     lang: de
     pool: "true"
-    status: testing
+    status: stable
+    volatile: "true"
   name: ev-range
 spec:
   goal: Längste Reichweite zuerst
@@ -72,7 +73,8 @@ metadata:
     category: fahrzeuge
     lang: en
     pool: "true"
-    status: testing
+    status: stable
+    volatile: "true"
   name: ev-range-en
 spec:
   goal: Longest range first
