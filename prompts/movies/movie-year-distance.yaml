@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: movie-year-distance
-  labels: { category: movies, lang: de, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: movies, lang: de, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Welcher Film kam zeitlich am nächsten an {origin} heraus?"
   goal: "Zeitlich nächste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: movie-year-distance-en
-  labels: { category: movies, lang: en, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: movies, lang: en, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Which film came out closest in time to {origin}?"
   goal: "Closest in time first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: closest-to-berlin
-  labels: { category: geography, lang: de, status: testing, pool: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
 spec:
   question: "Luftlinie nach Berlin"
   goal: "Nächste zuerst"
@@ -31,7 +31,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: closest-to-berlin-en
-  labels: { category: geography, lang: en, status: testing, pool: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
 spec:
   question: "Distance to Berlin"
   goal: "Nearest first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: europe-population
-  labels: { category: geography, lang: de, status: testing, pool: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Einwohnerzahl"
   goal: "Meiste zuerst"
@@ -12,7 +12,6 @@ spec:
   items:
     - { label: "Deutschland",   value: 83.2, emoji: "🇩🇪" }
     - { label: "Frankreich",    value: 68.0, emoji: "🇫🇷" }
-    - { label: "Großbritannien", value: 67.0, emoji: "🇬🇧" }
     - { label: "Italien",       value: 58.9, emoji: "🇮🇹" }
     - { label: "Spanien",       value: 48.0, emoji: "🇪🇸" }
     - { label: "Polen",         value: 37.7, emoji: "🇵🇱" }
@@ -23,13 +22,12 @@ spec:
     - { label: "Schweiz",       value: 8.8,  emoji: "🇨🇭" }
     - { label: "Dänemark",      value: 5.9,  emoji: "🇩🇰" }
     - { label: "Norwegen",      value: 5.5,  emoji: "🇳🇴" }
-    - { label: "Irland",        value: 5.1,  emoji: "🇮🇪" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: europe-population-en
-  labels: { category: geography, lang: en, status: testing, pool: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Population"
   goal: "Most first"
@@ -39,7 +37,6 @@ spec:
   items:
     - { label: "Germany",        value: 83.2, emoji: "🇩🇪" }
     - { label: "France",         value: 68.0, emoji: "🇫🇷" }
-    - { label: "United Kingdom", value: 67.0, emoji: "🇬🇧" }
     - { label: "Italy",          value: 58.9, emoji: "🇮🇹" }
     - { label: "Spain",          value: 48.0, emoji: "🇪🇸" }
     - { label: "Poland",         value: 37.7, emoji: "🇵🇱" }
@@ -50,4 +47,3 @@ spec:
     - { label: "Switzerland",    value: 8.8,  emoji: "🇨🇭" }
     - { label: "Denmark",        value: 5.9,  emoji: "🇩🇰" }
     - { label: "Norway",         value: 5.5,  emoji: "🇳🇴" }
-    - { label: "Ireland",        value: 5.1,  emoji: "🇮🇪" }

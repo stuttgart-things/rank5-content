@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sport-court-length
-  labels: { category: sport, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
 spec:
   question: "Länge des Spielfelds"
   goal: "Längste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sport-court-length-en
-  labels: { category: sport, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
 spec:
   question: "Length of the playing area"
   goal: "Longest first"

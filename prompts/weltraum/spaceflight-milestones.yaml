@@ -5,7 +5,7 @@ metadata:
     category: weltraum
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: spaceflight-milestones
 spec:
   question: Meilensteine der Raumfahrt
@@ -59,7 +59,7 @@ metadata:
     category: weltraum
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: spaceflight-milestones-en
 spec:
   question: Milestones of spaceflight

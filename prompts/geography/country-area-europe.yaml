@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-europe
-  labels: { category: geography, lang: de, status: testing, pool: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
 spec:
   question: "Fläche"
   goal: "Größte zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: country-area-europe-en
-  labels: { category: geography, lang: en, status: testing, pool: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
 spec:
   question: "Area"
   goal: "Largest first"

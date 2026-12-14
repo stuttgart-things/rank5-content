@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-weight-distance
-  labels: { category: tiere, lang: de, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: tiere, lang: de, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Welches Tier ist am nächsten am Gewicht von {origin}?"
   goal: "Nächste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-weight-distance-en
-  labels: { category: tiere, lang: en, status: testing, pool: "true", metric: numeric-distance }
+  labels: { category: tiere, lang: en, status: stable, pool: "true", metric: numeric-distance }
 spec:
   question: "Which animal is closest in weight to {origin}?"
   goal: "Nearest first"
