@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-model-launch-year
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "In welchem Jahr kam das Kultauto auf den Markt?"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Ford Model T (Tin Lizzie)", value: 1908, emoji: "🎩" }
+    - { label: "Citroën 2CV (Ente)", value: 1948, emoji: "🦆" }
+    - { label: "VW Bulli T1", value: 1950, emoji: "🚐" }
+    - { label: "Mercedes 300 SL Flügeltürer", value: 1954, emoji: "🪽" }
+    - { label: "BMW Isetta", value: 1955, emoji: "🥚" }
+    - { label: "Fiat 500 (Nuova)", value: 1957, emoji: "🇮🇹" }
+    - { label: "Mini (Austin/Morris)", value: 1959, emoji: "🇬🇧" }
+    - { label: "Ford Mustang", value: 1964, emoji: "🐎" }
+    - { label: "Opel Manta A", value: 1970, emoji: "🦊" }
+    - { label: "VW Golf I", value: 1974, emoji: "🚗" }
+    - { label: "Mercedes G-Klasse", value: 1979, emoji: "⛰️" }
+    - { label: "Audi quattro (Ur-quattro)", value: 1980, emoji: "🏔️" }
+    - { label: "Toyota Prius", value: 1997, emoji: "🍃" }
+    - { label: "Smart Fortwo", value: 1998, emoji: "🅿️" }
+    - { label: "Tesla Model S", value: 2012, emoji: "⚡" }
+    - { label: "VW ID.3", value: 2020, emoji: "🔌" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-model-launch-year-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "In which year did the iconic car launch?"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Ford Model T (Tin Lizzie)", value: 1908, emoji: "🎩" }
+    - { label: "Citroën 2CV", value: 1948, emoji: "🦆" }
+    - { label: "VW Type 2 bus (T1)", value: 1950, emoji: "🚐" }
+    - { label: "Mercedes 300 SL Gullwing", value: 1954, emoji: "🪽" }
+    - { label: "BMW Isetta", value: 1955, emoji: "🥚" }
+    - { label: "Fiat 500 (Nuova)", value: 1957, emoji: "🇮🇹" }
+    - { label: "Mini (Austin/Morris)", value: 1959, emoji: "🇬🇧" }
+    - { label: "Ford Mustang", value: 1964, emoji: "🐎" }
+    - { label: "Opel Manta A", value: 1970, emoji: "🦊" }
+    - { label: "VW Golf Mk1", value: 1974, emoji: "🚗" }
+    - { label: "Mercedes G-Class", value: 1979, emoji: "⛰️" }
+    - { label: "Audi quattro (original)", value: 1980, emoji: "🏔️" }
+    - { label: "Toyota Prius", value: 1997, emoji: "🍃" }
+    - { label: "Smart Fortwo", value: 1998, emoji: "🅿️" }
+    - { label: "Tesla Model S", value: 2012, emoji: "⚡" }
+    - { label: "VW ID.3", value: 2020, emoji: "🔌" }

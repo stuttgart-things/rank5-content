@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: european-highest-peaks
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Höhe des höchsten Bergs im Land"
+  goal: "Höchster zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Russland (Elbrus)", value: 5642, emoji: "🇷🇺" }
+    - { label: "Frankreich (Mont Blanc)", value: 4809, emoji: "🇫🇷" }
+    - { label: "Schweiz (Dufourspitze)", value: 4634, emoji: "🇨🇭" }
+    - { label: "Österreich (Großglockner)", value: 3798, emoji: "🇦🇹" }
+    - { label: "Spanien (Teide, Teneriffa)", value: 3715, emoji: "🇪🇸" }
+    - { label: "Deutschland (Zugspitze)", value: 2962, emoji: "🇩🇪" }
+    - { label: "Griechenland (Olymp)", value: 2918, emoji: "🇬🇷" }
+    - { label: "Slowenien (Triglav)", value: 2864, emoji: "🇸🇮" }
+    - { label: "Polen (Rysy)", value: 2499, emoji: "🇵🇱" }
+    - { label: "Norwegen (Galdhøpiggen)", value: 2469, emoji: "🇳🇴" }
+    - { label: "Tschechien (Schneekoppe)", value: 1603, emoji: "🇨🇿" }
+    - { label: "Großbritannien (Ben Nevis)", value: 1345, emoji: "🇬🇧" }
+    - { label: "Irland (Carrauntoohil)", value: 1039, emoji: "🇮🇪" }
+    - { label: "Belgien (Signal de Botrange)", value: 694, emoji: "🇧🇪" }
+    - { label: "Niederlande (Vaalserberg)", value: 322, emoji: "🇳🇱" }
+    - { label: "Dänemark (Møllehøj)", value: 171, emoji: "🇩🇰" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: european-highest-peaks-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Height of the country's highest mountain"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Russia (Elbrus)", value: 5642, emoji: "🇷🇺" }
+    - { label: "France (Mont Blanc)", value: 4809, emoji: "🇫🇷" }
+    - { label: "Switzerland (Dufourspitze)", value: 4634, emoji: "🇨🇭" }
+    - { label: "Austria (Grossglockner)", value: 3798, emoji: "🇦🇹" }
+    - { label: "Spain (Teide, Tenerife)", value: 3715, emoji: "🇪🇸" }
+    - { label: "Germany (Zugspitze)", value: 2962, emoji: "🇩🇪" }
+    - { label: "Greece (Mount Olympus)", value: 2918, emoji: "🇬🇷" }
+    - { label: "Slovenia (Triglav)", value: 2864, emoji: "🇸🇮" }
+    - { label: "Poland (Rysy)", value: 2499, emoji: "🇵🇱" }
+    - { label: "Norway (Galdhøpiggen)", value: 2469, emoji: "🇳🇴" }
+    - { label: "Czechia (Sněžka)", value: 1603, emoji: "🇨🇿" }
+    - { label: "United Kingdom (Ben Nevis)", value: 1345, emoji: "🇬🇧" }
+    - { label: "Ireland (Carrauntoohil)", value: 1039, emoji: "🇮🇪" }
+    - { label: "Belgium (Signal de Botrange)", value: 694, emoji: "🇧🇪" }
+    - { label: "Netherlands (Vaalserberg)", value: 322, emoji: "🇳🇱" }
+    - { label: "Denmark (Møllehøj)", value: 171, emoji: "🇩🇰" }

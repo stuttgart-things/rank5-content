@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rocket-heights
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie hoch ist es? Raketen gegen Bauwerke"
+  goal: "Höchstes zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Berliner Fernsehturm", value: 368, emoji: "📡" }
+    - { label: "Eiffelturm", value: 330, emoji: "🗼" }
+    - { label: "Kölner Dom", value: 157, emoji: "⛪" }
+    - { label: "SpaceX Starship (mit Booster)", value: 121, emoji: "🚀" }
+    - { label: "Saturn V (Apollo-Mondrakete)", value: 111, emoji: "🌕" }
+    - { label: "SLS (Artemis-Mondrakete der NASA)", value: 98, emoji: "🌙" }
+    - { label: "Freiheitsstatue (mit Sockel)", value: 93, emoji: "🗽" }
+    - { label: "SpaceX Falcon 9", value: 70, emoji: "🛰️" }
+    - { label: "Space Shuttle (mit Tank und Boostern)", value: 56, emoji: "🛫" }
+    - { label: "Christusstatue in Rio (mit Sockel)", value: 38, emoji: "🙏" }
+    - { label: "Brandenburger Tor", value: 26, emoji: "🏛️" }
+    - { label: "V2-Rakete (1944)", value: 14, emoji: "💣" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rocket-heights-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How tall is it? Rockets vs. landmarks"
+  goal: "Tallest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Berlin TV Tower", value: 368, emoji: "📡" }
+    - { label: "Eiffel Tower", value: 330, emoji: "🗼" }
+    - { label: "Cologne Cathedral", value: 157, emoji: "⛪" }
+    - { label: "SpaceX Starship (with booster)", value: 121, emoji: "🚀" }
+    - { label: "Saturn V (Apollo Moon rocket)", value: 111, emoji: "🌕" }
+    - { label: "SLS (NASA's Artemis Moon rocket)", value: 98, emoji: "🌙" }
+    - { label: "Statue of Liberty (with pedestal)", value: 93, emoji: "🗽" }
+    - { label: "SpaceX Falcon 9", value: 70, emoji: "🛰️" }
+    - { label: "Space Shuttle (with tank and boosters)", value: 56, emoji: "🛫" }
+    - { label: "Christ the Redeemer in Rio (with pedestal)", value: 38, emoji: "🙏" }
+    - { label: "Brandenburg Gate", value: 26, emoji: "🏛️" }
+    - { label: "V-2 rocket (1944)", value: 14, emoji: "💣" }

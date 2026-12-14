@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: traffic-rules-germany-year
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "In welchem Jahr kam das im deutschen Verkehr? (Westdeutschland/BRD)"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Tempo 50 innerorts", value: 1957, emoji: "🏘️" }
+    - { label: "Verkehrssünderkartei in Flensburg", value: 1958, emoji: "🗂️" }
+    - { label: "Autofreie Sonntage (Ölkrise)", value: 1973, emoji: "🛢️" }
+    - { label: "Richtgeschwindigkeit 130 auf der Autobahn", value: 1974, emoji: "🛣️" }
+    - { label: "Gurtpflicht auf den Vordersitzen", value: 1976, emoji: "🔒" }
+    - { label: "Führerschein auf Probe", value: 1986, emoji: "🔰" }
+    - { label: "Erster ICE im Linienbetrieb", value: 1991, emoji: "🚄" }
+    - { label: "Kindersitzpflicht", value: 1993, emoji: "👶" }
+    - { label: "Handyverbot am Steuer", value: 2001, emoji: "📵" }
+    - { label: "0,0 Promille für Fahranfänger", value: 2007, emoji: "🍺" }
+    - { label: "Erste Umweltzonen", value: 2008, emoji: "🟢" }
+    - { label: "Winterreifenpflicht (situativ)", value: 2010, emoji: "❄️" }
+    - { label: "Punktereform in Flensburg (Fahreignungsregister)", value: 2014, emoji: "📉" }
+    - { label: "E-Scooter auf öffentlichen Straßen erlaubt", value: 2019, emoji: "🛴" }
+    - { label: "9-Euro-Ticket", value: 2022, emoji: "🎫" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: traffic-rules-germany-year-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "In which year did this come to German traffic? (West Germany/FRG)"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "50 km/h limit in built-up areas", value: 1957, emoji: "🏘️" }
+    - { label: "Traffic offender register in Flensburg", value: 1958, emoji: "🗂️" }
+    - { label: "Car-free Sundays (oil crisis)", value: 1973, emoji: "🛢️" }
+    - { label: "Advisory speed 130 km/h on the Autobahn", value: 1974, emoji: "🛣️" }
+    - { label: "Mandatory seatbelts in the front seats", value: 1976, emoji: "🔒" }
+    - { label: "Probationary driving licence", value: 1986, emoji: "🔰" }
+    - { label: "First ICE in regular service", value: 1991, emoji: "🚄" }
+    - { label: "Mandatory child seats", value: 1993, emoji: "👶" }
+    - { label: "Ban on phone use while driving", value: 2001, emoji: "📵" }
+    - { label: "Zero alcohol limit for novice drivers", value: 2007, emoji: "🍺" }
+    - { label: "First low-emission zones", value: 2008, emoji: "🟢" }
+    - { label: "Winter tyre requirement (weather-based)", value: 2010, emoji: "❄️" }
+    - { label: "Flensburg penalty points reform", value: 2014, emoji: "📉" }
+    - { label: "E-scooters allowed on public roads", value: 2019, emoji: "🛴" }
+    - { label: "9-euro ticket", value: 2022, emoji: "🎫" }

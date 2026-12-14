@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fictional-character-debut-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erster Auftritt berühmter Fantasiefiguren"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Sherlock Holmes", value: 1887, emoji: "🔍" }
+    - { label: "Micky Maus", value: 1928, emoji: "🐭" }
+    - { label: "Tim (Tim und Struppi)", value: 1929, emoji: "🐕" }
+    - { label: "Donald Duck", value: 1934, emoji: "🦆" }
+    - { label: "Superman", value: 1938, emoji: "🦸" }
+    - { label: "Batman", value: 1939, emoji: "🦇" }
+    - { label: "Pippi Langstrumpf", value: 1945, emoji: "👧" }
+    - { label: "Snoopy", value: 1950, emoji: "🐶" }
+    - { label: "James Bond", value: 1953, emoji: "🍸" }
+    - { label: "Asterix", value: 1959, emoji: "🛡" }
+    - { label: "Pumuckl", value: 1962, emoji: "🔨" }
+    - { label: "Spider-Man", value: 1962, emoji: "🕷" }
+    - { label: "Die Maus (Sendung mit der Maus)", value: 1971, emoji: "🐁" }
+    - { label: "Garfield", value: 1978, emoji: "🐈" }
+    - { label: "Pikachu", value: 1996, emoji: "⚡" }
+    - { label: "Harry Potter", value: 1997, emoji: "🧙" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: fictional-character-debut-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "First appearance of famous fictional characters"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Sherlock Holmes", value: 1887, emoji: "🔍" }
+    - { label: "Mickey Mouse", value: 1928, emoji: "🐭" }
+    - { label: "Tintin", value: 1929, emoji: "🐕" }
+    - { label: "Donald Duck", value: 1934, emoji: "🦆" }
+    - { label: "Superman", value: 1938, emoji: "🦸" }
+    - { label: "Batman", value: 1939, emoji: "🦇" }
+    - { label: "Pippi Longstocking", value: 1945, emoji: "👧" }
+    - { label: "Snoopy", value: 1950, emoji: "🐶" }
+    - { label: "James Bond", value: 1953, emoji: "🍸" }
+    - { label: "Asterix", value: 1959, emoji: "🛡" }
+    - { label: "Pumuckl", value: 1962, emoji: "🔨" }
+    - { label: "Spider-Man", value: 1962, emoji: "🕷" }
+    - { label: "The Mouse (Die Sendung mit der Maus)", value: 1971, emoji: "🐁" }
+    - { label: "Garfield", value: 1978, emoji: "🐈" }
+    - { label: "Pikachu", value: 1996, emoji: "⚡" }
+    - { label: "Harry Potter", value: 1997, emoji: "🧙" }

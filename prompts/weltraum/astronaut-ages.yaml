@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: astronaut-ages
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie alt waren sie beim Flug ins All?"
+  goal: "Jüngste zuerst"
+  unit: "Jahre"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Valentina Tereschkowa (erste Frau im All, 1963)", value: 26, emoji: "👩‍🚀" }
+    - { label: "Juri Gagarin (erster Mensch im All, 1961)", value: 27, emoji: "🇷🇺" }
+    - { label: "Sally Ride (erste US-Amerikanerin im All, 1983)", value: 32, emoji: "🇺🇸" }
+    - { label: "Neil Armstrong bei der Mondlandung (1969)", value: 38, emoji: "🌕" }
+    - { label: "Buzz Aldrin bei der Mondlandung (1969)", value: 39, emoji: "👣" }
+    - { label: "Sigmund Jähn (erster Deutscher im All, 1978)", value: 41, emoji: "🇩🇪" }
+    - { label: "Ulf Merbold (erster Westdeutscher im All, 1983)", value: 42, emoji: "🧑‍🚀" }
+    - { label: "Matthias Maurer (ISS, 2021)", value: 51, emoji: "🛰️" }
+    - { label: "Jeff Bezos (Blue Origin, 2021)", value: 57, emoji: "📦" }
+    - { label: "Dennis Tito (erster Weltraumtourist, 2001)", value: 60, emoji: "💰" }
+    - { label: "Richard Branson (Virgin Galactic, 2021)", value: 70, emoji: "✈️" }
+    - { label: "John Glenn bei seinem Shuttle-Flug (1998)", value: 77, emoji: "👴" }
+    - { label: "Wally Funk (Blue Origin, 2021)", value: 82, emoji: "👵" }
+    - { label: "William Shatner – „Captain Kirk“ (Blue Origin, 2021)", value: 90, emoji: "🖖" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: astronaut-ages-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How old were they when they flew to space?"
+  goal: "Youngest first"
+  unit: "years"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Valentina Tereshkova (first woman in space, 1963)", value: 26, emoji: "👩‍🚀" }
+    - { label: "Yuri Gagarin (first human in space, 1961)", value: 27, emoji: "🇷🇺" }
+    - { label: "Sally Ride (first American woman in space, 1983)", value: 32, emoji: "🇺🇸" }
+    - { label: "Neil Armstrong at the Moon landing (1969)", value: 38, emoji: "🌕" }
+    - { label: "Buzz Aldrin at the Moon landing (1969)", value: 39, emoji: "👣" }
+    - { label: "Sigmund Jähn (first German in space, 1978)", value: 41, emoji: "🇩🇪" }
+    - { label: "Ulf Merbold (first West German in space, 1983)", value: 42, emoji: "🧑‍🚀" }
+    - { label: "Matthias Maurer (ISS, 2021)", value: 51, emoji: "🛰️" }
+    - { label: "Jeff Bezos (Blue Origin, 2021)", value: 57, emoji: "📦" }
+    - { label: "Dennis Tito (first space tourist, 2001)", value: 60, emoji: "💰" }
+    - { label: "Richard Branson (Virgin Galactic, 2021)", value: 70, emoji: "✈️" }
+    - { label: "John Glenn on his Shuttle flight (1998)", value: 77, emoji: "👴" }
+    - { label: "Wally Funk (Blue Origin, 2021)", value: 82, emoji: "👵" }
+    - { label: "William Shatner, \"Captain Kirk\" (Blue Origin, 2021)", value: 90, emoji: "🖖" }

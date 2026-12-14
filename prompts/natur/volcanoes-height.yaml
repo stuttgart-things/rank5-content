@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: volcanoes-height
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Höhe berühmter Vulkane"
+  goal: "Höchster zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Chimborazo (Ecuador)", value: 6263, emoji: "🇪🇨" }
+    - { label: "Kilimandscharo (Tansania)", value: 5895, emoji: "🦒" }
+    - { label: "Ararat (Türkei)", value: 5137, emoji: "🚢" }
+    - { label: "Mount Rainier (USA)", value: 4392, emoji: "🌲" }
+    - { label: "Mauna Loa (Hawaii)", value: 4169, emoji: "🌺" }
+    - { label: "Fuji (Japan)", value: 3776, emoji: "🗻" }
+    - { label: "Ätna (Sizilien)", value: 3350, emoji: "🌋" }
+    - { label: "Mount St. Helens (USA)", value: 2549, emoji: "💥" }
+    - { label: "Eyjafjallajökull (Island)", value: 1651, emoji: "✈️" }
+    - { label: "Pinatubo (Philippinen)", value: 1486, emoji: "🇵🇭" }
+    - { label: "Vesuv (Italien)", value: 1281, emoji: "🏛️" }
+    - { label: "Stromboli (Italien)", value: 924, emoji: "🏝️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: volcanoes-height-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Height of famous volcanoes"
+  goal: "Highest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Chimborazo (Ecuador)", value: 6263, emoji: "🇪🇨" }
+    - { label: "Kilimanjaro (Tanzania)", value: 5895, emoji: "🦒" }
+    - { label: "Mount Ararat (Turkey)", value: 5137, emoji: "🚢" }
+    - { label: "Mount Rainier (USA)", value: 4392, emoji: "🌲" }
+    - { label: "Mauna Loa (Hawaii)", value: 4169, emoji: "🌺" }
+    - { label: "Mount Fuji (Japan)", value: 3776, emoji: "🗻" }
+    - { label: "Mount Etna (Sicily)", value: 3350, emoji: "🌋" }
+    - { label: "Mount St. Helens (USA)", value: 2549, emoji: "💥" }
+    - { label: "Eyjafjallajökull (Iceland)", value: 1651, emoji: "✈️" }
+    - { label: "Mount Pinatubo (Philippines)", value: 1486, emoji: "🇵🇭" }
+    - { label: "Mount Vesuvius (Italy)", value: 1281, emoji: "🏛️" }
+    - { label: "Stromboli (Italy)", value: 924, emoji: "🏝️" }

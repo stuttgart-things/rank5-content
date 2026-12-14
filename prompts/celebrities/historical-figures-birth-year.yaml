@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: historical-figures-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Geburtsjahr historischer Persönlichkeiten"
+  goal: "Älteste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Leonardo da Vinci", value: 1452, emoji: "🎨" }
+    - { label: "Martin Luther", value: 1483, emoji: "📜" }
+    - { label: "William Shakespeare", value: 1564, emoji: "🎭" }
+    - { label: "Johann Wolfgang von Goethe", value: 1749, emoji: "🖋" }
+    - { label: "Friedrich Schiller", value: 1759, emoji: "📖" }
+    - { label: "Napoleon Bonaparte", value: 1769, emoji: "⚔" }
+    - { label: "Abraham Lincoln", value: 1809, emoji: "🎩" }
+    - { label: "Otto von Bismarck", value: 1815, emoji: "🪖" }
+    - { label: "Karl Marx", value: 1818, emoji: "📕" }
+    - { label: "Vincent van Gogh", value: 1853, emoji: "🌻" }
+    - { label: "Sigmund Freud", value: 1856, emoji: "🛋" }
+    - { label: "Mahatma Gandhi", value: 1869, emoji: "🕊" }
+    - { label: "Winston Churchill", value: 1874, emoji: "🚬" }
+    - { label: "Konrad Adenauer", value: 1876, emoji: "🇩🇪" }
+    - { label: "Pablo Picasso", value: 1881, emoji: "🖌" }
+    - { label: "Nelson Mandela", value: 1918, emoji: "✊" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: historical-figures-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Birth year of historical figures"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Leonardo da Vinci", value: 1452, emoji: "🎨" }
+    - { label: "Martin Luther", value: 1483, emoji: "📜" }
+    - { label: "William Shakespeare", value: 1564, emoji: "🎭" }
+    - { label: "Johann Wolfgang von Goethe", value: 1749, emoji: "🖋" }
+    - { label: "Friedrich Schiller", value: 1759, emoji: "📖" }
+    - { label: "Napoleon Bonaparte", value: 1769, emoji: "⚔" }
+    - { label: "Abraham Lincoln", value: 1809, emoji: "🎩" }
+    - { label: "Otto von Bismarck", value: 1815, emoji: "🪖" }
+    - { label: "Karl Marx", value: 1818, emoji: "📕" }
+    - { label: "Vincent van Gogh", value: 1853, emoji: "🌻" }
+    - { label: "Sigmund Freud", value: 1856, emoji: "🛋" }
+    - { label: "Mahatma Gandhi", value: 1869, emoji: "🕊" }
+    - { label: "Winston Churchill", value: 1874, emoji: "🚬" }
+    - { label: "Konrad Adenauer", value: 1876, emoji: "🇩🇪" }
+    - { label: "Pablo Picasso", value: 1881, emoji: "🖌" }
+    - { label: "Nelson Mandela", value: 1918, emoji: "✊" }

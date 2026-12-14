@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vehicle-length
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie lang ist das Fahrzeug?"
+  goal: "Längstes zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Airbus A380", value: 72.7, emoji: "✈️" }
+    - { label: "Concorde", value: 61.7, emoji: "🐦" }
+    - { label: "Airbus A320", value: 37.6, emoji: "🛫" }
+    - { label: "Lkw mit Anhänger (gesetzl. Maximum)", value: 18.75, emoji: "🚚" }
+    - { label: "Gelenkbus", value: 18, emoji: "🚌" }
+    - { label: "Sattelzug (gesetzl. Maximum)", value: 16.5, emoji: "🚛" }
+    - { label: "Stadtbus (Solo)", value: 12, emoji: "🚍" }
+    - { label: "Mercedes S-Klasse", value: 5.2, emoji: "🚘" }
+    - { label: "VW Golf", value: 4.3, emoji: "🚗" }
+    - { label: "Smart Fortwo", value: 2.7, emoji: "🅿️" }
+    - { label: "Fahrrad", value: 1.8, emoji: "🚲" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vehicle-length-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How long is the vehicle?"
+  goal: "Longest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Airbus A380", value: 72.7, emoji: "✈️" }
+    - { label: "Concorde", value: 61.7, emoji: "🐦" }
+    - { label: "Airbus A320", value: 37.6, emoji: "🛫" }
+    - { label: "Truck with trailer (legal max in Germany)", value: 18.75, emoji: "🚚" }
+    - { label: "Articulated bus", value: 18, emoji: "🚌" }
+    - { label: "Semi-trailer truck (legal max in Germany)", value: 16.5, emoji: "🚛" }
+    - { label: "City bus (rigid)", value: 12, emoji: "🚍" }
+    - { label: "Mercedes S-Class", value: 5.2, emoji: "🚘" }
+    - { label: "VW Golf", value: 4.3, emoji: "🚗" }
+    - { label: "Smart Fortwo", value: 2.7, emoji: "🅿️" }
+    - { label: "Bicycle", value: 1.8, emoji: "🚲" }

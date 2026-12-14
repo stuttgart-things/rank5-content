@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: famous-people-death-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Todesjahr berühmter Persönlichkeiten"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Albert Einstein", value: 1955, emoji: "🧠" }
+    - { label: "Marilyn Monroe", value: 1962, emoji: "💋" }
+    - { label: "John F. Kennedy", value: 1963, emoji: "🇺🇸" }
+    - { label: "Walt Disney", value: 1966, emoji: "🐭" }
+    - { label: "Martin Luther King", value: 1968, emoji: "✊" }
+    - { label: "Bruce Lee", value: 1973, emoji: "🥋" }
+    - { label: "Charlie Chaplin", value: 1977, emoji: "🎩" }
+    - { label: "Heinz Erhardt", value: 1979, emoji: "😂" }
+    - { label: "Romy Schneider", value: 1982, emoji: "🎬" }
+    - { label: "Prinzessin Diana", value: 1997, emoji: "👸" }
+    - { label: "Papst Johannes Paul II.", value: 2005, emoji: "⛪" }
+    - { label: "Loriot", value: 2011, emoji: "🛁" }
+    - { label: "Steve Jobs", value: 2011, emoji: "🍎" }
+    - { label: "Robin Williams", value: 2014, emoji: "🎭" }
+    - { label: "Karl Lagerfeld", value: 2019, emoji: "🕶" }
+    - { label: "Queen Elizabeth II.", value: 2022, emoji: "👑" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: famous-people-death-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year famous people died"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Albert Einstein", value: 1955, emoji: "🧠" }
+    - { label: "Marilyn Monroe", value: 1962, emoji: "💋" }
+    - { label: "John F. Kennedy", value: 1963, emoji: "🇺🇸" }
+    - { label: "Walt Disney", value: 1966, emoji: "🐭" }
+    - { label: "Martin Luther King", value: 1968, emoji: "✊" }
+    - { label: "Bruce Lee", value: 1973, emoji: "🥋" }
+    - { label: "Charlie Chaplin", value: 1977, emoji: "🎩" }
+    - { label: "Heinz Erhardt", value: 1979, emoji: "😂" }
+    - { label: "Romy Schneider", value: 1982, emoji: "🎬" }
+    - { label: "Princess Diana", value: 1997, emoji: "👸" }
+    - { label: "Pope John Paul II", value: 2005, emoji: "⛪" }
+    - { label: "Loriot", value: 2011, emoji: "🛁" }
+    - { label: "Steve Jobs", value: 2011, emoji: "🍎" }
+    - { label: "Robin Williams", value: 2014, emoji: "🎭" }
+    - { label: "Karl Lagerfeld", value: 2019, emoji: "🕶" }
+    - { label: "Queen Elizabeth II", value: 2022, emoji: "👑" }

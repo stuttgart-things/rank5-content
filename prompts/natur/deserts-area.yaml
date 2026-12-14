@@ -1,0 +1,43 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: deserts-area
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fläche bekannter Wüsten"
+  goal: "Größte zuerst"
+  unit: "Tsd. km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Sahara", value: 9200, emoji: "🐪" }
+    - { label: "Arabische Wüste", value: 2330, emoji: "🛢️" }
+    - { label: "Gobi", value: 1295, emoji: "🦖" }
+    - { label: "Kalahari", value: 900, emoji: "🦁" }
+    - { label: "Patagonische Wüste", value: 673, emoji: "🇦🇷" }
+    - { label: "Große Victoria-Wüste (Australien)", value: 349, emoji: "🦘" }
+    - { label: "Thar (Indien/Pakistan)", value: 200, emoji: "🇮🇳" }
+    - { label: "Atacama (Chile)", value: 105, emoji: "🔭" }
+    - { label: "Namib", value: 81, emoji: "🏜️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: deserts-area-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Area of well-known deserts"
+  goal: "Largest first"
+  unit: "thousand km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Sahara", value: 9200, emoji: "🐪" }
+    - { label: "Arabian Desert", value: 2330, emoji: "🛢️" }
+    - { label: "Gobi", value: 1295, emoji: "🦖" }
+    - { label: "Kalahari", value: 900, emoji: "🦁" }
+    - { label: "Patagonian Desert", value: 673, emoji: "🇦🇷" }
+    - { label: "Great Victoria Desert (Australia)", value: 349, emoji: "🦘" }
+    - { label: "Thar (India/Pakistan)", value: 200, emoji: "🇮🇳" }
+    - { label: "Atacama (Chile)", value: 105, emoji: "🔭" }
+    - { label: "Namib", value: 81, emoji: "🏜️" }

@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: royal-wedding-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Jahr der Königshochzeit"
+  goal: "Früheste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Elizabeth II. & Prinz Philip", value: 1947, emoji: "👑" }
+    - { label: "Grace Kelly & Fürst Rainier", value: 1956, emoji: "🇲🇨" }
+    - { label: "Carl XVI. Gustaf & Silvia (Schweden)", value: 1976, emoji: "🇸🇪" }
+    - { label: "Charles & Diana", value: 1981, emoji: "💍" }
+    - { label: "Willem-Alexander & Máxima (Niederlande)", value: 2002, emoji: "🇳🇱" }
+    - { label: "Felipe & Letizia (Spanien)", value: 2004, emoji: "🇪🇸" }
+    - { label: "Charles & Camilla", value: 2005, emoji: "💒" }
+    - { label: "Victoria & Daniel (Schweden)", value: 2010, emoji: "👰" }
+    - { label: "William & Kate", value: 2011, emoji: "🇬🇧" }
+    - { label: "Albert II. & Charlène (Monaco)", value: 2011, emoji: "🎰" }
+    - { label: "Harry & Meghan", value: 2018, emoji: "❤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: royal-wedding-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year of the royal wedding"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Elizabeth II & Prince Philip", value: 1947, emoji: "👑" }
+    - { label: "Grace Kelly & Prince Rainier", value: 1956, emoji: "🇲🇨" }
+    - { label: "Carl XVI Gustaf & Silvia (Sweden)", value: 1976, emoji: "🇸🇪" }
+    - { label: "Charles & Diana", value: 1981, emoji: "💍" }
+    - { label: "Willem-Alexander & Máxima (Netherlands)", value: 2002, emoji: "🇳🇱" }
+    - { label: "Felipe & Letizia (Spain)", value: 2004, emoji: "🇪🇸" }
+    - { label: "Charles & Camilla", value: 2005, emoji: "💒" }
+    - { label: "Victoria & Daniel (Sweden)", value: 2010, emoji: "👰" }
+    - { label: "William & Kate", value: 2011, emoji: "🇬🇧" }
+    - { label: "Albert II & Charlène (Monaco)", value: 2011, emoji: "🎰" }
+    - { label: "Harry & Meghan", value: 2018, emoji: "❤" }

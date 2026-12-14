@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vehicle-passengers
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie viele Personen passen hinein? (typische Kapazität)"
+  goal: "Meiste zuerst"
+  unit: "Personen"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "ICE 4 (13 Wagen)", value: 918, emoji: "🚄" }
+    - { label: "Airbus A380", value: 500, emoji: "✈️" }
+    - { label: "Boeing 747 (Jumbo-Jet)", value: 400, emoji: "🛬" }
+    - { label: "Airbus A320", value: 180, emoji: "🛫" }
+    - { label: "Seilbahn-Kabine Zugspitze", value: 120, emoji: "🚡" }
+    - { label: "Concorde", value: 100, emoji: "🐦" }
+    - { label: "Rettungsboot der Titanic", value: 65, emoji: "🛟" }
+    - { label: "Reisebus", value: 50, emoji: "🚌" }
+    - { label: "Ruderachter (mit Steuermann)", value: 9, emoji: "🚣" }
+    - { label: "VW Golf", value: 5, emoji: "🚗" }
+    - { label: "Formel-1-Rennwagen", value: 1, emoji: "🏎️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: vehicle-passengers-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How many people fit inside? (typical capacity)"
+  goal: "Most first"
+  unit: "people"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "ICE 4 train (13 cars)", value: 918, emoji: "🚄" }
+    - { label: "Airbus A380", value: 500, emoji: "✈️" }
+    - { label: "Boeing 747 (jumbo jet)", value: 400, emoji: "🛬" }
+    - { label: "Airbus A320", value: 180, emoji: "🛫" }
+    - { label: "Zugspitze cable car cabin", value: 120, emoji: "🚡" }
+    - { label: "Concorde", value: 100, emoji: "🐦" }
+    - { label: "Titanic lifeboat", value: 65, emoji: "🛟" }
+    - { label: "Coach", value: 50, emoji: "🚌" }
+    - { label: "Rowing eight (with cox)", value: 9, emoji: "🚣" }
+    - { label: "VW Golf", value: 5, emoji: "🚗" }
+    - { label: "Formula 1 car", value: 1, emoji: "🏎️" }

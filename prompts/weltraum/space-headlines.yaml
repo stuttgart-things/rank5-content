@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: space-headlines
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Jahr der Weltraum-Schlagzeile"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Hündin Laika fliegt ins All", value: 1957, emoji: "🐕" }
+    - { label: "Walentina Tereschkowa: erste Frau im All", value: 1963, emoji: "👩‍🚀" }
+    - { label: "Alexei Leonow: erster Weltraumspaziergang", value: 1965, emoji: "🧑‍🚀" }
+    - { label: "„Houston, wir haben ein Problem“ – Apollo 13", value: 1970, emoji: "🆘" }
+    - { label: "Apollo 17: bislang letzte Menschen auf dem Mond", value: 1972, emoji: "🌕" }
+    - { label: "Start der Raumsonden Voyager 1 und 2", value: 1977, emoji: "📀" }
+    - { label: "Sigmund Jähn: erster Deutscher im All", value: 1978, emoji: "🇩🇪" }
+    - { label: "Challenger-Unglück", value: 1986, emoji: "🕯️" }
+    - { label: "Erste Dauerbesatzung zieht auf die ISS", value: 2000, emoji: "🛰️" }
+    - { label: "Columbia-Unglück", value: 2003, emoji: "💔" }
+    - { label: "Pluto verliert den Planetenstatus", value: 2006, emoji: "🪐" }
+    - { label: "Letzter Flug eines Space Shuttles", value: 2011, emoji: "🛬" }
+    - { label: "Lander Philae landet auf einem Kometen", value: 2014, emoji: "☄️" }
+    - { label: "New Horizons fliegt an Pluto vorbei", value: 2015, emoji: "📸" }
+    - { label: "Hubschrauber Ingenuity fliegt auf dem Mars", value: 2021, emoji: "🚁" }
+    - { label: "Artemis I umrundet den Mond (unbemannt)", value: 2022, emoji: "🌙" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: space-headlines-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Year of the space headline"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Laika the dog flies to space", value: 1957, emoji: "🐕" }
+    - { label: "Valentina Tereshkova: first woman in space", value: 1963, emoji: "👩‍🚀" }
+    - { label: "Alexei Leonov: first spacewalk", value: 1965, emoji: "🧑‍🚀" }
+    - { label: "\"Houston, we've had a problem\" – Apollo 13", value: 1970, emoji: "🆘" }
+    - { label: "Apollo 17: last humans on the Moon so far", value: 1972, emoji: "🌕" }
+    - { label: "Launch of the Voyager 1 and 2 probes", value: 1977, emoji: "📀" }
+    - { label: "Sigmund Jähn: first German in space", value: 1978, emoji: "🇩🇪" }
+    - { label: "Challenger disaster", value: 1986, emoji: "🕯️" }
+    - { label: "First long-term crew moves into the ISS", value: 2000, emoji: "🛰️" }
+    - { label: "Columbia disaster", value: 2003, emoji: "💔" }
+    - { label: "Pluto loses its planet status", value: 2006, emoji: "🪐" }
+    - { label: "Last Space Shuttle flight", value: 2011, emoji: "🛬" }
+    - { label: "Philae lander touches down on a comet", value: 2014, emoji: "☄️" }
+    - { label: "New Horizons flies past Pluto", value: 2015, emoji: "📸" }
+    - { label: "Ingenuity helicopter flies on Mars", value: 2021, emoji: "🚁" }
+    - { label: "Artemis I loops around the Moon (uncrewed)", value: 2022, emoji: "🌙" }

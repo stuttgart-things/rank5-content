@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: seas-area
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Fläche bekannter Meere"
+  goal: "Größtes zuerst"
+  unit: "Tsd. km²"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Südchinesisches Meer", value: 3500, emoji: "🇨🇳" }
+    - { label: "Karibisches Meer", value: 2750, emoji: "🏴‍☠️" }
+    - { label: "Mittelmeer", value: 2500, emoji: "🫒" }
+    - { label: "Golf von Mexiko", value: 1550, emoji: "🌮" }
+    - { label: "Hudson Bay", value: 1230, emoji: "🇨🇦" }
+    - { label: "Japanisches Meer", value: 980, emoji: "🇯🇵" }
+    - { label: "Nordsee", value: 575, emoji: "🦭" }
+    - { label: "Schwarzes Meer", value: 436, emoji: "⚫" }
+    - { label: "Ostsee", value: 413, emoji: "🏖️" }
+    - { label: "Persischer Golf", value: 251, emoji: "🛢️" }
+    - { label: "Ägäis", value: 214, emoji: "🇬🇷" }
+    - { label: "Adria", value: 138, emoji: "🇭🇷" }
+    - { label: "Ärmelkanal", value: 75, emoji: "⛴️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: seas-area-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Area of well-known seas"
+  goal: "Largest first"
+  unit: "thousand km²"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "South China Sea", value: 3500, emoji: "🇨🇳" }
+    - { label: "Caribbean Sea", value: 2750, emoji: "🏴‍☠️" }
+    - { label: "Mediterranean Sea", value: 2500, emoji: "🫒" }
+    - { label: "Gulf of Mexico", value: 1550, emoji: "🌮" }
+    - { label: "Hudson Bay", value: 1230, emoji: "🇨🇦" }
+    - { label: "Sea of Japan", value: 980, emoji: "🇯🇵" }
+    - { label: "North Sea", value: 575, emoji: "🦭" }
+    - { label: "Black Sea", value: 436, emoji: "⚫" }
+    - { label: "Baltic Sea", value: 413, emoji: "🏖️" }
+    - { label: "Persian Gulf", value: 251, emoji: "🛢️" }
+    - { label: "Aegean Sea", value: 214, emoji: "🇬🇷" }
+    - { label: "Adriatic Sea", value: 138, emoji: "🇭🇷" }
+    - { label: "English Channel", value: 75, emoji: "⛴️" }

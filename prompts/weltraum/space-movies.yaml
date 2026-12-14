@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: space-movies
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr des Weltraum-Klassikers"
+  goal: "Frühester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Raumschiff Enterprise (erste TV-Folge)", value: 1966, emoji: "🖖" }
+    - { label: "2001: Odyssee im Weltraum", value: 1968, emoji: "🤖" }
+    - { label: "Krieg der Sterne (Star Wars)", value: 1977, emoji: "⚔️" }
+    - { label: "Alien", value: 1979, emoji: "👾" }
+    - { label: "E.T. – Der Außerirdische", value: 1982, emoji: "👽" }
+    - { label: "Apollo 13", value: 1995, emoji: "🧑‍🚀" }
+    - { label: "Independence Day", value: 1996, emoji: "🛸" }
+    - { label: "Men in Black", value: 1997, emoji: "🕶️" }
+    - { label: "Armageddon", value: 1998, emoji: "☄️" }
+    - { label: "(T)Raumschiff Surprise", value: 2004, emoji: "🌈" }
+    - { label: "Avatar – Aufbruch nach Pandora", value: 2009, emoji: "💙" }
+    - { label: "Gravity", value: 2013, emoji: "🛰️" }
+    - { label: "Interstellar", value: 2014, emoji: "🕳️" }
+    - { label: "Der Marsianer", value: 2015, emoji: "🥔" }
+    - { label: "Don't Look Up", value: 2021, emoji: "🔭" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: space-movies-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of the space classic"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Star Trek (first TV episode)", value: 1966, emoji: "🖖" }
+    - { label: "2001: A Space Odyssey", value: 1968, emoji: "🤖" }
+    - { label: "Star Wars", value: 1977, emoji: "⚔️" }
+    - { label: "Alien", value: 1979, emoji: "👾" }
+    - { label: "E.T. the Extra-Terrestrial", value: 1982, emoji: "👽" }
+    - { label: "Apollo 13", value: 1995, emoji: "🧑‍🚀" }
+    - { label: "Independence Day", value: 1996, emoji: "🛸" }
+    - { label: "Men in Black", value: 1997, emoji: "🕶️" }
+    - { label: "Armageddon", value: 1998, emoji: "☄️" }
+    - { label: "(T)Raumschiff Surprise (German spoof comedy)", value: 2004, emoji: "🌈" }
+    - { label: "Avatar", value: 2009, emoji: "💙" }
+    - { label: "Gravity", value: 2013, emoji: "🛰️" }
+    - { label: "Interstellar", value: 2014, emoji: "🕳️" }
+    - { label: "The Martian", value: 2015, emoji: "🥔" }
+    - { label: "Don't Look Up", value: 2021, emoji: "🔭" }
