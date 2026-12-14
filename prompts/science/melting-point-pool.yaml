@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: melting-point-pool
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Schmelzpunkt"
+  goal: "Höchster zuerst"
+  unit: "°C"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wolfram", value: 3422, emoji: "💡" }
+    - { label: "Eisen", value: 1538, emoji: "⚙️" }
+    - { label: "Kupfer", value: 1085, emoji: "🟠" }
+    - { label: "Gold", value: 1064, emoji: "🥇" }
+    - { label: "Silber", value: 962, emoji: "🥈" }
+    - { label: "Aluminium", value: 660, emoji: "🥫" }
+    - { label: "Blei", value: 327, emoji: "🔩" }
+    - { label: "Zinn", value: 232, emoji: "🍽️" }
+    - { label: "Kerzenwachs (Paraffin)", value: 60, emoji: "🕯️" }
+    - { label: "Butter", value: 33, emoji: "🧈" }
+    - { label: "Eis (Wasser)", value: 0, emoji: "🧊" }
+    - { label: "Quecksilber", value: -39, emoji: "🌡️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: melting-point-pool-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Melting point"
+  goal: "Highest first"
+  unit: "°C"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Tungsten", value: 3422, emoji: "💡" }
+    - { label: "Iron", value: 1538, emoji: "⚙️" }
+    - { label: "Copper", value: 1085, emoji: "🟠" }
+    - { label: "Gold", value: 1064, emoji: "🥇" }
+    - { label: "Silver", value: 962, emoji: "🥈" }
+    - { label: "Aluminium", value: 660, emoji: "🥫" }
+    - { label: "Lead", value: 327, emoji: "🔩" }
+    - { label: "Tin", value: 232, emoji: "🍽️" }
+    - { label: "Candle wax (paraffin)", value: 60, emoji: "🕯️" }
+    - { label: "Butter", value: 33, emoji: "🧈" }
+    - { label: "Ice (water)", value: 0, emoji: "🧊" }
+    - { label: "Mercury", value: -39, emoji: "🌡️" }

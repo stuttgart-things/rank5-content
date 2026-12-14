@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: star-distance
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Entfernung von Sternen"
+  goal: "Nächster zuerst"
+  unit: "Lichtjahre"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Proxima Centauri", value: 4.2, emoji: "⭐" }
+    - { label: "Sirius", value: 8.6, emoji: "✨" }
+    - { label: "Prokyon", value: 11.5, emoji: "⭐" }
+    - { label: "Wega", value: 25, emoji: "✨" }
+    - { label: "Arktur", value: 37, emoji: "⭐" }
+    - { label: "Aldebaran", value: 65, emoji: "🐂" }
+    - { label: "Regulus", value: 79, emoji: "🦁" }
+    - { label: "Polarstern", value: 430, emoji: "🧭" }
+    - { label: "Beteigeuze", value: 550, emoji: "🔴" }
+    - { label: "Rigel", value: 860, emoji: "🔵" }
+    - { label: "Deneb", value: 2600, emoji: "🦢" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: star-distance-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Distance of stars"
+  goal: "Closest first"
+  unit: "light-years"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Proxima Centauri", value: 4.2, emoji: "⭐" }
+    - { label: "Sirius", value: 8.6, emoji: "✨" }
+    - { label: "Procyon", value: 11.5, emoji: "⭐" }
+    - { label: "Vega", value: 25, emoji: "✨" }
+    - { label: "Arcturus", value: 37, emoji: "⭐" }
+    - { label: "Aldebaran", value: 65, emoji: "🐂" }
+    - { label: "Regulus", value: 79, emoji: "🦁" }
+    - { label: "Polaris", value: 430, emoji: "🧭" }
+    - { label: "Betelgeuse", value: 550, emoji: "🔴" }
+    - { label: "Rigel", value: 860, emoji: "🔵" }
+    - { label: "Deneb", value: 2600, emoji: "🦢" }

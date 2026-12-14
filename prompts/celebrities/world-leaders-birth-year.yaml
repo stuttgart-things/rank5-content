@@ -1,0 +1,43 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-leaders-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Staats- und Regierungschefs: Geburtsjahr"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Joe Biden", value: 1942, emoji: "🇺🇸" }
+    - { label: "Donald Trump", value: 1946, emoji: "🇺🇸" }
+    - { label: "Wladimir Putin", value: 1952, emoji: "🇷🇺" }
+    - { label: "Angela Merkel", value: 1954, emoji: "🇩🇪" }
+    - { label: "Friedrich Merz", value: 1955, emoji: "🇩🇪" }
+    - { label: "Olaf Scholz", value: 1958, emoji: "🇩🇪" }
+    - { label: "Barack Obama", value: 1961, emoji: "🇺🇸" }
+    - { label: "Boris Johnson", value: 1964, emoji: "🇬🇧" }
+    - { label: "Giorgia Meloni", value: 1977, emoji: "🇮🇹" }
+    - { label: "Wolodymyr Selenskyj", value: 1978, emoji: "🇺🇦" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-leaders-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "World leaders: year of birth"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Joe Biden", value: 1942, emoji: "🇺🇸" }
+    - { label: "Donald Trump", value: 1946, emoji: "🇺🇸" }
+    - { label: "Vladimir Putin", value: 1952, emoji: "🇷🇺" }
+    - { label: "Angela Merkel", value: 1954, emoji: "🇩🇪" }
+    - { label: "Friedrich Merz", value: 1955, emoji: "🇩🇪" }
+    - { label: "Olaf Scholz", value: 1958, emoji: "🇩🇪" }
+    - { label: "Barack Obama", value: 1961, emoji: "🇺🇸" }
+    - { label: "Boris Johnson", value: 1964, emoji: "🇬🇧" }
+    - { label: "Giorgia Meloni", value: 1977, emoji: "🇮🇹" }
+    - { label: "Volodymyr Zelenskyy", value: 1978, emoji: "🇺🇦" }

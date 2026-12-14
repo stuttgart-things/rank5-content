@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: musicals-premiere
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Musicals: Uraufführung"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "West Side Story", value: 1957, emoji: "💃" }
+    - { label: "Hair", value: 1967, emoji: "☮️" }
+    - { label: "Jesus Christ Superstar", value: 1971, emoji: "✝️" }
+    - { label: "The Rocky Horror Show", value: 1973, emoji: "💋" }
+    - { label: "Evita", value: 1978, emoji: "🇦🇷" }
+    - { label: "Cats", value: 1981, emoji: "🐈" }
+    - { label: "Starlight Express", value: 1984, emoji: "🛼" }
+    - { label: "Les Misérables", value: 1985, emoji: "🇫🇷" }
+    - { label: "Das Phantom der Oper", value: 1986, emoji: "🎭" }
+    - { label: "Der König der Löwen", value: 1997, emoji: "🦁" }
+    - { label: "Mamma Mia!", value: 1999, emoji: "🎶" }
+    - { label: "Wicked", value: 2003, emoji: "🧙‍♀️" }
+    - { label: "Hamilton", value: 2015, emoji: "🎩" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: musicals-premiere-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Musicals: world premiere"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "West Side Story", value: 1957, emoji: "💃" }
+    - { label: "Hair", value: 1967, emoji: "☮️" }
+    - { label: "Jesus Christ Superstar", value: 1971, emoji: "✝️" }
+    - { label: "The Rocky Horror Show", value: 1973, emoji: "💋" }
+    - { label: "Evita", value: 1978, emoji: "🇦🇷" }
+    - { label: "Cats", value: 1981, emoji: "🐈" }
+    - { label: "Starlight Express", value: 1984, emoji: "🛼" }
+    - { label: "Les Misérables", value: 1985, emoji: "🇫🇷" }
+    - { label: "The Phantom of the Opera", value: 1986, emoji: "🎭" }
+    - { label: "The Lion King", value: 1997, emoji: "🦁" }
+    - { label: "Mamma Mia!", value: 1999, emoji: "🎶" }
+    - { label: "Wicked", value: 2003, emoji: "🧙‍♀️" }
+    - { label: "Hamilton", value: 2015, emoji: "🎩" }

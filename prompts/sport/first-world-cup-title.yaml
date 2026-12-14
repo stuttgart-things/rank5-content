@@ -1,0 +1,39 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: first-world-cup-title
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erster WM-Titel im Fußball"
+  goal: "Frühester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Uruguay", value: 1930, emoji: "🇺🇾" }
+    - { label: "Italien", value: 1934, emoji: "🇮🇹" }
+    - { label: "Deutschland", value: 1954, emoji: "🇩🇪" }
+    - { label: "Brasilien", value: 1958, emoji: "🇧🇷" }
+    - { label: "England", value: 1966, emoji: "🏴󠁧󠁢󠁥󠁮󠁧󠁿" }
+    - { label: "Argentinien", value: 1978, emoji: "🇦🇷" }
+    - { label: "Frankreich", value: 1998, emoji: "🇫🇷" }
+    - { label: "Spanien", value: 2010, emoji: "🇪🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: first-world-cup-title-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "First men's football World Cup title"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Uruguay", value: 1930, emoji: "🇺🇾" }
+    - { label: "Italy", value: 1934, emoji: "🇮🇹" }
+    - { label: "Germany", value: 1954, emoji: "🇩🇪" }
+    - { label: "Brazil", value: 1958, emoji: "🇧🇷" }
+    - { label: "England", value: 1966, emoji: "🏴󠁧󠁢󠁥󠁮󠁧󠁿" }
+    - { label: "Argentina", value: 1978, emoji: "🇦🇷" }
+    - { label: "France", value: 1998, emoji: "🇫🇷" }
+    - { label: "Spain", value: 2010, emoji: "🇪🇸" }

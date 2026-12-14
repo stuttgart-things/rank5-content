@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hollywood-birth-year
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Hollywood-Stars: Geburtsjahr"
+  goal: "Ältester zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Clint Eastwood", value: 1930, emoji: "🎬" }
+    - { label: "Robert De Niro", value: 1943, emoji: "🎬" }
+    - { label: "Arnold Schwarzenegger", value: 1947, emoji: "💪" }
+    - { label: "Meryl Streep", value: 1949, emoji: "🎭" }
+    - { label: "Denzel Washington", value: 1954, emoji: "🎬" }
+    - { label: "Tom Hanks", value: 1956, emoji: "🎬" }
+    - { label: "George Clooney", value: 1961, emoji: "☕" }
+    - { label: "Tom Cruise", value: 1962, emoji: "🛩️" }
+    - { label: "Julia Roberts", value: 1967, emoji: "🌹" }
+    - { label: "Angelina Jolie", value: 1975, emoji: "🎬" }
+    - { label: "Ryan Gosling", value: 1980, emoji: "🎹" }
+    - { label: "Scarlett Johansson", value: 1984, emoji: "🕷️" }
+    - { label: "Emma Stone", value: 1988, emoji: "🎭" }
+    - { label: "Margot Robbie", value: 1990, emoji: "🩷" }
+    - { label: "Timothée Chalamet", value: 1995, emoji: "🏜️" }
+    - { label: "Zendaya", value: 1996, emoji: "🎾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: hollywood-birth-year-en
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Hollywood stars: year of birth"
+  goal: "Oldest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Clint Eastwood", value: 1930, emoji: "🎬" }
+    - { label: "Robert De Niro", value: 1943, emoji: "🎬" }
+    - { label: "Arnold Schwarzenegger", value: 1947, emoji: "💪" }
+    - { label: "Meryl Streep", value: 1949, emoji: "🎭" }
+    - { label: "Denzel Washington", value: 1954, emoji: "🎬" }
+    - { label: "Tom Hanks", value: 1956, emoji: "🎬" }
+    - { label: "George Clooney", value: 1961, emoji: "☕" }
+    - { label: "Tom Cruise", value: 1962, emoji: "🛩️" }
+    - { label: "Julia Roberts", value: 1967, emoji: "🌹" }
+    - { label: "Angelina Jolie", value: 1975, emoji: "🎬" }
+    - { label: "Ryan Gosling", value: 1980, emoji: "🎹" }
+    - { label: "Scarlett Johansson", value: 1984, emoji: "🕷️" }
+    - { label: "Emma Stone", value: 1988, emoji: "🎭" }
+    - { label: "Margot Robbie", value: 1990, emoji: "🩷" }
+    - { label: "Timothée Chalamet", value: 1995, emoji: "🏜️" }
+    - { label: "Zendaya", value: 1996, emoji: "🎾" }

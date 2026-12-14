@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-albums-release
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Kultalben: Erscheinungsjahr"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "The Beatles – Sgt. Pepper's", value: 1967, emoji: "💿" }
+    - { label: "The Beatles – Abbey Road", value: 1969, emoji: "🚶" }
+    - { label: "Pink Floyd – The Dark Side of the Moon", value: 1973, emoji: "🌈" }
+    - { label: "Fleetwood Mac – Rumours", value: 1977, emoji: "💿" }
+    - { label: "AC/DC – Back in Black", value: 1980, emoji: "⚡" }
+    - { label: "Michael Jackson – Thriller", value: 1982, emoji: "🧟" }
+    - { label: "Prince – Purple Rain", value: 1984, emoji: "💜" }
+    - { label: "Guns N' Roses – Appetite for Destruction", value: 1987, emoji: "🌹" }
+    - { label: "Nirvana – Nevermind", value: 1991, emoji: "👶" }
+    - { label: "Oasis – (What's the Story) Morning Glory?", value: 1995, emoji: "💿" }
+    - { label: "Britney Spears – …Baby One More Time", value: 1999, emoji: "🎒" }
+    - { label: "Amy Winehouse – Back to Black", value: 2006, emoji: "🖤" }
+    - { label: "Adele – 21", value: 2011, emoji: "🎤" }
+    - { label: "Taylor Swift – 1989", value: 2014, emoji: "📸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: classic-albums-release-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Classic albums: year of release"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "The Beatles – Sgt. Pepper's", value: 1967, emoji: "💿" }
+    - { label: "The Beatles – Abbey Road", value: 1969, emoji: "🚶" }
+    - { label: "Pink Floyd – The Dark Side of the Moon", value: 1973, emoji: "🌈" }
+    - { label: "Fleetwood Mac – Rumours", value: 1977, emoji: "💿" }
+    - { label: "AC/DC – Back in Black", value: 1980, emoji: "⚡" }
+    - { label: "Michael Jackson – Thriller", value: 1982, emoji: "🧟" }
+    - { label: "Prince – Purple Rain", value: 1984, emoji: "💜" }
+    - { label: "Guns N' Roses – Appetite for Destruction", value: 1987, emoji: "🌹" }
+    - { label: "Nirvana – Nevermind", value: 1991, emoji: "👶" }
+    - { label: "Oasis – (What's the Story) Morning Glory?", value: 1995, emoji: "💿" }
+    - { label: "Britney Spears – …Baby One More Time", value: 1999, emoji: "🎒" }
+    - { label: "Amy Winehouse – Back to Black", value: 2006, emoji: "🖤" }
+    - { label: "Adele – 21", value: 2011, emoji: "🎤" }
+    - { label: "Taylor Swift – 1989", value: 2014, emoji: "📸" }

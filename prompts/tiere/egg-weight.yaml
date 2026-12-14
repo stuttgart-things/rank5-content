@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: egg-weight
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Gewicht eines Eis"
+  goal: "Schwerstes zuerst"
+  unit: "g"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Strauß", value: 1400, emoji: "🪶" }
+    - { label: "Emu", value: 600, emoji: "🦤" }
+    - { label: "Gans", value: 160, emoji: "🪿" }
+    - { label: "Truthahn", value: 80, emoji: "🦃" }
+    - { label: "Ente", value: 70, emoji: "🦆" }
+    - { label: "Huhn", value: 58, emoji: "🐔" }
+    - { label: "Möwe", value: 40, emoji: "🐦" }
+    - { label: "Taube", value: 17, emoji: "🕊️" }
+    - { label: "Wachtel", value: 10, emoji: "🐣" }
+    - { label: "Amsel", value: 7, emoji: "🐦‍⬛" }
+    - { label: "Kolibri", value: 0.5, emoji: "🐦" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: egg-weight-en
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Weight of an egg"
+  goal: "Heaviest first"
+  unit: "g"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Ostrich", value: 1400, emoji: "🪶" }
+    - { label: "Emu", value: 600, emoji: "🦤" }
+    - { label: "Goose", value: 160, emoji: "🪿" }
+    - { label: "Turkey", value: 80, emoji: "🦃" }
+    - { label: "Duck", value: 70, emoji: "🦆" }
+    - { label: "Chicken", value: 58, emoji: "🐔" }
+    - { label: "Gull", value: 40, emoji: "🐦" }
+    - { label: "Pigeon", value: 17, emoji: "🕊️" }
+    - { label: "Quail", value: 10, emoji: "🐣" }
+    - { label: "Blackbird", value: 7, emoji: "🐦‍⬛" }
+    - { label: "Hummingbird", value: 0.5, emoji: "🐦" }

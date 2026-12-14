@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bird-wingspan
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Flügelspannweite von Vögeln"
+  goal: "Größte zuerst"
+  unit: "cm"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wanderalbatros", value: 340, emoji: "🌊" }
+    - { label: "Andenkondor", value: 310, emoji: "🏔️" }
+    - { label: "Höckerschwan", value: 230, emoji: "🦢" }
+    - { label: "Steinadler", value: 210, emoji: "🦅" }
+    - { label: "Weißstorch", value: 200, emoji: "🪺" }
+    - { label: "Graureiher", value: 175, emoji: "🐦" }
+    - { label: "Uhu", value: 160, emoji: "🦉" }
+    - { label: "Mäusebussard", value: 120, emoji: "🐦" }
+    - { label: "Stockente", value: 90, emoji: "🦆" }
+    - { label: "Elster", value: 55, emoji: "🐦‍⬛" }
+    - { label: "Amsel", value: 37, emoji: "🐦‍⬛" }
+    - { label: "Spatz", value: 23, emoji: "🐤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: bird-wingspan-en
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Wingspan of birds"
+  goal: "Largest first"
+  unit: "cm"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Wandering albatross", value: 340, emoji: "🌊" }
+    - { label: "Andean condor", value: 310, emoji: "🏔️" }
+    - { label: "Mute swan", value: 230, emoji: "🦢" }
+    - { label: "Golden eagle", value: 210, emoji: "🦅" }
+    - { label: "White stork", value: 200, emoji: "🪺" }
+    - { label: "Grey heron", value: 175, emoji: "🐦" }
+    - { label: "Eagle owl", value: 160, emoji: "🦉" }
+    - { label: "Common buzzard", value: 120, emoji: "🐦" }
+    - { label: "Mallard", value: 90, emoji: "🦆" }
+    - { label: "Magpie", value: 55, emoji: "🐦‍⬛" }
+    - { label: "Blackbird", value: 37, emoji: "🐦‍⬛" }
+    - { label: "Sparrow", value: 23, emoji: "🐤" }

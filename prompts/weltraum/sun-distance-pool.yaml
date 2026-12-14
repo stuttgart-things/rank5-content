@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sun-distance-pool
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Mittlere Entfernung zur Sonne"
+  goal: "Nächster zuerst"
+  unit: "Mio. km"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Merkur", value: 58, emoji: "☿️" }
+    - { label: "Venus", value: 108, emoji: "♀️" }
+    - { label: "Erde", value: 150, emoji: "🌍" }
+    - { label: "Mars", value: 228, emoji: "🔴" }
+    - { label: "Ceres", value: 414, emoji: "🪨" }
+    - { label: "Jupiter", value: 778, emoji: "🪐" }
+    - { label: "Saturn", value: 1434, emoji: "🪐" }
+    - { label: "Uranus", value: 2871, emoji: "🔵" }
+    - { label: "Neptun", value: 4495, emoji: "🔵" }
+    - { label: "Pluto", value: 5906, emoji: "❄️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sun-distance-pool-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Average distance from the Sun"
+  goal: "Closest first"
+  unit: "million km"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Mercury", value: 58, emoji: "☿️" }
+    - { label: "Venus", value: 108, emoji: "♀️" }
+    - { label: "Earth", value: 150, emoji: "🌍" }
+    - { label: "Mars", value: 228, emoji: "🔴" }
+    - { label: "Ceres", value: 414, emoji: "🪨" }
+    - { label: "Jupiter", value: 778, emoji: "🪐" }
+    - { label: "Saturn", value: 1434, emoji: "🪐" }
+    - { label: "Uranus", value: 2871, emoji: "🔵" }
+    - { label: "Neptune", value: 4495, emoji: "🔵" }
+    - { label: "Pluto", value: 5906, emoji: "❄️" }

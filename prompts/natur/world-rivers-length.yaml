@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-rivers-length
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Länge großer Flüsse"
+  goal: "Längster zuerst"
+  unit: "km"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Nil", value: 6650, emoji: "🇪🇬" }
+    - { label: "Amazonas", value: 6400, emoji: "🇧🇷" }
+    - { label: "Jangtse", value: 6300, emoji: "🇨🇳" }
+    - { label: "Jenissei", value: 5540, emoji: "🇷🇺" }
+    - { label: "Kongo", value: 4700, emoji: "🌍" }
+    - { label: "Mekong", value: 4350, emoji: "🇻🇳" }
+    - { label: "Mississippi", value: 3770, emoji: "🇺🇸" }
+    - { label: "Wolga", value: 3530, emoji: "🇷🇺" }
+    - { label: "Donau", value: 2850, emoji: "🇪🇺" }
+    - { label: "Ganges", value: 2510, emoji: "🇮🇳" }
+    - { label: "Rhein", value: 1230, emoji: "🇩🇪" }
+    - { label: "Elbe", value: 1094, emoji: "🇩🇪" }
+    - { label: "Seine", value: 777, emoji: "🇫🇷" }
+    - { label: "Themse", value: 346, emoji: "🇬🇧" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-rivers-length-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Length of major rivers"
+  goal: "Longest first"
+  unit: "km"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Nile", value: 6650, emoji: "🇪🇬" }
+    - { label: "Amazon", value: 6400, emoji: "🇧🇷" }
+    - { label: "Yangtze", value: 6300, emoji: "🇨🇳" }
+    - { label: "Yenisei", value: 5540, emoji: "🇷🇺" }
+    - { label: "Congo", value: 4700, emoji: "🌍" }
+    - { label: "Mekong", value: 4350, emoji: "🇻🇳" }
+    - { label: "Mississippi", value: 3770, emoji: "🇺🇸" }
+    - { label: "Volga", value: 3530, emoji: "🇷🇺" }
+    - { label: "Danube", value: 2850, emoji: "🇪🇺" }
+    - { label: "Ganges", value: 2510, emoji: "🇮🇳" }
+    - { label: "Rhine", value: 1230, emoji: "🇩🇪" }
+    - { label: "Elbe", value: 1094, emoji: "🇩🇪" }
+    - { label: "Seine", value: 777, emoji: "🇫🇷" }
+    - { label: "Thames", value: 346, emoji: "🇬🇧" }

@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: lakes-depth-pool
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Tiefe von Seen"
+  goal: "Tiefster zuerst"
+  unit: "m"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Baikalsee", value: 1642, emoji: "🇷🇺" }
+    - { label: "Tanganjikasee", value: 1470, emoji: "🌍" }
+    - { label: "Kaspisches Meer", value: 1025, emoji: "🌊" }
+    - { label: "Comer See", value: 410, emoji: "🇮🇹" }
+    - { label: "Lago Maggiore", value: 372, emoji: "🇮🇹" }
+    - { label: "Gardasee", value: 346, emoji: "🇮🇹" }
+    - { label: "Genfersee", value: 310, emoji: "🇨🇭" }
+    - { label: "Bodensee", value: 251, emoji: "🇩🇪" }
+    - { label: "Loch Ness", value: 230, emoji: "🦕" }
+    - { label: "Königssee", value: 190, emoji: "🏔️" }
+    - { label: "Chiemsee", value: 73, emoji: "⛵" }
+    - { label: "Müritz", value: 31, emoji: "🦆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: lakes-depth-pool-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Depth of lakes"
+  goal: "Deepest first"
+  unit: "m"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Lake Baikal", value: 1642, emoji: "🇷🇺" }
+    - { label: "Lake Tanganyika", value: 1470, emoji: "🌍" }
+    - { label: "Caspian Sea", value: 1025, emoji: "🌊" }
+    - { label: "Lake Como", value: 410, emoji: "🇮🇹" }
+    - { label: "Lake Maggiore", value: 372, emoji: "🇮🇹" }
+    - { label: "Lake Garda", value: 346, emoji: "🇮🇹" }
+    - { label: "Lake Geneva", value: 310, emoji: "🇨🇭" }
+    - { label: "Lake Constance", value: 251, emoji: "🇩🇪" }
+    - { label: "Loch Ness", value: 230, emoji: "🦕" }
+    - { label: "Königssee", value: 190, emoji: "🏔️" }
+    - { label: "Lake Chiemsee", value: 73, emoji: "⛵" }
+    - { label: "Lake Müritz", value: 31, emoji: "🦆" }

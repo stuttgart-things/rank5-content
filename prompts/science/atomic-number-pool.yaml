@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: atomic-number-pool
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Ordnungszahl im Periodensystem"
+  goal: "Kleinste zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Wasserstoff", value: 1, emoji: "🎈" }
+    - { label: "Helium", value: 2, emoji: "🎈" }
+    - { label: "Kohlenstoff", value: 6, emoji: "✏️" }
+    - { label: "Stickstoff", value: 7, emoji: "💨" }
+    - { label: "Sauerstoff", value: 8, emoji: "🫁" }
+    - { label: "Natrium", value: 11, emoji: "🧂" }
+    - { label: "Aluminium", value: 13, emoji: "🥫" }
+    - { label: "Calcium", value: 20, emoji: "🦴" }
+    - { label: "Eisen", value: 26, emoji: "⚙️" }
+    - { label: "Kupfer", value: 29, emoji: "🟠" }
+    - { label: "Silber", value: 47, emoji: "🥈" }
+    - { label: "Zinn", value: 50, emoji: "🍽️" }
+    - { label: "Gold", value: 79, emoji: "🥇" }
+    - { label: "Quecksilber", value: 80, emoji: "🌡️" }
+    - { label: "Blei", value: 82, emoji: "🔩" }
+    - { label: "Uran", value: 92, emoji: "☢️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: atomic-number-pool-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Atomic number in the periodic table"
+  goal: "Smallest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Hydrogen", value: 1, emoji: "🎈" }
+    - { label: "Helium", value: 2, emoji: "🎈" }
+    - { label: "Carbon", value: 6, emoji: "✏️" }
+    - { label: "Nitrogen", value: 7, emoji: "💨" }
+    - { label: "Oxygen", value: 8, emoji: "🫁" }
+    - { label: "Sodium", value: 11, emoji: "🧂" }
+    - { label: "Aluminium", value: 13, emoji: "🥫" }
+    - { label: "Calcium", value: 20, emoji: "🦴" }
+    - { label: "Iron", value: 26, emoji: "⚙️" }
+    - { label: "Copper", value: 29, emoji: "🟠" }
+    - { label: "Silver", value: 47, emoji: "🥈" }
+    - { label: "Tin", value: 50, emoji: "🍽️" }
+    - { label: "Gold", value: 79, emoji: "🥇" }
+    - { label: "Mercury", value: 80, emoji: "🌡️" }
+    - { label: "Lead", value: 82, emoji: "🔩" }
+    - { label: "Uranium", value: 92, emoji: "☢️" }

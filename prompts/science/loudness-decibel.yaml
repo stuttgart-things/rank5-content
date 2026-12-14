@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: loudness-decibel
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie laut ist das?"
+  goal: "Lauteste zuerst"
+  unit: "dB"
+  order: desc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Düsenjet beim Start (aus 30 m)", value: 140, emoji: "✈️" }
+    - { label: "Rockkonzert vor der Bühne", value: 115, emoji: "🎸" }
+    - { label: "Presslufthammer", value: 100, emoji: "🚧" }
+    - { label: "Rasenmäher", value: 90, emoji: "🌱" }
+    - { label: "Starker Straßenverkehr", value: 80, emoji: "🚗" }
+    - { label: "Staubsauger", value: 70, emoji: "🧹" }
+    - { label: "Normales Gespräch", value: 60, emoji: "🗣️" }
+    - { label: "Leises Büro", value: 50, emoji: "🏢" }
+    - { label: "Kühlschrank", value: 40, emoji: "🧊" }
+    - { label: "Flüstern", value: 30, emoji: "🤫" }
+    - { label: "Blätterrauschen", value: 20, emoji: "🍃" }
+    - { label: "Atmen", value: 10, emoji: "😮‍💨" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: loudness-decibel-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How loud is it?"
+  goal: "Loudest first"
+  unit: "dB"
+  order: desc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Jet take-off (at 30 m)", value: 140, emoji: "✈️" }
+    - { label: "Rock concert in front of the stage", value: 115, emoji: "🎸" }
+    - { label: "Jackhammer", value: 100, emoji: "🚧" }
+    - { label: "Lawn mower", value: 90, emoji: "🌱" }
+    - { label: "Heavy street traffic", value: 80, emoji: "🚗" }
+    - { label: "Vacuum cleaner", value: 70, emoji: "🧹" }
+    - { label: "Normal conversation", value: 60, emoji: "🗣️" }
+    - { label: "Quiet office", value: 50, emoji: "🏢" }
+    - { label: "Refrigerator", value: 40, emoji: "🧊" }
+    - { label: "Whisper", value: 30, emoji: "🤫" }
+    - { label: "Rustling leaves", value: 20, emoji: "🍃" }
+    - { label: "Breathing", value: 10, emoji: "😮‍💨" }

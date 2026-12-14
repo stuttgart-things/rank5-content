@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: natural-disasters-year
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Naturereignisse: Wann war das?"
+  goal: "Frühestes zuerst"
+  order: asc
+  source: "ca.-Werte, vor Einsatz verifizieren"
+  items:
+    - { label: "Ausbruch des Tambora (\"Jahr ohne Sommer\" folgt)", value: 1815, emoji: "🌋" }
+    - { label: "Erdbeben von Lissabon", value: 1755, emoji: "🇵🇹" }
+    - { label: "Ausbruch des Krakatau", value: 1883, emoji: "🌋" }
+    - { label: "Erdbeben von San Francisco", value: 1906, emoji: "🌉" }
+    - { label: "Tunguska-Ereignis", value: 1908, emoji: "☄️" }
+    - { label: "Sturmflut in Hamburg", value: 1962, emoji: "🌊" }
+    - { label: "Ausbruch des Mount St. Helens", value: 1980, emoji: "🌋" }
+    - { label: "Oderhochwasser", value: 1997, emoji: "🌧️" }
+    - { label: "Elbe-Jahrhunderthochwasser", value: 2002, emoji: "🌧️" }
+    - { label: "Tsunami im Indischen Ozean", value: 2004, emoji: "🌊" }
+    - { label: "Hurrikan Katrina", value: 2005, emoji: "🌀" }
+    - { label: "Eyjafjallajökull legt Flugverkehr lahm", value: 2010, emoji: "✈️" }
+    - { label: "Tōhoku-Erdbeben & Tsunami (Fukushima)", value: 2011, emoji: "🇯🇵" }
+    - { label: "Flut im Ahrtal", value: 2021, emoji: "🌧️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: natural-disasters-year-en
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Natural events: when did it happen?"
+  goal: "Earliest first"
+  order: asc
+  source: "approx. values, verify before use"
+  items:
+    - { label: "Tambora eruption (\"year without a summer\" follows)", value: 1815, emoji: "🌋" }
+    - { label: "Lisbon earthquake", value: 1755, emoji: "🇵🇹" }
+    - { label: "Krakatoa eruption", value: 1883, emoji: "🌋" }
+    - { label: "San Francisco earthquake", value: 1906, emoji: "🌉" }
+    - { label: "Tunguska event", value: 1908, emoji: "☄️" }
+    - { label: "Hamburg storm flood", value: 1962, emoji: "🌊" }
+    - { label: "Mount St. Helens eruption", value: 1980, emoji: "🌋" }
+    - { label: "Oder flood", value: 1997, emoji: "🌧️" }
+    - { label: "Elbe 'flood of the century'", value: 2002, emoji: "🌧️" }
+    - { label: "Indian Ocean tsunami", value: 2004, emoji: "🌊" }
+    - { label: "Hurricane Katrina", value: 2005, emoji: "🌀" }
+    - { label: "Eyjafjallajökull grounds flights", value: 2010, emoji: "✈️" }
+    - { label: "Tōhoku earthquake & tsunami (Fukushima)", value: 2011, emoji: "🇯🇵" }
+    - { label: "Ahr valley flood", value: 2021, emoji: "🌧️" }
