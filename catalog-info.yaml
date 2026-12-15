@@ -18,6 +18,4 @@ metadata:
 spec:
   type: library
   lifecycle: experimental
-  owner: stuttgart-things
-  dependencyOf:
-    - component:default/rank5
+  owner: user:default/patrick-hermann-sva
