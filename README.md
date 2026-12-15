@@ -1,0 +1,39 @@
+# rank5-content
+
+The questions of [rank5](https://github.com/stuttgart-things/rank5): RankPrompts,
+packs and personal-fact questions as reviewed YAML. Split out of the app repo
+([ADR 0021](https://github.com/stuttgart-things/rank5/blob/main/docs/dev/adr/0021-content-repo-split.md)),
+history included.
+
+| Path | What |
+|---|---|
+| `prompts/<category>/<theme>.yaml` | RankPrompts, one file per theme (de + en, difficulty trio or a pool) |
+| `prompts/packs/` | Packs: versioned selections of themes (ADR 0017/0018) |
+| `prompts/schema.json`, `prompts/pack-schema.json` | The content contract the app's loader implements |
+| `prompts/AUTHORING_PROMPT.md` | The authoring prompt used for generated drafts |
+| `facts/` | Personal-fact questions (ADR 0004) |
+
+## Validate
+
+CI runs the published rank5 image, the same validator the app uses:
+
+```bash
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-6219783 validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-6219783 validate-facts /content/facts
+```
+
+`validate` checks the schema, pack semantics, pool playability (a pool must
+play in more than one difficulty band), slugs (German bare, English `-en`) and
+the topic blacklist.
+
+## How content reaches the game
+
+Today the app repo still ships its own copy of `prompts/` and `facts/`.
+Next steps (rank5 milestone "Content-Repo-Split"):
+
+1. this repo releases an OCI artifact `ghcr.io/stuttgart-things/rank5-content:<tag>` (stuttgart-things/rank5#557)
+2. the app pins `content.version` and pulls it at build time (stuttgart-things/rank5#558)
+3. on apps-dev, Kargo promotes content on its own (stuttgart-things/rank5#559)
+4. the app repo drops its copy (stuttgart-things/rank5#560)
+
+Until step 4, content PRs still go to the app repo.

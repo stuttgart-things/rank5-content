@@ -1,0 +1,31 @@
+# Content gate (ADR 0021): validate every question, pack and fact with the
+# published rank5 image — the same `rank5 validate` the app runs. Hard gates:
+# schema, pack semantics, pool playability, slugs, topic blacklist, facts.
+# The validator is pinned to an app build (Renovate bumps it), so a content PR
+# never depends on an unreleased app change.
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-6219783
+
+jobs:
+  validate:
+    runs-on: kind-testing-labul
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate prompts and packs
+        run: docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate /content/prompts
+      - name: Validate facts
+        run: docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate-facts /content/facts

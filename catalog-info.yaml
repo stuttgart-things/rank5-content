@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rank5-content
+  title: rank5-content
+  description: rank5 content — questions (RankPrompts), packs and personal facts, released as an OCI artifact
+  annotations:
+    github.com/project-slug: stuttgart-things/rank5-content
+  tags:
+    - content
+    - yaml
+    - game
+  links:
+    - url: https://github.com/stuttgart-things/rank5-content
+      title: Repository
+    - url: https://github.com/stuttgart-things/rank5/blob/main/docs/dev/adr/0021-content-repo-split.md
+      title: ADR 0021 — Content-Repo-Split
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/patrick-hermann-sva
