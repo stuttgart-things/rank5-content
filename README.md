@@ -31,7 +31,10 @@ the topic blacklist.
 Today the app repo still ships its own copy of `prompts/` and `facts/`.
 Next steps (rank5 milestone "Content-Repo-Split"):
 
-1. this repo releases an OCI artifact `ghcr.io/stuttgart-things/rank5-content:<tag>` (stuttgart-things/rank5#557)
+1. ✅ every content merge on main releases `ghcr.io/stuttgart-things/rank5-content:sha-<7>`, one tar.gz layer with `prompts/` + `facts/` (stuttgart-things/rank5#557):
+   ```bash
+   oras pull ghcr.io/stuttgart-things/rank5-content:sha-<7> && tar -xzf rank5-content.tar.gz
+   ```
 2. the app pins `content.version` and pulls it at build time (stuttgart-things/rank5#558)
 3. on apps-dev, Kargo promotes content on its own (stuttgart-things/rank5#559)
 4. the app repo drops its copy (stuttgart-things/rank5#560)

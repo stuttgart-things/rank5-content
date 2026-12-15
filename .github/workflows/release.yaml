@@ -1,0 +1,70 @@
+# Release (ADR 0021, stuttgart-things/rank5#557): every validated merge on main
+# becomes an OCI artifact the app (and Kargo) can pin:
+#
+#   ghcr.io/stuttgart-things/rank5-content:sha-<7>
+#
+# Same tag scheme as the app image (sha-<7> of this repo's commit), so a Kargo
+# Warehouse can follow both the same way. One gzip'd tar layer holding
+# prompts/ and facts/, built reproducibly (sorted, fixed mtime/owner), so the
+# same tree always yields the same digest.
+name: release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'prompts/**'
+      - 'facts/**'
+      - '.github/workflows/release.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-6219783
+  ARTIFACT: ghcr.io/stuttgart-things/rank5-content
+
+jobs:
+  release:
+    runs-on: kind-testing-labul
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate (gate)
+        run: |
+          docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate /content/prompts
+          docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate-facts /content/facts
+      - uses: oras-project/setup-oras@v1
+      - name: Build the content tarball
+        run: |
+          tar --sort=name --mtime='1970-01-01 00:00:00Z' --owner=0 --group=0 --numeric-owner \
+              -cf - prompts facts | gzip -n > rank5-content.tar.gz
+          sha256sum rank5-content.tar.gz
+      - name: Push the OCI artifact
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          tag="sha-${GITHUB_SHA::7}"
+          echo "$GHCR_TOKEN" | oras login ghcr.io -u "${{ github.actor }}" --password-stdin
+          oras push "$ARTIFACT:$tag" \
+            --artifact-type application/vnd.rank5.content.v1 \
+            --annotation "org.opencontainers.image.source=https://github.com/${{ github.repository }}" \
+            --annotation "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --annotation "org.opencontainers.image.description=rank5 content: prompts/ + facts/" \
+            rank5-content.tar.gz:application/vnd.rank5.content.layer.v1.tar+gzip
+          echo "tag=$tag" >> "$GITHUB_ENV"
+          echo "Published \`$ARTIFACT:$tag\`" >> "$GITHUB_STEP_SUMMARY"
+      - name: Anonymous pull works
+        run: |
+          set -euo pipefail
+          anon=$(mktemp -d)
+          out=$(mktemp -d)
+          oras pull --registry-config "$anon/config.json" -o "$out" "$ARTIFACT:$tag"
+          tar -tzf "$out/rank5-content.tar.gz" | grep -q '^prompts/schema.json$'
+          echo "anonymous pull ok: $(tar -tzf "$out/rank5-content.tar.gz" | grep -c '\.yaml$') yaml files"
