@@ -1,8 +1,9 @@
 # Content gate (ADR 0021): validate every question, pack and fact with the
 # published rank5 image — the same `rank5 validate` the app runs. Hard gates:
 # schema, pack semantics, pool playability, slugs, topic blacklist, facts.
-# The validator is pinned to an app build (Renovate bumps it), so a content PR
-# never depends on an unreleased app change.
+# The validator is pinned to an app build, so a content PR
+# never depends on an unreleased app change. Bumped by hand for now: Renovate
+# cannot order sha- tags (see stuttgart-things/rank5#558).
 name: validate
 
 on:
@@ -18,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-6219783
+  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-f6d8bdf
 
 jobs:
   validate:

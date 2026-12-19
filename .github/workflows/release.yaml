@@ -27,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-6219783
+  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-f6d8bdf
   ARTIFACT: ghcr.io/stuttgart-things/rank5-content
   # oras runs from its image: the org's Actions policy does not allow
   # oras-project/setup-oras, and the runner has docker anyway.
