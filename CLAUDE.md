@@ -9,6 +9,8 @@ README before opening a PR.
 
 - **One file per theme**, file and folder names in English
   (`movies/box-office.yaml`), documents separated by `---` at column 0.
+  Repo docs (README, CLAUDE.md) are English too. `AUTHORING_PROMPT.md` is the
+  LLM system prompt of `rank5 gen` and stays as it is.
 - **Bilingual:** German is the bare slug, English the same slug with `-en`
   (`lang: en`); values identical. Never `-de`.
 - **Difficulty trios:** a theme ships as leicht (1), mittel (2), schwer (3) in
