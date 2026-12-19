@@ -29,6 +29,9 @@ concurrency:
 env:
   RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-6219783
   ARTIFACT: ghcr.io/stuttgart-things/rank5-content
+  # oras runs from its image: the org's Actions policy does not allow
+  # oras-project/setup-oras, and the runner has docker anyway.
+  ORAS_IMAGE: ghcr.io/oras-project/oras:v1.2.3
 
 jobs:
   release:
@@ -39,7 +42,6 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate /content/prompts
           docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate-facts /content/facts
-      - uses: oras-project/setup-oras@v1
       - name: Build the content tarball
         run: |
           tar --sort=name --mtime='1970-01-01 00:00:00Z' --owner=0 --group=0 --numeric-owner \
@@ -51,20 +53,24 @@ jobs:
         run: |
           set -euo pipefail
           tag="sha-${GITHUB_SHA::7}"
-          echo "$GHCR_TOKEN" | oras login ghcr.io -u "${{ github.actor }}" --password-stdin
+          auth=$(mktemp -d)
+          oras() { docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/workspace" -w /workspace -v "$auth:/auth" "$ORAS_IMAGE" "$@" --registry-config /auth/config.json; }
+          echo "$GHCR_TOKEN" | docker run --rm -i -u "$(id -u):$(id -g)" -v "$auth:/auth" "$ORAS_IMAGE" \
+            login ghcr.io -u "${{ github.actor }}" --password-stdin --registry-config /auth/config.json
           oras push "$ARTIFACT:$tag" \
             --artifact-type application/vnd.rank5.content.v1 \
             --annotation "org.opencontainers.image.source=https://github.com/${{ github.repository }}" \
             --annotation "org.opencontainers.image.revision=$GITHUB_SHA" \
             --annotation "org.opencontainers.image.description=rank5 content: prompts/ + facts/" \
             rank5-content.tar.gz:application/vnd.rank5.content.layer.v1.tar+gzip
+          rm -rf "$auth"
           echo "tag=$tag" >> "$GITHUB_ENV"
           echo "Published \`$ARTIFACT:$tag\`" >> "$GITHUB_STEP_SUMMARY"
       - name: Anonymous pull works
         run: |
           set -euo pipefail
-          anon=$(mktemp -d)
           out=$(mktemp -d)
-          oras pull --registry-config "$anon/config.json" -o "$out" "$ARTIFACT:$tag"
+          docker run --rm -u "$(id -u):$(id -g)" -v "$out:/out" "$ORAS_IMAGE" \
+            pull -o /out "$ARTIFACT:$tag"
           tar -tzf "$out/rank5-content.tar.gz" | grep -q '^prompts/schema.json$'
           echo "anonymous pull ok: $(tar -tzf "$out/rank5-content.tar.gz" | grep -c '\.yaml$') yaml files"
