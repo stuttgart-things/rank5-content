@@ -25,7 +25,7 @@ jobs:
   validate:
     runs-on: kind-testing-labul
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Validate prompts and packs
         run: docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate /content/prompts
       - name: Validate facts
