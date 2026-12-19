@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPack
+metadata:
+  name: kaffeekueche
+  labels:
+    lang: multi
+spec:
+  version: 1.0.0
+  released: 2026-12-19
+  display:
+    emoji: "☕"
+    color: "#8b5a2b"
+    tagline:
+      de: "Für die Pause mit Kollegen: Koffein, Status-Codes und Montagsgespräche"
+      en: "For the break with colleagues: caffeine, status codes and small talk"
+  # Add-on (ADR 0022): lands as testing, promoted to stable after a playtest.
+  status: testing
+  langs: [de, en]
+  # descriptive — the categories the referenced themes span
+  categories: [food, it, science, geography, fahrzeuge, movies, geschichte, music, celebrities]
+  license: "internal"
+  source: "Kuratiert für Kollegenrunden — aus bestehenden Themen; Werte vor Einsatz prüfen"
+  description: >-
+    An office mix for a team break: coffee and snacks, a few IT classics that
+    everyone in tech knows, meeting timeboxes, office noise, business trips and
+    commuting, plus the small-talk topics of Monday morning — TV, German hits,
+    celebrities and everyday milestones.
+  themes:
+    # Kaffee & Snacks
+    - coffee-caffeine
+    - everyday-sugar
+    # IT & Arbeit
+    - http-status-codes
+    - language-release-year
+    - scrum-event-timebox
+    # Büroalltag
+    - loudness-decibel
+    - how-many
+    # Dienstreise & Pendeln
+    - closest-to-berlin
+    - german-cities-population
+    - vehicle-passengers
+    # Montagsgespräch
+    - german-tv-first-aired
+    - german-hits-release
+    - german-celebrity-birth-year
+    - everyday-milestones-germany

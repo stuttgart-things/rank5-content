@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPack
+metadata:
+  name: winter-2026-12
+  labels:
+    lang: multi
+spec:
+  version: 1.0.0
+  released: 2026-12-19
+  display:
+    emoji: "❄️"
+    color: "#4a90d9"
+    tagline:
+      de: "Weihnachtsklassiker, Winterspiele, Geschenke und ein Blick zurück"
+      en: "Christmas classics, winter games, presents and a look back"
+  # Add-on (ADR 0022): lands as testing, promoted to stable after a playtest.
+  status: testing
+  langs: [de, en]
+  # descriptive — the categories the referenced themes span
+  categories: [movies, music, sport, food, geschichte, science, geography, natur]
+  license: "internal"
+  source: "Monats-Drop Dezember 2026 — kuratiert aus bestehenden Themen; Werte vor Einsatz prüfen"
+  description: >-
+    The December drop: a seasonal mix across eight categories — Christmas films
+    and songs, Winter Olympics, nuts, bubbly and sweets, toys under the tree,
+    cold and warm temperatures, midnight around the world, winter mountains,
+    and a look back at world events and music milestones.
+  themes:
+    # Weihnachten
+    - christmas-film-release
+    - christmas-songs-release
+    - disney-classics-release
+    - toys-games-year
+    # Essen & Trinken zum Fest
+    - nuts-protein
+    - alcohol-content
+    - brands-since
+    # Winter
+    - olympic-winter-hosts
+    - everyday-temperature
+    - european-highest-peaks
+    # Silvester & Jahresrückblick
+    - time-difference
+    - world-events
+    - music-milestones
