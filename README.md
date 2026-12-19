@@ -7,7 +7,7 @@ history included.
 
 | Path | What |
 |---|---|
-| `prompts/<category>/<theme>.yaml` | RankPrompts, one file per theme (de + en, difficulty trio or a pool) |
+| `prompts/<category>/<theme>.yaml` | RankPrompts, one file per theme (de + en, difficulty trio or a pool). Folder and file names are English; the `category` label inside keeps its key (some are German, e.g. `fahrzeuge` in `vehicles/`) until the keys are migrated |
 | `prompts/packs/` | Packs: versioned selections of themes (ADR 0017/0018) |
 | `prompts/schema.json`, `prompts/pack-schema.json` | The content contract the app's loader implements |
 | `prompts/AUTHORING_PROMPT.md` | The authoring prompt used for generated drafts |
