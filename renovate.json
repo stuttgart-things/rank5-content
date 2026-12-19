@@ -1,14 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "description": "The rank5 validator image pinned in the validate workflow",
-      "managerFilePatterns": ["/^\\.github/workflows/validate\\.yaml$/"],
-      "matchStrings": ["RANK5_IMAGE: (?<depName>ghcr\\.io/stuttgart-things/rank5):(?<currentValue>sha-[0-9a-f]{7})"],
-      "datasourceTemplate": "docker",
-      "versioningTemplate": "regex:^sha-(?<build>[0-9a-f]{7})$"
-    }
-  ]
+  "extends": ["config:recommended"]
 }

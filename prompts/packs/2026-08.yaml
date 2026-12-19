@@ -6,6 +6,13 @@ metadata:
     lang: multi
 spec:
   version: 1.0.0
+  released: 2026-08-01
+  display:
+    emoji: "☀️"
+    color: "#e8902a"
+    tagline:
+      de: "Der August-Mix: DevOps, Kino und frische Musik-Pools"
+      en: "The August mix: DevOps, movies and fresh music pools"
   status: stable
   langs: [de, en]
   license: "internal"

@@ -74,6 +74,28 @@
             "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
           }
         },
+        "display": {
+          "type": "object",
+          "description": "How the add-on pack looks in the setup (ADR 0022): cover emoji, accent colour, one-line tagline per language. Categories and counts are derived, never authored.",
+          "additionalProperties": false,
+          "properties": {
+            "emoji": { "type": "string", "minLength": 1, "maxLength": 16 },
+            "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+            "tagline": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "de": { "type": "string", "minLength": 1, "maxLength": 120 },
+                "en": { "type": "string", "minLength": 1, "maxLength": 120 }
+              }
+            }
+          }
+        },
+        "released": {
+          "type": "string",
+          "description": "Release date YYYY-MM-DD (ADR 0022). The setup shows a \"Neu\" badge for 30 days after it.",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+        },
         "includes": {
           "type": "array",
           "description": "Names of other packs whose themes are merged into this one (ADR 0018). The effective theme set is the transitive union of spec.themes and every included pack's effective themes; cycles and unknown names are errors — enforced by the validator. Lets a monthly pack compose weekly packs without re-listing their themes.",
