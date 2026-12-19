@@ -72,5 +72,7 @@ jobs:
           out=$(mktemp -d)
           docker run --rm -u "$(id -u):$(id -g)" -v "$out:/out" "$ORAS_IMAGE" \
             pull -o /out "$ARTIFACT:$tag"
-          tar -tzf "$out/rank5-content.tar.gz" | grep -q '^prompts/schema.json$'
-          echo "anonymous pull ok: $(tar -tzf "$out/rank5-content.tar.gz" | grep -c '\.yaml$') yaml files"
+          # list to a file first: `tar | grep -q` breaks the pipe under pipefail
+          tar -tzf "$out/rank5-content.tar.gz" > "$out/list.txt"
+          grep -qx 'prompts/schema.json' "$out/list.txt"
+          echo "anonymous pull ok: $(grep -c '\.yaml$' "$out/list.txt") yaml files"
