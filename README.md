@@ -18,8 +18,8 @@ history included.
 CI runs the published rank5 image, the same validator the app uses:
 
 ```bash
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-6219783 validate /content/prompts
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-6219783 validate-facts /content/facts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate-facts /content/facts
 ```
 
 `validate` checks the schema, pack semantics, pool playability (a pool must

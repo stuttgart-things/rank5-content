@@ -6,7 +6,14 @@ metadata:
     lang: multi
 spec:
   version: 1.0.0
-  status: stable
+  released: 2026-08-01
+  display:
+    emoji: "🎬"
+    color: "#b23a48"
+    tagline:
+      de: "Einspielergebnis, Oscars, Laufzeit – Kino-Klassiker"
+      en: "Box office, Oscars, running time – movie classics"
+  status: testing
   langs: [de, en]
   categories: [movies]
   source: "Werte ca. — vor Einsatz verifizieren (siehe die einzelnen Themen)"

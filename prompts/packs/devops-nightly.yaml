@@ -6,6 +6,13 @@ metadata:
     lang: multi
 spec:
   version: 1.0.0
+  released: 2026-08-01
+  display:
+    emoji: "🌙"
+    color: "#2f6fd6"
+    tagline:
+      de: "Ports, Tools und Status-Codes – plus was für den Rest der Runde"
+      en: "Ports, tools and status codes – plus something for everyone else"
   status: stable
   langs: [de, en]
   # descriptive — the categories the referenced themes span
