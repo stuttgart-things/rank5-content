@@ -31,8 +31,8 @@ spec:
 
 ### The basis pack
 
-`prompts/packs/basis.yaml` is the core game: every theme with a stable prompt
-in German and English. It is **generated** — after promoting questions to
+`prompts/packs/basis.yaml` is the core game: every theme that is fully
+`stable` (all levels, German and English). It is **generated** — after promoting questions to
 `stable`, run
 
 ```sh
