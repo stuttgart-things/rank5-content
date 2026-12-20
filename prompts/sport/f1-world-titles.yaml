@@ -42,7 +42,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: f1-world-titles-hard
-  labels: { status: testing, category: sport, lang: de, volatile: "true" }
+  labels: { status: stable, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "WM-Titel in der Formel 1"
@@ -102,7 +102,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: f1-world-titles-hard-en
-  labels: { status: testing, category: sport, lang: en, volatile: "true" }
+  labels: { status: stable, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Formula 1 world titles"

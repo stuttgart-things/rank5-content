@@ -40,7 +40,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: album-release-hard
-  labels: { status: testing, category: music, lang: de }
+  labels: { status: stable, category: music, lang: de }
 spec:
   difficulty: 3
   question: "Erscheinungsjahr des Albums"
@@ -97,7 +97,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: album-release-hard-en
-  labels: { status: testing, category: music, lang: en }
+  labels: { status: stable, category: music, lang: en }
 spec:
   difficulty: 3
   question: "Album's release year"
