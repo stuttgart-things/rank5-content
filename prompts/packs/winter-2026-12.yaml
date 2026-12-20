@@ -13,8 +13,11 @@ spec:
     tagline:
       de: "Weihnachtsklassiker, Winterspiele, Geschenke und ein Blick zurück"
       en: "Christmas classics, winter games, presents and a look back"
-  # Add-on (ADR 0022): lands as testing, promoted to stable after a playtest.
-  status: testing
+  # Add-on (ADR 0022): promoted to stable after review, in the standard mix
+  # through January (ADR 0023).
+  status: stable
+  default: true
+  defaultUntil: 2027-01-31
   langs: [de, en]
   # descriptive — the categories the referenced themes span
   categories: [movies, music, sport, food, geschichte, science, geography, natur]

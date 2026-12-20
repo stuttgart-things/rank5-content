@@ -13,13 +13,43 @@ history included.
 | `prompts/AUTHORING_PROMPT.md` | The authoring prompt used for generated drafts |
 | `facts/` | Personal-fact questions (ADR 0004) |
 
+## Standard mix
+
+Every setup in the app starts with the **standard packs** ticked (ADR 0023,
+[rank5#596](https://github.com/stuttgart-things/rank5/issues/596)). A pack joins
+the standard mix with `spec.default: true`; `spec.defaultUntil: YYYY-MM-DD`
+(optional, inclusive) lets a monthly pack drop out on its own. Only a
+`status: stable` pack may be default.
+
+```yaml
+spec:
+  status: stable
+  default: true
+  defaultUntil: 2027-01-31
+```
+
+
+### The basis pack
+
+`prompts/packs/basis.yaml` is the core game: every theme that is fully
+`stable` (all levels, German and English). It is **generated** — after promoting questions to
+`stable`, run
+
+```sh
+python3 scripts/basis-pack.py
+```
+
+and commit the result. CI fails when the file is stale. The validator also
+requires the active standard packs together to offer at least **200** stable
+themes, so a game started without adjusting anything always has plenty to
+draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 ## Validate
 
 CI runs the published rank5 image, the same validator the app uses:
 
 ```bash
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate /content/prompts
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate-facts /content/facts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate-facts /content/facts
 ```
 
 `validate` checks the schema, pack semantics, pool playability (a pool must
