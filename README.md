@@ -28,6 +28,21 @@ spec:
   defaultUntil: 2027-01-31
 ```
 
+
+### The basis pack
+
+`prompts/packs/basis.yaml` is the core game: every theme with a stable prompt
+in German and English. It is **generated** — after promoting questions to
+`stable`, run
+
+```sh
+python3 scripts/basis-pack.py
+```
+
+and commit the result. CI fails when the file is stale. The validator also
+requires the active standard packs together to offer at least **200** stable
+themes, so a game started without adjusting anything always has plenty to
+draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 ## Validate
 
 CI runs the published rank5 image, the same validator the app uses:

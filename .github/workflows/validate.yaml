@@ -28,5 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate prompts and packs
         run: docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate /content/prompts
+      - name: Basis pack up to date
+        run: docker run --rm -v "$PWD:/content:ro" -w /content python:3.13-slim sh -c "pip install -q pyyaml && python3 scripts/basis-pack.py --check"
       - name: Validate facts
         run: docker run --rm -v "$PWD:/content:ro" "$RANK5_IMAGE" validate-facts /content/facts
