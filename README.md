@@ -48,8 +48,8 @@ draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 CI runs the published rank5 image, the same validator the app uses:
 
 ```bash
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate /content/prompts
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-f6d8bdf validate-facts /content/facts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate-facts /content/facts
 ```
 
 `validate` checks the schema, pack semantics, pool playability (a pool must

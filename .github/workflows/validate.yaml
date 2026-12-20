@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-f6d8bdf
+  RANK5_IMAGE: ghcr.io/stuttgart-things/rank5:sha-41af9f5
 
 jobs:
   validate:
