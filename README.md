@@ -13,6 +13,21 @@ history included.
 | `prompts/AUTHORING_PROMPT.md` | The authoring prompt used for generated drafts |
 | `facts/` | Personal-fact questions (ADR 0004) |
 
+## Standard mix
+
+Every setup in the app starts with the **standard packs** ticked (ADR 0023,
+[rank5#596](https://github.com/stuttgart-things/rank5/issues/596)). A pack joins
+the standard mix with `spec.default: true`; `spec.defaultUntil: YYYY-MM-DD`
+(optional, inclusive) lets a monthly pack drop out on its own. Only a
+`status: stable` pack may be default.
+
+```yaml
+spec:
+  status: stable
+  default: true
+  defaultUntil: 2027-01-31
+```
+
 ## Validate
 
 CI runs the published rank5 image, the same validator the app uses:
