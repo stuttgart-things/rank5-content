@@ -1,0 +1,588 @@
+# Party-Set: 41 more numeric, bilingual personal-fact questions (ADR 0004).
+# Same shape as onboarding.yaml. No values to verify — the players supply them —
+# so they land as stable (the facts party only draws stable questions).
+# order: desc = most/largest first. sensitivity: 1 harmless … 2 "spicy" (opt-in).
+facts:
+  # --- essen ---
+  - slug: pizza-month
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "mal", en: "times" }
+    short: { de: "Pizza pro Monat", en: "Pizza per month" }
+    question:
+      de: "Wie oft isst du im Monat Pizza?"
+      en: "How often do you eat pizza in a month?"
+
+  - slug: spice-level
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 10
+    step: 1
+    unit: { de: "Punkte", en: "points" }
+    short: { de: "Scharf-Toleranz", en: "Spice tolerance" }
+    question:
+      de: "Wie scharf isst du gern? (0 = gar nicht, 10 = höllisch)"
+      en: "How spicy do you like your food? (0 = not at all, 10 = inferno)"
+
+  - slug: cook-week
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 7
+    step: 1
+    unit: { de: "Abende", en: "evenings" }
+    short: { de: "Selbst kochen", en: "Cooking at home" }
+    question:
+      de: "An wie vielen Abenden pro Woche kochst du selbst?"
+      en: "How many evenings a week do you cook yourself?"
+
+  - slug: chocolate-month
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Tafeln", en: "bars" }
+    short: { de: "Schokolade pro Monat", en: "Chocolate per month" }
+    question:
+      de: "Wie viele Tafeln Schokolade isst du im Monat?"
+      en: "How many bars of chocolate do you eat in a month?"
+
+  - slug: eat-out-month
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "mal", en: "times" }
+    short: { de: "Essen gehen", en: "Eating out" }
+    question:
+      de: "Wie oft gehst du im Monat essen (Restaurant, Imbiss, Lieferdienst)?"
+      en: "How often do you eat out in a month (restaurant, takeaway, delivery)?"
+
+  - slug: fridge-sauces
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Saucen", en: "sauces" }
+    short: { de: "Saucen im Kühlschrank", en: "Sauces in the fridge" }
+    question:
+      de: "Wie viele verschiedene Saucen und Dips stehen gerade in deinem Kühlschrank?"
+      en: "How many different sauces and dips are in your fridge right now?"
+
+  # --- freizeit ---
+  - slug: board-games
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 100
+    step: 1
+    unit: { de: "Spiele", en: "games" }
+    short: { de: "Brettspiele im Regal", en: "Board games owned" }
+    question:
+      de: "Wie viele Brett- und Kartenspiele besitzt du?"
+      en: "How many board and card games do you own?"
+
+  - slug: concerts-year
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Konzerte", en: "concerts" }
+    short: { de: "Konzerte im Jahr", en: "Concerts a year" }
+    question:
+      de: "Auf wie vielen Konzerten warst du in den letzten 12 Monaten?"
+      en: "How many concerts have you been to in the last 12 months?"
+
+  - slug: cinema-year
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 50
+    step: 1
+    unit: { de: "mal", en: "times" }
+    short: { de: "Kino im Jahr", en: "Cinema a year" }
+    question:
+      de: "Wie oft warst du in den letzten 12 Monaten im Kino?"
+      en: "How often have you been to the cinema in the last 12 months?"
+
+  - slug: hobbies
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 15
+    step: 1
+    unit: { de: "Hobbys", en: "hobbies" }
+    short: { de: "Aktive Hobbys", en: "Active hobbies" }
+    question:
+      de: "Wie viele Hobbys betreibst du gerade wirklich?"
+      en: "How many hobbies are you actually doing at the moment?"
+
+  - slug: instruments
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 8
+    step: 1
+    unit: { de: "Instrumente", en: "instruments" }
+    short: { de: "Instrumente", en: "Instruments" }
+    question:
+      de: "Auf wie vielen Instrumenten kannst du wenigstens ein Lied spielen?"
+      en: "On how many instruments can you play at least one song?"
+
+  - slug: karaoke
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 10
+    step: 1
+    unit: { de: "Punkte", en: "points" }
+    short: { de: "Karaoke-Lust", en: "Karaoke appetite" }
+    question:
+      de: "Wie gern singst du Karaoke? (0 = nie im Leben, 10 = gib mir das Mikro)"
+      en: "How keen are you on karaoke? (0 = never ever, 10 = give me the mic)"
+
+  # --- frueher ---
+  - slug: first-phone-age
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 5
+    max: 30
+    step: 1
+    unit: { de: "Jahre", en: "years" }
+    short: { de: "Erstes Handy mit …", en: "First phone at age …" }
+    question:
+      de: "Wie alt warst du, als du dein erstes eigenes Handy bekommen hast?"
+      en: "How old were you when you got your first own phone?"
+
+  - slug: first-concert-age
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 3
+    max: 50
+    step: 1
+    unit: { de: "Jahre", en: "years" }
+    short: { de: "Erstes Konzert mit …", en: "First concert at age …" }
+    question:
+      de: "Wie alt warst du bei deinem ersten Konzert?"
+      en: "How old were you at your first concert?"
+
+  - slug: moves
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Umzüge", en: "moves" }
+    short: { de: "Umzüge", en: "Times moved" }
+    question:
+      de: "Wie oft bist du in deinem Leben schon umgezogen?"
+      en: "How many times have you moved house in your life?"
+
+  - slug: cities-lived
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 1
+    max: 20
+    step: 1
+    unit: { de: "Städte", en: "cities" }
+    short: { de: "Wohnorte", en: "Places lived" }
+    question:
+      de: "In wie vielen verschiedenen Städten oder Orten hast du schon gewohnt?"
+      en: "In how many different towns or cities have you lived?"
+
+  - slug: schools
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 1
+    max: 10
+    step: 1
+    unit: { de: "Schulen", en: "schools" }
+    short: { de: "Schulen besucht", en: "Schools attended" }
+    question:
+      de: "Auf wie vielen verschiedenen Schulen warst du?"
+      en: "How many different schools did you go to?"
+
+  # --- arbeit ---
+  - slug: meetings-week
+    kind: numeric
+    category: arbeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 40
+    step: 1
+    unit: { de: "Meetings", en: "meetings" }
+    short: { de: "Meetings pro Woche", en: "Meetings per week" }
+    question:
+      de: "Wie viele Meetings hast du in einer typischen Woche?"
+      en: "How many meetings do you have in a typical week?"
+
+  - slug: unread-mails
+    kind: numeric
+    category: arbeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 2000
+    step: 10
+    unit: { de: "Mails", en: "emails" }
+    short: { de: "Ungelesene Mails", en: "Unread emails" }
+    question:
+      de: "Wie viele ungelesene Mails hast du gerade im Postfach?"
+      en: "How many unread emails are in your inbox right now?"
+
+  - slug: jobs-had
+    kind: numeric
+    category: arbeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Jobs", en: "jobs" }
+    short: { de: "Jobs bisher", en: "Jobs so far" }
+    question:
+      de: "Wie viele verschiedene Jobs hattest du schon (Nebenjobs mitgezählt)?"
+      en: "How many different jobs have you had (side jobs included)?"
+
+  # --- digital ---
+  - slug: photos-phone
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 50
+    step: 1
+    unit: { de: "Tsd. Fotos", en: "k photos" }
+    short: { de: "Fotos am Handy", en: "Photos on your phone" }
+    question:
+      de: "Wie viele Fotos sind auf deinem Handy (in Tausend)?"
+      en: "How many photos are on your phone (in thousands)?"
+
+  - slug: group-chats
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 100
+    step: 1
+    unit: { de: "Gruppen", en: "groups" }
+    short: { de: "Gruppenchats", en: "Group chats" }
+    question:
+      de: "In wie vielen Gruppenchats bist du?"
+      en: "How many group chats are you in?"
+
+  - slug: battery-now
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 100
+    step: 1
+    unit: { de: "%", en: "%" }
+    short: { de: "Akku gerade", en: "Battery right now" }
+    question:
+      de: "Wie viel Prozent Akku hat dein Handy gerade?"
+      en: "What's your phone's battery level right now?"
+
+  - slug: phone-age
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 96
+    step: 1
+    unit: { de: "Monate", en: "months" }
+    short: { de: "Alter deines Handys", en: "Age of your phone" }
+    question:
+      de: "Wie alt ist dein aktuelles Handy (in Monaten)?"
+      en: "How old is your current phone (in months)?"
+
+  # --- wohnen ---
+  - slug: mugs
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 60
+    step: 1
+    unit: { de: "Tassen", en: "mugs" }
+    short: { de: "Tassen im Schrank", en: "Mugs in the cupboard" }
+    question:
+      de: "Wie viele Tassen und Becher stehen in deinem Küchenschrank?"
+      en: "How many cups and mugs are in your kitchen cupboard?"
+
+  - slug: cushions
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Kissen", en: "cushions" }
+    short: { de: "Kissen zu Hause", en: "Cushions at home" }
+    question:
+      de: "Wie viele Kissen liegen auf deinem Bett und Sofa zusammen?"
+      en: "How many cushions and pillows are on your bed and sofa combined?"
+
+  - slug: chargers
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 40
+    step: 1
+    unit: { de: "Kabel", en: "cables" }
+    short: { de: "Ladekabel", en: "Charging cables" }
+    question:
+      de: "Wie viele Ladekabel hast du zu Hause?"
+      en: "How many charging cables do you have at home?"
+
+  - slug: umbrellas
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 15
+    step: 1
+    unit: { de: "Schirme", en: "umbrellas" }
+    short: { de: "Regenschirme", en: "Umbrellas" }
+    question:
+      de: "Wie viele Regenschirme besitzt du?"
+      en: "How many umbrellas do you own?"
+
+  # --- gewohnheiten ---
+  - slug: shower-min
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    min: 1
+    max: 60
+    step: 1
+    unit: { de: "Minuten", en: "minutes" }
+    short: { de: "Duschdauer", en: "Shower length" }
+    question:
+      de: "Wie lange duschst du normalerweise (in Minuten)?"
+      en: "How long is your usual shower (in minutes)?"
+
+  - slug: snooze
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 10
+    step: 1
+    unit: { de: "mal", en: "times" }
+    short: { de: "Schlummertaste", en: "Snooze button" }
+    question:
+      de: "Wie oft drückst du morgens auf Schlummern?"
+      en: "How many times do you hit snooze in the morning?"
+
+  - slug: tea-week
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 50
+    step: 1
+    unit: { de: "Tassen", en: "cups" }
+    short: { de: "Tee pro Woche", en: "Tea per week" }
+    question:
+      de: "Wie viele Tassen Tee trinkst du pro Woche?"
+      en: "How many cups of tea do you drink a week?"
+
+  - slug: late-minutes
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 60
+    step: 1
+    unit: { de: "Minuten", en: "minutes" }
+    short: { de: "Verspätung", en: "Running late" }
+    question:
+      de: "Wie viele Minuten kommst du zu einer Verabredung typischerweise zu spät? (0 = pünktlich)"
+      en: "How many minutes late are you to a meet-up, typically? (0 = on time)"
+
+  # --- reisen ---
+  - slug: languages
+    kind: numeric
+    category: reisen
+    sensitivity: 1
+    order: desc
+    min: 1
+    max: 10
+    step: 1
+    unit: { de: "Sprachen", en: "languages" }
+    short: { de: "Sprachen", en: "Languages" }
+    question:
+      de: "Wie viele Sprachen sprichst du (wenigstens ein bisschen)?"
+      en: "How many languages do you speak (at least a little)?"
+
+  - slug: holiday-days
+    kind: numeric
+    category: reisen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 60
+    step: 1
+    unit: { de: "Tage", en: "days" }
+    short: { de: "Urlaubstage unterwegs", en: "Days away on holiday" }
+    question:
+      de: "Wie viele Tage warst du in den letzten 12 Monaten verreist?"
+      en: "How many days were you away travelling in the last 12 months?"
+
+  # --- koerper ---
+  - slug: pushups
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 100
+    step: 1
+    unit: { de: "Liegestütze", en: "push-ups" }
+    short: { de: "Liegestütze am Stück", en: "Push-ups in a row" }
+    question:
+      de: "Wie viele Liegestütze schaffst du am Stück?"
+      en: "How many push-ups can you do in a row?"
+
+  - slug: sport-week
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 20
+    step: 1
+    unit: { de: "Stunden", en: "hours" }
+    short: { de: "Sport pro Woche", en: "Exercise per week" }
+    question:
+      de: "Wie viele Stunden Sport machst du pro Woche?"
+      en: "How many hours of exercise do you do a week?"
+
+  # --- privat ---
+  - slug: relationships
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 20
+    step: 1
+    unit: { de: "Beziehungen", en: "relationships" }
+    short: { de: "Beziehungen bisher", en: "Relationships so far" }
+    question:
+      de: "Wie viele feste Beziehungen hattest du schon?"
+      en: "How many serious relationships have you had?"
+
+  - slug: hangovers-year
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 50
+    step: 1
+    unit: { de: "mal", en: "times" }
+    short: { de: "Kater im Jahr", en: "Hangovers a year" }
+    question:
+      de: "Wie oft hattest du in den letzten 12 Monaten einen Kater?"
+      en: "How many hangovers have you had in the last 12 months?"
+
+  - slug: tickets-year
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 20
+    step: 1
+    unit: { de: "Strafzettel", en: "tickets" }
+    short: { de: "Strafzettel im Jahr", en: "Tickets a year" }
+    question:
+      de: "Wie viele Strafzettel (Parken, Blitzer, Schwarzfahren) hattest du in den letzten 12 Monaten?"
+      en: "How many fines (parking, speeding, fare dodging) have you had in the last 12 months?"
+
+  - slug: white-lies-week
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Notlügen", en: "white lies" }
+    short: { de: "Notlügen pro Woche", en: "White lies per week" }
+    question:
+      de: "Wie viele kleine Notlügen erzählst du in einer Woche?"
+      en: "How many little white lies do you tell in a week?"
+
+  - slug: eat-out-spend
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 800
+    step: 10
+    unit: { de: "€", en: "€" }
+    short: { de: "Ausgaben fürs Essengehen", en: "Spent on eating out" }
+    question:
+      de: "Wie viel Euro gibst du im Monat fürs Essengehen und Bestellen aus?"
+      en: "How many euros a month do you spend on eating out and delivery?"
