@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-harvest
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Weltweite Ernte pro Jahr (Obst & Gemüse)"
+  goal: "Meiste zuerst"
+  hint: "Schwere, wasserreiche Früchte bringen viel auf die Waage; Beeren kaum etwas."
+  unit: "Mio. t"
+  order: desc
+  source: "FAO-Zahlen über Wikipedia, Erntejahre 2023/2024; Mango inkl. Guave, Zitrone inkl. Limette, Karotte inkl. Speiserübe"
+  items:
+    - { label: "Tomaten", value: 192, emoji: "🍅" }
+    - { label: "Wassermelonen", value: 105, emoji: "🍉" }
+    - { label: "Äpfel", value: 98, emoji: "🍎" }
+    - { label: "Gurken", value: 88, emoji: "🥒" }
+    - { label: "Weintrauben", value: 72.5, emoji: "🍇" }
+    - { label: "Orangen", value: 67, emoji: "🍊" }
+    - { label: "Mangos", value: 61, emoji: "🥭" }
+    - { label: "Karotten", value: 45, emoji: "🥕" }
+    - { label: "Knoblauch", value: 30, emoji: "🧄" }
+    - { label: "Ananas", value: 29, emoji: "🍍" }
+    - { label: "Zitronen", value: 23, emoji: "🍋" }
+    - { label: "Avocados", value: 11.2, emoji: "🥑" }
+    - { label: "Erdbeeren", value: 10.7, emoji: "🍓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: world-harvest-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Worldwide harvest per year (fruit & vegetables)"
+  goal: "Most first"
+  hint: "Heavy, watery crops add up quickly; berries barely register."
+  unit: "million t"
+  order: desc
+  source: "FAO figures via Wikipedia, harvest years 2023/2024; mango incl. guava, lemon incl. lime, carrot incl. turnip"
+  items:
+    - { label: "Tomatoes", value: 192, emoji: "🍅" }
+    - { label: "Watermelons", value: 105, emoji: "🍉" }
+    - { label: "Apples", value: 98, emoji: "🍎" }
+    - { label: "Cucumbers", value: 88, emoji: "🥒" }
+    - { label: "Grapes", value: 72.5, emoji: "🍇" }
+    - { label: "Oranges", value: 67, emoji: "🍊" }
+    - { label: "Mangoes", value: 61, emoji: "🥭" }
+    - { label: "Carrots", value: 45, emoji: "🥕" }
+    - { label: "Garlic", value: 30, emoji: "🧄" }
+    - { label: "Pineapples", value: 29, emoji: "🍍" }
+    - { label: "Lemons", value: 23, emoji: "🍋" }
+    - { label: "Avocados", value: 11.2, emoji: "🥑" }
+    - { label: "Strawberries", value: 10.7, emoji: "🍓" }
