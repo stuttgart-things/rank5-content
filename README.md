@@ -32,7 +32,9 @@ spec:
 ### The basis pack
 
 `prompts/packs/basis.yaml` is the core game: every theme that is fully
-`stable` (all levels, German and English). It is **generated** — after promoting questions to
+`stable` (all levels, German and English), except the special-interest
+category IT & DevOps (`EXCLUDED_CATEGORIES` in the script). Those questions are
+played by picking the `devops-nightly` pack. It is **generated** — after promoting questions to
 `stable`, run
 
 ```sh
