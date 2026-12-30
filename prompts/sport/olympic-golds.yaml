@@ -9,14 +9,14 @@ spec:
   goal: "Meiste zuerst"
   unit: "Goldmedaillen"
   order: desc
-  source: "ca.-Werte, vor Einsatz verifizieren"
+  source: "ca.-Werte, gegen Wikipedia geprüft 2026-12"
   hint: "Sportliche Großmächte mit langer Olympiahistorie und großer Bevölkerung sammeln über Jahrzehnte weit mehr Titel als kleinere Nationen."
   items:
-    - { label: "USA",             value: 1100, emoji: "🇺🇸" }
-    - { label: "Sowjetunion",     value: 440,  emoji: "🇷🇺" }
-    - { label: "Großbritannien",  value: 285,  emoji: "🇬🇧" }
-    - { label: "Japan",           value: 170,  emoji: "🇯🇵" }
-    - { label: "Niederlande",     value: 95,   emoji: "🇳🇱" }
+    - { label: "USA",             value: 1106, emoji: "🇺🇸" }
+    - { label: "Sowjetunion",     value: 395,  emoji: "🇷🇺" }
+    - { label: "Großbritannien",  value: 303,  emoji: "🇬🇧" }
+    - { label: "Japan",           value: 189,  emoji: "🇯🇵" }
+    - { label: "Niederlande",     value: 111,   emoji: "🇳🇱" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -29,34 +29,34 @@ spec:
   goal: "Meiste zuerst"
   unit: "Goldmedaillen"
   order: desc
-  source: "ca.-Werte, vor Einsatz verifizieren"
+  source: "ca.-Werte, gegen Wikipedia geprüft 2026-12"
   hint: "Traditionsreiche europäische Sportnationen liegen dicht beieinander; wer früher und öfter antrat, hat meist mehr Gold."
   items:
-    - { label: "Frankreich",  value: 240, emoji: "🇫🇷" }
-    - { label: "Italien",     value: 220, emoji: "🇮🇹" }
-    - { label: "Ungarn",      value: 180, emoji: "🇭🇺" }
-    - { label: "Australien",  value: 165, emoji: "🇦🇺" }
-    - { label: "Schweden",    value: 148, emoji: "🇸🇪" }
+    - { label: "Frankreich",  value: 243, emoji: "🇫🇷" }
+    - { label: "Italien",     value: 229, emoji: "🇮🇹" }
+    - { label: "Ungarn",      value: 187, emoji: "🇭🇺" }
+    - { label: "Australien",  value: 180, emoji: "🇦🇺" }
+    - { label: "Schweden",    value: 151, emoji: "🇸🇪" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-hard
-  labels: { status: testing, category: sport, lang: de, volatile: "true" }
+  labels: { status: stable, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Olympische Goldmedaillen (Sommerspiele, gesamt)"
   goal: "Meiste zuerst"
   unit: "Goldmedaillen"
   order: desc
-  source: "ca.-Werte, vor Einsatz verifizieren"
+  source: "ca.-Werte, gegen Wikipedia geprüft 2026-12"
   hint: "Mittelgroße Nationen mit Fokus auf wenige starke Disziplinen liegen eng beisammen — ein paar Titel entscheiden."
   items:
-    - { label: "Rumänien",   value: 90, emoji: "🇷🇴" }
-    - { label: "Kuba",       value: 85, emoji: "🇨🇺" }
-    - { label: "Polen",      value: 72, emoji: "🇵🇱" }
-    - { label: "Norwegen",   value: 60, emoji: "🇳🇴" }
-    - { label: "Schweiz",    value: 55, emoji: "🇨🇭" }
+    - { label: "Rumänien",   value: 93, emoji: "🇷🇴" }
+    - { label: "Kuba",       value: 86, emoji: "🇨🇺" }
+    - { label: "Polen",      value: 73, emoji: "🇵🇱" }
+    - { label: "Norwegen",   value: 63, emoji: "🇳🇴" }
+    - { label: "Schweiz",    value: 53, emoji: "🇨🇭" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -69,14 +69,14 @@ spec:
   goal: "Most first"
   unit: "gold medals"
   order: desc
-  source: "approx. values, verify before use"
+  source: "approx. values, checked against Wikipedia 2026-12"
   hint: "Sporting superpowers with long Olympic histories and big populations amass far more titles over decades than smaller nations."
   items:
-    - { label: "USA",            value: 1100, emoji: "🇺🇸" }
-    - { label: "Soviet Union",   value: 440,  emoji: "🇷🇺" }
-    - { label: "Great Britain",  value: 285,  emoji: "🇬🇧" }
-    - { label: "Japan",          value: 170,  emoji: "🇯🇵" }
-    - { label: "Netherlands",    value: 95,   emoji: "🇳🇱" }
+    - { label: "USA",            value: 1106, emoji: "🇺🇸" }
+    - { label: "Soviet Union",   value: 395,  emoji: "🇷🇺" }
+    - { label: "Great Britain",  value: 303,  emoji: "🇬🇧" }
+    - { label: "Japan",          value: 189,  emoji: "🇯🇵" }
+    - { label: "Netherlands",    value: 111,   emoji: "🇳🇱" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
@@ -89,31 +89,31 @@ spec:
   goal: "Most first"
   unit: "gold medals"
   order: desc
-  source: "approx. values, verify before use"
+  source: "approx. values, checked against Wikipedia 2026-12"
   hint: "Long-established European sporting nations sit close together; those who competed earlier and more often usually hold more gold."
   items:
-    - { label: "France",     value: 240, emoji: "🇫🇷" }
-    - { label: "Italy",      value: 220, emoji: "🇮🇹" }
-    - { label: "Hungary",    value: 180, emoji: "🇭🇺" }
-    - { label: "Australia",  value: 165, emoji: "🇦🇺" }
-    - { label: "Sweden",     value: 148, emoji: "🇸🇪" }
+    - { label: "France",     value: 243, emoji: "🇫🇷" }
+    - { label: "Italy",      value: 229, emoji: "🇮🇹" }
+    - { label: "Hungary",    value: 187, emoji: "🇭🇺" }
+    - { label: "Australia",  value: 180, emoji: "🇦🇺" }
+    - { label: "Sweden",     value: 151, emoji: "🇸🇪" }
 ---
 apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-golds-hard-en
-  labels: { status: testing, category: sport, lang: en, volatile: "true" }
+  labels: { status: stable, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Olympic gold medals (Summer Games, all-time)"
   goal: "Most first"
   unit: "gold medals"
   order: desc
-  source: "approx. values, verify before use"
+  source: "approx. values, checked against Wikipedia 2026-12"
   hint: "Mid-sized nations focused on a few strong disciplines cluster tightly — a handful of titles decides the order."
   items:
-    - { label: "Romania",      value: 90, emoji: "🇷🇴" }
-    - { label: "Cuba",         value: 85, emoji: "🇨🇺" }
-    - { label: "Poland",       value: 72, emoji: "🇵🇱" }
-    - { label: "Norway",       value: 60, emoji: "🇳🇴" }
-    - { label: "Switzerland",  value: 55, emoji: "🇨🇭" }
+    - { label: "Romania",      value: 93, emoji: "🇷🇴" }
+    - { label: "Cuba",         value: 86, emoji: "🇨🇺" }
+    - { label: "Poland",       value: 73, emoji: "🇵🇱" }
+    - { label: "Norway",       value: 63, emoji: "🇳🇴" }
+    - { label: "Switzerland",  value: 53, emoji: "🇨🇭" }

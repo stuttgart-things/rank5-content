@@ -5,7 +5,7 @@ metadata:
     category: movies
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: opening-weekend
 spec:
   question: US-Startwochenende (Opening Weekend)
@@ -13,7 +13,7 @@ spec:
   hint: Das Startwochenende ist nur ein Bruchteil des Gesamteinspielergebnisses.
   unit: Mio. $
   order: desc
-  source: US-Eröffnungswochenende, inflationsunbereinigt (ca.-Werte), vor Einsatz verifizieren
+  source: US-Eröffnungswochenende, inflationsunbereinigt, gegen Wikipedia geprüft 2026-12
   items:
   - emoji: "🦸"
     label: "Avengers: Endgame"
@@ -65,7 +65,7 @@ metadata:
     category: movies
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: opening-weekend-en
 spec:
   question: US opening weekend
@@ -73,7 +73,7 @@ spec:
   hint: The opening weekend is only a fraction of the total gross.
   unit: $M
   order: desc
-  source: US opening weekend, not inflation-adjusted (approx. values), verify before use
+  source: US opening weekend, not inflation-adjusted, checked against Wikipedia 2026-12
   items:
   - emoji: "🦸"
     label: "Avengers: Endgame"

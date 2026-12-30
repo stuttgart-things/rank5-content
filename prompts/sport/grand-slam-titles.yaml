@@ -42,14 +42,14 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-hard
-  labels: { status: testing, category: sport, lang: de, volatile: "true" }
+  labels: { status: stable, category: sport, lang: de, volatile: "true" }
 spec:
   difficulty: 3
   question: "Grand-Slam-Titel (Herren-Einzel)"
   goal: "Meiste zuerst"
   unit: "Titel"
   order: desc
-  source: "ca. Werte, vor Einsatz verifizieren"
+  source: "ca. Werte, gegen Wikipedia geprüft 2026-12"
   hint: "Die Amateur- und frühen Open-Era-Champions liegen dicht beieinander — ein, zwei Titel entscheiden."
   items:
     - { label: "Roy Emerson",  value: 12, emoji: "🎾" }
@@ -102,14 +102,14 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: grand-slam-titles-hard-en
-  labels: { status: testing, category: sport, lang: en, volatile: "true" }
+  labels: { status: stable, category: sport, lang: en, volatile: "true" }
 spec:
   difficulty: 3
   question: "Grand Slam titles (men's singles)"
   goal: "Most first"
   unit: "titles"
   order: desc
-  source: "approx. values, verify before use"
+  source: "approx. values, checked against Wikipedia 2026-12"
   hint: "The amateur and early Open-era champions sit close together — one or two titles decide it."
   items:
     - { label: "Roy Emerson",   value: 12, emoji: "🎾" }

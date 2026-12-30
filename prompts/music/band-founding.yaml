@@ -40,13 +40,13 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: band-founding-hard
-  labels: { status: testing, category: music, lang: de }
+  labels: { status: stable, category: music, lang: de }
 spec:
   difficulty: 3
   question: "Gründungsjahr der Band"
   goal: "Älteste zuerst"
   order: asc
-  source: "Gründungsjahre; vor Einsatz kurz gegenprüfen"
+  source: "Gründungsjahre, gegen Wikipedia geprüft 2026-12"
   hint: "Ordne nach dem Gründungsjahr — von den 60er-Pionieren bis zu jüngeren Bands."
   items:
     - { label: "The Doors", value: 1965, emoji: "🎸" }
@@ -97,13 +97,13 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: band-founding-hard-en
-  labels: { status: testing, category: music, lang: en }
+  labels: { status: stable, category: music, lang: en }
 spec:
   difficulty: 3
   question: "Band's founding year"
   goal: "Oldest first"
   order: asc
-  source: "Founding years; spot-check before use"
+  source: "Founding years, checked against Wikipedia 2026-12"
   hint: "Order by founding year — from the 60s pioneers to newer bands."
   items:
     - { label: "The Doors", value: 1965, emoji: "🎸" }
