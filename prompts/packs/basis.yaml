@@ -47,6 +47,7 @@ spec:
     - aws-service-launch
     - ball-weight
     - ballon-dor
+    - band-founding
     - big-o-growth
     - bird-wingspan
     - birth-year
@@ -70,6 +71,7 @@ spec:
     - cloud-instance-size
     - cloud-native-release
     - cloud-provider-launch
+    - club-founded
     - coffee-caffeine
     - composer-birth
     - compute-abstraction
@@ -115,8 +117,10 @@ spec:
     - food-calories
     - food-fat
     - food-protein
+    - football-stadium-opening
     - fruit-calories
     - fruit-sugar
+    - german-artist-birth
     - german-bands-founded
     - german-celebrity-birth-year
     - german-cities-population
@@ -133,8 +137,10 @@ spec:
     - german-states-population
     - german-tv-first-aired
     - gestation-pool
+    - grand-slam-titles
     - hash-output-size
     - heart-rate
+    - hip-hop-release
     - historical-figures-birth-year
     - hollywood-birth-year
     - how-many
@@ -171,15 +177,19 @@ spec:
     - music-milestones
     - musicals-premiere
     - natural-disasters-year
+    - nba-career-points
     - nuts-protein
     - nuts-seeds-fiber
     - nuts-seeds-protein
     - oceans-area
+    - olympic-golds
     - olympic-summer-hosts
     - olympic-winter-hosts
+    - opening-weekend
     - osi-layer
     - pixar-release
     - planet-gravity-weight
+    - player-birth-year
     - popstars-birth-year
     - process-nice-priority
     - production-budget
@@ -201,6 +211,8 @@ spec:
     - space-movies
     - spaceflight-milestones
     - sport-court-length
+    - sports-event-founding
+    - sprint-100m
     - stadium-capacity
     - star-distance
     - star-wars-release

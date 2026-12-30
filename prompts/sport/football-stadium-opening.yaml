@@ -5,7 +5,7 @@ metadata:
     category: sport
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: football-stadium-opening
 spec:
   question: Eröffnung berühmter Fußballstadien
@@ -13,7 +13,7 @@ spec:
   hint: Britische Stadien sind meist älter als die modernen Arenen.
   unit: Jahr
   order: asc
-  source: Eröffnungsjahr des Stadions (ca.-Werte), vor Einsatz verifizieren
+  source: Eröffnungsjahr des Stadions, gegen Wikipedia geprüft 2026-12
   items:
   - emoji: "🇬🇧"
     label: Stamford Bridge (London)
@@ -65,7 +65,7 @@ metadata:
     category: sport
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: football-stadium-opening-en
 spec:
   question: Opening of famous football stadiums
@@ -73,7 +73,7 @@ spec:
   hint: British grounds are usually older than the modern arenas.
   unit: year
   order: asc
-  source: stadium opening year (approx. values), verify before use
+  source: stadium opening year, checked against Wikipedia 2026-12
   items:
   - emoji: "🇬🇧"
     label: Stamford Bridge (London)

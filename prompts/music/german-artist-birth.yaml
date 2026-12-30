@@ -5,7 +5,7 @@ metadata:
     category: music
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: german-artist-birth
 spec:
   question: Geburtsjahr deutscher Musik-Stars
@@ -13,7 +13,7 @@ spec:
   hint: Die Schlager- und Rocklegenden sind älter als die Pop- und Rap-Generation.
   unit: Jahr
   order: asc
-  source: Geburtsjahr des Künstlers (ca.-Werte), vor Einsatz verifizieren
+  source: Geburtsjahr des Künstlers, gegen Wikipedia geprüft 2026-12
   items:
   - emoji: "🎤"
     label: Udo Lindenberg
@@ -65,7 +65,7 @@ metadata:
     category: music
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: german-artist-birth-en
 spec:
   question: Birth year of German music stars
@@ -73,7 +73,7 @@ spec:
   hint: The Schlager and rock legends are older than the pop and rap generation.
   unit: year
   order: asc
-  source: artist's year of birth (approx. values), verify before use
+  source: artist's year of birth, checked against Wikipedia 2026-12
   items:
   - emoji: "🎤"
     label: Udo Lindenberg

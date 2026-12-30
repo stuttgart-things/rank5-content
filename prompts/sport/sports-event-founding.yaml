@@ -5,7 +5,7 @@ metadata:
     category: sport
     lang: de
     pool: "true"
-    status: testing
+    status: stable
   name: sports-event-founding
 spec:
   question: Erste Austragung großer Sportereignisse
@@ -13,7 +13,7 @@ spec:
   hint: Die klassischen Turniere sind älter als die TV-Ära-Wettbewerbe.
   unit: Jahr
   order: asc
-  source: Jahr der ersten Austragung (ca.-Werte), vor Einsatz verifizieren
+  source: Jahr der ersten Austragung, gegen Wikipedia geprüft 2026-12
   items:
   - emoji: "🎾"
     label: Wimbledon
@@ -65,7 +65,7 @@ metadata:
     category: sport
     lang: en
     pool: "true"
-    status: testing
+    status: stable
   name: sports-event-founding-en
 spec:
   question: First edition of major sporting events
@@ -73,7 +73,7 @@ spec:
   hint: The classic tournaments are older than the TV-era competitions.
   unit: year
   order: asc
-  source: year of first edition (approx. values), verify before use
+  source: year of first edition, checked against Wikipedia 2026-12
   items:
   - emoji: "🎾"
     label: Wimbledon
