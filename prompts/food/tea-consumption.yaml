@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tea-consumption
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Teekonsum pro Kopf und Jahr"
+  goal: "Meiste zuerst"
+  hint: "Die bevölkerungsreichen Anbauländer liegen pro Kopf überraschend weit hinten."
+  unit: "kg"
+  order: desc
+  source: "Wikipedia, Teekonsum pro Kopf nach Ländern, Stand 2016 (aus lb umgerechnet)"
+  items:
+    - { label: "Türkei", value: 3.16, emoji: "🇹🇷" }
+    - { label: "Irland", value: 2.36, emoji: "🇮🇪" }
+    - { label: "Großbritannien", value: 1.82, emoji: "🇬🇧" }
+    - { label: "Russland", value: 1.38, emoji: "🇷🇺" }
+    - { label: "Marokko", value: 1.22, emoji: "🇲🇦" }
+    - { label: "Polen", value: 1.0, emoji: "🇵🇱" }
+    - { label: "Südafrika", value: 0.81, emoji: "🇿🇦" }
+    - { label: "Deutschland", value: 0.69, emoji: "🇩🇪" }
+    - { label: "China", value: 0.57, emoji: "🇨🇳" }
+    - { label: "Schweiz", value: 0.44, emoji: "🇨🇭" }
+    - { label: "Indien", value: 0.33, emoji: "🇮🇳" }
+    - { label: "USA", value: 0.23, emoji: "🇺🇸" }
+    - { label: "Italien", value: 0.14, emoji: "🇮🇹" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: tea-consumption-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Tea consumption per person per year"
+  goal: "Most first"
+  hint: "The populous tea-growing countries rank surprisingly low per person."
+  unit: "kg"
+  order: desc
+  source: "Wikipedia, tea consumption per capita by country, as of 2016 (converted from lb)"
+  items:
+    - { label: "Turkey", value: 3.16, emoji: "🇹🇷" }
+    - { label: "Ireland", value: 2.36, emoji: "🇮🇪" }
+    - { label: "United Kingdom", value: 1.82, emoji: "🇬🇧" }
+    - { label: "Russia", value: 1.38, emoji: "🇷🇺" }
+    - { label: "Morocco", value: 1.22, emoji: "🇲🇦" }
+    - { label: "Poland", value: 1.0, emoji: "🇵🇱" }
+    - { label: "South Africa", value: 0.81, emoji: "🇿🇦" }
+    - { label: "Germany", value: 0.69, emoji: "🇩🇪" }
+    - { label: "China", value: 0.57, emoji: "🇨🇳" }
+    - { label: "Switzerland", value: 0.44, emoji: "🇨🇭" }
+    - { label: "India", value: 0.33, emoji: "🇮🇳" }
+    - { label: "USA", value: 0.23, emoji: "🇺🇸" }
+    - { label: "Italy", value: 0.14, emoji: "🇮🇹" }

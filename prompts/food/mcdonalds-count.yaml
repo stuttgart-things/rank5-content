@@ -1,0 +1,57 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mcdonalds-count
+  labels: { category: food, lang: de, status: testing, pool: "true", volatile: "true" }
+spec:
+  question: "McDonald's-Filialen im Land"
+  goal: "Meiste zuerst"
+  hint: "Asien und die großen europäischen Länder liegen vorn; die USA und China sind außer Konkurrenz."
+  unit: "Filialen"
+  order: desc
+  source: "McDonald's Corporation über Wikipedia, Stand 31.12.2025"
+  items:
+    - { label: "Japan", value: 3025, emoji: "🇯🇵" }
+    - { label: "Frankreich", value: 1629, emoji: "🇫🇷" }
+    - { label: "Kanada", value: 1520, emoji: "🇨🇦" }
+    - { label: "Großbritannien", value: 1505, emoji: "🇬🇧" }
+    - { label: "Deutschland", value: 1382, emoji: "🇩🇪" }
+    - { label: "Brasilien", value: 1230, emoji: "🇧🇷" }
+    - { label: "Australien", value: 1076, emoji: "🇦🇺" }
+    - { label: "Italien", value: 805, emoji: "🇮🇹" }
+    - { label: "Spanien", value: 659, emoji: "🇪🇸" }
+    - { label: "Polen", value: 618, emoji: "🇵🇱" }
+    - { label: "Mexiko", value: 380, emoji: "🇲🇽" }
+    - { label: "Türkei", value: 306, emoji: "🇹🇷" }
+    - { label: "Österreich", value: 212, emoji: "🇦🇹" }
+    - { label: "Schweiz", value: 188, emoji: "🇨🇭" }
+    - { label: "Griechenland", value: 34, emoji: "🇬🇷" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: mcdonalds-count-en
+  labels: { category: food, lang: en, status: testing, pool: "true", volatile: "true" }
+spec:
+  question: "McDonald's restaurants in the country"
+  goal: "Most first"
+  hint: "Asia and the big European countries lead; the USA and China are left out as they are far ahead."
+  unit: "restaurants"
+  order: desc
+  source: "McDonald's Corporation via Wikipedia, as of 2025-12-31"
+  items:
+    - { label: "Japan", value: 3025, emoji: "🇯🇵" }
+    - { label: "France", value: 1629, emoji: "🇫🇷" }
+    - { label: "Canada", value: 1520, emoji: "🇨🇦" }
+    - { label: "United Kingdom", value: 1505, emoji: "🇬🇧" }
+    - { label: "Germany", value: 1382, emoji: "🇩🇪" }
+    - { label: "Brazil", value: 1230, emoji: "🇧🇷" }
+    - { label: "Australia", value: 1076, emoji: "🇦🇺" }
+    - { label: "Italy", value: 805, emoji: "🇮🇹" }
+    - { label: "Spain", value: 659, emoji: "🇪🇸" }
+    - { label: "Poland", value: 618, emoji: "🇵🇱" }
+    - { label: "Mexico", value: 380, emoji: "🇲🇽" }
+    - { label: "Turkey", value: 306, emoji: "🇹🇷" }
+    - { label: "Austria", value: 212, emoji: "🇦🇹" }
+    - { label: "Switzerland", value: 188, emoji: "🇨🇭" }
+    - { label: "Greece", value: 34, emoji: "🇬🇷" }

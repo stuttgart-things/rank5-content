@@ -1,0 +1,59 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dish-origin-year
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Seit wann gibt es dieses Essen?"
+  goal: "Ältestes zuerst"
+  hint: "Viele vermeintlich uralte Klassiker stammen erst aus der Nachkriegszeit."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia, gängigste Angabe zur Erfindung oder Einführung; bei Currywurst, Spaghettieis und Döner umstritten"
+  items:
+    - { label: "Cornflakes", value: 1894, emoji: "🥣" }
+    - { label: "Toblerone", value: 1908, emoji: "🏔️" }
+    - { label: "Oreo", value: 1912, emoji: "🍪" }
+    - { label: "Caesar Salad", value: 1924, emoji: "🥗" }
+    - { label: "Snickers", value: 1930, emoji: "🥜" }
+    - { label: "KitKat", value: 1935, emoji: "🍫" }
+    - { label: "Nachos", value: 1943, emoji: "🧀" }
+    - { label: "Currywurst", value: 1949, emoji: "🌭" }
+    - { label: "Toast Hawaii", value: 1955, emoji: "🍞" }
+    - { label: "Instantnudeln", value: 1958, emoji: "🍜" }
+    - { label: "Pizza Hawaii", value: 1962, emoji: "🍕" }
+    - { label: "Big Mac", value: 1967, emoji: "🍔" }
+    - { label: "Spaghettieis", value: 1969, emoji: "🍨" }
+    - { label: "Döner im Brot (Berlin)", value: 1972, emoji: "🥙" }
+    - { label: "Überraschungsei", value: 1974, emoji: "🥚" }
+    - { label: "Ciabatta", value: 1982, emoji: "🥖" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: dish-origin-year-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "When was this food invented?"
+  goal: "Oldest first"
+  hint: "Many supposedly ancient classics only date from the post-war years."
+  unit: "year"
+  order: asc
+  source: "Wikipedia, most common account of invention or launch; disputed for currywurst, spaghetti ice cream and doner"
+  items:
+    - { label: "Corn flakes", value: 1894, emoji: "🥣" }
+    - { label: "Toblerone", value: 1908, emoji: "🏔️" }
+    - { label: "Oreo", value: 1912, emoji: "🍪" }
+    - { label: "Caesar salad", value: 1924, emoji: "🥗" }
+    - { label: "Snickers", value: 1930, emoji: "🥜" }
+    - { label: "KitKat", value: 1935, emoji: "🍫" }
+    - { label: "Nachos", value: 1943, emoji: "🧀" }
+    - { label: "Currywurst", value: 1949, emoji: "🌭" }
+    - { label: "Toast Hawaii", value: 1955, emoji: "🍞" }
+    - { label: "Instant noodles", value: 1958, emoji: "🍜" }
+    - { label: "Hawaiian pizza", value: 1962, emoji: "🍕" }
+    - { label: "Big Mac", value: 1967, emoji: "🍔" }
+    - { label: "Spaghetti ice cream", value: 1969, emoji: "🍨" }
+    - { label: "Doner in bread (Berlin)", value: 1972, emoji: "🥙" }
+    - { label: "Kinder Surprise egg", value: 1974, emoji: "🥚" }
+    - { label: "Ciabatta", value: 1982, emoji: "🥖" }
