@@ -42,7 +42,7 @@ python3 scripts/basis-pack.py
 ```
 
 and commit the result. CI fails when the file is stale. The validator also
-requires the active standard packs together to offer at least **200** stable
+requires the active standard packs together to offer at least **150** stable
 themes, so a game started without adjusting anything always has plenty to
 draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 ## Validate
@@ -50,8 +50,8 @@ draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 CI runs the published rank5 image, the same validator the app uses:
 
 ```bash
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate /content/prompts
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate-facts /content/facts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-9a97973 validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-9a97973 validate-facts /content/facts
 ```
 
 `validate` checks the schema, pack semantics, pool playability (a pool must
