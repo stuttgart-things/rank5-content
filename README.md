@@ -32,7 +32,9 @@ spec:
 ### The basis pack
 
 `prompts/packs/basis.yaml` is the core game: every theme that is fully
-`stable` (all levels, German and English). It is **generated** — after promoting questions to
+`stable` (all levels, German and English), except the special-interest
+category IT & DevOps (`EXCLUDED_CATEGORIES` in the script). Those questions are
+played by picking the `devops-nightly` pack. It is **generated** — after promoting questions to
 `stable`, run
 
 ```sh
@@ -40,7 +42,7 @@ python3 scripts/basis-pack.py
 ```
 
 and commit the result. CI fails when the file is stale. The validator also
-requires the active standard packs together to offer at least **200** stable
+requires the active standard packs together to offer at least **150** stable
 themes, so a game started without adjusting anything always has plenty to
 draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 ## Validate
@@ -48,8 +50,8 @@ draw from. Add-ons (a monthly pack, `devops-nightly`) ride on top.
 CI runs the published rank5 image, the same validator the app uses:
 
 ```bash
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate /content/prompts
-docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-41af9f5 validate-facts /content/facts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-9a97973 validate /content/prompts
+docker run --rm -v "$PWD:/content:ro" ghcr.io/stuttgart-things/rank5:sha-9a97973 validate-facts /content/facts
 ```
 
 `validate` checks the schema, pack semantics, pool playability (a pool must

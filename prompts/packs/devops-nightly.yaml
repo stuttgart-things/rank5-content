@@ -14,8 +14,7 @@ spec:
       de: "Ports, Tools und Status-Codes – plus was für den Rest der Runde"
       en: "Ports, tools and status codes – plus something for everyone else"
   status: stable
-  # Standard mix (ADR 0023): ticked on every setup until someone adjusts it.
-  default: true
+  # Special interest: an add-on to pick on purpose, not in the standard mix.
   langs: [de, en]
   # descriptive — the categories the referenced themes span
   categories: [it, science, geography, food]
