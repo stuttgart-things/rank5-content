@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: action-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Actionfilmen"
+  goal: "Älteste zuerst"
+  hint: "Bruce Willis kletterte vor Keanu Reeves' Busfahrt durchs Hochhaus."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Kinostart im Ursprungsland"
+  items:
+    - { label: "Mad Max", value: 1979, emoji: "🏜️" }
+    - { label: "Rambo", value: 1982, emoji: "🎗️" }
+    - { label: "Terminator", value: 1984, emoji: "🤖" }
+    - { label: "Top Gun", value: 1986, emoji: "✈️" }
+    - { label: "Stirb langsam", value: 1988, emoji: "🏢" }
+    - { label: "Speed", value: 1994, emoji: "🚌" }
+    - { label: "Mission: Impossible", value: 1996, emoji: "🧨" }
+    - { label: "Matrix", value: 1999, emoji: "💊" }
+    - { label: "The Fast and the Furious", value: 2001, emoji: "🏎️" }
+    - { label: "Kill Bill – Vol. 1", value: 2003, emoji: "🗡️" }
+    - { label: "96 Hours", value: 2008, emoji: "📞" }
+    - { label: "John Wick", value: 2014, emoji: "🐶" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: action-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of action films"
+  goal: "Oldest first"
+  hint: "Bruce Willis crawled through his tower before Keanu Reeves took the bus."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; original cinema release"
+  items:
+    - { label: "Mad Max", value: 1979, emoji: "🏜️" }
+    - { label: "First Blood (Rambo)", value: 1982, emoji: "🎗️" }
+    - { label: "The Terminator", value: 1984, emoji: "🤖" }
+    - { label: "Top Gun", value: 1986, emoji: "✈️" }
+    - { label: "Die Hard", value: 1988, emoji: "🏢" }
+    - { label: "Speed", value: 1994, emoji: "🚌" }
+    - { label: "Mission: Impossible", value: 1996, emoji: "🧨" }
+    - { label: "The Matrix", value: 1999, emoji: "💊" }
+    - { label: "The Fast and the Furious", value: 2001, emoji: "🏎️" }
+    - { label: "Kill Bill: Volume 1", value: 2003, emoji: "🗡️" }
+    - { label: "Taken", value: 2008, emoji: "📞" }
+    - { label: "John Wick", value: 2014, emoji: "🐶" }

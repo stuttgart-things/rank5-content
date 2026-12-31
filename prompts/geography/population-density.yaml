@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: population-density
+  labels: { category: geography, lang: de, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Einwohner pro Quadratkilometer"
+  goal: "Dichteste zuerst"
+  hint: "Unser westlicher Nachbar mit den Tulpen ist enger als Indien."
+  unit: "Einw./km²"
+  order: desc
+  source: "Weltbank, gerundet, Stand 2024"
+  items:
+    - { label: "Niederlande", value: 534, emoji: "🇳🇱" }
+    - { label: "Indien", value: 488, emoji: "🇮🇳" }
+    - { label: "Belgien", value: 389, emoji: "🇧🇪" }
+    - { label: "Japan", value: 340, emoji: "🇯🇵" }
+    - { label: "Großbritannien", value: 286, emoji: "🇬🇧" }
+    - { label: "Deutschland", value: 239, emoji: "🇩🇪" }
+    - { label: "Italien", value: 199, emoji: "🇮🇹" }
+    - { label: "China", value: 150, emoji: "🇨🇳" }
+    - { label: "Frankreich", value: 128, emoji: "🇫🇷" }
+    - { label: "Spanien", value: 98, emoji: "🇪🇸" }
+    - { label: "USA", value: 37, emoji: "🇺🇸" }
+    - { label: "Schweden", value: 26, emoji: "🇸🇪" }
+    - { label: "Island", value: 3.8, emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: population-density-en
+  labels: { category: geography, lang: en, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "People per square kilometre"
+  goal: "Densest first"
+  hint: "The land of tulips is more crowded than India."
+  unit: "people/km²"
+  order: desc
+  source: "World Bank, rounded, as of 2024"
+  items:
+    - { label: "Netherlands", value: 534, emoji: "🇳🇱" }
+    - { label: "India", value: 488, emoji: "🇮🇳" }
+    - { label: "Belgium", value: 389, emoji: "🇧🇪" }
+    - { label: "Japan", value: 340, emoji: "🇯🇵" }
+    - { label: "United Kingdom", value: 286, emoji: "🇬🇧" }
+    - { label: "Germany", value: 239, emoji: "🇩🇪" }
+    - { label: "Italy", value: 199, emoji: "🇮🇹" }
+    - { label: "China", value: 150, emoji: "🇨🇳" }
+    - { label: "France", value: 128, emoji: "🇫🇷" }
+    - { label: "Spain", value: 98, emoji: "🇪🇸" }
+    - { label: "USA", value: 37, emoji: "🇺🇸" }
+    - { label: "Sweden", value: 26, emoji: "🇸🇪" }
+    - { label: "Iceland", value: 3.8, emoji: "🇮🇸" }

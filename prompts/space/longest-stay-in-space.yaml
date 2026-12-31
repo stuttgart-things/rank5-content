@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: longest-stay-in-space
+  labels: { category: weltraum, lang: de, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Wie viele Tage am Stück im All?"
+  goal: "Längste zuerst"
+  hint: "Der Rekord ist über 30 Jahre alt."
+  unit: "Tage"
+  order: desc
+  source: "Wikipedia; Dauer des genannten Flugs, gerundet"
+  items:
+    - { label: "Waleri Poljakow (Mir, 1994–95)", value: 438, emoji: "🏅" }
+    - { label: "Frank Rubio (ISS, 2022–23)", value: 371, emoji: "🇺🇸" }
+    - { label: "Scott Kelly (ISS, 2015–16)", value: 340, emoji: "👯" }
+    - { label: "Christina Koch (ISS, 2019–20)", value: 328, emoji: "👩‍🚀" }
+    - { label: "Suni Williams (ISS, 2024–25)", value: 286, emoji: "⏳" }
+    - { label: "Alexander Gerst (ISS, 2018)", value: 197, emoji: "🇩🇪" }
+    - { label: "Matthias Maurer (ISS, 2021–22)", value: 177, emoji: "🧑‍🚀" }
+    - { label: "Ulf Merbold (Mir, 1994)", value: 32, emoji: "🛰️" }
+    - { label: "Neil Armstrong (Apollo 11)", value: 8, emoji: "🌕" }
+    - { label: "Juri Gagarin (Wostok 1)", value: 0.1, emoji: "1️⃣" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: longest-stay-in-space-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "How many days in space in one go?"
+  goal: "Longest first"
+  hint: "The record is more than 30 years old."
+  unit: "days"
+  order: desc
+  source: "Wikipedia; length of the flight named, rounded"
+  items:
+    - { label: "Valeri Polyakov (Mir, 1994–95)", value: 438, emoji: "🏅" }
+    - { label: "Frank Rubio (ISS, 2022–23)", value: 371, emoji: "🇺🇸" }
+    - { label: "Scott Kelly (ISS, 2015–16)", value: 340, emoji: "👯" }
+    - { label: "Christina Koch (ISS, 2019–20)", value: 328, emoji: "👩‍🚀" }
+    - { label: "Suni Williams (ISS, 2024–25)", value: 286, emoji: "⏳" }
+    - { label: "Alexander Gerst (ISS, 2018)", value: 197, emoji: "🇩🇪" }
+    - { label: "Matthias Maurer (ISS, 2021–22)", value: 177, emoji: "🧑‍🚀" }
+    - { label: "Ulf Merbold (Mir, 1994)", value: 32, emoji: "🛰️" }
+    - { label: "Neil Armstrong (Apollo 11)", value: 8, emoji: "🌕" }
+    - { label: "Yuri Gagarin (Vostok 1)", value: 0.1, emoji: "1️⃣" }

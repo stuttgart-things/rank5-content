@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: festival-first-edition
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erste Ausgabe berühmter Musikfestivals"
+  goal: "Älteste zuerst"
+  hint: "Das älteste ist nichts für Zelte, sondern für Abendkleider."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia"
+  items:
+    - { label: "Bayreuther Festspiele", value: 1876, emoji: "🎭" }
+    - { label: "Montreux Jazz Festival", value: 1967, emoji: "🎷" }
+    - { label: "Woodstock", value: 1969, emoji: "☮️" }
+    - { label: "Glastonbury", value: 1970, emoji: "🎪" }
+    - { label: "Rock am Ring", value: 1985, emoji: "🏁" }
+    - { label: "Loveparade", value: 1989, emoji: "💗" }
+    - { label: "Wacken Open Air", value: 1990, emoji: "🤘" }
+    - { label: "Coachella", value: 1999, emoji: "🌵" }
+    - { label: "Tomorrowland", value: 2005, emoji: "🎆" }
+    - { label: "Parookaville", value: 2015, emoji: "🏘️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: festival-first-edition-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "First edition of famous music festivals"
+  goal: "Oldest first"
+  hint: "The oldest is about evening gowns, not tents."
+  unit: "year"
+  order: asc
+  source: "Wikipedia"
+  items:
+    - { label: "Bayreuth Festival", value: 1876, emoji: "🎭" }
+    - { label: "Montreux Jazz Festival", value: 1967, emoji: "🎷" }
+    - { label: "Woodstock", value: 1969, emoji: "☮️" }
+    - { label: "Glastonbury", value: 1970, emoji: "🎪" }
+    - { label: "Rock am Ring", value: 1985, emoji: "🏁" }
+    - { label: "Love Parade", value: 1989, emoji: "💗" }
+    - { label: "Wacken Open Air", value: 1990, emoji: "🤘" }
+    - { label: "Coachella", value: 1999, emoji: "🌵" }
+    - { label: "Tomorrowland", value: 2005, emoji: "🎆" }
+    - { label: "Parookaville", value: 2015, emoji: "🏘️" }

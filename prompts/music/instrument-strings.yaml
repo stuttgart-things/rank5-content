@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: instrument-strings
+  labels: { category: music, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wie viele Saiten hat das Instrument?"
+  goal: "Meiste zuerst"
+  hint: "Die Balalaika kommt mit weniger aus als die Geige."
+  unit: "Saiten"
+  order: desc
+  source: "Wikipedia; übliche Standardausführung"
+  items:
+    - { label: "Konzertharfe", value: 47, emoji: "🪽" }
+    - { label: "Kora (Westafrika)", value: 21, emoji: "🌍" }
+    - { label: "Koto (Japan)", value: 13, emoji: "🇯🇵" }
+    - { label: "Zwölfsaitige Gitarre", value: 12, emoji: "🎶" }
+    - { label: "Mandoline", value: 8, emoji: "🇮🇹" }
+    - { label: "Gitarre", value: 6, emoji: "🎸" }
+    - { label: "Banjo (Bluegrass)", value: 5, emoji: "🪕" }
+    - { label: "Geige", value: 4, emoji: "🎻" }
+    - { label: "Balalaika", value: 3, emoji: "🪆" }
+    - { label: "Erhu (China)", value: 2, emoji: "🇨🇳" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: instrument-strings-en
+  labels: { category: music, lang: en, status: stable, pool: "true" }
+spec:
+  question: "How many strings does the instrument have?"
+  goal: "Most first"
+  hint: "A balalaika gets by with fewer than a violin."
+  unit: "strings"
+  order: desc
+  source: "Wikipedia; usual standard version"
+  items:
+    - { label: "Concert harp", value: 47, emoji: "🪽" }
+    - { label: "Kora (West Africa)", value: 21, emoji: "🌍" }
+    - { label: "Koto (Japan)", value: 13, emoji: "🇯🇵" }
+    - { label: "Twelve-string guitar", value: 12, emoji: "🎶" }
+    - { label: "Mandolin", value: 8, emoji: "🇮🇹" }
+    - { label: "Guitar", value: 6, emoji: "🎸" }
+    - { label: "Banjo (bluegrass)", value: 5, emoji: "🪕" }
+    - { label: "Violin", value: 4, emoji: "🎻" }
+    - { label: "Balalaika", value: 3, emoji: "🪆" }
+    - { label: "Erhu (China)", value: 2, emoji: "🇨🇳" }

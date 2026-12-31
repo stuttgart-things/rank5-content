@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-debut
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Seit wann ist die Sportart olympisch?"
+  goal: "Früheste zuerst"
+  hint: "Eiskunstlauf war schon vor den ersten Winterspielen dabei."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; erster Medaillenwettbewerb, Skateboard: „Tokio 2020“ fand 2021 statt"
+  items:
+    - { label: "Marathon", value: 1896, emoji: "🏃" }
+    - { label: "Eiskunstlauf", value: 1908, emoji: "⛸️" }
+    - { label: "Eishockey", value: 1920, emoji: "🏒" }
+    - { label: "Basketball", value: 1936, emoji: "🏀" }
+    - { label: "Biathlon", value: 1960, emoji: "🎯" }
+    - { label: "Judo", value: 1964, emoji: "🥋" }
+    - { label: "Tischtennis", value: 1988, emoji: "🏓" }
+    - { label: "Badminton", value: 1992, emoji: "🏸" }
+    - { label: "Beachvolleyball", value: 1996, emoji: "🏖️" }
+    - { label: "Snowboard", value: 1998, emoji: "🏂" }
+    - { label: "Triathlon", value: 2000, emoji: "🚴" }
+    - { label: "Skateboard", value: 2021, emoji: "🛹" }
+    - { label: "Breakdance", value: 2024, emoji: "🕺" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: olympic-debut-en
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
+spec:
+  question: "When did the sport become Olympic?"
+  goal: "Earliest first"
+  hint: "Figure skating was in before the first Winter Games."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; first medal event, skateboarding: \"Tokyo 2020\" took place in 2021"
+  items:
+    - { label: "Marathon", value: 1896, emoji: "🏃" }
+    - { label: "Figure skating", value: 1908, emoji: "⛸️" }
+    - { label: "Ice hockey", value: 1920, emoji: "🏒" }
+    - { label: "Basketball", value: 1936, emoji: "🏀" }
+    - { label: "Biathlon", value: 1960, emoji: "🎯" }
+    - { label: "Judo", value: 1964, emoji: "🥋" }
+    - { label: "Table tennis", value: 1988, emoji: "🏓" }
+    - { label: "Badminton", value: 1992, emoji: "🏸" }
+    - { label: "Beach volleyball", value: 1996, emoji: "🏖️" }
+    - { label: "Snowboarding", value: 1998, emoji: "🏂" }
+    - { label: "Triathlon", value: 2000, emoji: "🚴" }
+    - { label: "Skateboarding", value: 2021, emoji: "🛹" }
+    - { label: "Breaking", value: 2024, emoji: "🕺" }

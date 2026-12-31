@@ -1,0 +1,45 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: teeth-count
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Anzahl der Zähne (erwachsenes Tier)"
+  goal: "Meiste zuerst"
+  hint: "Nagetiere haben erstaunlich wenige."
+  unit: "Zähne"
+  order: desc
+  source: "Zahnformeln laut Wikipedia; volles Dauergebiss"
+  items:
+    - { label: "Opossum", value: 50, emoji: "🐀" }
+    - { label: "Schwein", value: 44, emoji: "🐖" }
+    - { label: "Hund", value: 42, emoji: "🐕" }
+    - { label: "Mensch (mit Weisheitszähnen)", value: 32, emoji: "🧑" }
+    - { label: "Katze", value: 30, emoji: "🐈" }
+    - { label: "Kaninchen", value: 28, emoji: "🐇" }
+    - { label: "Eichhörnchen (Europa)", value: 22, emoji: "🐿️" }
+    - { label: "Meerschweinchen", value: 20, emoji: "🐹" }
+    - { label: "Maus", value: 16, emoji: "🐁" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: teeth-count-en
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Number of teeth (adult animal)"
+  goal: "Most first"
+  hint: "Rodents have surprisingly few."
+  unit: "teeth"
+  order: desc
+  source: "Dental formulas from Wikipedia; full permanent set"
+  items:
+    - { label: "Opossum", value: 50, emoji: "🐀" }
+    - { label: "Pig", value: 44, emoji: "🐖" }
+    - { label: "Dog", value: 42, emoji: "🐕" }
+    - { label: "Human (with wisdom teeth)", value: 32, emoji: "🧑" }
+    - { label: "Cat", value: 30, emoji: "🐈" }
+    - { label: "Rabbit", value: 28, emoji: "🐇" }
+    - { label: "Red squirrel", value: 22, emoji: "🐿️" }
+    - { label: "Guinea pig", value: 20, emoji: "🐹" }
+    - { label: "Mouse", value: 16, emoji: "🐁" }

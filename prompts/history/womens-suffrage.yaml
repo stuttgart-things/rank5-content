@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: womens-suffrage
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Seit wann dürfen Frauen landesweit wählen?"
+  goal: "Früheste zuerst"
+  hint: "Eines unserer Nachbarländer war erstaunlich spät dran."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; nationales Wahlrecht, UK und Griechenland: volles Wahlrecht"
+  items:
+    - { label: "Neuseeland", value: 1893, emoji: "🇳🇿" }
+    - { label: "Finnland", value: 1906, emoji: "🇫🇮" }
+    - { label: "Norwegen", value: 1913, emoji: "🇳🇴" }
+    - { label: "Deutschland", value: 1918, emoji: "🇩🇪" }
+    - { label: "USA", value: 1920, emoji: "🇺🇸" }
+    - { label: "Großbritannien", value: 1928, emoji: "🇬🇧" }
+    - { label: "Türkei", value: 1934, emoji: "🇹🇷" }
+    - { label: "Frankreich", value: 1944, emoji: "🇫🇷" }
+    - { label: "Griechenland", value: 1952, emoji: "🇬🇷" }
+    - { label: "Schweiz", value: 1971, emoji: "🇨🇭" }
+    - { label: "Liechtenstein", value: 1984, emoji: "🇱🇮" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: womens-suffrage-en
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Since when can women vote nationwide?"
+  goal: "Earliest first"
+  hint: "One of Germany's neighbours was surprisingly late."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; national vote, UK and Greece: full suffrage"
+  items:
+    - { label: "New Zealand", value: 1893, emoji: "🇳🇿" }
+    - { label: "Finland", value: 1906, emoji: "🇫🇮" }
+    - { label: "Norway", value: 1913, emoji: "🇳🇴" }
+    - { label: "Germany", value: 1918, emoji: "🇩🇪" }
+    - { label: "USA", value: 1920, emoji: "🇺🇸" }
+    - { label: "United Kingdom", value: 1928, emoji: "🇬🇧" }
+    - { label: "Turkey", value: 1934, emoji: "🇹🇷" }
+    - { label: "France", value: 1944, emoji: "🇫🇷" }
+    - { label: "Greece", value: 1952, emoji: "🇬🇷" }
+    - { label: "Switzerland", value: 1971, emoji: "🇨🇭" }
+    - { label: "Liechtenstein", value: 1984, emoji: "🇱🇮" }

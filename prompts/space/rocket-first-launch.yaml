@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rocket-first-launch
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erster Start der Rakete"
+  goal: "Früheste zuerst"
+  hint: "Die Mondrakete flog über zehn Jahre vor der ersten Ariane."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; erster Flug ins All bzw. Testflug"
+  items:
+    - { label: "Sputnik-Rakete (R-7)", value: 1957, emoji: "📡" }
+    - { label: "Sojus-Rakete", value: 1966, emoji: "🇷🇺" }
+    - { label: "Saturn V", value: 1967, emoji: "🌕" }
+    - { label: "Ariane 1", value: 1979, emoji: "🇪🇺" }
+    - { label: "Space Shuttle", value: 1981, emoji: "🦋" }
+    - { label: "Ariane 5", value: 1996, emoji: "🛰️" }
+    - { label: "Falcon 9", value: 2010, emoji: "🦅" }
+    - { label: "Falcon Heavy (mit Tesla)", value: 2018, emoji: "🚗" }
+    - { label: "SLS (Artemis I)", value: 2022, emoji: "🍊" }
+    - { label: "Starship", value: 2023, emoji: "🥫" }
+    - { label: "Ariane 6", value: 2024, emoji: "🆕" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: rocket-first-launch-en
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
+spec:
+  question: "First launch of the rocket"
+  goal: "Earliest first"
+  hint: "The Moon rocket flew more than ten years before the first Ariane."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; first flight"
+  items:
+    - { label: "Sputnik rocket (R-7)", value: 1957, emoji: "📡" }
+    - { label: "Soyuz rocket", value: 1966, emoji: "🇷🇺" }
+    - { label: "Saturn V", value: 1967, emoji: "🌕" }
+    - { label: "Ariane 1", value: 1979, emoji: "🇪🇺" }
+    - { label: "Space Shuttle", value: 1981, emoji: "🦋" }
+    - { label: "Ariane 5", value: 1996, emoji: "🛰️" }
+    - { label: "Falcon 9", value: 2010, emoji: "🦅" }
+    - { label: "Falcon Heavy (with the Tesla)", value: 2018, emoji: "🚗" }
+    - { label: "SLS (Artemis I)", value: 2022, emoji: "🍊" }
+    - { label: "Starship", value: 2023, emoji: "🥫" }
+    - { label: "Ariane 6", value: 2024, emoji: "🆕" }

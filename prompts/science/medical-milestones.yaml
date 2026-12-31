@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: medical-milestones
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Wann gab es das zum ersten Mal in der Medizin?"
+  goal: "Früheste zuerst"
+  hint: "Geimpft wurde lange, bevor es eine Narkose gab."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia"
+  items:
+    - { label: "Pockenimpfung (Jenner)", value: 1796, emoji: "🐄" }
+    - { label: "Stethoskop", value: 1816, emoji: "🩺" }
+    - { label: "Äthernarkose", value: 1846, emoji: "😴" }
+    - { label: "Röntgenbild", value: 1895, emoji: "🦴" }
+    - { label: "Aspirin im Verkauf", value: 1899, emoji: "💊" }
+    - { label: "Insulin für einen Patienten", value: 1922, emoji: "💉" }
+    - { label: "Entdeckung des Penicillins", value: 1928, emoji: "🧫" }
+    - { label: "Antibabypille (USA)", value: 1960, emoji: "📅" }
+    - { label: "Herztransplantation", value: 1967, emoji: "❤️" }
+    - { label: "Baby aus dem Reagenzglas", value: 1978, emoji: "👶" }
+    - { label: "Klonschaf Dolly", value: 1996, emoji: "🐑" }
+    - { label: "mRNA-Impfstoff zugelassen", value: 2020, emoji: "🧬" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: medical-milestones-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "When did medicine see this for the first time?"
+  goal: "Earliest first"
+  hint: "Vaccination came long before anaesthesia."
+  unit: "year"
+  order: asc
+  source: "Wikipedia"
+  items:
+    - { label: "Smallpox vaccination (Jenner)", value: 1796, emoji: "🐄" }
+    - { label: "Stethoscope", value: 1816, emoji: "🩺" }
+    - { label: "Ether anaesthesia", value: 1846, emoji: "😴" }
+    - { label: "X-ray image", value: 1895, emoji: "🦴" }
+    - { label: "Aspirin on sale", value: 1899, emoji: "💊" }
+    - { label: "Insulin given to a patient", value: 1922, emoji: "💉" }
+    - { label: "Discovery of penicillin", value: 1928, emoji: "🧫" }
+    - { label: "Birth control pill (USA)", value: 1960, emoji: "📅" }
+    - { label: "Heart transplant", value: 1967, emoji: "❤️" }
+    - { label: "Test-tube baby", value: 1978, emoji: "👶" }
+    - { label: "Dolly the cloned sheep", value: 1996, emoji: "🐑" }
+    - { label: "mRNA vaccine approved", value: 2020, emoji: "🧬" }

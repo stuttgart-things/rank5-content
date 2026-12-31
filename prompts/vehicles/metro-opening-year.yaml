@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metro-opening-year
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Eröffnung der U-Bahn"
+  goal: "Älteste zuerst"
+  hint: "Budapest war früher dran als Paris und Berlin."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Eröffnung der ersten Strecke"
+  items:
+    - { label: "London", value: 1863, emoji: "🇬🇧" }
+    - { label: "Budapest", value: 1896, emoji: "🇭🇺" }
+    - { label: "Paris", value: 1900, emoji: "🗼" }
+    - { label: "Berlin", value: 1902, emoji: "🐻" }
+    - { label: "New York", value: 1904, emoji: "🗽" }
+    - { label: "Hamburg", value: 1912, emoji: "⚓" }
+    - { label: "Madrid", value: 1919, emoji: "🇪🇸" }
+    - { label: "Tokio", value: 1927, emoji: "🇯🇵" }
+    - { label: "Moskau", value: 1935, emoji: "🚇" }
+    - { label: "Stockholm", value: 1950, emoji: "🇸🇪" }
+    - { label: "München", value: 1971, emoji: "🥨" }
+    - { label: "Dubai", value: 2009, emoji: "🏙️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: metro-opening-year-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Opening of the metro"
+  goal: "Oldest first"
+  hint: "Budapest was earlier than Paris and Berlin."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; opening of the first line"
+  items:
+    - { label: "London", value: 1863, emoji: "🇬🇧" }
+    - { label: "Budapest", value: 1896, emoji: "🇭🇺" }
+    - { label: "Paris", value: 1900, emoji: "🗼" }
+    - { label: "Berlin", value: 1902, emoji: "🐻" }
+    - { label: "New York", value: 1904, emoji: "🗽" }
+    - { label: "Hamburg", value: 1912, emoji: "⚓" }
+    - { label: "Madrid", value: 1919, emoji: "🇪🇸" }
+    - { label: "Tokyo", value: 1927, emoji: "🇯🇵" }
+    - { label: "Moscow", value: 1935, emoji: "🚇" }
+    - { label: "Stockholm", value: 1950, emoji: "🇸🇪" }
+    - { label: "Munich", value: 1971, emoji: "🥨" }
+    - { label: "Dubai", value: 2009, emoji: "🏙️" }

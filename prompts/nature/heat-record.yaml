@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: heat-record
+  labels: { category: natur, lang: de, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Hitzerekord des Landes"
+  goal: "Heißeste zuerst"
+  hint: "Sogar Island hat die 30-Grad-Marke geknackt."
+  unit: "°C"
+  order: desc
+  source: "Wikipedia, „List of countries and territories by extreme temperatures“, Stand Dezember 2026"
+  items:
+    - { label: "USA (Death Valley)", value: 56.7, emoji: "🇺🇸" }
+    - { label: "Kuwait", value: 53.9, emoji: "🇰🇼" }
+    - { label: "Australien", value: 50.7, emoji: "🇦🇺" }
+    - { label: "Kanada", value: 49.6, emoji: "🇨🇦" }
+    - { label: "Italien", value: 48.8, emoji: "🇮🇹" }
+    - { label: "Spanien", value: 47.6, emoji: "🇪🇸" }
+    - { label: "Frankreich", value: 46, emoji: "🇫🇷" }
+    - { label: "Deutschland", value: 41.8, emoji: "🇩🇪" }
+    - { label: "Schweiz", value: 41.5, emoji: "🇨🇭" }
+    - { label: "Großbritannien", value: 40.3, emoji: "🇬🇧" }
+    - { label: "Schweden", value: 38, emoji: "🇸🇪" }
+    - { label: "Norwegen", value: 35.6, emoji: "🇳🇴" }
+    - { label: "Island", value: 30.5, emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: heat-record-en
+  labels: { category: natur, lang: en, status: stable, pool: "true", volatile: "true" }
+spec:
+  question: "Highest temperature ever recorded in the country"
+  goal: "Hottest first"
+  hint: "Even Iceland has passed the 30-degree mark."
+  unit: "°C"
+  order: desc
+  source: "Wikipedia, \"List of countries and territories by extreme temperatures\", as of December 2026"
+  items:
+    - { label: "USA (Death Valley)", value: 56.7, emoji: "🇺🇸" }
+    - { label: "Kuwait", value: 53.9, emoji: "🇰🇼" }
+    - { label: "Australia", value: 50.7, emoji: "🇦🇺" }
+    - { label: "Canada", value: 49.6, emoji: "🇨🇦" }
+    - { label: "Italy", value: 48.8, emoji: "🇮🇹" }
+    - { label: "Spain", value: 47.6, emoji: "🇪🇸" }
+    - { label: "France", value: 46, emoji: "🇫🇷" }
+    - { label: "Germany", value: 41.8, emoji: "🇩🇪" }
+    - { label: "Switzerland", value: 41.5, emoji: "🇨🇭" }
+    - { label: "United Kingdom", value: 40.3, emoji: "🇬🇧" }
+    - { label: "Sweden", value: 38, emoji: "🇸🇪" }
+    - { label: "Norway", value: 35.6, emoji: "🇳🇴" }
+    - { label: "Iceland", value: 30.5, emoji: "🇮🇸" }

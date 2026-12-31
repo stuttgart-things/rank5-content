@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nobel-prize-year
+  labels: { category: science, lang: de, status: stable, pool: "true" }
+spec:
+  question: "In welchem Jahr gab es den Nobelpreis?"
+  goal: "Früheste zuerst"
+  hint: "Der allererste Physikpreis ging nach Deutschland."
+  unit: "Jahr"
+  order: asc
+  source: "nobelprize.org"
+  items:
+    - { label: "Wilhelm Conrad Röntgen (Physik)", value: 1901, emoji: "🦴" }
+    - { label: "Marie Curie (Physik)", value: 1903, emoji: "☢️" }
+    - { label: "Robert Koch (Medizin)", value: 1905, emoji: "🦠" }
+    - { label: "Albert Einstein (Physik)", value: 1921, emoji: "🧠" }
+    - { label: "Thomas Mann (Literatur)", value: 1929, emoji: "📚" }
+    - { label: "Alexander Fleming (Medizin)", value: 1945, emoji: "🧫" }
+    - { label: "Martin Luther King (Frieden)", value: 1964, emoji: "✊" }
+    - { label: "Willy Brandt (Frieden)", value: 1971, emoji: "🌹" }
+    - { label: "Mutter Teresa (Frieden)", value: 1979, emoji: "🙏" }
+    - { label: "Nelson Mandela (Frieden)", value: 1993, emoji: "🇿🇦" }
+    - { label: "Günter Grass (Literatur)", value: 1999, emoji: "🥁" }
+    - { label: "Barack Obama (Frieden)", value: 2009, emoji: "🕊️" }
+    - { label: "Malala Yousafzai (Frieden)", value: 2014, emoji: "🎒" }
+    - { label: "Bob Dylan (Literatur)", value: 2016, emoji: "🎸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: nobel-prize-year-en
+  labels: { category: science, lang: en, status: stable, pool: "true" }
+spec:
+  question: "In which year did they win the Nobel Prize?"
+  goal: "Earliest first"
+  hint: "The very first physics prize went to Germany."
+  unit: "year"
+  order: asc
+  source: "nobelprize.org"
+  items:
+    - { label: "Wilhelm Conrad Röntgen (Physics)", value: 1901, emoji: "🦴" }
+    - { label: "Marie Curie (Physics)", value: 1903, emoji: "☢️" }
+    - { label: "Robert Koch (Medicine)", value: 1905, emoji: "🦠" }
+    - { label: "Albert Einstein (Physics)", value: 1921, emoji: "🧠" }
+    - { label: "Thomas Mann (Literature)", value: 1929, emoji: "📚" }
+    - { label: "Alexander Fleming (Medicine)", value: 1945, emoji: "🧫" }
+    - { label: "Martin Luther King (Peace)", value: 1964, emoji: "✊" }
+    - { label: "Willy Brandt (Peace)", value: 1971, emoji: "🌹" }
+    - { label: "Mother Teresa (Peace)", value: 1979, emoji: "🙏" }
+    - { label: "Nelson Mandela (Peace)", value: 1993, emoji: "🇿🇦" }
+    - { label: "Günter Grass (Literature)", value: 1999, emoji: "🥁" }
+    - { label: "Barack Obama (Peace)", value: 2009, emoji: "🕊️" }
+    - { label: "Malala Yousafzai (Peace)", value: 2014, emoji: "🎒" }
+    - { label: "Bob Dylan (Literature)", value: 2016, emoji: "🎸" }

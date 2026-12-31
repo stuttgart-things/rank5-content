@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: horror-film-release
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Grusel- & Horrorfilmen"
+  goal: "Älteste zuerst"
+  hint: "Der Älteste ist ein deutscher Stummfilm."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Kinostart im Ursprungsland"
+  items:
+    - { label: "Nosferatu", value: 1922, emoji: "🧛" }
+    - { label: "Psycho", value: 1960, emoji: "🚿" }
+    - { label: "Der Exorzist", value: 1973, emoji: "✝️" }
+    - { label: "Der weiße Hai", value: 1975, emoji: "🦈" }
+    - { label: "Halloween", value: 1978, emoji: "🎃" }
+    - { label: "Shining", value: 1980, emoji: "🪓" }
+    - { label: "Nightmare – Mörderische Träume", value: 1984, emoji: "😴" }
+    - { label: "Das Schweigen der Lämmer", value: 1991, emoji: "🐑" }
+    - { label: "Scream", value: 1996, emoji: "😱" }
+    - { label: "Saw", value: 2004, emoji: "🧩" }
+    - { label: "Conjuring", value: 2013, emoji: "👻" }
+    - { label: "Es", value: 2017, emoji: "🎈" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: horror-film-release-en
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
+spec:
+  question: "Release year of horror films"
+  goal: "Oldest first"
+  hint: "The oldest is a German silent film."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; original cinema release"
+  items:
+    - { label: "Nosferatu", value: 1922, emoji: "🧛" }
+    - { label: "Psycho", value: 1960, emoji: "🚿" }
+    - { label: "The Exorcist", value: 1973, emoji: "✝️" }
+    - { label: "Jaws", value: 1975, emoji: "🦈" }
+    - { label: "Halloween", value: 1978, emoji: "🎃" }
+    - { label: "The Shining", value: 1980, emoji: "🪓" }
+    - { label: "A Nightmare on Elm Street", value: 1984, emoji: "😴" }
+    - { label: "The Silence of the Lambs", value: 1991, emoji: "🐑" }
+    - { label: "Scream", value: 1996, emoji: "😱" }
+    - { label: "Saw", value: 2004, emoji: "🧩" }
+    - { label: "The Conjuring", value: 2013, emoji: "👻" }
+    - { label: "It", value: 2017, emoji: "🎈" }

@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: aircraft-first-flight
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
+spec:
+  question: "Erstflug berühmter Flugzeuge"
+  goal: "Früheste zuerst"
+  hint: "Die Concorde flog vor dem ersten Airbus."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia"
+  items:
+    - { label: "Wright Flyer", value: 1903, emoji: "🪵" }
+    - { label: "Junkers Ju 52 („Tante Ju“)", value: 1932, emoji: "🛩️" }
+    - { label: "Douglas DC-3 („Rosinenbomber“)", value: 1935, emoji: "🍬" }
+    - { label: "Boeing 707", value: 1957, emoji: "🇺🇸" }
+    - { label: "Boeing 737", value: 1967, emoji: "🧳" }
+    - { label: "Concorde", value: 1969, emoji: "💨" }
+    - { label: "Airbus A300", value: 1972, emoji: "🇪🇺" }
+    - { label: "Airbus A320", value: 1987, emoji: "🏖️" }
+    - { label: "Eurofighter Typhoon", value: 1994, emoji: "🎯" }
+    - { label: "Airbus A380", value: 2005, emoji: "🐋" }
+    - { label: "Boeing 787 Dreamliner", value: 2009, emoji: "💤" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: aircraft-first-flight-en
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
+spec:
+  question: "First flight of famous aircraft"
+  goal: "Earliest first"
+  hint: "Concorde flew before the first Airbus."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia"
+  items:
+    - { label: "Wright Flyer", value: 1903, emoji: "🪵" }
+    - { label: "Junkers Ju 52", value: 1932, emoji: "🛩️" }
+    - { label: "Douglas DC-3", value: 1935, emoji: "🍬" }
+    - { label: "Boeing 707", value: 1957, emoji: "🇺🇸" }
+    - { label: "Boeing 737", value: 1967, emoji: "🧳" }
+    - { label: "Concorde", value: 1969, emoji: "💨" }
+    - { label: "Airbus A300", value: 1972, emoji: "🇪🇺" }
+    - { label: "Airbus A320", value: 1987, emoji: "🏖️" }
+    - { label: "Eurofighter Typhoon", value: 1994, emoji: "🎯" }
+    - { label: "Airbus A380", value: 2005, emoji: "🐋" }
+    - { label: "Boeing 787 Dreamliner", value: 2009, emoji: "💤" }
