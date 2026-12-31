@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-brand-founding
+  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Gründungsjahr von Automarken"
+  goal: "Älteste zuerst"
+  hint: "Eine Marke baute zuerst Nähmaschinen."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Gründung des Unternehmens"
+  items:
+    - { label: "Opel", value: 1862, emoji: "⚡" }
+    - { label: "Škoda", value: 1895, emoji: "🏹" }
+    - { label: "Fiat", value: 1899, emoji: "🇮🇹" }
+    - { label: "Ford", value: 1903, emoji: "🇺🇸" }
+    - { label: "Audi", value: 1909, emoji: "⭕" }
+    - { label: "BMW", value: 1916, emoji: "🔵" }
+    - { label: "Citroën", value: 1919, emoji: "🇫🇷" }
+    - { label: "Volvo", value: 1927, emoji: "🇸🇪" }
+    - { label: "Porsche", value: 1931, emoji: "🐎" }
+    - { label: "Toyota", value: 1937, emoji: "🇯🇵" }
+    - { label: "Honda", value: 1948, emoji: "🏍️" }
+    - { label: "Lamborghini (Autos)", value: 1963, emoji: "🐂" }
+    - { label: "Hyundai", value: 1967, emoji: "🇰🇷" }
+    - { label: "Tesla", value: 2003, emoji: "🔋" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: car-brand-founding-en
+  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Founding year of car makers"
+  goal: "Oldest first"
+  hint: "One of them started out with sewing machines."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; founding of the company"
+  items:
+    - { label: "Opel", value: 1862, emoji: "⚡" }
+    - { label: "Škoda", value: 1895, emoji: "🏹" }
+    - { label: "Fiat", value: 1899, emoji: "🇮🇹" }
+    - { label: "Ford", value: 1903, emoji: "🇺🇸" }
+    - { label: "Audi", value: 1909, emoji: "⭕" }
+    - { label: "BMW", value: 1916, emoji: "🔵" }
+    - { label: "Citroën", value: 1919, emoji: "🇫🇷" }
+    - { label: "Volvo", value: 1927, emoji: "🇸🇪" }
+    - { label: "Porsche", value: 1931, emoji: "🐎" }
+    - { label: "Toyota", value: 1937, emoji: "🇯🇵" }
+    - { label: "Honda", value: 1948, emoji: "🏍️" }
+    - { label: "Lamborghini (cars)", value: 1963, emoji: "🐂" }
+    - { label: "Hyundai", value: 1967, emoji: "🇰🇷" }
+    - { label: "Tesla", value: 2003, emoji: "🔋" }

@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: first-astronaut-by-country
+  labels: { category: weltraum, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Erster Mensch im All aus diesem Land"
+  goal: "Früheste zuerst"
+  hint: "Kuba war vor Frankreich dran."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia, „Timeline of space travel by nationality“"
+  items:
+    - { label: "Sowjetunion", value: 1961, emoji: "☭" }
+    - { label: "Tschechoslowakei", value: 1978, emoji: "🇨🇿" }
+    - { label: "Kuba", value: 1980, emoji: "🇨🇺" }
+    - { label: "Frankreich", value: 1982, emoji: "🇫🇷" }
+    - { label: "Kanada", value: 1984, emoji: "🇨🇦" }
+    - { label: "Japan", value: 1990, emoji: "🇯🇵" }
+    - { label: "Österreich", value: 1991, emoji: "🇦🇹" }
+    - { label: "Italien", value: 1992, emoji: "🇮🇹" }
+    - { label: "Spanien", value: 1998, emoji: "🇪🇸" }
+    - { label: "China", value: 2003, emoji: "🇨🇳" }
+    - { label: "Brasilien", value: 2006, emoji: "🇧🇷" }
+    - { label: "Südkorea", value: 2008, emoji: "🇰🇷" }
+    - { label: "Dänemark", value: 2015, emoji: "🇩🇰" }
+    - { label: "Vereinigte Arabische Emirate", value: 2019, emoji: "🇦🇪" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: first-astronaut-by-country-en
+  labels: { category: weltraum, lang: en, status: testing, pool: "true" }
+spec:
+  question: "First person in space from this country"
+  goal: "Earliest first"
+  hint: "Cuba was ahead of France."
+  unit: "year"
+  order: asc
+  source: "Wikipedia, \"Timeline of space travel by nationality\""
+  items:
+    - { label: "Soviet Union", value: 1961, emoji: "☭" }
+    - { label: "Czechoslovakia", value: 1978, emoji: "🇨🇿" }
+    - { label: "Cuba", value: 1980, emoji: "🇨🇺" }
+    - { label: "France", value: 1982, emoji: "🇫🇷" }
+    - { label: "Canada", value: 1984, emoji: "🇨🇦" }
+    - { label: "Japan", value: 1990, emoji: "🇯🇵" }
+    - { label: "Austria", value: 1991, emoji: "🇦🇹" }
+    - { label: "Italy", value: 1992, emoji: "🇮🇹" }
+    - { label: "Spain", value: 1998, emoji: "🇪🇸" }
+    - { label: "China", value: 2003, emoji: "🇨🇳" }
+    - { label: "Brazil", value: 2006, emoji: "🇧🇷" }
+    - { label: "South Korea", value: 2008, emoji: "🇰🇷" }
+    - { label: "Denmark", value: 2015, emoji: "🇩🇰" }
+    - { label: "United Arab Emirates", value: 2019, emoji: "🇦🇪" }

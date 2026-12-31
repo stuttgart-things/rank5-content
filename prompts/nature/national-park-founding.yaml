@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: national-park-founding
+  labels: { category: natur, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Gründungsjahr von Nationalparks"
+  goal: "Älteste zuerst"
+  hint: "Deutschland bekam seinen ersten fast 100 Jahre nach den USA."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; Ausweisung als Nationalpark"
+  items:
+    - { label: "Yellowstone (USA)", value: 1872, emoji: "🌋" }
+    - { label: "Banff (Kanada)", value: 1885, emoji: "🇨🇦" }
+    - { label: "Yosemite (USA)", value: 1890, emoji: "🧗" }
+    - { label: "Schweizerischer Nationalpark", value: 1914, emoji: "🇨🇭" }
+    - { label: "Grand Canyon (USA)", value: 1919, emoji: "🏜️" }
+    - { label: "Kruger (Südafrika)", value: 1926, emoji: "🦁" }
+    - { label: "Serengeti (Tansania)", value: 1951, emoji: "🦓" }
+    - { label: "Galápagos (Ecuador)", value: 1959, emoji: "🐢" }
+    - { label: "Bayerischer Wald", value: 1970, emoji: "🌲" }
+    - { label: "Berchtesgaden", value: 1978, emoji: "⛰️" }
+    - { label: "Sächsische Schweiz", value: 1990, emoji: "🪨" }
+    - { label: "Eifel", value: 2004, emoji: "🌌" }
+    - { label: "Schwarzwald", value: 2014, emoji: "🐦" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: national-park-founding-en
+  labels: { category: natur, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Founding year of national parks"
+  goal: "Oldest first"
+  hint: "Germany got its first almost 100 years after the USA."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; year it became a national park"
+  items:
+    - { label: "Yellowstone (USA)", value: 1872, emoji: "🌋" }
+    - { label: "Banff (Canada)", value: 1885, emoji: "🇨🇦" }
+    - { label: "Yosemite (USA)", value: 1890, emoji: "🧗" }
+    - { label: "Swiss National Park", value: 1914, emoji: "🇨🇭" }
+    - { label: "Grand Canyon (USA)", value: 1919, emoji: "🏜️" }
+    - { label: "Kruger (South Africa)", value: 1926, emoji: "🦁" }
+    - { label: "Serengeti (Tanzania)", value: 1951, emoji: "🦓" }
+    - { label: "Galápagos (Ecuador)", value: 1959, emoji: "🐢" }
+    - { label: "Bavarian Forest", value: 1970, emoji: "🌲" }
+    - { label: "Berchtesgaden", value: 1978, emoji: "⛰️" }
+    - { label: "Saxon Switzerland", value: 1990, emoji: "🪨" }
+    - { label: "Eifel", value: 2004, emoji: "🌌" }
+    - { label: "Black Forest", value: 2014, emoji: "🐦" }

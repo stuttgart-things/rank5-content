@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: university-founding
+  labels: { category: geschichte, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Gründungsjahr berühmter Universitäten"
+  goal: "Älteste zuerst"
+  hint: "Harvard ist älter als die Uni Göttingen."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Oxford: erste belegte Lehre"
+  items:
+    - { label: "Bologna", value: 1088, emoji: "🍝" }
+    - { label: "Oxford", value: 1096, emoji: "🎓" }
+    - { label: "Cambridge", value: 1209, emoji: "🚣" }
+    - { label: "Prag (Karls-Universität)", value: 1348, emoji: "🌉" }
+    - { label: "Wien", value: 1365, emoji: "🎻" }
+    - { label: "Heidelberg", value: 1386, emoji: "🏰" }
+    - { label: "Leipzig", value: 1409, emoji: "🦁" }
+    - { label: "Tübingen", value: 1477, emoji: "🛶" }
+    - { label: "Harvard", value: 1636, emoji: "🇺🇸" }
+    - { label: "Yale", value: 1701, emoji: "🐶" }
+    - { label: "Göttingen", value: 1737, emoji: "🦢" }
+    - { label: "Humboldt-Uni Berlin", value: 1809, emoji: "🐻" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: university-founding-en
+  labels: { category: geschichte, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Founding year of famous universities"
+  goal: "Oldest first"
+  hint: "Harvard is older than Göttingen."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; Oxford: earliest known teaching"
+  items:
+    - { label: "Bologna", value: 1088, emoji: "🍝" }
+    - { label: "Oxford", value: 1096, emoji: "🎓" }
+    - { label: "Cambridge", value: 1209, emoji: "🚣" }
+    - { label: "Prague (Charles University)", value: 1348, emoji: "🌉" }
+    - { label: "Vienna", value: 1365, emoji: "🎻" }
+    - { label: "Heidelberg", value: 1386, emoji: "🏰" }
+    - { label: "Leipzig", value: 1409, emoji: "🦁" }
+    - { label: "Tübingen", value: 1477, emoji: "🛶" }
+    - { label: "Harvard", value: 1636, emoji: "🇺🇸" }
+    - { label: "Yale", value: 1701, emoji: "🐶" }
+    - { label: "Göttingen", value: 1737, emoji: "🦢" }
+    - { label: "Humboldt University Berlin", value: 1809, emoji: "🐻" }

@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: romance-film-release
+  labels: { category: movies, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Liebesfilmen"
+  goal: "Älteste zuerst"
+  hint: "„Ich schau dir in die Augen, Kleines“ kam am frühesten."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; Kinostart im Ursprungsland"
+  items:
+    - { label: "Casablanca", value: 1942, emoji: "✈️" }
+    - { label: "Frühstück bei Tiffany", value: 1961, emoji: "💎" }
+    - { label: "Grease", value: 1978, emoji: "🕺" }
+    - { label: "Dirty Dancing", value: 1987, emoji: "🍉" }
+    - { label: "Pretty Woman", value: 1990, emoji: "👢" }
+    - { label: "Titanic", value: 1997, emoji: "🚢" }
+    - { label: "Notting Hill", value: 1999, emoji: "📖" }
+    - { label: "Tatsächlich … Liebe", value: 2003, emoji: "🎄" }
+    - { label: "Twilight – Biss zum Morgengrauen", value: 2008, emoji: "🧛" }
+    - { label: "Crazy, Stupid, Love.", value: 2011, emoji: "💘" }
+    - { label: "La La Land", value: 2016, emoji: "🎹" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: romance-film-release-en
+  labels: { category: movies, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Release year of romantic films"
+  goal: "Oldest first"
+  hint: "\"Here's looking at you, kid\" came first."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; original cinema release"
+  items:
+    - { label: "Casablanca", value: 1942, emoji: "✈️" }
+    - { label: "Breakfast at Tiffany's", value: 1961, emoji: "💎" }
+    - { label: "Grease", value: 1978, emoji: "🕺" }
+    - { label: "Dirty Dancing", value: 1987, emoji: "🍉" }
+    - { label: "Pretty Woman", value: 1990, emoji: "👢" }
+    - { label: "Titanic", value: 1997, emoji: "🚢" }
+    - { label: "Notting Hill", value: 1999, emoji: "📖" }
+    - { label: "Love Actually", value: 2003, emoji: "🎄" }
+    - { label: "Twilight", value: 2008, emoji: "🧛" }
+    - { label: "Crazy, Stupid, Love", value: 2011, emoji: "💘" }
+    - { label: "La La Land", value: 2016, emoji: "🎹" }

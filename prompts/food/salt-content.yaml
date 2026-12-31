@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: salt-content
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Salz pro 100 g"
+  goal: "Meiste zuerst"
+  hint: "Chips sind kaum salziger als Weißbrot."
+  unit: "g"
+  order: desc
+  source: "USDA FoodData Central, Natrium × 2,5, gerundet"
+  items:
+    - { label: "Sojasoße", value: 13.7, emoji: "🍶" }
+    - { label: "Salami", value: 4.7, emoji: "🍕" }
+    - { label: "Salzbrezeln (Snack)", value: 3.1, emoji: "🥨" }
+    - { label: "Senf", value: 2.8, emoji: "🌭" }
+    - { label: "Feta", value: 2.3, emoji: "🧀" }
+    - { label: "Butter (gesalzen)", value: 1.6, emoji: "🧈" }
+    - { label: "Kartoffelchips", value: 1.3, emoji: "🥔" }
+    - { label: "Weißbrot", value: 1.2, emoji: "🍞" }
+    - { label: "Ei", value: 0.36, emoji: "🥚" }
+    - { label: "Vollmilch", value: 0.11, emoji: "🥛" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: salt-content-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Salt per 100 g"
+  goal: "Most first"
+  hint: "Crisps are hardly saltier than white bread."
+  unit: "g"
+  order: desc
+  source: "USDA FoodData Central, sodium × 2.5, rounded"
+  items:
+    - { label: "Soy sauce", value: 13.7, emoji: "🍶" }
+    - { label: "Salami", value: 4.7, emoji: "🍕" }
+    - { label: "Pretzels (snack)", value: 3.1, emoji: "🥨" }
+    - { label: "Mustard", value: 2.8, emoji: "🌭" }
+    - { label: "Feta", value: 2.3, emoji: "🧀" }
+    - { label: "Butter (salted)", value: 1.6, emoji: "🧈" }
+    - { label: "Potato crisps", value: 1.3, emoji: "🥔" }
+    - { label: "White bread", value: 1.2, emoji: "🍞" }
+    - { label: "Egg", value: 0.36, emoji: "🥚" }
+    - { label: "Whole milk", value: 0.11, emoji: "🥛" }

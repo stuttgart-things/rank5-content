@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ball-diameter
+  labels: { category: sport, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Durchmesser des Spielgeräts"
+  goal: "Größte zuerst"
+  hint: "Eine Bowlingkugel ist fast so groß wie ein Fußball."
+  unit: "cm"
+  order: desc
+  source: "Offizielle Regelmaße laut Wikipedia, Mittelwerte gerundet"
+  items:
+    - { label: "Basketball", value: 24.3, emoji: "🏀" }
+    - { label: "Fußball", value: 22, emoji: "⚽" }
+    - { label: "Bowlingkugel", value: 21.6, emoji: "🎳" }
+    - { label: "Volleyball", value: 21, emoji: "🏐" }
+    - { label: "Handball (Männer)", value: 18.8, emoji: "🤾" }
+    - { label: "Softball", value: 9.7, emoji: "🥎" }
+    - { label: "Baseball", value: 7.4, emoji: "⚾" }
+    - { label: "Tennisball", value: 6.7, emoji: "🎾" }
+    - { label: "Billardkugel", value: 5.7, emoji: "🎱" }
+    - { label: "Golfball", value: 4.3, emoji: "⛳" }
+    - { label: "Tischtennisball", value: 4, emoji: "🏓" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: ball-diameter-en
+  labels: { category: sport, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Diameter of the ball"
+  goal: "Biggest first"
+  hint: "A bowling ball is almost as big as a football."
+  unit: "cm"
+  order: desc
+  source: "Official sizes from Wikipedia, midpoints, rounded"
+  items:
+    - { label: "Basketball", value: 24.3, emoji: "🏀" }
+    - { label: "Football", value: 22, emoji: "⚽" }
+    - { label: "Bowling ball", value: 21.6, emoji: "🎳" }
+    - { label: "Volleyball", value: 21, emoji: "🏐" }
+    - { label: "Handball (men)", value: 18.8, emoji: "🤾" }
+    - { label: "Softball", value: 9.7, emoji: "🥎" }
+    - { label: "Baseball", value: 7.4, emoji: "⚾" }
+    - { label: "Tennis ball", value: 6.7, emoji: "🎾" }
+    - { label: "Pool ball", value: 5.7, emoji: "🎱" }
+    - { label: "Golf ball", value: 4.3, emoji: "⛳" }
+    - { label: "Table tennis ball", value: 4, emoji: "🏓" }

@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: restaurant-chain-founding
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Seit wann gibt es die Restaurantkette?"
+  goal: "Älteste zuerst"
+  hint: "Die älteste verkauft Fisch."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata/Wikipedia; erstes Lokal, KFC: erstes Franchise-Restaurant"
+  items:
+    - { label: "Nordsee", value: 1896, emoji: "🐟" }
+    - { label: "McDonald's", value: 1940, emoji: "🍔" }
+    - { label: "Dunkin' Donuts", value: 1950, emoji: "🍩" }
+    - { label: "KFC", value: 1952, emoji: "🍗" }
+    - { label: "Pizza Hut", value: 1958, emoji: "🛖" }
+    - { label: "Domino's", value: 1960, emoji: "🍕" }
+    - { label: "Subway", value: 1965, emoji: "🥪" }
+    - { label: "Block House", value: 1968, emoji: "🥩" }
+    - { label: "Starbucks", value: 1971, emoji: "☕" }
+    - { label: "Five Guys", value: 1986, emoji: "🍟" }
+    - { label: "Vapiano", value: 2002, emoji: "🍝" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: restaurant-chain-founding-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "How old is the restaurant chain?"
+  goal: "Oldest first"
+  hint: "The oldest one sells fish."
+  unit: "year"
+  order: asc
+  source: "Wikidata/Wikipedia; first location, KFC: first franchise restaurant"
+  items:
+    - { label: "Nordsee", value: 1896, emoji: "🐟" }
+    - { label: "McDonald's", value: 1940, emoji: "🍔" }
+    - { label: "Dunkin' Donuts", value: 1950, emoji: "🍩" }
+    - { label: "KFC", value: 1952, emoji: "🍗" }
+    - { label: "Pizza Hut", value: 1958, emoji: "🛖" }
+    - { label: "Domino's", value: 1960, emoji: "🍕" }
+    - { label: "Subway", value: 1965, emoji: "🥪" }
+    - { label: "Block House", value: 1968, emoji: "🥩" }
+    - { label: "Starbucks", value: 1971, emoji: "☕" }
+    - { label: "Five Guys", value: 1986, emoji: "🍟" }
+    - { label: "Vapiano", value: 2002, emoji: "🍝" }

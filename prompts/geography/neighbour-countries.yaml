@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: neighbour-countries
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Anzahl der Nachbarländer"
+  goal: "Meiste zuerst"
+  hint: "Italien umschließt zwei Zwergstaaten, die zählen mit."
+  unit: "Länder"
+  order: desc
+  source: "Wikipedia; nur Landgrenzen, Brasilien mit Französisch-Guayana"
+  items:
+    - { label: "China", value: 14, emoji: "🇨🇳" }
+    - { label: "Brasilien", value: 10, emoji: "🇧🇷" }
+    - { label: "Deutschland", value: 9, emoji: "🇩🇪" }
+    - { label: "Österreich", value: 8, emoji: "🇦🇹" }
+    - { label: "Ungarn", value: 7, emoji: "🇭🇺" }
+    - { label: "Italien", value: 6, emoji: "🇮🇹" }
+    - { label: "Schweiz", value: 5, emoji: "🇨🇭" }
+    - { label: "Tschechien", value: 4, emoji: "🇨🇿" }
+    - { label: "Norwegen", value: 3, emoji: "🇳🇴" }
+    - { label: "USA", value: 2, emoji: "🇺🇸" }
+    - { label: "Portugal", value: 1, emoji: "🇵🇹" }
+    - { label: "Japan", value: 0, emoji: "🇯🇵" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: neighbour-countries-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Number of neighbouring countries"
+  goal: "Most first"
+  hint: "Italy surrounds two microstates, and they count."
+  unit: "countries"
+  order: desc
+  source: "Wikipedia; land borders only, Brazil including French Guiana"
+  items:
+    - { label: "China", value: 14, emoji: "🇨🇳" }
+    - { label: "Brazil", value: 10, emoji: "🇧🇷" }
+    - { label: "Germany", value: 9, emoji: "🇩🇪" }
+    - { label: "Austria", value: 8, emoji: "🇦🇹" }
+    - { label: "Hungary", value: 7, emoji: "🇭🇺" }
+    - { label: "Italy", value: 6, emoji: "🇮🇹" }
+    - { label: "Switzerland", value: 5, emoji: "🇨🇭" }
+    - { label: "Czechia", value: 4, emoji: "🇨🇿" }
+    - { label: "Norway", value: 3, emoji: "🇳🇴" }
+    - { label: "USA", value: 2, emoji: "🇺🇸" }
+    - { label: "Portugal", value: 1, emoji: "🇵🇹" }
+    - { label: "Japan", value: 0, emoji: "🇯🇵" }

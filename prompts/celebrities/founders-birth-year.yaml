@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: founders-birth-year
+  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Geburtsjahr berühmter Unternehmer"
+  goal: "Älteste zuerst"
+  hint: "Der Lidl-Chef ist jünger als die Investorenlegende aus Omaha."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Henry Ford", value: 1863, emoji: "🚗" }
+    - { label: "Walt Disney", value: 1901, emoji: "🏰" }
+    - { label: "Ingvar Kamprad (IKEA)", value: 1926, emoji: "🛋️" }
+    - { label: "Warren Buffett", value: 1930, emoji: "📈" }
+    - { label: "Dieter Schwarz (Lidl)", value: 1939, emoji: "🛒" }
+    - { label: "Hasso Plattner (SAP)", value: 1944, emoji: "💼" }
+    - { label: "Richard Branson", value: 1950, emoji: "🎈" }
+    - { label: "Bill Gates", value: 1955, emoji: "🪟" }
+    - { label: "Jeff Bezos", value: 1964, emoji: "📦" }
+    - { label: "Elon Musk", value: 1971, emoji: "🚀" }
+    - { label: "Larry Page (Google)", value: 1973, emoji: "🔍" }
+    - { label: "Mark Zuckerberg", value: 1984, emoji: "👍" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: founders-birth-year-en
+  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Birth year of famous entrepreneurs"
+  goal: "Oldest first"
+  hint: "The man behind Lidl is younger than the investor legend from Omaha."
+  unit: "year"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Henry Ford", value: 1863, emoji: "🚗" }
+    - { label: "Walt Disney", value: 1901, emoji: "🏰" }
+    - { label: "Ingvar Kamprad (IKEA)", value: 1926, emoji: "🛋️" }
+    - { label: "Warren Buffett", value: 1930, emoji: "📈" }
+    - { label: "Dieter Schwarz (Lidl)", value: 1939, emoji: "🛒" }
+    - { label: "Hasso Plattner (SAP)", value: 1944, emoji: "💼" }
+    - { label: "Richard Branson", value: 1950, emoji: "🎈" }
+    - { label: "Bill Gates", value: 1955, emoji: "🪟" }
+    - { label: "Jeff Bezos", value: 1964, emoji: "📦" }
+    - { label: "Elon Musk", value: 1971, emoji: "🚀" }
+    - { label: "Larry Page (Google)", value: 1973, emoji: "🔍" }
+    - { label: "Mark Zuckerberg", value: 1984, emoji: "👍" }

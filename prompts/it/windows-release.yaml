@@ -1,0 +1,49 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: windows-release
+  labels: { category: it, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Windows-Versionen"
+  goal: "Älteste zuerst"
+  hint: "XP kam kurz nach der Jahrtausendwende."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; allgemeine Verfügbarkeit"
+  items:
+    - { label: "Windows 1.0", value: 1985, emoji: "1️⃣" }
+    - { label: "Windows 2.0", value: 1987, emoji: "2️⃣" }
+    - { label: "Windows 3.0", value: 1990, emoji: "3️⃣" }
+    - { label: "Windows 95", value: 1995, emoji: "🌤️" }
+    - { label: "Windows 98", value: 1998, emoji: "🔌" }
+    - { label: "Windows XP", value: 2001, emoji: "🌄" }
+    - { label: "Windows Vista", value: 2007, emoji: "🔮" }
+    - { label: "Windows 7", value: 2009, emoji: "7️⃣" }
+    - { label: "Windows 8", value: 2012, emoji: "🧩" }
+    - { label: "Windows 10", value: 2015, emoji: "🔟" }
+    - { label: "Windows 11", value: 2021, emoji: "🆕" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: windows-release-en
+  labels: { category: it, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Release year of Windows versions"
+  goal: "Oldest first"
+  hint: "XP came right after the turn of the millennium."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; general availability"
+  items:
+    - { label: "Windows 1.0", value: 1985, emoji: "1️⃣" }
+    - { label: "Windows 2.0", value: 1987, emoji: "2️⃣" }
+    - { label: "Windows 3.0", value: 1990, emoji: "3️⃣" }
+    - { label: "Windows 95", value: 1995, emoji: "🌤️" }
+    - { label: "Windows 98", value: 1998, emoji: "🔌" }
+    - { label: "Windows XP", value: 2001, emoji: "🌄" }
+    - { label: "Windows Vista", value: 2007, emoji: "🔮" }
+    - { label: "Windows 7", value: 2009, emoji: "7️⃣" }
+    - { label: "Windows 8", value: 2012, emoji: "🧩" }
+    - { label: "Windows 10", value: 2015, emoji: "🔟" }
+    - { label: "Windows 11", value: 2021, emoji: "🆕" }

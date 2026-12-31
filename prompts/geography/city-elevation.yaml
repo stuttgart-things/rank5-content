@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: city-elevation
+  labels: { category: geography, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Wie hoch liegt die Stadt?"
+  goal: "Höchste zuerst"
+  hint: "Südamerika und Afrika liegen vorn, nicht die Alpen."
+  unit: "m ü. NN"
+  order: desc
+  source: "Wikidata/Wikipedia, gerundet"
+  items:
+    - { label: "La Paz", value: 3640, emoji: "🇧🇴" }
+    - { label: "Quito", value: 2850, emoji: "🇪🇨" }
+    - { label: "Bogotá", value: 2640, emoji: "🇨🇴" }
+    - { label: "Addis Abeba", value: 2355, emoji: "🇪🇹" }
+    - { label: "Mexiko-Stadt", value: 2240, emoji: "🇲🇽" }
+    - { label: "Nairobi", value: 1795, emoji: "🇰🇪" }
+    - { label: "Denver", value: 1609, emoji: "🇺🇸" }
+    - { label: "Davos", value: 1560, emoji: "⛷️" }
+    - { label: "Madrid", value: 657, emoji: "🇪🇸" }
+    - { label: "München", value: 520, emoji: "🥨" }
+    - { label: "Stuttgart", value: 247, emoji: "🐎" }
+    - { label: "Amsterdam", value: -2, emoji: "🚲" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: city-elevation-en
+  labels: { category: geography, lang: en, status: testing, pool: "true" }
+spec:
+  question: "How high up is the city?"
+  goal: "Highest first"
+  hint: "South America and Africa lead, not the Alps."
+  unit: "m above sea level"
+  order: desc
+  source: "Wikidata/Wikipedia, rounded"
+  items:
+    - { label: "La Paz", value: 3640, emoji: "🇧🇴" }
+    - { label: "Quito", value: 2850, emoji: "🇪🇨" }
+    - { label: "Bogotá", value: 2640, emoji: "🇨🇴" }
+    - { label: "Addis Ababa", value: 2355, emoji: "🇪🇹" }
+    - { label: "Mexico City", value: 2240, emoji: "🇲🇽" }
+    - { label: "Nairobi", value: 1795, emoji: "🇰🇪" }
+    - { label: "Denver", value: 1609, emoji: "🇺🇸" }
+    - { label: "Davos", value: 1560, emoji: "⛷️" }
+    - { label: "Madrid", value: 657, emoji: "🇪🇸" }
+    - { label: "Munich", value: 520, emoji: "🥨" }
+    - { label: "Stuttgart", value: 247, emoji: "🐎" }
+    - { label: "Amsterdam", value: -2, emoji: "🚲" }

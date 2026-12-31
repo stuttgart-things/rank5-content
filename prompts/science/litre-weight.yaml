@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: litre-weight
+  labels: { category: science, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Wie schwer ist ein Liter davon?"
+  goal: "Schwerste zuerst"
+  hint: "Ein Milchkarton voll Gold wiegt ungefähr so viel wie ein Kasten Bier."
+  unit: "kg"
+  order: desc
+  source: "Tabellenwerte der Dichte laut Wikipedia, gerundet"
+  items:
+    - { label: "Gold", value: 19.3, emoji: "🥇" }
+    - { label: "Quecksilber", value: 13.5, emoji: "🌡️" }
+    - { label: "Blei", value: 11.3, emoji: "🎣" }
+    - { label: "Silber", value: 10.5, emoji: "🥈" }
+    - { label: "Kupfer", value: 9, emoji: "🪙" }
+    - { label: "Eisen", value: 7.9, emoji: "🔩" }
+    - { label: "Titan", value: 4.5, emoji: "🦾" }
+    - { label: "Diamant", value: 3.5, emoji: "💎" }
+    - { label: "Aluminium", value: 2.7, emoji: "🥫" }
+    - { label: "Honig", value: 1.4, emoji: "🍯" }
+    - { label: "Wasser", value: 1, emoji: "💧" }
+    - { label: "Kork", value: 0.2, emoji: "🍾" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: litre-weight-en
+  labels: { category: science, lang: en, status: testing, pool: "true" }
+spec:
+  question: "How heavy is one litre of it?"
+  goal: "Heaviest first"
+  hint: "A milk carton full of gold weighs about as much as a crate of beer."
+  unit: "kg"
+  order: desc
+  source: "Standard density values from Wikipedia, rounded"
+  items:
+    - { label: "Gold", value: 19.3, emoji: "🥇" }
+    - { label: "Mercury", value: 13.5, emoji: "🌡️" }
+    - { label: "Lead", value: 11.3, emoji: "🎣" }
+    - { label: "Silver", value: 10.5, emoji: "🥈" }
+    - { label: "Copper", value: 9, emoji: "🪙" }
+    - { label: "Iron", value: 7.9, emoji: "🔩" }
+    - { label: "Titanium", value: 4.5, emoji: "🦾" }
+    - { label: "Diamond", value: 3.5, emoji: "💎" }
+    - { label: "Aluminium", value: 2.7, emoji: "🥫" }
+    - { label: "Honey", value: 1.4, emoji: "🍯" }
+    - { label: "Water", value: 1, emoji: "💧" }
+    - { label: "Cork", value: 0.2, emoji: "🍾" }

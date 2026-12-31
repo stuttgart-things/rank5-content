@@ -1,0 +1,55 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-entertainers-birth-year
+  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Geburtsjahr deutscher Komiker & Moderatoren"
+  goal: "Älteste zuerst"
+  hint: "Einer von ihnen erfand den Jodel-Diplom-Sketch und ist der Älteste."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Loriot", value: 1923, emoji: "🛋️" }
+    - { label: "Dieter Hallervorden", value: 1935, emoji: "🍾" }
+    - { label: "Frank Elstner", value: 1942, emoji: "🎲" }
+    - { label: "Jürgen von der Lippe", value: 1948, emoji: "🌺" }
+    - { label: "Mike Krüger", value: 1951, emoji: "👃" }
+    - { label: "Helge Schneider", value: 1955, emoji: "🎷" }
+    - { label: "Olli Dittrich", value: 1956, emoji: "🛁" }
+    - { label: "Harald Schmidt", value: 1957, emoji: "🌙" }
+    - { label: "Anke Engelke", value: 1965, emoji: "🎭" }
+    - { label: "Michael Mittermeier", value: 1966, emoji: "🐺" }
+    - { label: "Kurt Krömer", value: 1974, emoji: "👓" }
+    - { label: "Carolin Kebekus", value: 1980, emoji: "🎉" }
+    - { label: "Klaas Heufer-Umlauf", value: 1983, emoji: "🎤" }
+    - { label: "Felix Lobrecht", value: 1988, emoji: "🎙️" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: german-entertainers-birth-year-en
+  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Birth year of German comedians & TV hosts"
+  goal: "Oldest first"
+  hint: "The oldest invented the yodelling diploma sketch."
+  unit: "year"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Loriot", value: 1923, emoji: "🛋️" }
+    - { label: "Dieter Hallervorden", value: 1935, emoji: "🍾" }
+    - { label: "Frank Elstner", value: 1942, emoji: "🎲" }
+    - { label: "Jürgen von der Lippe", value: 1948, emoji: "🌺" }
+    - { label: "Mike Krüger", value: 1951, emoji: "👃" }
+    - { label: "Helge Schneider", value: 1955, emoji: "🎷" }
+    - { label: "Olli Dittrich", value: 1956, emoji: "🛁" }
+    - { label: "Harald Schmidt", value: 1957, emoji: "🌙" }
+    - { label: "Anke Engelke", value: 1965, emoji: "🎭" }
+    - { label: "Michael Mittermeier", value: 1966, emoji: "🐺" }
+    - { label: "Kurt Krömer", value: 1974, emoji: "👓" }
+    - { label: "Carolin Kebekus", value: 1980, emoji: "🎉" }
+    - { label: "Klaas Heufer-Umlauf", value: 1983, emoji: "🎤" }
+    - { label: "Felix Lobrecht", value: 1988, emoji: "🎙️" }

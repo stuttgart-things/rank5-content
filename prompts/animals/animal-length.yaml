@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-length
+  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Wie lang wird das Tier höchstens?"
+  goal: "Längste zuerst"
+  hint: "Ein Fisch ist länger als jeder Orca."
+  unit: "m"
+  order: desc
+  source: "Gesicherte Höchstlängen laut Wikipedia, gerundet"
+  items:
+    - { label: "Blauwal", value: 29.9, emoji: "🐋" }
+    - { label: "Potwal", value: 20.7, emoji: "🐳" }
+    - { label: "Walhai", value: 18.8, emoji: "🦈" }
+    - { label: "Riesenkalmar", value: 13, emoji: "🦑" }
+    - { label: "Orca", value: 9.8, emoji: "🐬" }
+    - { label: "Netzpython", value: 7, emoji: "🐍" }
+    - { label: "Weißer Hai", value: 6.1, emoji: "🦷" }
+    - { label: "Königskobra", value: 5.9, emoji: "👑" }
+    - { label: "Komodowaran", value: 3.1, emoji: "🦎" }
+    - { label: "Gepard (ohne Schwanz)", value: 1.5, emoji: "🐆" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: animal-length-en
+  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+spec:
+  question: "How long does the animal get at most?"
+  goal: "Longest first"
+  hint: "One fish is longer than any orca."
+  unit: "m"
+  order: desc
+  source: "Reliable maximum lengths from Wikipedia, rounded"
+  items:
+    - { label: "Blue whale", value: 29.9, emoji: "🐋" }
+    - { label: "Sperm whale", value: 20.7, emoji: "🐳" }
+    - { label: "Whale shark", value: 18.8, emoji: "🦈" }
+    - { label: "Giant squid", value: 13, emoji: "🦑" }
+    - { label: "Orca", value: 9.8, emoji: "🐬" }
+    - { label: "Reticulated python", value: 7, emoji: "🐍" }
+    - { label: "Great white shark", value: 6.1, emoji: "🦷" }
+    - { label: "King cobra", value: 5.9, emoji: "👑" }
+    - { label: "Komodo dragon", value: 3.1, emoji: "🦎" }
+    - { label: "Cheetah (without tail)", value: 1.5, emoji: "🐆" }

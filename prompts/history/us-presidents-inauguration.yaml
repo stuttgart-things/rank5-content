@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: us-presidents-inauguration
+  labels: { category: geschichte, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Amtsantritt der US-Präsidenten"
+  goal: "Früheste zuerst"
+  hint: "Zwischen Lincoln und Kennedy liegen genau 100 Jahre."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; erste Amtszeit"
+  items:
+    - { label: "George Washington", value: 1789, emoji: "💵" }
+    - { label: "Thomas Jefferson", value: 1801, emoji: "📜" }
+    - { label: "Abraham Lincoln", value: 1861, emoji: "🎩" }
+    - { label: "Theodore Roosevelt", value: 1901, emoji: "🧸" }
+    - { label: "Franklin D. Roosevelt", value: 1933, emoji: "📻" }
+    - { label: "Dwight D. Eisenhower", value: 1953, emoji: "🎖️" }
+    - { label: "John F. Kennedy", value: 1961, emoji: "🍩" }
+    - { label: "Richard Nixon", value: 1969, emoji: "🎙️" }
+    - { label: "Jimmy Carter", value: 1977, emoji: "🥜" }
+    - { label: "Ronald Reagan", value: 1981, emoji: "🤠" }
+    - { label: "Bill Clinton", value: 1993, emoji: "🎷" }
+    - { label: "Barack Obama", value: 2009, emoji: "🏀" }
+    - { label: "Donald Trump", value: 2017, emoji: "⛳" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: us-presidents-inauguration-en
+  labels: { category: geschichte, lang: en, status: testing, pool: "true" }
+spec:
+  question: "US presidents taking office"
+  goal: "Earliest first"
+  hint: "Lincoln and Kennedy are exactly 100 years apart."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; first term"
+  items:
+    - { label: "George Washington", value: 1789, emoji: "💵" }
+    - { label: "Thomas Jefferson", value: 1801, emoji: "📜" }
+    - { label: "Abraham Lincoln", value: 1861, emoji: "🎩" }
+    - { label: "Theodore Roosevelt", value: 1901, emoji: "🧸" }
+    - { label: "Franklin D. Roosevelt", value: 1933, emoji: "📻" }
+    - { label: "Dwight D. Eisenhower", value: 1953, emoji: "🎖️" }
+    - { label: "John F. Kennedy", value: 1961, emoji: "🍩" }
+    - { label: "Richard Nixon", value: 1969, emoji: "🎙️" }
+    - { label: "Jimmy Carter", value: 1977, emoji: "🥜" }
+    - { label: "Ronald Reagan", value: 1981, emoji: "🤠" }
+    - { label: "Bill Clinton", value: 1993, emoji: "🎷" }
+    - { label: "Barack Obama", value: 2009, emoji: "🏀" }
+    - { label: "Donald Trump", value: 2017, emoji: "⛳" }

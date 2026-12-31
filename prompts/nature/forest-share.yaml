@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: forest-share
+  labels: { category: natur, lang: de, status: testing, pool: "true", volatile: "true" }
+spec:
+  question: "Wie viel Prozent des Landes sind Wald?"
+  goal: "Meiste zuerst"
+  hint: "Japan ist waldreicher als Brasilien."
+  unit: "%"
+  order: desc
+  source: "Weltbank, gerundet, Stand 2024"
+  items:
+    - { label: "Finnland", value: 74.2, emoji: "🇫🇮" }
+    - { label: "Japan", value: 68.3, emoji: "🇯🇵" }
+    - { label: "Brasilien", value: 58.5, emoji: "🇧🇷" }
+    - { label: "Russland", value: 50.8, emoji: "🇷🇺" }
+    - { label: "Österreich", value: 47.3, emoji: "🇦🇹" }
+    - { label: "Kanada", value: 42, emoji: "🇨🇦" }
+    - { label: "Deutschland", value: 32.8, emoji: "🇩🇪" }
+    - { label: "Italien", value: 31.8, emoji: "🇮🇹" }
+    - { label: "Indien", value: 24.4, emoji: "🇮🇳" }
+    - { label: "Australien", value: 17.4, emoji: "🇦🇺" }
+    - { label: "Großbritannien", value: 13.5, emoji: "🇬🇧" }
+    - { label: "Niederlande", value: 11, emoji: "🇳🇱" }
+    - { label: "Island", value: 0.6, emoji: "🇮🇸" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: forest-share-en
+  labels: { category: natur, lang: en, status: testing, pool: "true", volatile: "true" }
+spec:
+  question: "How much of the country is forest?"
+  goal: "Most first"
+  hint: "Japan has a larger share of forest than Brazil."
+  unit: "%"
+  order: desc
+  source: "World Bank, rounded, as of 2024"
+  items:
+    - { label: "Finland", value: 74.2, emoji: "🇫🇮" }
+    - { label: "Japan", value: 68.3, emoji: "🇯🇵" }
+    - { label: "Brazil", value: 58.5, emoji: "🇧🇷" }
+    - { label: "Russia", value: 50.8, emoji: "🇷🇺" }
+    - { label: "Austria", value: 47.3, emoji: "🇦🇹" }
+    - { label: "Canada", value: 42, emoji: "🇨🇦" }
+    - { label: "Germany", value: 32.8, emoji: "🇩🇪" }
+    - { label: "Italy", value: 31.8, emoji: "🇮🇹" }
+    - { label: "India", value: 24.4, emoji: "🇮🇳" }
+    - { label: "Australia", value: 17.4, emoji: "🇦🇺" }
+    - { label: "United Kingdom", value: 13.5, emoji: "🇬🇧" }
+    - { label: "Netherlands", value: 11, emoji: "🇳🇱" }
+    - { label: "Iceland", value: 0.6, emoji: "🇮🇸" }

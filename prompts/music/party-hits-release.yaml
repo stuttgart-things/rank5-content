@@ -1,0 +1,47 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: party-hits-release
+  labels: { category: music, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Erscheinungsjahr von Partyhits"
+  goal: "Älteste zuerst"
+  hint: "DJ Ötzi war vor dem Ketchup Song dran."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; Erstveröffentlichung der Single"
+  items:
+    - { label: "Fiesta Mexicana – Rex Gildo", value: 1972, emoji: "🌮" }
+    - { label: "Rasputin – Boney M.", value: 1978, emoji: "🪆" }
+    - { label: "Live Is Life – Opus", value: 1984, emoji: "🙌" }
+    - { label: "Macarena – Los del Río", value: 1993, emoji: "💃" }
+    - { label: "Anton aus Tirol – DJ Ötzi", value: 1999, emoji: "🏔️" }
+    - { label: "The Ketchup Song – Las Ketchup", value: 2002, emoji: "🍅" }
+    - { label: "Ai Se Eu Te Pego – Michel Teló", value: 2011, emoji: "🇧🇷" }
+    - { label: "Despacito – Luis Fonsi", value: 2017, emoji: "🇵🇷" }
+    - { label: "Cordula Grün – Josh.", value: 2018, emoji: "💚" }
+    - { label: "Layla – DJ Robin & Schürze", value: 2022, emoji: "🍻" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: party-hits-release-en
+  labels: { category: music, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Release year of party hits"
+  goal: "Oldest first"
+  hint: "\"Macarena\" was out before DJ Ötzi."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; first single release"
+  items:
+    - { label: "Fiesta Mexicana – Rex Gildo", value: 1972, emoji: "🌮" }
+    - { label: "Rasputin – Boney M.", value: 1978, emoji: "🪆" }
+    - { label: "Live Is Life – Opus", value: 1984, emoji: "🙌" }
+    - { label: "Macarena – Los del Río", value: 1993, emoji: "💃" }
+    - { label: "Anton aus Tirol – DJ Ötzi", value: 1999, emoji: "🏔️" }
+    - { label: "The Ketchup Song – Las Ketchup", value: 2002, emoji: "🍅" }
+    - { label: "Ai Se Eu Te Pego – Michel Teló", value: 2011, emoji: "🇧🇷" }
+    - { label: "Despacito – Luis Fonsi", value: 2017, emoji: "🇵🇷" }
+    - { label: "Cordula Grün – Josh.", value: 2018, emoji: "💚" }
+    - { label: "Layla – DJ Robin & Schürze", value: 2022, emoji: "🍻" }

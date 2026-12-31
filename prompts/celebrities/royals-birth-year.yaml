@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: royals-birth-year
+  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Geburtsjahr europäischer Royals"
+  goal: "Älteste zuerst"
+  hint: "Königin Margrethe ist älter als König Charles."
+  unit: "Jahr"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Queen Elizabeth II.", value: 1926, emoji: "👑" }
+    - { label: "Königin Margrethe II. (Dänemark)", value: 1940, emoji: "🇩🇰" }
+    - { label: "König Carl XVI. Gustaf (Schweden)", value: 1946, emoji: "🇸🇪" }
+    - { label: "König Charles III.", value: 1948, emoji: "🇬🇧" }
+    - { label: "Fürst Albert II. (Monaco)", value: 1958, emoji: "🇲🇨" }
+    - { label: "Prinzessin Diana", value: 1961, emoji: "🌹" }
+    - { label: "König Willem-Alexander (Niederlande)", value: 1967, emoji: "🇳🇱" }
+    - { label: "König Felipe VI. (Spanien)", value: 1968, emoji: "🇪🇸" }
+    - { label: "Königin Máxima (Niederlande)", value: 1971, emoji: "💃" }
+    - { label: "Kronprinzessin Victoria (Schweden)", value: 1977, emoji: "💛" }
+    - { label: "Prinz William", value: 1982, emoji: "🚁" }
+    - { label: "Prinz Harry", value: 1984, emoji: "🧔" }
+    - { label: "Prinz George", value: 2013, emoji: "🧒" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: royals-birth-year-en
+  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Birth year of European royals"
+  goal: "Oldest first"
+  hint: "Queen Margrethe is older than King Charles."
+  unit: "year"
+  order: asc
+  source: "Wikidata"
+  items:
+    - { label: "Queen Elizabeth II", value: 1926, emoji: "👑" }
+    - { label: "Queen Margrethe II (Denmark)", value: 1940, emoji: "🇩🇰" }
+    - { label: "King Carl XVI Gustaf (Sweden)", value: 1946, emoji: "🇸🇪" }
+    - { label: "King Charles III", value: 1948, emoji: "🇬🇧" }
+    - { label: "Prince Albert II (Monaco)", value: 1958, emoji: "🇲🇨" }
+    - { label: "Princess Diana", value: 1961, emoji: "🌹" }
+    - { label: "King Willem-Alexander (Netherlands)", value: 1967, emoji: "🇳🇱" }
+    - { label: "King Felipe VI (Spain)", value: 1968, emoji: "🇪🇸" }
+    - { label: "Queen Máxima (Netherlands)", value: 1971, emoji: "💃" }
+    - { label: "Crown Princess Victoria (Sweden)", value: 1977, emoji: "💛" }
+    - { label: "Prince William", value: 1982, emoji: "🚁" }
+    - { label: "Prince Harry", value: 1984, emoji: "🧔" }
+    - { label: "Prince George", value: 2013, emoji: "🧒" }

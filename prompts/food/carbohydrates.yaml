@@ -1,0 +1,51 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: carbohydrates
+  labels: { category: food, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Kohlenhydrate pro 100 g"
+  goal: "Meiste zuerst"
+  hint: "Roher Reis liegt fast auf Honig-Niveau."
+  unit: "g"
+  order: desc
+  source: "USDA FoodData Central, gerundet"
+  items:
+    - { label: "Zucker", value: 100, emoji: "🧂" }
+    - { label: "Honig", value: 82.4, emoji: "🍯" }
+    - { label: "Datteln (getrocknet)", value: 75, emoji: "🌴" }
+    - { label: "Spaghetti (trocken)", value: 74.7, emoji: "🍝" }
+    - { label: "Milchschokolade", value: 59.4, emoji: "🍫" }
+    - { label: "Weißbrot", value: 49.4, emoji: "🍞" }
+    - { label: "Banane", value: 22.8, emoji: "🍌" }
+    - { label: "Kartoffel (roh)", value: 17.5, emoji: "🥔" }
+    - { label: "Apfel", value: 13.8, emoji: "🍎" }
+    - { label: "Karotte", value: 9.6, emoji: "🥕" }
+    - { label: "Vollmilch", value: 4.8, emoji: "🥛" }
+    - { label: "Ei", value: 0.7, emoji: "🥚" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: carbohydrates-en
+  labels: { category: food, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Carbohydrates per 100 g"
+  goal: "Most first"
+  hint: "Uncooked rice is almost level with honey."
+  unit: "g"
+  order: desc
+  source: "USDA FoodData Central, rounded"
+  items:
+    - { label: "Sugar", value: 100, emoji: "🧂" }
+    - { label: "Honey", value: 82.4, emoji: "🍯" }
+    - { label: "Dates (dried)", value: 75, emoji: "🌴" }
+    - { label: "Spaghetti (dry)", value: 74.7, emoji: "🍝" }
+    - { label: "Milk chocolate", value: 59.4, emoji: "🍫" }
+    - { label: "White bread", value: 49.4, emoji: "🍞" }
+    - { label: "Banana", value: 22.8, emoji: "🍌" }
+    - { label: "Potato (raw)", value: 17.5, emoji: "🥔" }
+    - { label: "Apple", value: 13.8, emoji: "🍎" }
+    - { label: "Carrot", value: 9.6, emoji: "🥕" }
+    - { label: "Whole milk", value: 4.8, emoji: "🥛" }
+    - { label: "Egg", value: 0.7, emoji: "🥚" }

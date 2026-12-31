@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sleep-duration
+  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Schlaf pro Tag"
+  goal: "Meiste zuerst"
+  hint: "Kleine Jäger schlafen viel, große Pflanzenfresser wenig."
+  unit: "Stunden"
+  order: desc
+  source: "University of Washington, \"How Much Do Animals Sleep?\" (Durchschnitt)"
+  items:
+    - { label: "Kleine Braune Fledermaus", value: 19.9, emoji: "🦇" }
+    - { label: "Riesengürteltier", value: 18.1, emoji: "🛡️" }
+    - { label: "Tiger", value: 15.8, emoji: "🐅" }
+    - { label: "Eichhörnchen", value: 14.9, emoji: "🐿️" }
+    - { label: "Löwe", value: 13.5, emoji: "🦁" }
+    - { label: "Katze", value: 12.1, emoji: "🐈" }
+    - { label: "Hund", value: 10.6, emoji: "🐕" }
+    - { label: "Schimpanse", value: 9.7, emoji: "🐒" }
+    - { label: "Kaninchen", value: 8.4, emoji: "🐇" }
+    - { label: "Mensch (erwachsen)", value: 8, emoji: "🧑" }
+    - { label: "Kuh", value: 3.9, emoji: "🐄" }
+    - { label: "Pferd", value: 2.9, emoji: "🐎" }
+    - { label: "Giraffe", value: 1.9, emoji: "🦒" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: sleep-duration-en
+  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Sleep per day"
+  goal: "Most first"
+  hint: "Small hunters sleep a lot, big plant eaters very little."
+  unit: "hours"
+  order: desc
+  source: "University of Washington, \"How Much Do Animals Sleep?\" (average)"
+  items:
+    - { label: "Little brown bat", value: 19.9, emoji: "🦇" }
+    - { label: "Giant armadillo", value: 18.1, emoji: "🛡️" }
+    - { label: "Tiger", value: 15.8, emoji: "🐅" }
+    - { label: "Squirrel", value: 14.9, emoji: "🐿️" }
+    - { label: "Lion", value: 13.5, emoji: "🦁" }
+    - { label: "Cat", value: 12.1, emoji: "🐈" }
+    - { label: "Dog", value: 10.6, emoji: "🐕" }
+    - { label: "Chimpanzee", value: 9.7, emoji: "🐒" }
+    - { label: "Rabbit", value: 8.4, emoji: "🐇" }
+    - { label: "Human (adult)", value: 8, emoji: "🧑" }
+    - { label: "Cow", value: 3.9, emoji: "🐄" }
+    - { label: "Horse", value: 2.9, emoji: "🐎" }
+    - { label: "Giraffe", value: 1.9, emoji: "🦒" }

@@ -1,0 +1,53 @@
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: online-service-launch
+  labels: { category: it, lang: de, status: testing, pool: "true" }
+spec:
+  question: "Start bekannter Online-Dienste"
+  goal: "Früheste zuerst"
+  hint: "Wikipedia ist älter als Facebook."
+  unit: "Jahr"
+  order: asc
+  source: "Wikipedia; öffentlicher Start"
+  items:
+    - { label: "eBay", value: 1995, emoji: "🔨" }
+    - { label: "ICQ", value: 1996, emoji: "🌼" }
+    - { label: "Google Suche", value: 1998, emoji: "🔍" }
+    - { label: "Wikipedia", value: 2001, emoji: "📚" }
+    - { label: "Skype", value: 2003, emoji: "📞" }
+    - { label: "Facebook", value: 2004, emoji: "👍" }
+    - { label: "YouTube", value: 2005, emoji: "▶️" }
+    - { label: "Twitter", value: 2006, emoji: "🐦" }
+    - { label: "WhatsApp", value: 2009, emoji: "💬" }
+    - { label: "Instagram", value: 2010, emoji: "📸" }
+    - { label: "Snapchat", value: 2011, emoji: "👻" }
+    - { label: "Discord", value: 2015, emoji: "🎧" }
+    - { label: "ChatGPT", value: 2022, emoji: "🤖" }
+---
+apiVersion: rank5.sthings.lab/v1
+kind: RankPrompt
+metadata:
+  name: online-service-launch-en
+  labels: { category: it, lang: en, status: testing, pool: "true" }
+spec:
+  question: "Launch of well-known online services"
+  goal: "Earliest first"
+  hint: "Wikipedia is older than Facebook."
+  unit: "year"
+  order: asc
+  source: "Wikipedia; public launch"
+  items:
+    - { label: "eBay", value: 1995, emoji: "🔨" }
+    - { label: "ICQ", value: 1996, emoji: "🌼" }
+    - { label: "Google Search", value: 1998, emoji: "🔍" }
+    - { label: "Wikipedia", value: 2001, emoji: "📚" }
+    - { label: "Skype", value: 2003, emoji: "📞" }
+    - { label: "Facebook", value: 2004, emoji: "👍" }
+    - { label: "YouTube", value: 2005, emoji: "▶️" }
+    - { label: "Twitter", value: 2006, emoji: "🐦" }
+    - { label: "WhatsApp", value: 2009, emoji: "💬" }
+    - { label: "Instagram", value: 2010, emoji: "📸" }
+    - { label: "Snapchat", value: 2011, emoji: "👻" }
+    - { label: "Discord", value: 2015, emoji: "🎧" }
+    - { label: "ChatGPT", value: 2022, emoji: "🤖" }
