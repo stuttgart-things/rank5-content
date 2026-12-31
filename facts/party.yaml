@@ -1,4 +1,4 @@
-# Party-Set: 41 more numeric, bilingual personal-fact questions (ADR 0004).
+# Party-Set: 56 more numeric, bilingual personal-fact questions (ADR 0004).
 # Same shape as onboarding.yaml. No values to verify — the players supply them —
 # so they land as stable (the facts party only draws stable questions).
 # order: desc = most/largest first. sensitivity: 1 harmless … 2 "spicy" (opt-in).
@@ -586,3 +586,214 @@ facts:
     question:
       de: "Wie viel Euro gibst du im Monat fürs Essengehen und Bestellen aus?"
       en: "How many euros a month do you spend on eating out and delivery?"
+
+  # --- 15 more (2026-12-31) ---
+  - slug: resolutions-kept
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 20
+    step: 1
+    unit: { de: "Vorsätze", en: "resolutions" }
+    short: { de: "Gehaltene Neujahrsvorsätze", en: "New Year's resolutions kept" }
+    question:
+      de: "Wie viele Neujahrsvorsätze hast du in deinem Leben wirklich durchgehalten?"
+      en: "How many New Year's resolutions have you actually kept in your life?"
+
+  - slug: hours-awake
+    kind: numeric
+    category: gewohnheiten
+    sensitivity: 1
+    order: desc
+    min: 12
+    max: 72
+    step: 1
+    unit: { de: "Stunden", en: "hours" }
+    short: { de: "Am längsten wach (Stunden)", en: "Longest time awake (hours)" }
+    question:
+      de: "Wie viele Stunden warst du höchstens am Stück wach?"
+      en: "What is the longest you have ever stayed awake (in hours)?"
+
+  - slug: tattoos-piercings
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Stück", en: "pieces" }
+    short: { de: "Tattoos und Piercings", en: "Tattoos and piercings" }
+    question:
+      de: "Wie viele Tattoos und Piercings hast du zusammen? (Ohrlöcher zählen)"
+      en: "How many tattoos and piercings do you have in total? (pierced ears count)"
+
+  - slug: hair-colours
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    min: 1
+    max: 12
+    step: 1
+    unit: { de: "Farben", en: "colours" }
+    short: { de: "Haarfarben bisher", en: "Hair colours so far" }
+    question:
+      de: "Wie viele Haarfarben hattest du schon? (die natürliche zählt mit)"
+      en: "How many hair colours have you had? (your natural one counts)"
+
+  - slug: broken-bones
+    kind: numeric
+    category: koerper
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 15
+    step: 1
+    unit: { de: "Knochen", en: "bones" }
+    short: { de: "Gebrochene Knochen", en: "Broken bones" }
+    question:
+      de: "Wie viele Knochen hast du dir schon gebrochen?"
+      en: "How many bones have you broken so far?"
+
+  - slug: binge-hours
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 24
+    step: 1
+    unit: { de: "Stunden", en: "hours" }
+    short: { de: "Längster Serienmarathon (Stunden)", en: "Longest binge-watch (hours)" }
+    question:
+      de: "Wie viele Stunden hast du höchstens am Stück Serien geschaut?"
+      en: "What is the longest you have binge-watched in one go (in hours)?"
+
+  - slug: dancing-skill
+    kind: numeric
+    category: freizeit
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 10
+    step: 1
+    unit: { de: "Punkte", en: "points" }
+    short: { de: "Tanzkünste", en: "Dancing skills" }
+    question:
+      de: "Wie gut tanzt du? (0 = ich halte die Getränke, 10 = die Tanzfläche gehört mir)"
+      en: "How well do you dance? (0 = I hold the drinks, 10 = I own the dance floor)"
+
+  - slug: numbers-by-heart
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 20
+    step: 1
+    unit: { de: "Nummern", en: "numbers" }
+    short: { de: "Telefonnummern im Kopf", en: "Phone numbers by heart" }
+    question:
+      de: "Wie viele Telefonnummern kannst du auswendig?"
+      en: "How many phone numbers do you know by heart?"
+
+  - slug: broken-screens
+    kind: numeric
+    category: digital
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 10
+    step: 1
+    unit: { de: "Displays", en: "screens" }
+    short: { de: "Geschrottete Displays", en: "Broken phone screens" }
+    question:
+      de: "Wie viele Handy-Displays hast du schon geschrottet?"
+      en: "How many phone screens have you broken?"
+
+  - slug: dead-plants
+    kind: numeric
+    category: wohnen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 50
+    step: 1
+    unit: { de: "Pflanzen", en: "plants" }
+    short: { de: "Eingegangene Zimmerpflanzen", en: "Houseplants lost" }
+    question:
+      de: "Wie viele Zimmerpflanzen sind bei dir schon eingegangen?"
+      en: "How many houseplants have died in your care?"
+
+  - slug: pets-had
+    kind: numeric
+    category: frueher
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Tiere", en: "pets" }
+    short: { de: "Haustiere bisher", en: "Pets so far" }
+    question:
+      de: "Wie viele Haustiere hattest du in deinem Leben schon? (jeder Fisch zählt)"
+      en: "How many pets have you had in your life? (every fish counts)"
+
+  - slug: ice-cream-scoops
+    kind: numeric
+    category: essen
+    sensitivity: 1
+    order: desc
+    min: 0
+    max: 15
+    step: 1
+    unit: { de: "Kugeln", en: "scoops" }
+    short: { de: "Kugeln Eis auf einmal", en: "Scoops of ice cream at once" }
+    question:
+      de: "Wie viele Kugeln Eis schaffst du auf einmal?"
+      en: "How many scoops of ice cream can you eat in one go?"
+
+  - slug: regifted
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 30
+    step: 1
+    unit: { de: "Geschenke", en: "gifts" }
+    short: { de: "Weiterverschenkte Geschenke", en: "Gifts passed on" }
+    question:
+      de: "Wie viele Geschenke hast du schon heimlich weiterverschenkt?"
+      en: "How many gifts have you secretly passed on to someone else?"
+
+  - slug: first-dates
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 0
+    max: 60
+    step: 1
+    unit: { de: "Dates", en: "dates" }
+    short: { de: "Erste Dates", en: "First dates" }
+    question:
+      de: "Wie viele erste Dates hattest du schon?"
+      en: "How many first dates have you been on?"
+
+  - slug: jeans-days
+    kind: numeric
+    category: privat
+    sensitivity: 2
+    order: desc
+    min: 1
+    max: 30
+    step: 1
+    unit: { de: "Tage", en: "days" }
+    short: { de: "Tage in derselben Jeans", en: "Days in the same jeans" }
+    question:
+      de: "Wie viele Tage trägst du dieselbe Jeans, bevor sie in die Wäsche kommt?"
+      en: "How many days do you wear the same jeans before washing them?"
