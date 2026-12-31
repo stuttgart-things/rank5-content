@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: party-hits-release
-  labels: { category: music, lang: de, status: testing, pool: "true" }
+  labels: { category: music, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erscheinungsjahr von Partyhits"
   goal: "Älteste zuerst"
@@ -26,7 +26,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: party-hits-release-en
-  labels: { category: music, lang: en, status: testing, pool: "true" }
+  labels: { category: music, lang: en, status: stable, pool: "true" }
 spec:
   question: "Release year of party hits"
   goal: "Oldest first"

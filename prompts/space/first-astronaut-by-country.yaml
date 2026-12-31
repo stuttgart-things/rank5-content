@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: first-astronaut-by-country
-  labels: { category: weltraum, lang: de, status: testing, pool: "true" }
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erster Mensch im All aus diesem Land"
   goal: "Früheste zuerst"
@@ -30,7 +30,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: first-astronaut-by-country-en
-  labels: { category: weltraum, lang: en, status: testing, pool: "true" }
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
 spec:
   question: "First person in space from this country"
   goal: "Earliest first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: city-elevation
-  labels: { category: geography, lang: de, status: testing, pool: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true" }
 spec:
   question: "Wie hoch liegt die Stadt?"
   goal: "Höchste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: city-elevation-en
-  labels: { category: geography, lang: en, status: testing, pool: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true" }
 spec:
   question: "How high up is the city?"
   goal: "Highest first"

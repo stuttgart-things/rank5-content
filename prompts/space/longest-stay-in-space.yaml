@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: longest-stay-in-space
-  labels: { category: weltraum, lang: de, status: testing, pool: "true", volatile: "true" }
+  labels: { category: weltraum, lang: de, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Wie viele Tage am Stück im All?"
   goal: "Längste zuerst"
@@ -26,7 +26,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: longest-stay-in-space-en
-  labels: { category: weltraum, lang: en, status: testing, pool: "true", volatile: "true" }
+  labels: { category: weltraum, lang: en, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "How many days in space in one go?"
   goal: "Longest first"

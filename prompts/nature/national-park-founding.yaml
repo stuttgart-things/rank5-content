@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: national-park-founding
-  labels: { category: natur, lang: de, status: testing, pool: "true" }
+  labels: { category: natur, lang: de, status: stable, pool: "true" }
 spec:
   question: "Gründungsjahr von Nationalparks"
   goal: "Älteste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: national-park-founding-en
-  labels: { category: natur, lang: en, status: testing, pool: "true" }
+  labels: { category: natur, lang: en, status: stable, pool: "true" }
 spec:
   question: "Founding year of national parks"
   goal: "Oldest first"

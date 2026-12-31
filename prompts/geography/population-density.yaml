@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: population-density
-  labels: { category: geography, lang: de, status: testing, pool: "true", volatile: "true" }
+  labels: { category: geography, lang: de, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Einwohner pro Quadratkilometer"
   goal: "Dichteste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: population-density-en
-  labels: { category: geography, lang: en, status: testing, pool: "true", volatile: "true" }
+  labels: { category: geography, lang: en, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "People per square kilometre"
   goal: "Densest first"

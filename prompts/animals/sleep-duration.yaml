@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sleep-duration
-  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
 spec:
   question: "Schlaf pro Tag"
   goal: "Meiste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: sleep-duration-en
-  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
 spec:
   question: "Sleep per day"
   goal: "Most first"

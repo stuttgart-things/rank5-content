@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: car-brand-founding
-  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
 spec:
   question: "Gründungsjahr von Automarken"
   goal: "Älteste zuerst"
@@ -30,7 +30,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: car-brand-founding-en
-  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
 spec:
   question: "Founding year of car makers"
   goal: "Oldest first"

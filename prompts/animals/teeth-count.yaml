@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: teeth-count
-  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
 spec:
   question: "Anzahl der Zähne (erwachsenes Tier)"
   goal: "Meiste zuerst"
@@ -25,7 +25,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: teeth-count-en
-  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
 spec:
   question: "Number of teeth (adult animal)"
   goal: "Most first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: medical-milestones
-  labels: { category: science, lang: de, status: testing, pool: "true" }
+  labels: { category: science, lang: de, status: stable, pool: "true" }
 spec:
   question: "Wann gab es das zum ersten Mal in der Medizin?"
   goal: "Früheste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: medical-milestones-en
-  labels: { category: science, lang: en, status: testing, pool: "true" }
+  labels: { category: science, lang: en, status: stable, pool: "true" }
 spec:
   question: "When did medicine see this for the first time?"
   goal: "Earliest first"

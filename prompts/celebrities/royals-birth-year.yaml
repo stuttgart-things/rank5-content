@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: royals-birth-year
-  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
 spec:
   question: "Geburtsjahr europäischer Royals"
   goal: "Älteste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: royals-birth-year-en
-  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
 spec:
   question: "Birth year of European royals"
   goal: "Oldest first"

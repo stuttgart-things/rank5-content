@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: restaurant-chain-founding
-  labels: { category: food, lang: de, status: testing, pool: "true" }
+  labels: { category: food, lang: de, status: stable, pool: "true" }
 spec:
   question: "Seit wann gibt es die Restaurantkette?"
   goal: "Älteste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: restaurant-chain-founding-en
-  labels: { category: food, lang: en, status: testing, pool: "true" }
+  labels: { category: food, lang: en, status: stable, pool: "true" }
 spec:
   question: "How old is the restaurant chain?"
   goal: "Oldest first"

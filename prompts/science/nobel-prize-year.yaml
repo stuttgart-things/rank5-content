@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nobel-prize-year
-  labels: { category: science, lang: de, status: testing, pool: "true" }
+  labels: { category: science, lang: de, status: stable, pool: "true" }
 spec:
   question: "In welchem Jahr gab es den Nobelpreis?"
   goal: "Früheste zuerst"
@@ -30,7 +30,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: nobel-prize-year-en
-  labels: { category: science, lang: en, status: testing, pool: "true" }
+  labels: { category: science, lang: en, status: stable, pool: "true" }
 spec:
   question: "In which year did they win the Nobel Prize?"
   goal: "Earliest first"

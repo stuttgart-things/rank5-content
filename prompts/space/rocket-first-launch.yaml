@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: rocket-first-launch
-  labels: { category: weltraum, lang: de, status: testing, pool: "true" }
+  labels: { category: weltraum, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erster Start der Rakete"
   goal: "Früheste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: rocket-first-launch-en
-  labels: { category: weltraum, lang: en, status: testing, pool: "true" }
+  labels: { category: weltraum, lang: en, status: stable, pool: "true" }
 spec:
   question: "First launch of the rocket"
   goal: "Earliest first"

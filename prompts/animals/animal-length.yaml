@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-length
-  labels: { category: tiere, lang: de, status: testing, pool: "true" }
+  labels: { category: tiere, lang: de, status: stable, pool: "true" }
 spec:
   question: "Wie lang wird das Tier höchstens?"
   goal: "Längste zuerst"
@@ -26,7 +26,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: animal-length-en
-  labels: { category: tiere, lang: en, status: testing, pool: "true" }
+  labels: { category: tiere, lang: en, status: stable, pool: "true" }
 spec:
   question: "How long does the animal get at most?"
   goal: "Longest first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: metro-opening-year
-  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
 spec:
   question: "Eröffnung der U-Bahn"
   goal: "Älteste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: metro-opening-year-en
-  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
 spec:
   question: "Opening of the metro"
   goal: "Oldest first"

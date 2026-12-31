@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: founders-birth-year
-  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
 spec:
   question: "Geburtsjahr berühmter Unternehmer"
   goal: "Älteste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: founders-birth-year-en
-  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
 spec:
   question: "Birth year of famous entrepreneurs"
   goal: "Oldest first"

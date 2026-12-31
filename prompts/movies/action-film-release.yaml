@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: action-film-release
-  labels: { category: movies, lang: de, status: testing, pool: "true" }
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erscheinungsjahr von Actionfilmen"
   goal: "Älteste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: action-film-release-en
-  labels: { category: movies, lang: en, status: testing, pool: "true" }
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
 spec:
   question: "Release year of action films"
   goal: "Oldest first"

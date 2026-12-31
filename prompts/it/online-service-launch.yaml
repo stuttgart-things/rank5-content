@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: online-service-launch
-  labels: { category: it, lang: de, status: testing, pool: "true" }
+  labels: { category: it, lang: de, status: stable, pool: "true" }
 spec:
   question: "Start bekannter Online-Dienste"
   goal: "Früheste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: online-service-launch-en
-  labels: { category: it, lang: en, status: testing, pool: "true" }
+  labels: { category: it, lang: en, status: stable, pool: "true" }
 spec:
   question: "Launch of well-known online services"
   goal: "Earliest first"

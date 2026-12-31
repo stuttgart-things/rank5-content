@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: heat-record
-  labels: { category: natur, lang: de, status: testing, pool: "true", volatile: "true" }
+  labels: { category: natur, lang: de, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Hitzerekord des Landes"
   goal: "Heißeste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: heat-record-en
-  labels: { category: natur, lang: en, status: testing, pool: "true", volatile: "true" }
+  labels: { category: natur, lang: en, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Highest temperature ever recorded in the country"
   goal: "Hottest first"

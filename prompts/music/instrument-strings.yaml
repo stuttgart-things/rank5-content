@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instrument-strings
-  labels: { category: music, lang: de, status: testing, pool: "true" }
+  labels: { category: music, lang: de, status: stable, pool: "true" }
 spec:
   question: "Wie viele Saiten hat das Instrument?"
   goal: "Meiste zuerst"
@@ -26,7 +26,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: instrument-strings-en
-  labels: { category: music, lang: en, status: testing, pool: "true" }
+  labels: { category: music, lang: en, status: stable, pool: "true" }
 spec:
   question: "How many strings does the instrument have?"
   goal: "Most first"

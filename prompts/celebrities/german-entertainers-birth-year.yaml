@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-entertainers-birth-year
-  labels: { category: celebrities, lang: de, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: de, status: stable, pool: "true" }
 spec:
   question: "Geburtsjahr deutscher Komiker & Moderatoren"
   goal: "Älteste zuerst"
@@ -30,7 +30,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: german-entertainers-birth-year-en
-  labels: { category: celebrities, lang: en, status: testing, pool: "true" }
+  labels: { category: celebrities, lang: en, status: stable, pool: "true" }
 spec:
   question: "Birth year of German comedians & TV hosts"
   goal: "Oldest first"

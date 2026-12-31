@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ball-diameter
-  labels: { category: sport, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
 spec:
   question: "Durchmesser des Spielgeräts"
   goal: "Größte zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: ball-diameter-en
-  labels: { category: sport, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
 spec:
   question: "Diameter of the ball"
   goal: "Biggest first"

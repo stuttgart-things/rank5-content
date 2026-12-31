@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: us-presidents-inauguration
-  labels: { category: geschichte, lang: de, status: testing, pool: "true" }
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
 spec:
   question: "Amtsantritt der US-Präsidenten"
   goal: "Früheste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: us-presidents-inauguration-en
-  labels: { category: geschichte, lang: en, status: testing, pool: "true" }
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
 spec:
   question: "US presidents taking office"
   goal: "Earliest first"

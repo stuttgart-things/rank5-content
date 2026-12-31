@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: festival-first-edition
-  labels: { category: music, lang: de, status: testing, pool: "true" }
+  labels: { category: music, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erste Ausgabe berühmter Musikfestivals"
   goal: "Älteste zuerst"
@@ -26,7 +26,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: festival-first-edition-en
-  labels: { category: music, lang: en, status: testing, pool: "true" }
+  labels: { category: music, lang: en, status: stable, pool: "true" }
 spec:
   question: "First edition of famous music festivals"
   goal: "Oldest first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: aircraft-first-flight
-  labels: { category: fahrzeuge, lang: de, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erstflug berühmter Flugzeuge"
   goal: "Früheste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: aircraft-first-flight-en
-  labels: { category: fahrzeuge, lang: en, status: testing, pool: "true" }
+  labels: { category: fahrzeuge, lang: en, status: stable, pool: "true" }
 spec:
   question: "First flight of famous aircraft"
   goal: "Earliest first"

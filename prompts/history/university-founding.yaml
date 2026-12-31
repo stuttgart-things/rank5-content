@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: university-founding
-  labels: { category: geschichte, lang: de, status: testing, pool: "true" }
+  labels: { category: geschichte, lang: de, status: stable, pool: "true" }
 spec:
   question: "Gründungsjahr berühmter Universitäten"
   goal: "Älteste zuerst"
@@ -28,7 +28,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: university-founding-en
-  labels: { category: geschichte, lang: en, status: testing, pool: "true" }
+  labels: { category: geschichte, lang: en, status: stable, pool: "true" }
 spec:
   question: "Founding year of famous universities"
   goal: "Oldest first"

@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: first-champions-league-title
-  labels: { category: sport, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erster Sieg in Champions League / Landesmeistercup"
   goal: "Früheste zuerst"
@@ -31,7 +31,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: first-champions-league-title-en
-  labels: { category: sport, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
 spec:
   question: "First European Cup / Champions League title"
   goal: "Earliest first"

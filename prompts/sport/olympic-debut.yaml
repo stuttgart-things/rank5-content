@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-debut
-  labels: { category: sport, lang: de, status: testing, pool: "true" }
+  labels: { category: sport, lang: de, status: stable, pool: "true" }
 spec:
   question: "Seit wann ist die Sportart olympisch?"
   goal: "Früheste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: olympic-debut-en
-  labels: { category: sport, lang: en, status: testing, pool: "true" }
+  labels: { category: sport, lang: en, status: stable, pool: "true" }
 spec:
   question: "When did the sport become Olympic?"
   goal: "Earliest first"

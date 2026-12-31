@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: forest-share
-  labels: { category: natur, lang: de, status: testing, pool: "true", volatile: "true" }
+  labels: { category: natur, lang: de, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "Wie viel Prozent des Landes sind Wald?"
   goal: "Meiste zuerst"
@@ -29,7 +29,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: forest-share-en
-  labels: { category: natur, lang: en, status: testing, pool: "true", volatile: "true" }
+  labels: { category: natur, lang: en, status: stable, pool: "true", volatile: "true" }
 spec:
   question: "How much of the country is forest?"
   goal: "Most first"

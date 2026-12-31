@@ -2,7 +2,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: romance-film-release
-  labels: { category: movies, lang: de, status: testing, pool: "true" }
+  labels: { category: movies, lang: de, status: stable, pool: "true" }
 spec:
   question: "Erscheinungsjahr von Liebesfilmen"
   goal: "Älteste zuerst"
@@ -27,7 +27,7 @@ apiVersion: rank5.sthings.lab/v1
 kind: RankPrompt
 metadata:
   name: romance-film-release-en
-  labels: { category: movies, lang: en, status: testing, pool: "true" }
+  labels: { category: movies, lang: en, status: stable, pool: "true" }
 spec:
   question: "Release year of romantic films"
   goal: "Oldest first"
